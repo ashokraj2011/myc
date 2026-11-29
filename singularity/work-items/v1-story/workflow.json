@@ -3731,6 +3731,19 @@
           "operationId": "vo-bc3ff4882a6752c83711891d4f0461e0"
         },
         "openedAt": "2026-11-29T10:54:16.857Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:d5895d5e479db5b42c2f5839bb360dd1e8bfa6ee44620b69c5281bd375c55faf",
+        "bytes": 1313
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "singularity/work-items/v1-story/context/inputs-implementation-gen1.json",
+        "sha256": "1d70d7e908d646e5334fd648cb1f339df6a959fea4f5b63bec678edafdb3705a",
+        "renderedSha256": "564e8b114487e1210806bacb1c4ae2c68830d51a4ec8e868f373550531c0f09d",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -4341,6 +4354,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-002 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-11-29T11:10:15.439Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "finding_overridden",
+      "phase": "implementation",
+      "detail": "FOV-001: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good here"
     }
   ],
   "measurement": {
@@ -4708,15 +4729,30 @@
       "storyIdentity": "c6d265fae7d9a0b11d60e2872da3dbccbd10dcb34542b29ff392f0cd087c68a7",
       "id": "WT-6c11c0dd3817d7a2145c36d14cadbaf2b158b5e50450104c3daa4a832bf836a7",
       "inputSha256": "98dbed1be611dffb624f6ab52c23c9ce813df37999052e4128d63074ed5672ef",
-      "revision": 1,
-      "state": "open-code-generation",
+      "revision": 7,
+      "state": "validate-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
-      "checkpoints": [],
+      "conditions": [
+        "5025cf83f5983b8028f6067a5c848bc739d9561b1fc1f6acc1339ada94b0cc8b",
+        "24f93bcbaa0e1bf53f5999432b218ceae89cf4f0a6c0cb89e53a6db8799964c4",
+        "f42fd7ae0c0a6cf5c5b1d124445114ec45afcb054b7ef64d80d82fe66be68a1b"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "98dbed1be611dffb624f6ab52c23c9ce813df37999052e4128d63074ed5672ef",
+          "fingerprint": "564e8b114487e1210806bacb1c4ae2c68830d51a4ec8e868f373550531c0f09d"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "98dbed1be611dffb624f6ab52c23c9ce813df37999052e4128d63074ed5672ef",
+          "fingerprint": "f42fd7ae0c0a6cf5c5b1d124445114ec45afcb054b7ef64d80d82fe66be68a1b"
+        }
+      ],
       "blockedCode": null,
-      "recordSha256": "3889dcfca7788dec7686b5d88c003024dd938666b89a6641374e1433d4313bc8"
+      "recordSha256": "8c56f74f1204e58f1cfb9e685d8b263e3cbdaab33b4c03f0b17712ead953cf33"
     }
   },
   "publicationProjections": [
@@ -7027,6 +7063,137 @@
         },
         "createdAt": "2026-11-29T10:54:21.687Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "d64de5c4-7f84-424d-803c-c3dc324da3e7",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "v1-story",
+          "branch": "v1-story"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "decision": "finding-override",
+          "reviewPacketSha256": null,
+          "record": "FOV-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-29T11:10:14.527Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "d64de5c4-7f84-424d-803c-c3dc324da3e7",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "v1-story"
+          ],
+          "branch": "v1-story",
+          "canonicalBranch": "v1-story",
+          "createdAt": "2026-11-29T10:36:05.704Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph",
+          "updatedAt": "2026-11-29T11:10:15.439Z",
+          "workId": "v1-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "d64de5c4-7f84-424d-803c-c3dc324da3e7",
+          "lifecyclePayload": {
+            "decision": "finding-override",
+            "reviewPacketSha256": null,
+            "record": "FOV-001"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "d64de5c4-7f84-424d-803c-c3dc324da3e7",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "v1-story",
+              "branch": "v1-story"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "decision": "finding-override",
+              "reviewPacketSha256": null,
+              "record": "FOV-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-29T11:10:14.527Z"
+          }
+        },
+        "createdAt": "2026-11-29T11:10:14.531Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -7223,6 +7390,45 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-11-29T10:54:21.650Z"
+    }
+  ],
+  "findingOverrides": [
+    {
+      "id": "FOV-001",
+      "phase": "implementation",
+      "generation": 1,
+      "finding": "CHK-b574482addd5",
+      "code": "code.delivery.acceptance-tag-unattached",
+      "path": "src/components/FunctionGrapher.test.jsx",
+      "value": "V1-STORY:AC-001",
+      "message": "@ac:V1-STORY:AC-001 is not attached to an exact executable test. Verify the assertion in its planned test path(s): src/components/FunctionGrapher.test.jsx; place the tag directly above the test, not at file scope. Missing assertions need test implementation, not tags.",
+      "reason": "this is fine we are good here",
+      "actor": "ashokraj2011",
+      "authorityGroup": "engineering-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-11-29T11:10:15.439Z",
+      "kind": "check-wrong"
+    }
+  ],
+  "adviceOutcomes": [
+    {
+      "id": "ADV-001",
+      "kind": "check-finding",
+      "subject": "file:src/components/FunctionGrapher.test.jsx",
+      "phase": "implementation",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "override",
+        "outcome": "override"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "FOV-001",
+      "at": "2026-11-29T11:10:15.439Z"
     }
   ]
 }

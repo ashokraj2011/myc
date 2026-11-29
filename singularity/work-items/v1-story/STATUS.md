@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-29T11:10:15.439Z — **finding_overridden** (implementation) by ashokraj2011 · agent developer: FOV-001: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good here
 - 2026-11-29T10:54:21.650Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-11-29T10:54:16.857Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-11-29T10:53:55.277Z — **work_interval_started** (implementation) by system: baseline 173bf82e1fa1 at 5eaf207e7c79
@@ -33,4 +34,3 @@
 - 2026-11-29T10:47:04.102Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-11-29T10:46:58.518Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-11-29T10:46:37.151Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 379daa2e3888575db0d47331dde316e76b02c94ba8102ea46348b45a7d9f7913
-- 2026-11-29T10:45:29.534Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 2
