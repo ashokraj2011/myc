@@ -4,27 +4,51 @@
   "workId": "v1-story",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "6855904d675817ca4d2ca38a9d37d01b623cfa14231a81fb6e5c8383a14a277a",
+      "bytes": 11662
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-29T10:42:00.957Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "b5649721b408eb10e48957cdcbf66a449a27a9dd",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/v1-story/context/clarifications-specification-gen1.json",
+    "sha256": "d221e2d1564d361de3f50433f6f5f4442dcd876c5ff006b817425b4301bc3c88",
+    "promptSha256": "ba9fbcea7385184b23745a2ed8b70035e2e2ed86429dd7cbef62ade4bfe719ef",
+    "responses": 3,
+    "markers": [],
+    "recordedAt": "2026-11-29T10:40:18.426Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/v1-story/telemetry/specification-gen1.json",
+      "sha256": "69de780e5e8336acda23eccedbcdcf8b5ca77f72a743f28c174da456b43d15f6",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 29679,
+        "estimatedTokens": 7420,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 29679,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T10:42:00.957Z",
+      "completedAt": "2026-11-29T10:42:00.957Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,119 @@
 
 # Specification — v1-story
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+Build a graph plotter whose visual baseline is the supplied screenshot: a coordinate grid and axes, an expression-entry panel, and controls for pan and zoom. It accepts arbitrary plotted expressions and explicitly renders the circle of radius 6 centered at the origin. The principal actor is a visitor using the graph plotter. Save, login, signup, and help behavior are not required by this Story.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+- **Visitor:** May enter expressions, view the graph, pan or zoom the coordinate view, and open plot settings. The Story does not grant or require account-specific authority.
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Plot an expression in the graph plotter
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Visitor
+**Context:** The plotter is open and the coordinate grid and expression-entry area are visible.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the expression entry is empty
+  **When** the visitor enters a valid expression
+  **Then** the expression is represented as a plotted curve on the coordinate grid
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+- **Given** a valid expression is already plotted
+  **When** the visitor changes the expression
+  **Then** the displayed plot updates to represent the new expression
 
-### S2 — <the next situation>
+### S2 — Verify a circle of radius 6 at the origin
 
 **Priority:** P2
+**Actor:** Visitor
+**Context:** The coordinate plot shows the grid and axes from the visual baseline.
 
-- **Given** … **When** … **Then** …
+- **Given** the plotter is ready to accept an expression
+  **When** the visitor enters the circle equation for a radius of 6 centered at the origin
+  **Then** the visible curve has a centered origin and an observed radius of 6 coordinate units
+
+- **Given** the Playwright acceptance test runs against the implementation
+  **When** it inspects the rendered circle and the origin-centered geometry
+  **Then** the test passes because the circle is visible and has radius 6 in the configured coordinate system
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** With no entered expression, no expression curve is plotted and the coordinate grid remains visible.
+- **Failure:** An invalid or unparsable expression does not produce a curve or change an already rendered plot to that invalid expression.
+- **Partial:** Multiple valid expressions may be displayed together; changing or removing one expression leaves the remaining expressions visible.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `V1-STORY:REQ-001` | S1 | TODO |
-| `V1-STORY:REQ-002` | S2 | TODO |
-| `V1-STORY:AC-001` | S1 | TODO |
+| `V1-STORY:REQ-001` | S1 | success |
+| `V1-STORY:REQ-002` | S2 | success |
+| `V1-STORY:REQ-003` | S1 | success |
+| `V1-STORY:REQ-004` | S1 | success |
+| `V1-STORY:AC-001` | S1 | success |
+| `V1-STORY:AC-002` | S2 | success |
+| `V1-STORY:CON-001` | S1 | boundary |
+| `V1-STORY:CON-002` | S1 | failure |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+All visitors may plot expressions and use the graph view controls. There are no account-only actions required by this Story.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+- The initial view uses a coordinate grid and visibly labeled axes like the screenshot; no fixed numeric zoom range or expression count was supplied.
+- An empty expression has no plotted curve.
+- A valid circle at the origin is represented as `x^2 + y^2 = 36`, so both axes pass through the origin and the radius remains 6 coordinate units.
+- Invalid or unparsable expressions do not create a new curve.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- The plotter shall provide an expression-entry interface and plot a valid entered expression on the coordinate grid. *(S1)* [V1-STORY:REQ-001]
+- The plotter shall support the circle equation `x^2 + y^2 = 36` and render the circle with center `(0, 0)` and radius 6 coordinate units. *(S2)* [scope:SRI-15d4e5bd263a] [V1-STORY:REQ-002]
+- The graph view shall retain visible grid lines and axes while expressions are entered or changed. *(S1)* [V1-STORY:REQ-003]
+- The visitor shall be able to pan and zoom the graph view, and shall have access to plot settings. *(S1)* [V1-STORY:REQ-004]
+- The plotter shall treat invalid or unparsable input as a failed plot attempt that leaves the existing valid graph state unchanged. *(S1)* [V1-STORY:CON-002]
+- The plotter shall not require sign-in or account operations for expression plotting or graph viewing. *(S1)* [V1-STORY:CON-001]
 
-- <requirement>. *(S1)* [V1-STORY:REQ-001]
-- <requirement>. *(S1, S2)* [V1-STORY:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [V1-STORY:AC-001]
+- Entering a valid expression produces the corresponding curve in the coordinate grid without removing the grid or axes. *(S1)* [V1-STORY:AC-001]
+- A Playwright test verifies that the radius-6 circle is visible, centered at the origin, and geometrically correct in the rendered coordinate system. *(S2)* [scope:SRI-15d4e5bd263a] [V1-STORY:AC-002]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `V1-STORY:REQ-001` | TODO | - |
-| `V1-STORY:REQ-002` | TODO | - |
-| `V1-STORY:AC-001` | TODO | `V1-STORY:AC-001` |
+| `V1-STORY:REQ-001` | test, visual | `V1-STORY:AC-001` |
+| `V1-STORY:REQ-002` | test, visual | `V1-STORY:AC-002` |
+| `V1-STORY:REQ-003` | visual | `V1-STORY:AC-001` |
+| `V1-STORY:REQ-004` | test, visual | `V1-STORY:AC-001` |
+| `V1-STORY:CON-001` | visual, inspection | `V1-STORY:AC-001` |
+| `V1-STORY:CON-002` | test | `V1-STORY:AC-001` |
+| `V1-STORY:AC-001` | test, visual, inspection | `V1-STORY:AC-001` |
+| `V1-STORY:AC-002` | test, visual | `V1-STORY:AC-002` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[V1-STORY:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+- None: the pinned request and clarification define visual behavior and acceptance, but state no measurable latency, throughput, availability, accessibility, privacy, or retention target.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+- None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+- The attached screenshot establishes the visual style and core graphing controls, while the Story text establishes the radius-6 circle acceptance obligation.
+- No fixed coordinate range, expression parser, or implementation technology is specified; these are implementation decisions resolved in later phases.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+- Save or stored graph accounts.
+- Login, signup, and help workflows.
+- Account-specific permissions or collaboration.
+- A mobile layout was not specified and is outside the pinned requirements.
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+- DOC-001 — Screenshot 2026 11 22 at 12.12.40 PM. Inspected image shows a Desmos-style graph view with a coordinate grid and axes, an expression panel containing `sin(x)`, pan/zoom controls, settings, and a save/account header. It establishes the visual baseline only; save and account behavior are excluded by clarification.

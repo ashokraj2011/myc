@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "v1-story",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "singularity/work-items/v1-story/context/prompts/specification-gen1.md",
+  "promptSha256": "ba9fbcea7385184b23745a2ed8b70035e2e2ed86429dd7cbef62ade4bfe719ef",
+  "groundingRecordPath": "singularity/work-items/v1-story/context/specification-gen1.json",
+  "groundingRecordSha256": "7569f81f89b2ed9a755e838ae9ba9defd08890430343e3eb33d31b4912a2dda4",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should the plotter broadly match the screenshot (expression entry, coordinate grid, pan/zoom, sin(x)–style arbitrary curves) or should it specifically render and test a circle of radius 6 at the origin? The screenshot is a general example, while the acceptance text names a circle.",
+      "answer": "Use the screenshot as the visual baseline and support arbitrary expressions, including a circle of radius 6 at the origin.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What does 'Palyright tests on cirlce of 6 unit radius in origin' mean in measurable terms: circle visibility, correct equation/geometry, Playwright test coverage, or all of these?",
+      "answer": "Implement the acceptance as a Playwright test that verifies the circle's geometry and rendering.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Which screenshot controls are required versus merely stylistic: expression entry and plus button, grid/axes, pan/zoom, settings, save/login, signup/help, and any mobile behavior?",
+      "answer": "Require expression entry, grid/axes, pan/zoom, and settings, while treating save/login/signup/help as optional/non-essential.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-11-29T10:40:18.426Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
