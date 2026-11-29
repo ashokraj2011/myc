@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "33ba7c465fa97da8e16b9e965bbf9f38763ad3f670585244c4f5a833a1fd675c",
+  "lifecycleEventId": "a2f4c987-3599-4ab1-9106-bfd3784e35ed",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "v1-story",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "b32481127788bf29b4370f75fa54b9746a25ccbc716e2fca662fd0f9f32d3796"
+        },
+        {
+          "id": "code:src:components:FunctionGrapher.jsx",
+          "path": "src/components/FunctionGrapher.jsx",
+          "textSha256": "b33fa83d34d4b15237eb0467c552ea4fb5a5b99bea62c639902455662478ca9f"
+        },
+        {
+          "id": "code:src:components:FunctionGrapher.test.jsx",
+          "path": "src/components/FunctionGrapher.test.jsx",
+          "textSha256": "68d0527004d3ed6b15a6a33595c57721e8fcffc36df079fc358cffe5850550af"
+        },
+        {
+          "id": "code:src:test:setup.js",
+          "path": "src/test/setup.js",
+          "textSha256": "06236a69107f27c464095f7069b152967ee7e3dfe072526e7aff4c7ab925c7c2"
+        },
+        {
+          "id": "code:tests:graph.spec.js",
+          "path": "tests/graph.spec.js",
+          "textSha256": "9ab363001a9ec91861f2599f8b0f1e258be718be1b2410d1e76ffab89bd124e1"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+          "path": "singularity/work-items/v1-story/evidence/circle-radius-6.png",
+          "originalSha256": "0b59326649ff6a0cfa40366615d80391508e4fc4e6810ef69cb6662efeed59c3",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "eeb7ae02ca521b95213c2d9cd7a91a0958b6fb29b00d32b59a7e1508b6247767"
+      },
+      "plan": {
+        "path": "singularity/work-items/v1-story/artifacts/planning/plan.md",
+        "sha256": "6ce588ba847973dea0ffbdd86c9c366482fb86706b36225af211ee5cd056bde4"
+      },
+      "evidenceSha256": "8afd92227d1fac6922dea5fbf9124698ce984c10fc820d0fbaa07fa2c427e290"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.test.jsx",
+      "code:src:components:FunctionGrapher.jsx",
+      "code:src:components:FunctionGrapher.test.jsx",
+      "code:src:test:setup.js",
+      "code:tests:graph.spec.js",
+      "code:singularity:work-items:v1-story:evidence:circle-radius-6.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+        "method": "image-tool",
+        "locator": "full 334401-byte PNG frame",
+        "observations": "The frame shows the grapher expression field containing x^2 + y^2 = 36 and visible blue axes/grid, but no pink circle-shaped curve is visible in the canvas region."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 131,
+            "quote": "const py = centerY - yVal * scale;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 27,
+            "quote": "await user.type(input, 'x^2');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 119,
+            "quote": "ctx.ellipse(centerX, centerY, radius * scale, radius * scale, 0, 0, Math.PI * 2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 44,
+            "quote": "expect(context?.ellipse).toHaveBeenCalled();"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+            "attestation": "Inspected full screenshot frame: the expression field contains x^2 + y^2 = 36 and the blue grid/axes are visible, but no circle is visible."
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:CON-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 107,
+            "quote": "await user.selectOptions(modeSelect, mode);"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:CON-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 44,
+            "quote": "setError('Invalid function syntax');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 56,
+            "quote": "expect(screen.getByText('Invalid function syntax')).toBeInTheDocument();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 131,
+            "quote": "const py = centerY - yVal * scale;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 27,
+            "quote": "await user.type(input, 'x^2');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 119,
+            "quote": "ctx.ellipse(centerX, centerY, radius * scale, radius * scale, 0, 0, Math.PI * 2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 44,
+            "quote": "expect(context?.ellipse).toHaveBeenCalled();"
+          }
+        ],
+        "evidence": [],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 64,
+            "quote": "if (showGrid) {"
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 104,
+            "quote": "ctx.moveTo(0, centerY);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 66,
+            "quote": "await user.click(screen.getByTitle('Plot Settings'));"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 175,
+            "quote": "title=\"Zoom In\""
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 196,
+            "quote": "title=\"Reset View\""
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 206,
+            "quote": "title=\"Plot Settings\""
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 63,
+            "quote": "await user.click(screen.getByTitle('Zoom In'));"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 107,
+            "quote": "await user.selectOptions(modeSelect, mode);"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:src:test:setup.js",
+        "assessment": "supporting",
+        "note": "Shared Vitest setup is needed by the changed graph tests and canvas API; it is not a product implementation path."
+      },
+      {
+        "sourceId": "code:tests:graph.spec.js",
+        "assessment": "supporting",
+        "note": "Browser acceptance setup and the radius-6 visual capture support AC-002, and it is not named as a planned product path."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "circle-not-visible-in-retained-evidence",
+        "severity": "blocking",
+        "check": "plan",
+        "message": "V1-STORY:AC-002 and V1-STORY:REQ-002 plan for a centered radius-6 circle, but the retained full screenshot shows the blue grid and axes with x^2 + y^2 = 36 entered and no visible pink circle. The canvas ellipse call alone is not evidence that the user sees the circle.",
+        "clauseId": "V1-STORY:AC-002",
+        "sourceId": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+        "attestation": "Full screenshot frame: expression is x^2 + y^2 = 36, grid and axes are visible, and no circle is visible."
+      },
+      {
+        "id": "valid-expression-test-not-observes-canvas",
+        "severity": "advisory",
+        "check": "tests",
+        "message": "The valid-expression test enters x^2 but does not assert that a curve is drawn on the canvas, so it does not prove V1-STORY:AC-001 or V1-STORY:REQ-001 behavior even though the implementation has a canvas sampling loop.",
+        "clauseId": "V1-STORY:AC-001",
+        "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+        "line": 27,
+        "quote": "await user.type(input, 'x^2');"
+      },
+      {
+        "id": "invalid-input-test-not-compares-canvas",
+        "severity": "advisory",
+        "check": "tests",
+        "message": "The invalid-input test asserts that an error appears, but it does not compare or observe the existing canvas after the input change, so V1-STORY:CON-002's preserve-last-valid-plot guarantee is not proved.",
+        "clauseId": "V1-STORY:CON-002",
+        "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+        "line": 56,
+        "quote": "expect(screen.getByText('Invalid function syntax')).toBeInTheDocument();"
+      },
+      {
+        "id": "grid-axes-test-not-observed",
+        "severity": "advisory",
+        "check": "tests",
+        "message": "The component test opens plot settings but does not assert visible grid or axes, so V1-STORY:REQ-003's behavior remains only source-implemented and is not proved by this test.",
+        "clauseId": "V1-STORY:REQ-003",
+        "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+        "line": 66,
+        "quote": "await user.click(screen.getByTitle('Plot Settings'));"
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-29T14:14:20.750Z",
+  "recordSha256": "09206dd58c13c20be0b027e1b5d11e751b11d40f1b15f3888bf522dd2edc2463"
+}
