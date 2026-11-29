@@ -12,13 +12,20 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 2 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
-| 3 | Implementation (`implementation`) | developer | **awaiting_approval** | 2 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **in_progress** | 2 | 1 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
+## Open stakeholder change requests
+
+- **CR-001** — return `implementation` to `implementation`: After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear _(requested by Ashok Raj at 2026-11-29T15:31:05.859Z)_
+  - Reversible checkpoint: `RFW-CR-001` — preview with `singularity-flow story rework roll-forward --work-id v1-story --change-request CR-001 --json`.
+
 ## Recent history
 
+- 2026-11-29T15:31:05.859Z — **phase_rejected** (implementation) by ashokraj2011 · agent developer: CR-001 returned to implementation: After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear
+- 2026-11-29T15:31:05.932Z — **work_interval_started** (implementation) by system: baseline db07212f27cd at 5882a5453b20
 - 2026-11-29T15:11:10.633Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-003: visual of singularity/work-items/v1-story/evidence/circle-radius-6.png for V1-STORY:AC-002 slot circle-screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:10:44.644Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: inspection of src/components/FunctionGrapher.jsx for V1-STORY:AC-001 slot source satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:10:03.468Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of singularity/work-items/v1-story/evidence/visual-sign-offs/V1-STORY-AC-001-screen-7efa2d9cfde021d7.png for V1-STORY:AC-001 slot screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
@@ -32,5 +39,3 @@
 - 2026-11-29T14:52:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
 - 2026-11-29T14:52:46.840Z — **work_interval_started** (implementation) by system: baseline 9c248d56a390 at 1a8cf65e9b57
 - 2026-11-29T14:14:20.750Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 33ba7c465fa97da8e16b9e965bbf9f38763ad3f670585244c4f5a833a1fd675c
-- 2026-11-29T14:02:31.486Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
-- 2026-11-29T14:02:20.034Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner.. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records); Copilot says: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner. (singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md)
