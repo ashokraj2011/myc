@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 3,
+  "workId": "v1-story",
+  "epicId": null,
+  "planId": null,
+  "jiraIssueId": "v1-story",
+  "initialJiraKey": null,
+  "currentJiraKey": null,
+  "canonicalBranch": "v1-story",
+  "submittedBranch": "v1-story",
+  "submissionCommit": "e3867c8ae08c101380c1c0c1c1d7da8079c40e61",
+  "sourceCommit": "e3867c8ae08c101380c1c0c1c1d7da8079c40e61",
+  "sourceTreeSha256": "sha256:3004e496181c422181ee8d82a144cd02d2bde5c7accc12d04a6704ad45277879",
+  "codeTreeSha256": "sha256:c2c2eb91c49582d86064772f6f7e944b34065e338f1aa4bcb8064c40f47f951d",
+  "documentationSha256": "sha256:77cdf82e5b97d084e3884e43def9d07630754df8e53d6e8923d5d0defd16e27d",
+  "phase": "verification",
+  "generation": 1,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "qa"
+    },
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "test-evidence.md",
+      "mediaType": "text/markdown",
+      "sha256": "2298111597c62dde39b9ee933573f8f66a793fa4cdbe97ddaad30225cd7e2f31",
+      "bytes": 3010
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-29T21:40:44.449Z"
+  },
+  "artifacts": [
+    {
+      "path": "singularity/work-items/v1-story/artifacts/verification/test-evidence.md",
+      "kind": "document",
+      "sha256": "afc3e73ec13a0dd961e65374c837077b7294a7c3cf903f151e174247de2c1e3d",
+      "size": 21742,
+      "reference": {
+        "handle": "sfref:v1:story:v1-story:37f1e93dc667c57a053fee9b8afb347c813dfead640006f2c34bdae4c621e710",
+        "recordHash": "37f1e93dc667c57a053fee9b8afb347c813dfead640006f2c34bdae4c621e710"
+      }
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:v1-story:37f1e93dc667c57a053fee9b8afb347c813dfead640006f2c34bdae4c621e710",
+      "recordHash": "37f1e93dc667c57a053fee9b8afb347c813dfead640006f2c34bdae4c621e710",
+      "purpose": "review-evidence",
+      "required": true
+    }
+  ],
+  "agentBriefs": [
+    {
+      "consumerPhase": "release",
+      "status": "ready",
+      "path": "singularity/work-items/v1-story/context/briefs/verification-gen1-for-release.json",
+      "renderedPath": "singularity/work-items/v1-story/context/briefs/verification-gen1-for-release.md",
+      "sourceSha256": "c2bc72a9ed72ef55fb04d0486eb72d6db243875f2485e5922bbf955a4e0738f3",
+      "sourceBytes": 21660,
+      "renderedSha256": "4a2d501e771272b5a727b16f0447f3fa106b64a5c440b9bf2066e270d2671823",
+      "integritySha256": "b311e30a0080ddf4e06ad5d7ec64165681efc6ae864c503cce6bcf8767e0d56b"
+    }
+  ],
+  "checks": [
+    {
+      "id": "node-tests",
+      "command": "npm test -- --reporter=json --outputFile=.sflow/results/node-tests.json",
+      "kind": "test",
+      "requirement": "required",
+      "workingDirectory": ".",
+      "resultIsolated": true,
+      "externalModelPolicy": "never",
+      "timeoutMs": 1800000,
+      "sourceCommit": "4775e79b01fc4e77fad54dbebad9f6051aa56324",
+      "sourceTreeSha256": "sha256:3004e496181c422181ee8d82a144cd02d2bde5c7accc12d04a6704ad45277879",
+      "codeTreeSha256": "sha256:c2c2eb91c49582d86064772f6f7e944b34065e338f1aa4bcb8064c40f47f951d",
+      "testRuntime": {
+        "node": "v26.12.0",
+        "platform": "darwin",
+        "arch": "arm64",
+        "profile": {
+          "nodeOptions": []
+        },
+        "nodeOptionsSha256": "sha256:12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "sha256": "sha256:f15dcad9c80b6efa9c83161aec98ae14475b39f8c90cbe5c3c5f656cc23e1fb0"
+      },
+      "startedAt": "2026-11-29T15:36:48.730Z",
+      "completedAt": "2026-11-29T15:36:51.310Z",
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "stdout": "",
+      "stderr": "",
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "evidenceUse": "reused",
+      "reusedFrom": {
+        "attemptId": "TA-59df747cc65cfff623a1",
+        "phase": "implementation",
+        "generation": 3,
+        "commit": "4775e79b01fc4e77fad54dbebad9f6051aa56324",
+        "treeSha256": "sha256:3004e496181c422181ee8d82a144cd02d2bde5c7accc12d04a6704ad45277879",
+        "receiptPath": "singularity/work-items/v1-story/context/code-delivery/tests/attempts/implementation/TA-59df747cc65cfff623a1.json",
+        "receiptSha256": "1b40bbe0e8eefd29e26003608cd4e8d31d176c0d291679252bea2e967a544c46",
+        "counts": {
+          "discovered": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "source": "repository-tests"
+    },
+    {
+      "id": "playwright-tests",
+      "command": "npm run test:playwright -- --reporter=json",
+      "kind": "test",
+      "requirement": "required",
+      "workingDirectory": ".",
+      "resultIsolated": true,
+      "externalModelPolicy": "never",
+      "timeoutMs": 1800000,
+      "sourceCommit": "4775e79b01fc4e77fad54dbebad9f6051aa56324",
+      "sourceTreeSha256": "sha256:3004e496181c422181ee8d82a144cd02d2bde5c7accc12d04a6704ad45277879",
+      "codeTreeSha256": "sha256:c2c2eb91c49582d86064772f6f7e944b34065e338f1aa4bcb8064c40f47f951d",
+      "testRuntime": {
+        "node": "v26.12.0",
+        "platform": "darwin",
+        "arch": "arm64",
+        "profile": {
+          "nodeOptions": []
+        },
+        "nodeOptionsSha256": "sha256:12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "sha256": "sha256:f15dcad9c80b6efa9c83161aec98ae14475b39f8c90cbe5c3c5f656cc23e1fb0"
+      },
+      "startedAt": "2026-11-29T15:36:51.310Z",
+      "completedAt": "2026-11-29T15:36:53.809Z",
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "stdout": "",
+      "stderr": "",
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "evidenceUse": "reused",
+      "reusedFrom": {
+        "attemptId": "TA-e002257d0665e4e02a8d",
+        "phase": "implementation",
+        "generation": 3,
+        "commit": "4775e79b01fc4e77fad54dbebad9f6051aa56324",
+        "treeSha256": "sha256:3004e496181c422181ee8d82a144cd02d2bde5c7accc12d04a6704ad45277879",
+        "receiptPath": "singularity/work-items/v1-story/context/code-delivery/tests/attempts/implementation/TA-e002257d0665e4e02a8d.json",
+        "receiptSha256": "0d89f0a8ca51fefb70c00c112632def83979755f271a4e20d3607cf9fbd7c120",
+        "counts": {
+          "discovered": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "source": "repository-tests"
+    }
+  ],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T21:40:44.449Z",
+      "completedAt": "2026-11-29T21:40:44.449Z",
+      "agent": "qa",
+      "generation": 1
+    }
+  ],
+  "approvals": [],
+  "visualAssurance": null,
+  "submissionEvidence": {
+    "architectureIntent": null,
+    "architectureDecision": null,
+    "testExecutions": [],
+    "claimMaps": [],
+    "checksSha256": "706bd4b894d47d2c0c26d8728238311a65025de5bd9c689054399f68ae8a0303",
+    "artifactSetSha256": "6acc6e8a8976bb2ed3d126d19f1bf09f9bb8a9a03c2fd98aca4c575f05b7a52b"
+  },
+  "witnessReview": {
+    "enrollment": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/myc.git",
+        "branch": "sflow/config",
+        "commit": "b2687df95c1704cd544304beee465e20c97a179b",
+        "projectionSha256": "cbcaab0a6737d7d0632162942a59df2fc27b30c17c148d46446784baf578939a"
+      }
+    },
+    "enrollmentClassification": "enrolled",
+    "enrollmentReason": null,
+    "clauseMappings": [],
+    "testcaseObservations": []
+  },
+  "submittedAt": "2026-11-29T21:41:51.469Z",
+  "submittedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "status": "awaiting_review",
+  "packetSha256": "0706412d89a18b0f28ac71a1ae1239995ec0a952714311898abbb2cda2b3fe7a"
+}
