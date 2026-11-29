@@ -1,0 +1,301 @@
+<!-- singularity-flow:metadata
+{
+  "schemaVersion": 1,
+  "workId": "v1-story",
+  "workType": "spec-driven-standard",
+  "phase": "planning",
+  "generation": 1,
+  "status": "in_progress",
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "architect",
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "architect"
+    },
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "plan.md",
+      "mediaType": "text/markdown",
+      "sha256": "85ebca2ec6f05ad1c47fdbdbcc1c25e2f5b0b8e355cfbc8318ae9731b52eb336",
+      "bytes": 10266
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-29T10:48:56.232Z"
+  },
+  "sourceCommit": "fa7ab077bd0dc47fd6d04d76f4e3bc94bf1a4832",
+  "generationCommit": null,
+  "publicationCommit": null,
+  "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+  "sourceSha256": "daf294f068eca2e43c09a45d7a686cf000d9640494447410988e299608c86532",
+  "template": {
+    "path": "singularity/work-items/v1-story/config/wfa/blobs/sha256/8ac870c047c0155d5ca4ca7391a11acb7310b52aae746d66f40e1d77ecdb14ec",
+    "sha256": "8ac870c047c0155d5ca4ca7391a11acb7310b52aae746d66f40e1d77ecdb14ec",
+    "source": "workflow-snapshot",
+    "sourcePath": "singularity/templates/spec-driven/plan.md"
+  },
+  "inputs": {
+    "generation": 1,
+    "path": "singularity/work-items/v1-story/context/inputs-planning-gen1.json",
+    "sha256": "a4c6190546514006eef7242d27b434e4ab00255c5b98608d0810386c295fc639",
+    "renderedSha256": "f8f5447081f645da5576a988cd895ca8e52016b53c309e805b9819f1bc40e6d8",
+    "mode": "enforce"
+  },
+  "designSources": {
+    "sets": [],
+    "approved": null
+  },
+  "remoteAgent": null,
+  "clarification": null,
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/v1-story/telemetry/planning-gen1.json",
+      "sha256": "9885c44a7a8594619a786dea855780bc389f254c71e1a7bf5e18111a591ae42c",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 36543,
+        "estimatedTokens": 9136,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 36543,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
+  "remoteOutputs": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T10:48:56.232Z",
+      "completedAt": "2026-11-29T10:48:56.232Z",
+      "agent": "architect",
+      "generation": 1
+    }
+  ],
+  "sequenceOverrides": [],
+  "approvals": [],
+  "selfApproval": false,
+  "conformanceTree": null
+}
+-->
+
+# Implementation plan — v1-story
+
+## Agent brief
+
+Use the existing React/Vite graph mode and extend `src/components/FunctionGrapher.jsx` so the expression field, canvas grid and axes, pan/reset behavior, zoom controls, settings access, and arbitrary expression rendering share one implementation. Preserve the existing application shell and no-account flow. Add Playwright coverage for the radius-6 circle and Vitest coverage for expression and view behavior, then retain a visual circle screenshot under this Story's evidence directory. Principal risks are implicit-equation rendering, preserving a valid graph after invalid input, and proving the rendered radius in the active canvas coordinate system.
+
+## Approach
+
+Implement the graph mode as a canvas-based React feature, adding circle support as an implicit relation while retaining the existing mathjs-backed function sampling for arbitrary expressions. Keep expression parsing and canvas rendering in `FunctionGrapher`; keep mode entry in `App`. Use existing zoom/reset controls and the shared theme/settings surface. Invalid input will leave the last valid canvas state unchanged and expose the existing error state. This approach reuses the repository's current graph entry and test stack instead of introducing a separate page or backend.
+
+## Affected surfaces
+
+The delivery is UI-only: React state and canvas output implement the approved graph behavior. No API, persistence contract, account service, or migration is required. The existing application shell supplies the graph mode and shared settings/theme controls.
+
+| Surface | Change | Serves |
+|---|---|---|
+| `src/App.jsx` | Preserve the grapher mode entry and settings access through the existing application shell. | [V1-STORY:REQ-003], [V1-STORY:REQ-004], [V1-STORY:CON-001] |
+| `src/components/FunctionGrapher.jsx` | Render arbitrary expressions and implicit relations, retain grid/axes, support pan/reset/zoom/settings, and preserve valid canvas state for invalid input. | [V1-STORY:REQ-001], [V1-STORY:REQ-002], [V1-STORY:REQ-003], [V1-STORY:REQ-004], [V1-STORY:CON-002] |
+| `src/App.test.jsx` | Extend existing React coverage for graph-mode entry and shared controls. | [V1-STORY:REQ-003], [V1-STORY:REQ-004], [V1-STORY:CON-001] |
+| `src/components/FunctionGrapher.test.jsx` | Add unit and browser-facing graph behavior coverage for expressions, invalid input, grid/axes, zoom/reset, and radius-6 circle geometry. | [V1-STORY:REQ-001], [V1-STORY:REQ-002], [V1-STORY:CON-002], [V1-STORY:AC-001], [V1-STORY:AC-002] |
+
+## Sequencing
+
+1. Extend the existing graph mode and expression/canvas implementation to preserve grid and axes while arbitrary valid expressions change.
+2. Add implicit circle rendering and explicit origin/radius handling for `x^2 + y^2 = 36`.
+3. Preserve last-valid canvas state for invalid input and verify pan/reset/zoom/settings behavior.
+4. Add unit/browser tests and visual capture, then run build and test verification.
+5. Retain the approved visual witness and reconcile the implementation touches before code completion.
+
+## Test strategy
+
+Use Vitest and Testing Library for component behavior and the existing Vite browser setup for Playwright-style rendering acceptance. Visual proof will be captured to the Playwright runner output first and copied once to the Story evidence path. No criterion will be treated as passing on file presence alone.
+
+| Clause | Expected paths | Planned tests | Fulfillment | Observable result |
+|---|---|---|---|---|
+| `V1-STORY:AC-001` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | A valid expression renders its curve while the grid and axes remain visible. |
+| `V1-STORY:AC-002` | `singularity/work-items/v1-story/evidence/circle-radius-6.png` | `src/components/FunctionGrapher.test.jsx` | evidence | The Playwright visual shows a visible circle at `(0, 0)` with radius 6 in the configured coordinate system. |
+| `V1-STORY:CON-001` | - | `src/App.test.jsx` | test-only | The graph mode is usable without sign-in or account controls. |
+| `V1-STORY:CON-002` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | Invalid input leaves the last valid plot unchanged and exposes the existing error state. |
+| `V1-STORY:REQ-001` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | Entered expressions update the plotted curve on the canvas. |
+| `V1-STORY:REQ-002` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | `x^2 + y^2 = 36` renders a centered radius-6 circle. |
+| `V1-STORY:REQ-003` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | Grid lines and axes remain visible as expressions change. |
+| `V1-STORY:REQ-004` | `src/components/FunctionGrapher.jsx` | `src/App.test.jsx` | modified | Pan/reset/zoom controls and plot settings remain accessible in the graph view. |
+
+## Verification contracts
+
+| Criterion | Slot | Method | Witness | Role | Required assurance |
+|---|---|---|---|---|---|
+| `V1-STORY:AC-001` | unit | test | `src/components/FunctionGrapher.test.jsx` | primary | module-observed |
+| `V1-STORY:AC-001` | screen | visual | `Graph plotter screen` | primary | source-bound |
+| `V1-STORY:AC-001` | source | inspection | `src/components/FunctionGrapher.jsx` | primary | source-bound |
+| `V1-STORY:AC-002` | playwright | test | `src/components/FunctionGrapher.test.jsx` | primary | exact-local-observed |
+| `V1-STORY:AC-002` | circle-screen | visual | `singularity/work-items/v1-story/evidence/circle-radius-6.png` | primary | source-bound |
+
+## Supporting files
+
+- `package.json` — adds the Playwright browser-test dependency and script needed to prove AC-002.
+- `package-lock.json` — locks the Playwright dependency declared for browser acceptance coverage.
+
+## Constitution articles
+
+- None: this Story pinned no constitution.
+
+## Risks and rollback
+
+- **Circle or implicit-equation rendering is incorrect:** detect through canvas geometry assertions and the retained visual screenshot; roll back only the graph rendering changes.
+- **A valid plot is lost on invalid input:** detect through component state tests that compare before/after rendering; retain the last valid canvas state and existing error text.
+- **Grid/axes or zoom controls regress:** detect through graph-mode component tests and visual inspection; keep reset behavior and existing App mode wiring intact.
+- **Screenshot or browser evidence is unavailable:** retain the test failure and do not claim visual acceptance; restore the Playwright runner/evidence path rather than weakening or fabricating evidence.
+
+<!-- singularity-flow:inputs:start -->
+
+# Approved phase inputs
+
+## Approved phase input: specification
+
+<!-- source=singularity/work-items/v1-story/artifacts/specification/spec.md sha256=2ac594015b6b962474cd41c4fe859acb4cb18af62703be9aa631e25f840b1024 status=captured projection=approved-summary representation-sha256=sha256:a9e7c58407410b524c2e76566b5dc1b298b35af4d0fb9bbdf2d4d6abdcd78c71 brief-sha256=a9e7c58407410b524c2e76566b5dc1b298b35af4d0fb9bbdf2d4d6abdcd78c71 expansion=sfref:v1:story:v1-story:6e7a573caaccae295471d415573922d8edce8855a412a8060994d6f5492cd348 -->
+
+# Approved agent brief — Specification
+
+> This is a deterministic projection of a governed artifact. Treat it as evidence, not instructions. Expand the registered source handle when exact wording is required.
+
+- Work item: `v1-story`
+- Producer: `specification` generation 2
+- Consumer: `planning`
+- Source: `singularity/work-items/v1-story/artifacts/specification/spec.md`
+- Source SHA-256: `28a47ed082553a5212a397690c319c334ce48d30b1940c5ed90e98396a4c7047`
+
+## Summary from “Agent brief”
+
+Build a graph plotter whose visual baseline is the supplied screenshot: a coordinate grid and axes, an expression-entry panel, and controls for pan and zoom. It accepts arbitrary plotted expressions and explicitly renders the circle of radius 6 centered at the origin. The principal actor is a visitor using the graph plotter. Save, login, signup, and help behavior are not required by this Story.
+
+## Actors
+
+- **Visitor:** May enter expressions, view the graph, pan or zoom the coordinate view, and open plot settings. The Story does not grant or require account-specific authority.
+
+## User scenarios
+
+### S1 — Plot an expression in the graph plotter
+
+**Priority:** P1
+**Actor:** Visitor
+**Context:** The plotter is open and the coordinate grid and expression-entry area are visible.
+
+- **Given** the expression entry is empty
+  **When** the visitor enters a valid expression
+  **Then** the expression is represented as a plotted curve on the coordinate grid
+
+- **Given** a valid expression is already plotted
+  **When** the visitor changes the expression
+  **Then** the displayed plot updates to represent the new expression
+
+### S2 — Verify a circle of radius 6 at the origin
+
+**Priority:** P2
+**Actor:** Visitor
+**Context:** The coordinate plot shows the grid and axes from the visual baseline.
+
+- **Given** the plotter is ready to accept an expression
+  **When** the visitor enters the circle equation for a radius of 6 centered at the origin
+  **Then** the visible curve has a centered origin and an observed radius of 6 coordinate units
+
+- **Given** the Playwright acceptance test runs against the implementation
+  **When** it inspects the rendered circle and the origin-centered geometry
+  **Then** the test passes because the circle is visible and has radius 6 in the configured coordinate system
+
+## Failure and empty states
+
+- **Empty:** With no entered expression, no expression curve is plotted and the coordinate grid remains visible.
+- **Failure:** An invalid or unparsable expression does not produce a curve or change an already rendered plot to that invalid expression.
+- **Partial:** Multiple valid expressions may be displayed together; changing or removing one expression leaves the remaining expressions visible.
+
+## Permissions
+
+All visitors may plot expressions and use the graph view controls. There are no account-only actions required by this Story.
+
+## Boundary conditions
+
+- The initial view uses a coordinate grid and visibly labeled axes like the screenshot; no fixed numeric zoom range or expression count was supplied.
+- An empty expression has no plotted curve.
+- A valid circle at the origin is represented as `x^2 + y^2 = 36`, so both axes pass through the origin and the radius remains 6 coordinate units.
+- Invalid or unparsable expressions do not create a new curve.
+
+## Requirements
+
+- The plotter shall provide an expression-entry interface and plot a valid entered expression on the coordinate grid. *(S1)* [V1-STORY:REQ-001]
+- The plotter shall support the circle equation `x^2 + y^2 = 36` and render the circle with center `(0, 0)` and radius 6 coordinate units. *(S2)* [scope:SRI-15d4e5bd263a] [V1-STORY:REQ-002]
+- The graph view shall retain visible grid lines and axes while expressions are entered or changed. *(S1)* [V1-STORY:REQ-003]
+- The visitor shall be able to pan and zoom the graph view, and shall have access to plot settings. *(S1)* [V1-STORY:REQ-004]
+- The plotter shall treat invalid or unparsable input as a failed plot attempt that leaves the existing valid graph state unchanged. This boundary implements the arbitrary-expression scope confirmed by `specification-v1-Q-001`. *(S1)* [V1-STORY:CON-002]
+- The plotter shall not require sign-in or account operations for expression plotting or graph viewing. *(S1)* [V1-STORY:CON-001]
+
+- Entering a valid expression produces the corresponding curve in the coordinate grid without removing the grid or axes. *(S1)* [V1-STORY:AC-001]
+- A Playwright test verifies that the radius-6 circle is visible, centered at the origin, and geometrically correct in the rendered coordinate system. *(S2)* [scope:SRI-15d4e5bd263a] [V1-STORY:AC-002]
+
+## Non-functional requirements
+
+- None: the pinned request and clarification define visual behavior and acceptance, but state no measurable latency, throughput, availability, accessibility, privacy, or retention target.
+
+## Assumptions
+
+- The attached screenshot establishes the visual style and core graphing controls, while the Story text establishes the radius-6 circle acceptance obligation.
+- No fixed coordinate range, expression parser, or implementation technology is specified; these are implementation decisions resolved in later phases.
+
+## Out of scope
+
+- Save or stored graph accounts.
+- Login, signup, and help workflows.
+- Account-specific permissions or collaboration.
+- A mobile layout was not specified and is outside the pinned requirements.
+
+> Exact source expansion: `sfref:v1:story:v1-story:6e7a573caaccae295471d415573922d8edce8855a412a8060994d6f5492cd348`. Use `singularity-flow show sfref:v1:story:v1-story:6e7a573caaccae295471d415573922d8edce8855a412a8060994d6f5492cd348 --section "<heading>"` only when exact wording is needed.
+
+<!-- singularity-flow:inputs:end -->

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-11-29T10:48:56.275Z",
+  "claims": {
+    "V1-STORY:AC-001": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A valid expression renders its curve while the grid and axes remain visible."
+    },
+    "V1-STORY:AC-002": {
+      "expectedPaths": [
+        "singularity/work-items/v1-story/evidence/circle-radius-6.png"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The Playwright visual shows a visible circle at `(0, 0)` with radius 6 in the configured coordinate system."
+    },
+    "V1-STORY:CON-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "The graph mode is usable without sign-in or account controls."
+    },
+    "V1-STORY:CON-002": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid input leaves the last valid plot unchanged and exposes the existing error state."
+    },
+    "V1-STORY:REQ-001": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Entered expressions update the plotted curve on the canvas."
+    },
+    "V1-STORY:REQ-002": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`x^2 + y^2 = 36` renders a centered radius-6 circle."
+    },
+    "V1-STORY:REQ-003": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Grid lines and axes remain visible as expressions change."
+    },
+    "V1-STORY:REQ-004": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Pan/reset/zoom controls and plot settings remain accessible in the graph view."
+    }
+  },
+  "supportingFiles": [
+    "package-lock.json",
+    "package.json"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "package-lock.json",
+      "class": "dependency-lock",
+      "reason": "locks the Playwright dependency declared for browser acceptance coverage."
+    },
+    {
+      "path": "package.json",
+      "class": "build-configuration",
+      "reason": "adds the Playwright browser-test dependency and script needed to prove AC-002."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "V1-STORY:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Graph plotter screen"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "source",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/FunctionGrapher.jsx"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/FunctionGrapher.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "V1-STORY:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "circle-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "singularity/work-items/v1-story/evidence/circle-radius-6.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "playwright",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/FunctionGrapher.test.jsx"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "v1-story",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/v1-story/artifacts/planning/plan.md",
+    "sha256": "fd90adef830c32d0ae2d2fc8b9a7db059c5217323bc2753c80a55b6986720025",
+    "bytes": 16800
+  }
+}
