@@ -19,6 +19,9 @@
 
 ## Recent history
 
+- 2026-11-29T14:52:45.966Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-004; only the reviewer had seen version 1)
+- 2026-11-29T14:52:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
+- 2026-11-29T14:52:46.840Z — **work_interval_started** (implementation) by system: baseline 9c248d56a390 at 1a8cf65e9b57
 - 2026-11-29T14:14:20.750Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 33ba7c465fa97da8e16b9e965bbf9f38763ad3f670585244c4f5a833a1fd675c
 - 2026-11-29T14:02:31.486Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-11-29T14:02:20.034Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner.. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records); Copilot says: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner. (singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md)
@@ -31,6 +34,3 @@
 - 2026-11-29T10:52:25.518Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-11-29T10:52:01.290Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 3c5cc3c04758cc75980266811bfcf6bf7964565916a6c9a5e7ed413968b7a924
 - 2026-11-29T10:51:19.940Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 2
-- 2026-11-29T10:50:43.805Z — **version_opened** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent architect: version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)
-- 2026-11-29T10:50:43.805Z — **decision_settled** (planning) by ashokraj2011 · agent architect: STL-001 (review-corrections) settled by SFlow: Started version 2 of planning to fix the review's findings on version 1
-- 2026-11-29T10:50:21.911Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 2d8f7801523d6a95248418205640c6153f2e43925113e815da9212bd5da85637
