@@ -1,5 +1,19 @@
 import '@testing-library/jest-dom/vitest';
 
+if (!globalThis.localStorage) {
+  const storage = new Map();
+  globalThis.localStorage = {
+    get length() {
+      return storage.size;
+    },
+    clear: () => storage.clear(),
+    getItem: (key) => (storage.has(String(key)) ? storage.get(String(key)) : null),
+    key: (index) => [...storage.keys()][index] ?? null,
+    removeItem: (key) => storage.delete(String(key)),
+    setItem: (key, value) => storage.set(String(key), String(value)),
+  };
+}
+
 // jsdom does not implement matchMedia; components/tests that read
 // responsive breakpoints via CSS need a stub so render() doesn't throw.
 if (!window.matchMedia) {
@@ -29,6 +43,7 @@ if (!HTMLCanvasElement.prototype.getContext || !HTMLCanvasElement.prototype.__mo
     stroke: () => {},
     fill: () => {},
     arc: () => {},
+    ellipse: () => {},
     setLineDash: () => {},
     save: () => {},
     restore: () => {},

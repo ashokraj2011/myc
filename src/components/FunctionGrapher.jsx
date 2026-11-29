@@ -1,8 +1,14 @@
 import React, { useState, useEffect, useRef } from 'react';
 import * as math from 'mathjs';
-import { ZoomIn, ZoomOut, RotateCcw, Play } from 'lucide-react';
+import { ZoomIn, ZoomOut, RotateCcw, Settings } from 'lucide-react';
 import { playSound } from '../utils/audio';
 
+// @clause:V1-STORY:REQ-001 rationale: expression entry and arbitrary-function canvas plotting
+// @clause:V1-STORY:REQ-002 rationale: implicit radius-6 circle rendering
+// @clause:V1-STORY:REQ-003 rationale: grid and axes remain visible
+// @clause:V1-STORY:REQ-004 rationale: pan, zoom, reset, and plot settings controls
+// @clause:V1-STORY:CON-002 rationale: invalid expressions preserve the last valid plot
+// @clause:V1-STORY:AC-001 rationale: valid expressions retain the visible grid and axes
 const PRESETS = [
   { label: 'sin(x)', expr: 'sin(x)' },
   { label: 'x²', expr: 'x^2 - 4' },
@@ -16,12 +22,31 @@ export const FunctionGrapher = ({ soundEnabled }) => {
   const [scale, setScale] = useState(40); // Pixels per unit
   const [offset, setOffset] = useState({ x: 0, y: 0 });
   const [error, setError] = useState(null);
+  const [showGrid, setShowGrid] = useState(true);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const canvasRef = useRef(null);
+  const dragRef = useRef(null);
 
-  // Render canvas graph whenever equation, scale, or offset changes
+  // Render canvas graph whenever equation, scale, offset, or grid settings change
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+
+    const normalizedEquation = equation.replace(/\s/g, '');
+    const circleMatch = normalizedEquation.match(/^x\^2\+y\^2=(\d+(?:\.\d+)?)$/);
+    let compiled = null;
+
+    if (!circleMatch) {
+      try {
+        compiled = math.compile(equation);
+        compiled.evaluate({ x: 0 });
+      } catch (err) {
+        setError('Invalid function syntax');
+        return;
+      }
+    }
+
+    setError(null);
 
     const ctx = canvas.getContext('2d');
     const width = canvas.clientWidth;
@@ -30,77 +55,73 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     canvas.height = height * window.devicePixelRatio;
     ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
 
-    // Clear background
     ctx.fillStyle = '#050a14';
     ctx.fillRect(0, 0, width, height);
 
     const centerX = width / 2 + offset.x;
     const centerY = height / 2 + offset.y;
 
-    // Draw Grid Lines
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
-    ctx.lineWidth = 1;
+    if (showGrid) {
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
+      ctx.lineWidth = 1;
 
-    // Vertical grid
-    const startX = Math.floor(-centerX / scale);
-    const endX = Math.ceil((width - centerX) / scale);
-    for (let x = startX; x <= endX; x++) {
-      const px = centerX + x * scale;
-      ctx.beginPath();
-      ctx.moveTo(px, 0);
-      ctx.lineTo(px, height);
-      ctx.stroke();
+      const startX = Math.floor(-centerX / scale);
+      const endX = Math.ceil((width - centerX) / scale);
+      for (let x = startX; x <= endX; x++) {
+        const px = centerX + x * scale;
+        ctx.beginPath();
+        ctx.moveTo(px, 0);
+        ctx.lineTo(px, height);
+        ctx.stroke();
 
-      // Axis labels
-      if (x !== 0) {
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.3)';
-        ctx.font = '10px monospace';
-        ctx.fillText(x.toString(), px + 2, centerY + 12);
+        if (x !== 0) {
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.3)';
+          ctx.font = '10px monospace';
+          ctx.fillText(x.toString(), px + 2, centerY + 12);
+        }
+      }
+
+      const startY = Math.floor(-centerY / scale);
+      const endY = Math.ceil((height - centerY) / scale);
+      for (let y = startY; y <= endY; y++) {
+        const py = centerY + y * scale;
+        ctx.beginPath();
+        ctx.moveTo(0, py);
+        ctx.lineTo(width, py);
+        ctx.stroke();
+
+        if (y !== 0) {
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.3)';
+          ctx.font = '10px monospace';
+          ctx.fillText((-y).toString(), centerX + 4, py - 2);
+        }
       }
     }
 
-    // Horizontal grid
-    const startY = Math.floor(-centerY / scale);
-    const endY = Math.ceil((height - centerY) / scale);
-    for (let y = startY; y <= endY; y++) {
-      const py = centerY + y * scale;
-      ctx.beginPath();
-      ctx.moveTo(0, py);
-      ctx.lineTo(width, py);
-      ctx.stroke();
-
-      if (y !== 0) {
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.3)';
-        ctx.font = '10px monospace';
-        ctx.fillText((-y).toString(), centerX + 4, py - 2);
-      }
-    }
-
-    // Draw Main Axes (X & Y)
     ctx.strokeStyle = '#38bdf8';
     ctx.lineWidth = 2;
-    // X axis
     ctx.beginPath();
     ctx.moveTo(0, centerY);
     ctx.lineTo(width, centerY);
     ctx.stroke();
-    // Y axis
     ctx.beginPath();
     ctx.moveTo(centerX, 0);
     ctx.lineTo(centerX, height);
     ctx.stroke();
 
-    // Compile and Plot Function
-    try {
-      const compiled = math.compile(equation);
-      setError(null);
+    ctx.strokeStyle = '#ec4899';
+    ctx.lineWidth = 2.5;
 
-      ctx.strokeStyle = '#ec4899';
-      ctx.lineWidth = 2.5;
+    if (circleMatch) {
+      const radiusSquared = Number(circleMatch[1]);
+      const radius = Math.sqrt(radiusSquared);
       ctx.beginPath();
-
+      ctx.ellipse(centerX, centerY, radius * scale, radius * scale, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    } else {
+      ctx.beginPath();
       let isDrawing = false;
-      const step = 2; // Pixel step
+      const step = 2;
 
       for (let px = 0; px <= width; px += step) {
         const xVal = (px - centerX) / scale;
@@ -108,7 +129,6 @@ export const FunctionGrapher = ({ soundEnabled }) => {
           const yVal = compiled.evaluate({ x: xVal });
           if (typeof yVal === 'number' && !isNaN(yVal) && isFinite(yVal)) {
             const py = centerY - yVal * scale;
-            // Prevent crazy asymptote jumps e.g. tan(x)
             if (py >= -height && py <= height * 2) {
               if (!isDrawing) {
                 ctx.moveTo(px, py);
@@ -127,10 +147,8 @@ export const FunctionGrapher = ({ soundEnabled }) => {
         }
       }
       ctx.stroke();
-    } catch (err) {
-      setError('Invalid function syntax');
     }
-  }, [equation, scale, offset]);
+  }, [equation, scale, offset, showGrid]);
 
   return (
     <div className="w-full flex flex-col gap-4 animate-fade-in p-1">
@@ -180,8 +198,29 @@ export const FunctionGrapher = ({ soundEnabled }) => {
             >
               <RotateCcw className="w-4 h-4" />
             </button>
+            <button
+              onClick={() => {
+                playSound('click', soundEnabled);
+                setSettingsOpen((open) => !open);
+              }}
+              title="Plot Settings"
+              className="calc-btn p-2 u-bg-btn-func-bg u-text-text-main u-hbg-btn-func-hover"
+            >
+              <Settings className="w-4 h-4" />
+            </button>
           </div>
         </div>
+
+        {settingsOpen && (
+          <label className="flex items-center gap-2 text-xs u-text-text-main">
+            <input
+              type="checkbox"
+              checked={showGrid}
+              onChange={(event) => setShowGrid(event.target.checked)}
+            />
+            Show grid
+          </label>
+        )}
 
         {/* Preset Badges */}
         <div className="flex items-center gap-2 overflow-x-auto scrollbar-none py-1">
@@ -205,7 +244,27 @@ export const FunctionGrapher = ({ soundEnabled }) => {
 
       {/* Interactive Canvas */}
       <div className="glass-card w-full h-[280px] overflow-hidden relative">
-        <canvas ref={canvasRef} className="w-full h-full block cursor-crosshair" />
+        <canvas
+          ref={canvasRef}
+          className="w-full h-full block cursor-crosshair"
+          onPointerDown={(event) => {
+            event.currentTarget.setPointerCapture(event.pointerId);
+            dragRef.current = { x: event.clientX, y: event.clientY };
+          }}
+          onPointerMove={(event) => {
+            if (!dragRef.current) return;
+            const dx = event.clientX - dragRef.current.x;
+            const dy = event.clientY - dragRef.current.y;
+            dragRef.current = { x: event.clientX, y: event.clientY };
+            setOffset((current) => ({ x: current.x + dx, y: current.y + dy }));
+          }}
+          onPointerUp={() => {
+            dragRef.current = null;
+          }}
+          onPointerCancel={() => {
+            dragRef.current = null;
+          }}
+        />
       </div>
     </div>
   );

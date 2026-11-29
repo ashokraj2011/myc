@@ -96,6 +96,8 @@ describe('App functional regression (all modes/features unchanged)', () => {
     expect(screen.getAllByText(/8/).length).toBeGreaterThan(0);
   });
 
+  // @ac:V1-STORY:CON-001
+  // @ac:V1-STORY:REQ-004
   it('switches between all calculator modes', async () => {
     const user = userEvent.setup();
     render(<App />);

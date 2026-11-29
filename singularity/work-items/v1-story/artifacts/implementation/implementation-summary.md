@@ -4,27 +4,51 @@
   "workId": "v1-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "developer",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "developer"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "implementation-summary.md",
+      "mediaType": "text/markdown",
+      "sha256": "d1522afcc823732e600d1796a2d3cea6b610b26002c83c47b087a9c7ec26dda4",
+      "bytes": 3029
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-29T14:02:31.313Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "537a8a59141be85aa1136cc5a931bf6d9990d99d",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -38,7 +62,7 @@
   "inputs": {
     "generation": 1,
     "path": "singularity/work-items/v1-story/context/inputs-implementation-gen1.json",
-    "sha256": "1d70d7e908d646e5334fd648cb1f339df6a959fea4f5b63bec678edafdb3705a",
+    "sha256": "128a78a7409c78c643ff0ca42a5b5911d6c2944dca6391e1487826f3082cf459",
     "renderedSha256": "564e8b114487e1210806bacb1c4ae2c68830d51a4ec8e868f373550531c0f09d",
     "mode": "enforce"
   },
@@ -48,9 +72,52 @@
   },
   "remoteAgent": null,
   "clarification": null,
-  "telemetry": [],
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/v1-story/telemetry/implementation-gen1.json",
+      "sha256": "744e33f8698fd4e3fe5aa8b69084feffd1153c60a2bde08347f4d9f9d366ed15",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34472,
+        "estimatedTokens": 8618,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34472,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T14:02:31.313Z",
+      "completedAt": "2026-11-29T14:02:31.313Z",
+      "agent": "developer",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -60,11 +127,7 @@
 
 # v1-story — Implementation Summary
 
-<!-- sflow:guidance Say what changed, why, and the decisions made. Never restate the requirements or the plan; SFlow shows them, and records the test runs itself. -->
-
 ## Agent brief
-
-<!-- sflow:guidance Two or three sentences for later steps: what changed, why, and any limitation or rollout note. -->
 
 Extended the existing React graph mode with arbitrary-expression plotting, implicit circle rendering, grid/axis retention, pan/reset/zoom controls, and plot settings. Invalid expressions preserve the last valid canvas state. Traceability comments, component tests, browser-test tooling, and visual evidence preparation are included for later verification.
 
@@ -73,8 +136,6 @@ Extended the existing React graph mode with arbitrary-expression plotting, impli
 None: this Story pinned no constitution.
 
 ## Changed components and decisions
-
-<!-- sflow:guidance Each changed product-source path and why, citing the qualified `@clause:V1-STORY:REQ-001`-style comment that binds a planned clause (a tag alone is not proof of behavior). Each decision the plan did not settle, with its reason. For a configuration or documentation outcome, cite the build or inspection result and write `Not applicable: <reason>` for tags. A file you changed that no plan row names goes under a `### Changes outside the plan` heading here, one line each: the file in backticks, then why. -->
 
 - `src/components/FunctionGrapher.jsx` — added the canvas behavior for `@clause:V1-STORY:REQ-001`, `@clause:V1-STORY:REQ-002`, `@clause:V1-STORY:REQ-003`, `@clause:V1-STORY:REQ-004`, `@clause:V1-STORY:CON-002`, and `@clause:V1-STORY:AC-001`.
 - `src/App.test.jsx` — added graph-mode coverage tags for `@ac:V1-STORY:CON-001` and `@ac:V1-STORY:REQ-004`.
@@ -90,8 +151,6 @@ None: this Story pinned no constitution.
 - `vite.config.js` — limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner.
 
 ## Tests and operational notes
-
-<!-- sflow:guidance The tests added or changed, tagged `@ac:V1-STORY:AC-001` in test files, and what an operator must know (flags, limits, rollout). -->
 
 Vitest and Testing Library cover expression plotting, circle rendering calls, invalid input state, zoom/reset/settings, and existing app graph-mode entry. Playwright browser acceptance passed once and retained `singularity/work-items/v1-story/evidence/circle-radius-6.png` for AC-002.
 
