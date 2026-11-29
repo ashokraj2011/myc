@@ -16,10 +16,11 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-29T21:43:57.305Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-11-29T21:43:07.333Z — **upstream_issue_raised** (release) by ashokraj2011 · agent qa: UPI-001 against implementation (Changes outside the plan: vite.config.js): The approved Implementation generation 3 changes vite.config.js to limit Vitest discovery, but no approved clause claims this configuration path; the current final gate flags it as unclaimed.
 - 2026-11-29T21:41:57.305Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-11-29T21:41:51.469Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
@@ -34,4 +35,3 @@
 - 2026-11-29T15:58:05.199Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-005: inspection of src/components/FunctionGrapher.jsx for V1-STORY:AC-001 slot source satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:57:44.865Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-004: visual of singularity/work-items/v1-story/evidence/visual-sign-offs/V1-STORY-AC-001-screen-43e5039f32b2370a.png for V1-STORY:AC-001 slot screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:40:25.518Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 11 artifacts
-- 2026-11-29T15:40:25.512Z — **work_interval_reconciled** (implementation) by system: aligned; 2 changed path(s)
