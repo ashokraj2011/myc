@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 2,
+  "reportSha256": "f4841bff9c262683a3b18e86053905e178d82df0c04d9f07bd96618921101a3a",
+  "lifecycleEventId": "6e62657b-84d2-4dfd-a5ee-7aceb46ec8f4",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "v1-story",
+      "phase": "implementation",
+      "generation": 2,
+      "sources": [
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "b32481127788bf29b4370f75fa54b9746a25ccbc716e2fca662fd0f9f32d3796"
+        },
+        {
+          "id": "code:src:components:FunctionGrapher.jsx",
+          "path": "src/components/FunctionGrapher.jsx",
+          "textSha256": "7b79ed99bb43a81673b6ad14d7f06141366f148d982a7e203b293c0e093ec7c7"
+        },
+        {
+          "id": "code:src:components:FunctionGrapher.test.jsx",
+          "path": "src/components/FunctionGrapher.test.jsx",
+          "textSha256": "8f0c330b82f6ad45566e253c8e048742169ab486353adef273d6f8f32005268d"
+        },
+        {
+          "id": "code:tests:graph.spec.js",
+          "path": "tests/graph.spec.js",
+          "textSha256": "a6a6852d04641c551fb3e3f0c0af17b9f55946ab025e1a3aa2b58c902650240b"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+          "path": "singularity/work-items/v1-story/evidence/circle-radius-6.png",
+          "originalSha256": "bb0bc5698d96e1f908db4aed674eb134775e4af6ccbb76f0bdd8f1f770d89c0f",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "8c9628eaedd077b594caddeb3268748d795fc5fd73267b374acdadb76d46d849"
+      },
+      "plan": {
+        "path": "singularity/work-items/v1-story/artifacts/planning/plan.md",
+        "sha256": "6ce588ba847973dea0ffbdd86c9c366482fb86706b36225af211ee5cd056bde4"
+      },
+      "evidenceSha256": "36e22f2ad03146773e1361bd4ca0cd8bf05f0f4bb9bf7776374b45091cebba95"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.test.jsx",
+      "code:src:components:FunctionGrapher.jsx",
+      "code:src:components:FunctionGrapher.test.jsx",
+      "code:tests:graph.spec.js",
+      "code:singularity:work-items:v1-story:evidence:circle-radius-6.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+        "method": "image-tool",
+        "locator": "full 300 x 659 image",
+        "observations": "The screenshot shows the grapher in the Classic Desk theme with the expression x^2 + y^2 = 36 in the input and a visible pink circle centered on the cyan origin axes, with the grid visible around it."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 39,
+            "quote": "    if (!circleMatch) {"
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 70,
+            "quote": "    if (showGrid) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 23,
+            "quote": "  it('plots valid expressions while retaining grid and axes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 36,
+            "quote": "    const circleMatch = normalizedEquation.match(/^x\\^2\\+y\\^2=(\\d+(?:\\.\\d+)?)$/);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 39,
+            "quote": "  it('draws a radius-6 circle at the origin', async () => {"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:v1-story:evidence:circle-radius-6.png",
+            "attestation": "Full screenshot: the pink circle is visible around the origin axes in a grid, with x^2 + y^2 = 36 entered, which shows the retained visual witness for AC-002."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:CON-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 101,
+            "quote": "  it('switches between all calculator modes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:CON-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 44,
+            "quote": "        setError('Invalid function syntax');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 57,
+            "quote": "  it('keeps the existing canvas after invalid input', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 176,
+            "quote": "              value={equation}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 23,
+            "quote": "  it('plots valid expressions while retaining grid and axes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 36,
+            "quote": "    const circleMatch = normalizedEquation.match(/^x\\^2\\+y\\^2=(\\d+(?:\\.\\d+)?)$/);"
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 121,
+            "quote": "    if (circleMatch) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 39,
+            "quote": "  it('draws a radius-6 circle at the origin', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 70,
+            "quote": "    if (showGrid) {"
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 107,
+            "quote": "    ctx.strokeStyle = '#38bdf8';"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 23,
+            "quote": "  it('plots valid expressions while retaining grid and axes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 189,
+            "quote": "              title=\"Zoom In\""
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 210,
+            "quote": "              title=\"Reset View\""
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 220,
+            "quote": "              title=\"Plot Settings\""
+          },
+          {
+            "sourceId": "code:src:components:FunctionGrapher.jsx",
+            "line": 268,
+            "quote": "          onPointerMove={(event) => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:components:FunctionGrapher.test.jsx",
+            "line": 74,
+            "quote": "  it('supports zoom, reset, pan controls, and plot settings', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 101,
+            "quote": "  it('switches between all calculator modes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:tests:graph.spec.js",
+        "assessment": "supporting",
+        "note": "This changed Playwright spec is the browser acceptance witness for AC-002 and supports the visual-circle evidence; the approved clause plan did not name it as an exact test path."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-29T14:59:27.502Z",
+  "recordSha256": "dd71a87cd2a7d82870bfa29d5031b9d5a9d9946c7cbe22e786bbff5a3e43a5cf"
+}
