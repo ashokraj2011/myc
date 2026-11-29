@@ -24,6 +24,7 @@
 
 ## Recent history
 
+- 2026-11-29T15:36:40.245Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 3: instructions 1, 2.
 - 2026-11-29T15:31:21.775Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (rework) settled for the person (STL-005; the person sent it back, which already asked for it)
 - 2026-11-29T15:31:21.775Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-005 (sent-back) settled by SFlow: Started version 3 of implementation on the person's send-back
 - 2026-11-29T15:31:05.859Z — **phase_rejected** (implementation) by ashokraj2011 · agent developer: CR-001 returned to implementation: After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear
@@ -38,4 +39,3 @@
 - 2026-11-29T14:59:27.502Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f4841bff9c262683a3b18e86053905e178d82df0c04d9f07bd96618921101a3a
 - 2026-11-29T14:57:30.581Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 2
 - 2026-11-29T14:52:45.966Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-004; only the reviewer had seen version 1)
-- 2026-11-29T14:52:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
