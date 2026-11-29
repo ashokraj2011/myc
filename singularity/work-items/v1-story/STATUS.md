@@ -15,11 +15,12 @@
 | 3 | Implementation (`implementation`) | developer | **approved** | 3 | 2 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **in_progress** | 1 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-29T21:40:44.514Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
 - 2026-11-29T21:39:46.081Z — **phase-approved-automatically** (convergence) by sflow-approved-automatically: approved automatically: the convergence check found every requirement delivered and nothing to decide; its checks passed; nothing was open for it; advanced to verification
 - 2026-11-29T21:39:39.937Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-11-29T21:39:18.411Z — **phase_generated** (convergence) by ashokraj2011: generation 1
@@ -34,4 +35,3 @@
 - 2026-11-29T15:36:54.289Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-11-29T15:36:40.245Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 3: instructions 1, 2.
 - 2026-11-29T15:31:21.775Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (rework) settled for the person (STL-005; the person sent it back, which already asked for it)
-- 2026-11-29T15:31:21.775Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-005 (sent-back) settled by SFlow: Started version 3 of implementation on the person's send-back

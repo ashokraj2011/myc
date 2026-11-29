@@ -79,7 +79,7 @@ Removed: nothing.
 
 - New test "renders a radius-6 circle at the origin", covers `V1-STORY:AC-002`
 
-SFlow ran them on the delivered code (Implementation version 3): 37 passed.
+SFlow ran them on the delivered code (Verification version 1): 37 passed.
 
 ## 6. Outside the plan
 
