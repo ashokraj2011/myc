@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-29T15:10:44.644Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: inspection of src/components/FunctionGrapher.jsx for V1-STORY:AC-001 slot source satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:10:03.468Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of singularity/work-items/v1-story/evidence/visual-sign-offs/V1-STORY-AC-001-screen-7efa2d9cfde021d7.png for V1-STORY:AC-001 slot screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-11-29T15:07:16.954Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PAM-002: tests/graph.spec.js added to V1-STORY:AC-001. this isfine jus tuse go ahead with the changes
 - 2026-11-29T15:07:10.636Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PAM-001: playwright.config.js listed as build-configuration; src/test/setup.js listed as test-support. this sifne am good with tit jus tgohead
@@ -33,4 +34,3 @@
 - 2026-11-29T14:02:31.486Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-11-29T14:02:20.034Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner.. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records); Copilot says: limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner. (singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md)
 - 2026-11-29T11:10:21.670Z — **finding_overridden** (implementation) by ashokraj2011 · agent developer: FOV-002: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good to go dont worry
-- 2026-11-29T11:10:15.439Z — **finding_overridden** (implementation) by ashokraj2011 · agent developer: FOV-001: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good here
