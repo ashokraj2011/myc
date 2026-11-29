@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "phase": "verification",
+  "generation": 1,
+  "reportSha256": "3dd01110524c65d77c316a29e50421db68796d3ec07e9672cefa6453b45fe638",
+  "lifecycleEventId": "f9c9e1d1-5ce6-4416-b83d-dffdc68243ff",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "v1-story",
+      "phase": "verification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md",
+          "textSha256": "562995ce6d26a1098474d9819897195fe0f5e5a49de7f8eb6935ff7e12def60f"
+        },
+        {
+          "id": "input:planning",
+          "path": "singularity/work-items/v1-story/artifacts/planning/plan.md",
+          "textSha256": "6ce588ba847973dea0ffbdd86c9c366482fb86706b36225af211ee5cd056bde4"
+        },
+        {
+          "id": "input:specification",
+          "path": "singularity/work-items/v1-story/artifacts/specification/spec.md",
+          "textSha256": "63a5ab84c0bfa06aae602431f92681dfc63d99b0ee9f3212631c9223dbfd5f21"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/v1-story/USER-STORY.md",
+          "textSha256": "d0aa80b30d98b1828eacdb796bcd7cca8d0ceb0e8056f9a1414adb3dceabbbc9",
+          "originalSha256": "daf294f068eca2e43c09a45d7a686cf000d9640494447410988e299608c86532"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "DOC-001",
+          "path": "local-document:DOC-001",
+          "originalSha256": "1ada26c12db04745df29790dfe06d518025152113392d7fadbfd533a0a9032ab",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-004",
+          "path": "singularity/work-items/v1-story/evidence/visual-sign-offs/V1-STORY-AC-001-screen-43e5039f32b2370a.png",
+          "originalSha256": "90aecf752c5db1141b568ab26ce6b792065fa82217fd03dfa04f0e3a58e37b70",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-006",
+          "path": "singularity/work-items/v1-story/evidence/circle-radius-6.png",
+          "originalSha256": "b1cfe72ce8e91cbb904d84f00cd6cc9dd9075c1374c0841152ee78af965dac40",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/v1-story/artifacts/verification/test-evidence.md",
+        "sha256": "5ac2f961a739daf734a04ed136aaf3928ef2dba5d3f918f1417b0372c4e71963"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:specification",
+      "input:planning",
+      "input:implementation",
+      "DOC-001",
+      "WIT-004",
+      "WIT-006"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "DOC-001",
+        "method": "image-tool",
+        "locator": "Full screenshot",
+        "observations": "Shows an expression panel with sin(x), coordinate grid and labeled axes, pan/undo and zoom controls, and settings. Save/login/signup/help also appear, consistent with treating them as baseline-only."
+      },
+      {
+        "sourceId": "WIT-004",
+        "method": "image-tool",
+        "locator": "Full screenshot",
+        "observations": "Graph screen shows an expression entry for x^2 + y^2 = 25, a visible centered circle, grid and axes, graph controls and settings. Supports a plotted expression and retained coordinate view."
+      },
+      {
+        "sourceId": "WIT-006",
+        "method": "image-tool",
+        "locator": "Full screenshot",
+        "observations": "Equation entry reads x^2 + y^2 = 36; the circle is centered where the labeled axes cross and spans approximately six coordinate units from center to edge. Consistent with the radius-6 acceptance."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-source",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "- Palyright tests on cirlce of 6 unit radius in origin",
+        "outcome": "consistent"
+      },
+      {
+        "id": "spec-source",
+        "sourceId": "input:specification",
+        "line": 5,
+        "quote": "Build a graph plotter whose visual baseline is the supplied screenshot: a coordinate grid and axes, an expression-entry panel, and controls for pan and zoom.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "planning-source",
+        "sourceId": "input:planning",
+        "line": 5,
+        "quote": "Use the existing React/Vite graph mode and extend `src/components/FunctionGrapher.jsx` so the expression field, canvas grid and axes, pan/reset behavior, zoom controls, settings access, and arbitrary expression rendering share one implementation.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "implementation-source",
+        "sourceId": "input:implementation",
+        "line": 5,
+        "quote": "Extended the existing React graph mode with arbitrary-expression plotting, circle auto-fit that persists across expression changes, grid/axis retention, pan/reset/zoom controls, and plot settings.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "doc-baseline",
+        "sourceId": "DOC-001",
+        "attestation": "Full screenshot: expression-entry panel with sin(x), grid and axes, pan/zoom and settings controls are visible.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "wit-ac001",
+        "sourceId": "WIT-004",
+        "attestation": "Full screenshot: the expression x^2 + y^2 = 25 is plotted as a visible centered curve over grid and axes.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "wit-ac002",
+        "sourceId": "WIT-006",
+        "attestation": "Full screenshot: x^2 + y^2 = 36 is entered and the plotted circle is centered on the axis intersection with radius about 6 labeled coordinate intervals.",
+        "outcome": "consistent"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-29T21:41:35.834Z",
+  "recordSha256": "5061d0e5610dad57841f0ca5e8b4e03dccf49cfd96fb657b7ffd88eaeec237e5"
+}
