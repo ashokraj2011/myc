@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"8 files and 1 function changed, 6 tests; SFlow's run: 37 passed.","steps":["implementation@3"]} -->
+<!-- singularity-flow:change-story {"summary":"6 files and 1 function changed, 6 tests; SFlow's run: 37 passed.","steps":["implementation@3"]} -->
 # What this change does: v1-story, "ashok graph"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -50,14 +50,6 @@ Not described yet: the code step wrote no explanation SFlow could show.
 **Edited** `src/components/FunctionGrapher.jsx` (serves `V1-STORY:AC-001`, `V1-STORY:CON-002`, `V1-STORY:REQ-001`, `V1-STORY:REQ-002`, `V1-STORY:REQ-003`, `V1-STORY:REQ-004`)
 
 - **Edited** `FunctionGrapher`: not described yet.
-
-**New** `test-results/.last-run.json`
-
-- Functions not listed for JSON files; see the file itself.
-
-**New** `test-results/circle-radius-6.png`
-
-- Functions not listed for .png files; see the file itself.
 
 **Edited** `vite.config.js`
 
