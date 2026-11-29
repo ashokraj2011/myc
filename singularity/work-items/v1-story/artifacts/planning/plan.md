@@ -4,7 +4,7 @@
   "workId": "v1-story",
   "workType": "spec-driven-standard",
   "phase": "planning",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "plan.md",
       "mediaType": "text/markdown",
-      "sha256": "85ebca2ec6f05ad1c47fdbdbcc1c25e2f5b0b8e355cfbc8318ae9731b52eb336",
-      "bytes": 10266
+      "sha256": "6ce588ba847973dea0ffbdd86c9c366482fb86706b36225af211ee5cd056bde4",
+      "bytes": 6757
     },
-    "generation": 1,
-    "publishedAt": "2026-11-29T10:48:56.232Z"
+    "generation": 2,
+    "publishedAt": "2026-11-29T10:51:19.832Z"
   },
-  "sourceCommit": "fa7ab077bd0dc47fd6d04d76f4e3bc94bf1a4832",
+  "sourceCommit": "e5cceed89aca4886a1ac6dbc403d19715d8ac9a8",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/spec-driven/plan.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/v1-story/context/inputs-planning-gen1.json",
-    "sha256": "a4c6190546514006eef7242d27b434e4ab00255c5b98608d0810386c295fc639",
+    "generation": 2,
+    "path": "singularity/work-items/v1-story/context/inputs-planning-gen2.json",
+    "sha256": "732c8af4ceee8b6a9d9ad8651bbf135463d6d8cd737c3f7392390bd0096dd930",
     "renderedSha256": "f8f5447081f645da5576a988cd895ca8e52016b53c309e805b9819f1bc40e6d8",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/v1-story/telemetry/planning-gen2.json",
+      "sha256": "d7ec269d1f9ea2c36cfcbf2825d266797a331eac38218cf22aaa8e2d80d28787",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 36427,
+        "estimatedTokens": 9107,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 36427,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-11-29T10:48:56.232Z",
       "agent": "architect",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T10:51:19.831Z",
+      "completedAt": "2026-11-29T10:51:19.831Z",
+      "agent": "architect",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -167,7 +208,7 @@ Use Vitest and Testing Library for component behavior and the existing Vite brow
 | `V1-STORY:REQ-001` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | Entered expressions update the plotted curve on the canvas. |
 | `V1-STORY:REQ-002` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | `x^2 + y^2 = 36` renders a centered radius-6 circle. |
 | `V1-STORY:REQ-003` | `src/components/FunctionGrapher.jsx` | `src/components/FunctionGrapher.test.jsx` | modified | Grid lines and axes remain visible as expressions change. |
-| `V1-STORY:REQ-004` | `src/components/FunctionGrapher.jsx` | `src/App.test.jsx` | modified | Pan/reset/zoom controls and plot settings remain accessible in the graph view. |
+| `V1-STORY:REQ-004` | `src/components/FunctionGrapher.jsx` | `src/App.test.jsx` `src/components/FunctionGrapher.test.jsx` | modified | Pan/reset/zoom controls and plot settings remain accessible in the graph view. |
 
 ## Verification contracts
 
