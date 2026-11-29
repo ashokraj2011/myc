@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "v1-story",
+  "phase": "implementation",
+  "generation": 2,
+  "generationIntentId": "e0176da3-44be-459d-9220-09022f6fef5e",
+  "changeSet": {
+    "path": "singularity/work-items/v1-story/context/code-delivery/implementation-gen2-changes.json",
+    "digest": "sha256:40b2f7fc13f763a4dec5811ad037fcb90b994992ca7edcec9b863cc6957fef4a",
+    "sourcePaths": [
+      "src/components/FunctionGrapher.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "src/components/FunctionGrapher.test.jsx",
+      "tests/graph.spec.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:ee60f0c94e07cbfc2fd9c98585727ef99f641c83b40b7e7348c636de2eca6ef6",
+        "status": "modified",
+        "oldPath": "src/components/FunctionGrapher.jsx",
+        "newPath": "src/components/FunctionGrapher.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0d39c9a955a8d9d128886c047e840468d523a51c0ef655401d4f6c8f61bac078",
+        "status": "modified",
+        "oldPath": "src/components/FunctionGrapher.test.jsx",
+        "newPath": "src/components/FunctionGrapher.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a8aa22cece66a011b53592602e69b0e063d5fedb5917f1ae17781c5e6b0e11a7",
+        "status": "modified",
+        "oldPath": "tests/graph.spec.js",
+        "newPath": "tests/graph.spec.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "V1-STORY:AC-001",
+      "V1-STORY:AC-002"
+    ],
+    "bound": [
+      "V1-STORY:AC-001",
+      "V1-STORY:AC-002"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "testSource": "src/components/FunctionGrapher.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "testSource": "src/components/FunctionGrapher.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "testSource": "tests/graph.spec.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "testSource": "src/components/FunctionGrapher.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "FunctionGrapher"
+          ],
+          "name": "plots valid expressions while retaining grid and axes"
+        },
+        "logicalTestId": "sha256:94c37331ed287c7820076e7be1808049105ca95c52d565326791363b979f72b8",
+        "declarationSha256": "sha256:269add0ebca885518d6a963db225813494cb2b0dcd46220106f25117a71d3a6a",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "at",
+            "clear",
+            "getByPlaceholderText",
+            "getByTitle",
+            "render",
+            "setup",
+            "toBeInTheDocument",
+            "toHaveValue",
+            "type"
+          ]
+        },
+        "line": 23,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "testSource": "src/components/FunctionGrapher.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "FunctionGrapher"
+          ],
+          "name": "draws a radius-6 circle at the origin"
+        },
+        "logicalTestId": "sha256:f1cc1deba95e58e7c16befc3eb43e515d8775e5120879b1b7ad1c83252c18328",
+        "declarationSha256": "sha256:05bf8d73164cfbbe59bc6b5886e21919d58aa057c031ccf6f1a174ada8533f24",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "abs",
+            "async",
+            "at",
+            "clear",
+            "getByPlaceholderText",
+            "render",
+            "setup",
+            "some",
+            "type"
+          ]
+        },
+        "line": 39,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "identity": {
+          "framework": "playwright",
+          "suitePath": [],
+          "name": "renders a radius-6 circle at the origin"
+        },
+        "logicalTestId": "sha256:829d09b8315df961eeac789014eacc73bad17d1970c99c7c0c2dfef8bd433796",
+        "declarationSha256": "sha256:9f750c7ffca2e0035ac6994262c66609861c3726931f2db03aa1ee4cb7eb7089",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "evaluate",
+            "fill",
+            "for",
+            "getBoundingClientRect",
+            "getByPlaceholder",
+            "getByRole",
+            "getByTitle",
+            "getContext",
+            "getImageData",
+            "goto",
+            "if",
+            "locator",
+            "max",
+            "min",
+            "screenshot",
+            "toBeVisible",
+            "toHaveAttribute"
+          ]
+        },
+        "line": 4,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/components/FunctionGrapher.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:CON-002",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-001",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-002",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-003",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-004",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 11,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "V1-STORY:CON-002",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 10,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-001",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 6,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-002",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 7,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-003",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 8,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "V1-STORY:REQ-004",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 9,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "V1-STORY:AC-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/v1-story/evidence/circle-radius-6.png",
+            "state": "present",
+            "sha256": "bb0bc5698d96e1f908db4aed674eb134775e4af6ccbb76f0bdd8f1f770d89c0f"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "V1-STORY:AC-001",
+        "explanation": {
+          "text": "rationale: valid expressions retain the visible grid and axes",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 11
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:CON-002",
+        "explanation": {
+          "text": "rationale: invalid expressions preserve the last valid plot",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 10
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-001",
+        "explanation": {
+          "text": "rationale: expression entry and arbitrary-function canvas plotting",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 6
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-002",
+        "explanation": {
+          "text": "rationale: implicit radius-6 circle rendering",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 7
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-003",
+        "explanation": {
+          "text": "rationale: grid and axes remain visible",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 8
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "V1-STORY:REQ-004",
+        "explanation": {
+          "text": "rationale: pan, zoom, reset, and plot settings controls",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 9
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 58,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 68,
+                "beforeLines": 2,
+                "afterStart": 74,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 1,
+                "afterStart": 77,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 84,
+                "beforeLines": 2,
+                "afterStart": 90,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 1,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 116,
+                "beforeLines": 2,
+                "afterStart": 121,
+                "afterLines": 0
+              },
+              {
+                "beforeStart": 119,
+                "beforeLines": 1,
+                "afterStart": 123,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 139,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 150,
+                "beforeLines": 0,
+                "afterStart": 163,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FunctionGrapher",
+                "kind": "function",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:9ddcc19e178b71642dcb5d348f5fa737c33d8ebff75dfc7e529afcf8107deea1"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:6f2bcd024dddad704358d0c8122ba2b3d14dae6ae127b69102fab77f67ac62da",
+    "codeTreeSha256": "sha256:f26a8d34c7c1397dc42b15c378993be90462f886079e2961e1f0c6a2eb0f4b15",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-11-29T14:57:30.452Z"
+}

@@ -4,7 +4,7 @@
   "workId": "v1-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "d1522afcc823732e600d1796a2d3cea6b610b26002c83c47b087a9c7ec26dda4",
-      "bytes": 3029
+      "sha256": "8c9628eaedd077b594caddeb3268748d795fc5fd73267b374acdadb76d46d849",
+      "bytes": 2180
     },
-    "generation": 1,
-    "publishedAt": "2026-11-29T14:02:31.313Z"
+    "generation": 2,
+    "publishedAt": "2026-11-29T14:57:30.452Z"
   },
-  "sourceCommit": "537a8a59141be85aa1136cc5a931bf6d9990d99d",
+  "sourceCommit": "b7d863716b6573bc2b5546dba1a181e9e9120388",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/v1-story/context/inputs-implementation-gen1.json",
-    "sha256": "128a78a7409c78c643ff0ca42a5b5911d6c2944dca6391e1487826f3082cf459",
+    "generation": 2,
+    "path": "singularity/work-items/v1-story/context/inputs-implementation-gen2.json",
+    "sha256": "6e240ae375659a0094c62ec2e1d7b06a418f089442830fab97b7634dca06be5a",
     "renderedSha256": "564e8b114487e1210806bacb1c4ae2c68830d51a4ec8e868f373550531c0f09d",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/v1-story/telemetry/implementation-gen2.json",
+      "sha256": "684857befff47c75824ea43db8d20890ad6b050cf1229b669e33a71649d6aad4",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34451,
+        "estimatedTokens": 8613,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34451,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-11-29T14:02:31.313Z",
       "agent": "developer",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T14:57:30.452Z",
+      "completedAt": "2026-11-29T14:57:30.452Z",
+      "agent": "developer",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -129,7 +170,7 @@
 
 ## Agent brief
 
-Extended the existing React graph mode with arbitrary-expression plotting, implicit circle rendering, grid/axis retention, pan/reset/zoom controls, and plot settings. Invalid expressions preserve the last valid canvas state. Traceability comments, component tests, browser-test tooling, and visual evidence preparation are included for later verification.
+Extended the existing React graph mode with arbitrary-expression plotting, fitted implicit circle rendering, grid/axis retention, pan/reset/zoom controls, and plot settings. Invalid expressions preserve the last valid canvas state. Traceability comments, component tests, browser-test tooling, and the verified visual evidence are included for the review.
 
 ## Constitution articles
 
@@ -139,7 +180,7 @@ None: this Story pinned no constitution.
 
 - `src/components/FunctionGrapher.jsx` — added the canvas behavior for `@clause:V1-STORY:REQ-001`, `@clause:V1-STORY:REQ-002`, `@clause:V1-STORY:REQ-003`, `@clause:V1-STORY:REQ-004`, `@clause:V1-STORY:CON-002`, and `@clause:V1-STORY:AC-001`.
 - `src/App.test.jsx` — added graph-mode coverage tags for `@ac:V1-STORY:CON-001` and `@ac:V1-STORY:REQ-004`.
-- `src/components/FunctionGrapher.test.jsx` — added component acceptance coverage tagged `@ac:V1-STORY:AC-001` and `@ac:V1-STORY:AC-002`.
+- `src/components/FunctionGrapher.test.jsx` — strengthened component acceptance coverage tagged `@ac:V1-STORY:AC-001` and `@ac:V1-STORY:AC-002`, including sampled circle geometry and invalid-input canvas preservation.
 - `package.json` — added the Playwright test dependency planned for browser acceptance coverage.
 - `package-lock.json` — locked the Playwright test dependency.
 
@@ -152,7 +193,7 @@ None: this Story pinned no constitution.
 
 ## Tests and operational notes
 
-Vitest and Testing Library cover expression plotting, circle rendering calls, invalid input state, zoom/reset/settings, and existing app graph-mode entry. Playwright browser acceptance passed once and retained `singularity/work-items/v1-story/evidence/circle-radius-6.png` for AC-002.
+Vitest and Testing Library cover sampled expression and circle geometry, invalid input canvas preservation, zoom/reset/settings, and existing app graph-mode entry. Playwright passed its browser acceptance test and detected visible pink circle pixels in `singularity/work-items/v1-story/evidence/circle-radius-6.png` for AC-002.
 
 <!-- singularity-flow:inputs:start -->
 

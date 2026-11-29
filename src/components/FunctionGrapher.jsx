@@ -55,6 +55,12 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     canvas.height = height * window.devicePixelRatio;
     ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
 
+    const circleRadius = circleMatch ? Math.sqrt(Number(circleMatch[1])) : null;
+    const fittingScale = circleRadius
+      ? Math.min(scale, (Math.min(width, height) - 40) / (circleRadius * 2))
+      : scale;
+    const drawingScale = Math.max(1, fittingScale);
+
     ctx.fillStyle = '#050a14';
     ctx.fillRect(0, 0, width, height);
 
@@ -65,10 +71,10 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
       ctx.lineWidth = 1;
 
-      const startX = Math.floor(-centerX / scale);
-      const endX = Math.ceil((width - centerX) / scale);
+      const startX = Math.floor(-centerX / drawingScale);
+      const endX = Math.ceil((width - centerX) / drawingScale);
       for (let x = startX; x <= endX; x++) {
-        const px = centerX + x * scale;
+        const px = centerX + x * drawingScale;
         ctx.beginPath();
         ctx.moveTo(px, 0);
         ctx.lineTo(px, height);
@@ -81,10 +87,10 @@ export const FunctionGrapher = ({ soundEnabled }) => {
         }
       }
 
-      const startY = Math.floor(-centerY / scale);
-      const endY = Math.ceil((height - centerY) / scale);
+      const startY = Math.floor(-centerY / drawingScale);
+      const endY = Math.ceil((height - centerY) / drawingScale);
       for (let y = startY; y <= endY; y++) {
-        const py = centerY + y * scale;
+        const py = centerY + y * drawingScale;
         ctx.beginPath();
         ctx.moveTo(0, py);
         ctx.lineTo(width, py);
@@ -113,10 +119,16 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     ctx.lineWidth = 2.5;
 
     if (circleMatch) {
-      const radiusSquared = Number(circleMatch[1]);
-      const radius = Math.sqrt(radiusSquared);
       ctx.beginPath();
-      ctx.ellipse(centerX, centerY, radius * scale, radius * scale, 0, 0, Math.PI * 2);
+      for (let angle = 0; angle <= Math.PI * 2; angle += Math.PI / 180) {
+        const px = centerX + circleRadius * drawingScale * Math.cos(angle);
+        const py = centerY - circleRadius * drawingScale * Math.sin(angle);
+        if (angle === 0) {
+          ctx.moveTo(px, py);
+        } else {
+          ctx.lineTo(px, py);
+        }
+      }
       ctx.stroke();
     } else {
       ctx.beginPath();
@@ -124,11 +136,11 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       const step = 2;
 
       for (let px = 0; px <= width; px += step) {
-        const xVal = (px - centerX) / scale;
+        const xVal = (px - centerX) / drawingScale;
         try {
           const yVal = compiled.evaluate({ x: xVal });
           if (typeof yVal === 'number' && !isNaN(yVal) && isFinite(yVal)) {
-            const py = centerY - yVal * scale;
+            const py = centerY - yVal * drawingScale;
             if (py >= -height && py <= height * 2) {
               if (!isDrawing) {
                 ctx.moveTo(px, py);
@@ -148,6 +160,8 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       }
       ctx.stroke();
     }
+    canvas.dataset.renderedEquation = equation;
+    canvas.dataset.renderedCircle = circleMatch ? 'true' : 'false';
   }, [equation, scale, offset, showGrid]);
 
   return (
