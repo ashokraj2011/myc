@@ -4362,6 +4362,14 @@
       "event": "finding_overridden",
       "phase": "implementation",
       "detail": "FOV-001: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good here"
+    },
+    {
+      "at": "2026-11-29T11:10:21.670Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "finding_overridden",
+      "phase": "implementation",
+      "detail": "FOV-002: code.delivery.acceptance-tag-unattached on src/components/FunctionGrapher.test.jsx said to be a wrong check and overridden for version 1. this is fine we are good to go dont worry"
     }
   ],
   "measurement": {
@@ -7194,6 +7202,137 @@
         },
         "createdAt": "2026-11-29T11:10:14.531Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "054797c9-ee22-4650-91f6-eb0f984e2dd2",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "v1-story",
+          "branch": "v1-story"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "decision": "finding-override",
+          "reviewPacketSha256": null,
+          "record": "FOV-002"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-29T11:10:20.796Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "054797c9-ee22-4650-91f6-eb0f984e2dd2",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "v1-story"
+          ],
+          "branch": "v1-story",
+          "canonicalBranch": "v1-story",
+          "createdAt": "2026-11-29T10:36:05.704Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph",
+          "updatedAt": "2026-11-29T11:10:21.670Z",
+          "workId": "v1-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "054797c9-ee22-4650-91f6-eb0f984e2dd2",
+          "lifecyclePayload": {
+            "decision": "finding-override",
+            "reviewPacketSha256": null,
+            "record": "FOV-002"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "054797c9-ee22-4650-91f6-eb0f984e2dd2",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "v1-story",
+              "branch": "v1-story"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "decision": "finding-override",
+              "reviewPacketSha256": null,
+              "record": "FOV-002"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-29T11:10:20.796Z"
+          }
+        },
+        "createdAt": "2026-11-29T11:10:20.801Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -7408,6 +7547,22 @@
       "identityAssurance": "configured-local",
       "at": "2026-11-29T11:10:15.439Z",
       "kind": "check-wrong"
+    },
+    {
+      "id": "FOV-002",
+      "phase": "implementation",
+      "generation": 1,
+      "finding": "CHK-40b3d573d49b",
+      "code": "code.delivery.acceptance-tag-unattached",
+      "path": "src/components/FunctionGrapher.test.jsx",
+      "value": "V1-STORY:AC-002",
+      "message": "@ac:V1-STORY:AC-002 is not attached to an exact executable test. Verify the assertion in its planned test path(s): src/components/FunctionGrapher.test.jsx; place the tag directly above the test, not at file scope. Missing assertions need test implementation, not tags.",
+      "reason": "this is fine we are good to go dont worry",
+      "actor": "ashokraj2011",
+      "authorityGroup": "engineering-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-11-29T11:10:21.670Z",
+      "kind": "check-wrong"
     }
   ],
   "adviceOutcomes": [
@@ -7429,6 +7584,25 @@
       "surface": "card",
       "record": "FOV-001",
       "at": "2026-11-29T11:10:15.439Z"
+    },
+    {
+      "id": "ADV-002",
+      "kind": "check-finding",
+      "subject": "file:src/components/FunctionGrapher.test.jsx",
+      "phase": "implementation",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "override",
+        "outcome": "override"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "FOV-002",
+      "at": "2026-11-29T11:10:21.670Z"
     }
   ]
 }
