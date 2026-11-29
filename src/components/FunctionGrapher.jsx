@@ -55,12 +55,6 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     canvas.height = height * window.devicePixelRatio;
     ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
 
-    const circleRadius = circleMatch ? Math.sqrt(Number(circleMatch[1])) : null;
-    const fittingScale = circleRadius
-      ? Math.min(scale, (Math.min(width, height) - 40) / (circleRadius * 2))
-      : scale;
-    const drawingScale = Math.max(1, fittingScale);
-
     ctx.fillStyle = '#050a14';
     ctx.fillRect(0, 0, width, height);
 
@@ -71,10 +65,10 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
       ctx.lineWidth = 1;
 
-      const startX = Math.floor(-centerX / drawingScale);
-      const endX = Math.ceil((width - centerX) / drawingScale);
+      const startX = Math.floor(-centerX / scale);
+      const endX = Math.ceil((width - centerX) / scale);
       for (let x = startX; x <= endX; x++) {
-        const px = centerX + x * drawingScale;
+        const px = centerX + x * scale;
         ctx.beginPath();
         ctx.moveTo(px, 0);
         ctx.lineTo(px, height);
@@ -87,10 +81,10 @@ export const FunctionGrapher = ({ soundEnabled }) => {
         }
       }
 
-      const startY = Math.floor(-centerY / drawingScale);
-      const endY = Math.ceil((height - centerY) / drawingScale);
+      const startY = Math.floor(-centerY / scale);
+      const endY = Math.ceil((height - centerY) / scale);
       for (let y = startY; y <= endY; y++) {
-        const py = centerY + y * drawingScale;
+        const py = centerY + y * scale;
         ctx.beginPath();
         ctx.moveTo(0, py);
         ctx.lineTo(width, py);
@@ -119,10 +113,11 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     ctx.lineWidth = 2.5;
 
     if (circleMatch) {
+      const circleRadius = Math.sqrt(Number(circleMatch[1]));
       ctx.beginPath();
       for (let angle = 0; angle <= Math.PI * 2; angle += Math.PI / 180) {
-        const px = centerX + circleRadius * drawingScale * Math.cos(angle);
-        const py = centerY - circleRadius * drawingScale * Math.sin(angle);
+        const px = centerX + circleRadius * scale * Math.cos(angle);
+        const py = centerY - circleRadius * scale * Math.sin(angle);
         if (angle === 0) {
           ctx.moveTo(px, py);
         } else {
@@ -136,11 +131,11 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       const step = 2;
 
       for (let px = 0; px <= width; px += step) {
-        const xVal = (px - centerX) / drawingScale;
+        const xVal = (px - centerX) / scale;
         try {
           const yVal = compiled.evaluate({ x: xVal });
           if (typeof yVal === 'number' && !isNaN(yVal) && isFinite(yVal)) {
-            const py = centerY - yVal * drawingScale;
+            const py = centerY - yVal * scale;
             if (py >= -height && py <= height * 2) {
               if (!isDrawing) {
                 ctx.moveTo(px, py);
@@ -174,7 +169,19 @@ export const FunctionGrapher = ({ soundEnabled }) => {
             <input
               type="text"
               value={equation}
-              onChange={(e) => setEquation(e.target.value)}
+              onChange={(event) => {
+                const nextEquation = event.target.value;
+                setEquation(nextEquation);
+                const circleMatch = nextEquation.replace(/\s/g, '').match(/^x\^2\+y\^2=(\d+(?:\.\d+)?)$/);
+                const canvas = canvasRef.current;
+                if (!circleMatch || !canvas) return;
+
+                const radius = Math.sqrt(Number(circleMatch[1]));
+                const availableRadius = Math.min(canvas.clientWidth, canvas.clientHeight) / 2 - 20;
+                if (radius > 0 && availableRadius > 0) {
+                  setScale((currentScale) => Math.min(currentScale, Math.max(1, availableRadius / radius)));
+                }
+              }}
               placeholder="e.g. sin(x)"
               className="bg-transparent border-none outline-none u-text-text-main w-full text-sm font-semibold"
             />
@@ -224,6 +231,9 @@ export const FunctionGrapher = ({ soundEnabled }) => {
             </button>
           </div>
         </div>
+        <p className="text-xs u-text-text-muted">
+          To draw a circle centered at the origin, enter <code>x^2 + y^2 = 36</code> (radius 6).
+        </p>
 
         {settingsOpen && (
           <label className="flex items-center gap-2 text-xs u-text-text-main">

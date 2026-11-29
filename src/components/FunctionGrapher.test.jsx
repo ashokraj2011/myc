@@ -31,6 +31,7 @@ describe('FunctionGrapher', () => {
     expect(input).toHaveValue('x^2');
     expect(screen.getByTitle('Zoom In')).toBeInTheDocument();
     expect(screen.getByTitle('Plot Settings')).toBeInTheDocument();
+    expect(screen.getByText('x^2 + y^2 = 36')).toBeInTheDocument();
     const context = HTMLCanvasElement.prototype.getContext.mock.results.at(-1)?.value;
     expect(context?.lineTo).toHaveBeenCalled();
   });
@@ -52,6 +53,22 @@ describe('FunctionGrapher', () => {
     expect(linePoints.some(([x, y]) => Math.abs(x - 400) < 1 && Math.abs(y - 20) < 1)).toBe(true);
     expect(linePoints.some(([x, y]) => Math.abs(x - 280) < 1 && Math.abs(y - 140) < 1)).toBe(true);
     expect(linePoints.some(([x, y]) => Math.abs(x - 400) < 1 && Math.abs(y - 260) < 1)).toBe(true);
+  });
+
+  it('keeps the fitted view scale when switching from a circle to a preset', async () => {
+    const user = userEvent.setup();
+    render(<FunctionGrapher soundEnabled={false} />);
+
+    const input = screen.getByPlaceholderText('e.g. sin(x)');
+    await user.clear(input);
+    await user.type(input, 'x^2 + y^2 = 36');
+    await user.click(screen.getByRole('button', { name: 'sin(x)' }));
+
+    const context = HTMLCanvasElement.prototype.getContext.mock.results.at(-1)?.value;
+    const expectedYAtXOne = 140 - Math.sin(1) * 20;
+    expect(context.lineTo.mock.calls.some(
+      ([x, y]) => x === 420 && Math.abs(y - expectedYAtXOne) < 0.1,
+    )).toBe(true);
   });
 
   it('keeps the existing canvas after invalid input', async () => {

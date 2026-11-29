@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"8 files and 1 function changed, 5 tests; SFlow's run: 36 passed.","steps":["implementation@2"]} -->
+<!-- singularity-flow:change-story {"summary":"8 files and 1 function changed, 6 tests; SFlow's run: 37 passed.","steps":["implementation@3"]} -->
 # What this change does: v1-story, "ashok graph"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -75,6 +75,7 @@ Removed: nothing.
 
 - New test "plots valid expressions while retaining grid and axes", covers `V1-STORY:AC-001`
 - New test "draws a radius-6 circle at the origin", covers `V1-STORY:AC-002`
+- New test "keeps the fitted view scale when switching from a circle to a preset"
 - New test "keeps the existing canvas after invalid input"
 - New test "supports zoom, reset, pan controls, and plot settings"
 
@@ -86,7 +87,7 @@ Removed: nothing.
 
 - New test "renders a radius-6 circle at the origin", covers `V1-STORY:AC-002`
 
-SFlow ran them on the delivered code (Implementation version 2): 36 passed.
+SFlow ran them on the delivered code (Implementation version 3): 37 passed.
 
 ## 6. Outside the plan
 

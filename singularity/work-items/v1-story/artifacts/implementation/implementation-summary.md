@@ -4,7 +4,7 @@
   "workId": "v1-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 2,
+  "generation": 3,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,15 +42,15 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "8c9628eaedd077b594caddeb3268748d795fc5fd73267b374acdadb76d46d849",
-      "bytes": 2180
+      "sha256": "562995ce6d26a1098474d9819897195fe0f5e5a49de7f8eb6935ff7e12def60f",
+      "bytes": 2961
     },
-    "generation": 2,
-    "publishedAt": "2026-11-29T14:57:30.452Z"
+    "generation": 3,
+    "publishedAt": "2026-11-29T15:36:54.125Z"
   },
-  "sourceCommit": "b7d863716b6573bc2b5546dba1a181e9e9120388",
-  "generationCommit": "58dce731cc43e7ecb0cec4c0e5e6a655d413bd6f",
-  "publicationCommit": "58dce731cc43e7ecb0cec4c0e5e6a655d413bd6f",
+  "sourceCommit": "4775e79b01fc4e77fad54dbebad9f6051aa56324",
+  "generationCommit": null,
+  "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
   "sourceSha256": "daf294f068eca2e43c09a45d7a686cf000d9640494447410988e299608c86532",
   "template": {
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 2,
-    "path": "singularity/work-items/v1-story/context/inputs-implementation-gen2.json",
-    "sha256": "6e240ae375659a0094c62ec2e1d7b06a418f089442830fab97b7634dca06be5a",
+    "generation": 3,
+    "path": "singularity/work-items/v1-story/context/inputs-implementation-gen3.json",
+    "sha256": "86fb926018a35d0e1c9cd76268b1fd5f3083a19ae7d83cb9bf428e404e1694a4",
     "renderedSha256": "564e8b114487e1210806bacb1c4ae2c68830d51a4ec8e868f373550531c0f09d",
     "mode": "enforce"
   },
@@ -112,6 +112,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 3,
+      "path": "singularity/work-items/v1-story/telemetry/implementation-gen3.json",
+      "sha256": "4c234800b2912be64d2c4e1fe6591e61d88f07b9798bbaf7e57d8158ee2ebc2c",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 42503,
+        "estimatedTokens": 10626,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 42503,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -157,10 +177,99 @@
       "completedAt": "2026-11-29T14:57:30.452Z",
       "agent": "developer",
       "generation": 2
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-29T15:36:54.125Z",
+      "completedAt": "2026-11-29T15:36:54.125Z",
+      "agent": "developer",
+      "generation": 3
     }
   ],
   "sequenceOverrides": [],
-  "approvals": [],
+  "approvals": [
+    {
+      "decision": "rejected",
+      "phase": "implementation",
+      "target": "implementation",
+      "reason": "After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear",
+      "changeRequestId": "CR-001",
+      "clauseIds": [],
+      "at": "2026-11-29T15:31:05.859Z",
+      "actor": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "agent": "developer",
+      "authorityGroup": "engineering-reviewers",
+      "identityAssurance": "configured-local",
+      "channel": "terminal",
+      "generation": 2,
+      "artifactSha256": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6"
+        },
+        {
+          "path": "package.json",
+          "sha256": "72a801bb510657f9765b0d889f02be824586159096a205d13689b7bee93c0990"
+        },
+        {
+          "path": "playwright.config.js",
+          "sha256": "4eb62930fdab7fb8790d7cabf8e8884ec1c96c1c2071490c0bd3da70fedfc114"
+        },
+        {
+          "path": "singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md",
+          "sha256": "f642b94444b9b20dc5f68e20dd80379f7b9673aa7fe21bc8e8af3a41cf676fcc"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "b32481127788bf29b4370f75fa54b9746a25ccbc716e2fca662fd0f9f32d3796"
+        },
+        {
+          "path": "src/components/FunctionGrapher.jsx",
+          "sha256": "7b79ed99bb43a81673b6ad14d7f06141366f148d982a7e203b293c0e093ec7c7"
+        },
+        {
+          "path": "src/components/FunctionGrapher.test.jsx",
+          "sha256": "8f0c330b82f6ad45566e253c8e048742169ab486353adef273d6f8f32005268d"
+        },
+        {
+          "path": "src/test/setup.js",
+          "sha256": "06236a69107f27c464095f7069b152967ee7e3dfe072526e7aff4c7ab925c7c2"
+        },
+        {
+          "path": "tests/graph.spec.js",
+          "sha256": "a6a6852d04641c551fb3e3f0c0af17b9f55946ab025e1a3aa2b58c902650240b"
+        },
+        {
+          "path": "vite.config.js",
+          "sha256": "96132b00676e7acd08b5f862b4d9b9e378df668d561c996ed553ffeb3a1a4906"
+        }
+      ],
+      "reviewPacketSha256": "aa24db6e6488201dbf35c44fad475e82ba8cb4b02532e8df80841f1b328e0e8c"
+    }
+  ],
   "selfApproval": false,
   "conformanceTree": null
 }
@@ -170,7 +279,7 @@
 
 ## Agent brief
 
-Extended the existing React graph mode with arbitrary-expression plotting, fitted implicit circle rendering, grid/axis retention, pan/reset/zoom controls, and plot settings. Invalid expressions preserve the last valid canvas state. Traceability comments, component tests, browser-test tooling, and the verified visual evidence are included for the review.
+Extended the existing React graph mode with arbitrary-expression plotting, circle auto-fit that persists across expression changes, grid/axis retention, pan/reset/zoom controls, and plot settings. A visible equation example explains how to plot the requested origin-centered circle; invalid expressions preserve the last valid canvas state.
 
 ## Constitution articles
 
@@ -178,9 +287,9 @@ None: this Story pinned no constitution.
 
 ## Changed components and decisions
 
-- `src/components/FunctionGrapher.jsx` — added the canvas behavior for `@clause:V1-STORY:REQ-001`, `@clause:V1-STORY:REQ-002`, `@clause:V1-STORY:REQ-003`, `@clause:V1-STORY:REQ-004`, `@clause:V1-STORY:CON-002`, and `@clause:V1-STORY:AC-001`.
+- `src/components/FunctionGrapher.jsx` — uses one persistent graph scale when changing expressions, fits the supported circle by updating the shared scale state, and displays the circle equation inline; fulfills `@clause:V1-STORY:REQ-001`, `@clause:V1-STORY:REQ-002`, `@clause:V1-STORY:REQ-003`, `@clause:V1-STORY:REQ-004`, `@clause:V1-STORY:CON-002`, and `@clause:V1-STORY:AC-001`.
 - `src/App.test.jsx` — added graph-mode coverage tags for `@ac:V1-STORY:CON-001` and `@ac:V1-STORY:REQ-004`.
-- `src/components/FunctionGrapher.test.jsx` — strengthened component acceptance coverage tagged `@ac:V1-STORY:AC-001` and `@ac:V1-STORY:AC-002`, including sampled circle geometry and invalid-input canvas preservation.
+- `src/components/FunctionGrapher.test.jsx` — adds coverage for the visible circle instructions and verifies that selecting the `sin(x)` preset after a fitted circle preserves the same coordinate scale; retains sampled circle geometry and invalid-input canvas preservation coverage tagged `@ac:V1-STORY:AC-001` and `@ac:V1-STORY:AC-002`.
 - `package.json` — added the Playwright test dependency planned for browser acceptance coverage.
 - `package-lock.json` — locked the Playwright test dependency.
 
@@ -191,9 +300,13 @@ None: this Story pinned no constitution.
 - `tests/graph.spec.js` — added the Playwright acceptance test and screenshot capture not separately listed as an exact test path in the approved plan.
 - `vite.config.js` — limited Vitest discovery to `src` unit tests so Playwright specs are not executed by the wrong runner.
 
+## Stakeholder change requests
+
+- `CR-001` — “After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear.” Addressed by retaining the circle's fitted scale in graph state for subsequent expressions and showing the exact radius-6 circle equation beside the input.
+
 ## Tests and operational notes
 
-Vitest and Testing Library cover sampled expression and circle geometry, invalid input canvas preservation, zoom/reset/settings, and existing app graph-mode entry. Playwright passed its browser acceptance test and detected visible pink circle pixels in `singularity/work-items/v1-story/evidence/circle-radius-6.png` for AC-002.
+Vitest and Testing Library pass with coverage for expression and circle geometry, preserving the fitted scale when selecting `sin(x)`, circle-entry guidance, invalid-input canvas preservation, zoom/reset/settings, and existing graph-mode entry. Playwright passes its browser acceptance test and detects visible circle pixels in `singularity/work-items/v1-story/evidence/circle-radius-6.png` for AC-002. The first Vitest run exposed a test locator issue for text split across inline code; the assertion now targets the equation text directly.
 
 <!-- singularity-flow:inputs:start -->
 
