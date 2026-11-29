@@ -5,19 +5,22 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **planning**
+- Current phase: **implementation**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **awaiting_approval** | 2 | 0 | unavailable |
-| 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **approved** | 2 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
+| 3 | Implementation (`implementation`) | developer | **in_progress** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-29T10:53:55.277Z — **work_interval_started** (implementation) by system: baseline 173bf82e1fa1 at 5eaf207e7c79
+- 2026-11-29T10:53:55.244Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
 - 2026-11-29T10:52:25.518Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-11-29T10:52:01.290Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 3c5cc3c04758cc75980266811bfcf6bf7964565916a6c9a5e7ed413968b7a924
 - 2026-11-29T10:51:19.940Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 2
@@ -31,5 +34,3 @@
 - 2026-11-29T10:45:29.534Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 2
 - 2026-11-29T10:44:26.073Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (review-corrections) on the person's yes (question-tool)
 - 2026-11-29T10:43:26.248Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: efd0a58880b10255294117dcda9d0bc6cd0ad4d2e4214d87ddad2d2450bf37dc
-- 2026-11-29T10:42:01.048Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-11-29T10:36:05.988Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 11 22 at 12.12.40 PM)
