@@ -10,7 +10,7 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 2 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **awaiting_approval** | 2 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-11-29T10:52:25.518Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-11-29T10:52:01.290Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 3c5cc3c04758cc75980266811bfcf6bf7964565916a6c9a5e7ed413968b7a924
 - 2026-11-29T10:51:19.940Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 2
 - 2026-11-29T10:50:43.805Z — **version_opened** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent architect: version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)
@@ -32,4 +33,3 @@
 - 2026-11-29T10:43:26.248Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: efd0a58880b10255294117dcda9d0bc6cd0ad4d2e4214d87ddad2d2450bf37dc
 - 2026-11-29T10:42:01.048Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-11-29T10:36:05.988Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 11 22 at 12.12.40 PM)
-- 2026-11-29T10:36:05.704Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch v1-story
