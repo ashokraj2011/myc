@@ -1,0 +1,181 @@
+{
+  "clauses": [
+    {
+      "anchor": "[V1-STORY:REQ-001]",
+      "body": "The plotter shall provide an expression-entry interface and plot a valid entered expression on the coordinate grid. *(S1)*",
+      "bodySha256": "505d693a790f64f5dcfa98d959915c52584be70f9890a17018b3b47270fd8d94",
+      "dependsOn": [],
+      "id": "V1-STORY:REQ-001",
+      "namespace": "V1-STORY",
+      "number": 1,
+      "source": {
+        "line": 249,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:REQ-002]",
+      "body": "The plotter shall support the circle equation `x^2 + y^2 = 36` and render the circle with center `(0, 0)` and radius 6 coordinate units. *(S2)* [scope:SRI-15d4e5bd263a]",
+      "bodySha256": "0458f54c5146ef179cbdbfd9708fea24c158c44340ce468a1319909f4d4f0e8c",
+      "dependsOn": [],
+      "id": "V1-STORY:REQ-002",
+      "namespace": "V1-STORY",
+      "number": 2,
+      "source": {
+        "line": 250,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "V1-STORY:AC-002",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:REQ-003]",
+      "body": "The graph view shall retain visible grid lines and axes while expressions are entered or changed. *(S1)*",
+      "bodySha256": "11dec9171bcdd7c41c40df658900625eac14e53bdc69c368a1e1c632c1eaea3b",
+      "dependsOn": [],
+      "id": "V1-STORY:REQ-003",
+      "namespace": "V1-STORY",
+      "number": 3,
+      "source": {
+        "line": 251,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:REQ-004]",
+      "body": "The visitor shall be able to pan and zoom the graph view, and shall have access to plot settings. *(S1)*",
+      "bodySha256": "3c7613b58f5236398a4e5b62e4eaabef280aa75fe913cf29f3b46439500b6790",
+      "dependsOn": [],
+      "id": "V1-STORY:REQ-004",
+      "namespace": "V1-STORY",
+      "number": 4,
+      "source": {
+        "line": 252,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:CON-002]",
+      "body": "The plotter shall treat invalid or unparsable input as a failed plot attempt that leaves the existing valid graph state unchanged. This boundary implements the arbitrary-expression scope confirmed by `specification-v1-Q-001`. *(S1)*",
+      "bodySha256": "9af601b54f3e3cb73f8e8b5e36c9efcc6f0058f32ddf23589ac2dc5acc3c858b",
+      "dependsOn": [],
+      "id": "V1-STORY:CON-002",
+      "namespace": "V1-STORY",
+      "number": 2,
+      "source": {
+        "line": 253,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "CON",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:CON-001]",
+      "body": "The plotter shall not require sign-in or account operations for expression plotting or graph viewing. *(S1)*",
+      "bodySha256": "78831b5005a23da34953d9d756bd9ed6d01901204f011e73e9544822b940a365",
+      "dependsOn": [],
+      "id": "V1-STORY:CON-001",
+      "namespace": "V1-STORY",
+      "number": 1,
+      "source": {
+        "line": 254,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "CON",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:AC-001]",
+      "body": "Entering a valid expression produces the corresponding curve in the coordinate grid without removing the grid or axes. *(S1)*",
+      "bodySha256": "9aa920f47d7a20f9246ae68726cb8d6d375ada6f8c9915f65357cb4b9152663c",
+      "dependsOn": [],
+      "id": "V1-STORY:AC-001",
+      "namespace": "V1-STORY",
+      "number": 1,
+      "source": {
+        "line": 256,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "V1-STORY:AC-001",
+        "methods": [
+          "inspection",
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[V1-STORY:AC-002]",
+      "body": "A Playwright test verifies that the radius-6 circle is visible, centered at the origin, and geometrically correct in the rendered coordinate system. *(S2)* [scope:SRI-15d4e5bd263a]",
+      "bodySha256": "0e264625e0747133c4d595a881e7c8652f2ffc9562d23c63c0c31b2e2c5f159c",
+      "dependsOn": [],
+      "id": "V1-STORY:AC-002",
+      "namespace": "V1-STORY",
+      "number": 2,
+      "source": {
+        "line": 257,
+        "path": "singularity/work-items/v1-story/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "V1-STORY:AC-002",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    }
+  ],
+  "generation": 2,
+  "indexSha256": "cb567865a610bf0657ed570445de8bfd7043e3969ef6d0ef109d0f024c160b98",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 11627,
+    "path": "singularity/work-items/v1-story/artifacts/specification/spec.md",
+    "sha256": "28a47ed082553a5212a397690c319c334ce48d30b1940c5ed90e98396a4c7047"
+  },
+  "workId": "v1-story"
+}
