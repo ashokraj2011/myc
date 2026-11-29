@@ -8806,6 +8806,19 @@
       "reworkRevalidation": {
         "generation": 0,
         "invalidatedAt": "2026-11-29T15:31:05.859Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/release/conformance.md",
+        "fingerprint": "sha256:3f168a574a24ee60b3854accf91d85a50097891f216bb1e99eed0d81982c3e12",
+        "bytes": 3277
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "singularity/work-items/v1-story/context/inputs-release-gen1.json",
+        "sha256": "069f1133dca6304da38dc87cfa37393aebc1947bc98fc90b2f2e54f4978aaa40",
+        "renderedSha256": "e136fd44c347fa654994498156f1b1a6b2b3a913ef8459cbd5fda1966ca7afbd",
+        "mode": "enforce"
       }
     }
   },
@@ -13113,6 +13126,14 @@
         "noSignatureRequired": true
       },
       "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release"
+    },
+    {
+      "at": "2026-11-29T21:43:07.333Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "upstream_issue_raised",
+      "phase": "release",
+      "detail": "UPI-001 against implementation (Changes outside the plan: vite.config.js): The approved Implementation generation 3 changes vite.config.js to limit Vitest discovery, but no approved clause claims this configuration path; the current final gate flags it as unclaimed."
     }
   ],
   "measurement": {
@@ -13852,6 +13873,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "0c11e964cc7c0c8a23729affd6fe2fce597e2016d99399ab9cf9abef22b5943f"
+    },
+    "WT-09b799a473527b94636f1262cf1aaea2bf6589a61f0a2d0f043d647a14c16b4f": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "v1-story",
+      "phaseId": "release",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "c6d265fae7d9a0b11d60e2872da3dbccbd10dcb34542b29ff392f0cd087c68a7",
+      "id": "WT-09b799a473527b94636f1262cf1aaea2bf6589a61f0a2d0f043d647a14c16b4f",
+      "inputSha256": "00da1253760f7dff328d0e0a6673a99c8389f3b01927e69c8aea65b627731fdf",
+      "revision": 2,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "00da1253760f7dff328d0e0a6673a99c8389f3b01927e69c8aea65b627731fdf",
+          "fingerprint": "e136fd44c347fa654994498156f1b1a6b2b3a913ef8459cbd5fda1966ca7afbd"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "79039f7fef676655f08db64c1149514d6b9acc64e5ae8dc0d8cf90c75632d620"
     }
   },
   "publicationProjections": [
@@ -20337,6 +20386,137 @@
         },
         "createdAt": "2026-11-29T21:41:56.206Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "2af02d0a-fde0-4cad-8a52-e1267493c3d9",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "v1-story",
+          "branch": "v1-story"
+        },
+        "phaseId": "release",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-29T21:43:06.603Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "2af02d0a-fde0-4cad-8a52-e1267493c3d9",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "v1-story"
+          ],
+          "branch": "v1-story",
+          "canonicalBranch": "v1-story",
+          "createdAt": "2026-11-29T10:36:05.704Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 0,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph",
+          "updatedAt": "2026-11-29T21:43:07.333Z",
+          "workId": "v1-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "2af02d0a-fde0-4cad-8a52-e1267493c3d9",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-001"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "2af02d0a-fde0-4cad-8a52-e1267493c3d9",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "v1-story",
+              "branch": "v1-story"
+            },
+            "phaseId": "release",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-29T21:43:06.603Z"
+          }
+        },
+        "createdAt": "2026-11-29T21:43:06.607Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -21040,6 +21220,74 @@
       "turn": "59a52432-a179-4119-96be-380edbc2e6aa",
       "typedAt": "2026-11-29T15:34:33.243Z",
       "recordedAt": "2026-11-29T15:36:40.245Z"
+    }
+  ],
+  "upstreamIssues": [
+    {
+      "id": "UPI-001",
+      "phase": "implementation",
+      "raisedIn": {
+        "phase": "release",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "Changes outside the plan: vite.config.js",
+      "problem": "The approved Implementation generation 3 changes vite.config.js to limit Vitest discovery, but no approved clause claims this configuration path; the current final gate flags it as unclaimed.",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 3,
+      "producerArtifacts": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6"
+        },
+        {
+          "path": "package.json",
+          "sha256": "72a801bb510657f9765b0d889f02be824586159096a205d13689b7bee93c0990"
+        },
+        {
+          "path": "playwright.config.js",
+          "sha256": "4eb62930fdab7fb8790d7cabf8e8884ec1c96c1c2071490c0bd3da70fedfc114"
+        },
+        {
+          "path": "singularity/work-items/v1-story/artifacts/implementation/implementation-summary.md",
+          "sha256": "3c5e9045f7babd19dfdb851a283b3af818e4129ca5be49b9ae809a7588fd445c"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "b32481127788bf29b4370f75fa54b9746a25ccbc716e2fca662fd0f9f32d3796"
+        },
+        {
+          "path": "src/components/FunctionGrapher.jsx",
+          "sha256": "2eecb6f5c9ca9264807c5480676e88c4fc8475b0005ac0eca32a0d97b03bf754"
+        },
+        {
+          "path": "src/components/FunctionGrapher.test.jsx",
+          "sha256": "6648e0446004a2378519cbfd7cd06a31fd823deec42882a08618bfb76d72fd0d"
+        },
+        {
+          "path": "src/test/setup.js",
+          "sha256": "06236a69107f27c464095f7069b152967ee7e3dfe072526e7aff4c7ab925c7c2"
+        },
+        {
+          "path": "tests/graph.spec.js",
+          "sha256": "a6a6852d04641c551fb3e3f0c0af17b9f55946ab025e1a3aa2b58c902650240b"
+        },
+        {
+          "path": "vite.config.js",
+          "sha256": "96132b00676e7acd08b5f862b4d9b9e378df668d561c996ed553ffeb3a1a4906"
+        }
+      ],
+      "source": null,
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "qa",
+      "at": "2026-11-29T21:43:07.333Z"
     }
   ]
 }
