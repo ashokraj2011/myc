@@ -24,6 +24,8 @@
 
 ## Recent history
 
+- 2026-11-29T15:31:21.775Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (rework) settled for the person (STL-005; the person sent it back, which already asked for it)
+- 2026-11-29T15:31:21.775Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-005 (sent-back) settled by SFlow: Started version 3 of implementation on the person's send-back
 - 2026-11-29T15:31:05.859Z — **phase_rejected** (implementation) by ashokraj2011 · agent developer: CR-001 returned to implementation: After your change, clicking 'sin(x)' zooms the graph (it didn't before) and how to draw a circle is not clear
 - 2026-11-29T15:31:05.932Z — **work_interval_started** (implementation) by system: baseline db07212f27cd at 5882a5453b20
 - 2026-11-29T15:11:10.633Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-003: visual of singularity/work-items/v1-story/evidence/circle-radius-6.png for V1-STORY:AC-002 slot circle-screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
@@ -37,5 +39,3 @@
 - 2026-11-29T14:57:30.581Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 2
 - 2026-11-29T14:52:45.966Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-004; only the reviewer had seen version 1)
 - 2026-11-29T14:52:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
-- 2026-11-29T14:52:46.840Z — **work_interval_started** (implementation) by system: baseline 9c248d56a390 at 1a8cf65e9b57
-- 2026-11-29T14:14:20.750Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 33ba7c465fa97da8e16b9e965bbf9f38763ad3f670585244c4f5a833a1fd675c
