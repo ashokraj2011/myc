@@ -4,27 +4,51 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "9cf6a4078723ea4c240979dd0483e8f06eb55eedeba6dd328fb023309021226a",
+      "bytes": 12406
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-30T02:28:48.929Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "9529e9bbb035d95dd41b5829877acc8acf1cdbf0",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/ash-ashok/context/clarifications-specification-gen1.json",
+    "sha256": "a235190321386e3368ceddb651f06a65cf8948b19e36f5443c2c0a0726d98002",
+    "promptSha256": "e20be52304aabed471aa7595a4184618b9da98ac98c08ca8d4bdca93175be840",
+    "responses": 5,
+    "markers": [],
+    "recordedAt": "2026-11-30T02:25:27.580Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/ash-ashok/telemetry/specification-gen1.json",
+      "sha256": "c74e5185e68bbd0d3feb4db77b5f5a44ef226ddd4a269a9b8dba8b1e89de4e69",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 29685,
+        "estimatedTokens": 7422,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 29685,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T02:28:48.929Z",
+      "completedAt": "2026-11-30T02:28:48.929Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,136 @@
 
 # Specification — ash-ashok
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+Build a responsive browser-based standalone graph plotter modeled on the supplied GeoGebra-style calculator. Its primary outcome is to show a coordinate grid, accept algebraic expressions, render arbitrary entered curves, and demonstrate the origin-centered radius-6 circle from `x^2 + y^2 = 36`. The principal actor is a person using the calculator; the major constraint is that the initial grid matches the shown ranges. Exclude authentication, cloud accounts, data storage, 3D plotting, and tools not shown in the pinned interface.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+The calculator user may enter expressions, view plots, and perform the controls available in the graphing interface. No elevated role or permission is required.
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Plot the origin-centered radius-6 circle
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Calculator user
+**Context:** The browser page is open and the coordinate grid is visible.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the plotter is loaded
+  **When** the user enters `x^2 + y^2 = 36`
+  **Then** the plotter renders a circle with radius 6 centered at the origin
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+- **Given** the radius-6 circle is rendered
+  **When** the Playwright test selects the expression input and submits the expression
+  **Then** the test observes the circle and verifies its center and radius
 
-### S2 — <the next situation>
+### S2 — Enter and plot an arbitrary algebraic expression
 
 **Priority:** P2
+**Actor:** Calculator user
+**Context:** The browser page is open and no expression is required to already exist.
 
-- **Given** … **When** … **Then** …
+- **Given** the expression input is available
+  **When** the user enters a valid supported algebraic expression
+  **Then** the graph canvas updates to show that expression
+
+- **Given** the expression input is available
+  **When** the user enters a second valid expression
+  **Then** the graph canvas may show both expressions without removing the first
+
+### S3 — Open the plotter before an expression is entered
+
+**Priority:** P2
+**Actor:** Calculator user
+**Context:** The standalone page has loaded for the first time.
+
+- **Given** no expression has been entered
+  **When** the page first opens
+  **Then** the coordinate grid is visible with no plotted curve
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** No expression has been entered, so the grid is displayed and no curve is plotted.
+- **Failure:** This specification does not invent an error dependency or exact error wording; invalid-expression behavior remains dependent on the implementation contract and must be clarified before implementation.
+- **Partial:** When two expressions are entered, the successfully rendered expression remains visible while the other expression's result is unspecified without a clarified invalid-expression contract.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `ASH-ASHOK:REQ-001` | S1 | TODO |
-| `ASH-ASHOK:REQ-002` | S2 | TODO |
-| `ASH-ASHOK:AC-001` | S1 | TODO |
+| `ASH-ASHOK:REQ-001` | S1 | success |
+| `ASH-ASHOK:REQ-001` | S3 | empty |
+| `ASH-ASHOK:REQ-002` | S2 | success |
+| `ASH-ASHOK:REQ-003` | S1 | success |
+| `ASH-ASHOK:REQ-004` | S2 | success |
+| `ASH-ASHOK:REQ-005` | S1 | success |
+| `ASH-ASHOK:REQ-005` | S2 | success |
+| `ASH-ASHOK:AC-001` | S1 | success |
+| `ASH-ASHOK:AC-002` | S1 | success |
+| `ASH-ASHOK:AC-002` | S3 | empty |
+| `ASH-ASHOK:AC-003` | S1 | success |
+| `ASH-ASHOK:AC-003` | S2 | success |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+Not applicable: the requested graph plotter has no roles or permission-restricted operations.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+- The initial horizontal axis range is -10 through 10 and the initial vertical axis range is -5 through 5.
+- Zoom limits, pan limits, expression-length limits, and supported-expression syntax beyond `x^2 + y^2 = 36` are not specified.
+- The radius-6 circle uses the origin as its center and is plotted in the initial coordinate system.
+- A page with no expression is a valid empty state and displays only the coordinate grid.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- The browser interface shall display a coordinate grid modeled on the supplied graphing-calculator image, including the initial -10 to 10 horizontal and -5 to 5 vertical ranges. *(S1, S3)* [ASH-ASHOK:REQ-001]
+- The browser interface shall accept valid algebraic expressions and update the graph canvas to render each entered expression. *(S2)* [ASH-ASHOK:REQ-002]
+- The browser interface shall render a circle of radius 6 centered at the origin when entered as `x^2 + y^2 = 36`. *(S1)* [ASH-ASHOK:REQ-003] [scope:SRI-15d4e5bd263a]
+- The browser interface shall preserve a previously rendered valid expression when a second valid expression is entered. *(S2)* [ASH-ASHOK:REQ-004]
 
-- <requirement>. *(S1)* [ASH-ASHOK:REQ-001]
-- <requirement>. *(S1, S2)* [ASH-ASHOK:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [ASH-ASHOK:AC-001]
+- A Playwright test shall enter `x^2 + y^2 = 36` and establish that the rendered circle is centered at the origin and has radius 6. *(S1)* [ASH-ASHOK:AC-001] [scope:SRI-15d4e5bd263a]
+- Visual inspection shall confirm that the standalone page has a graph canvas, coordinate grid, expression input, and controls presented with the supplied calculator layout. *(S1, S3)* [ASH-ASHOK:AC-002]
+- Keyboard inspection and browser testing shall confirm that a user can enter an expression and operate the plotter with the keyboard in a normal modern desktop browser. *(S1, S2)* [ASH-ASHOK:AC-003]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `ASH-ASHOK:REQ-001` | TODO | - |
-| `ASH-ASHOK:REQ-002` | TODO | - |
-| `ASH-ASHOK:AC-001` | TODO | `ASH-ASHOK:AC-001` |
+| `ASH-ASHOK:REQ-001` | visual, inspection | `ASH-ASHOK:AC-002` |
+| `ASH-ASHOK:REQ-002` | test | - |
+| `ASH-ASHOK:REQ-003` | test, visual | `ASH-ASHOK:AC-001` |
+| `ASH-ASHOK:REQ-004` | test | - |
+| `ASH-ASHOK:REQ-005` | test, visual | `ASH-ASHOK:AC-003` |
+| `ASH-ASHOK:AC-001` | test, visual | `ASH-ASHOK:AC-001` |
+| `ASH-ASHOK:AC-002` | visual, inspection | `ASH-ASHOK:AC-002` |
+| `ASH-ASHOK:AC-003` | test, visual | `ASH-ASHOK:AC-003` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[ASH-ASHOK:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+- The browser interface shall remain keyboard usable for expression entry and interaction in a normal modern desktop browser. *(S1, S2)* [ASH-ASHOK:REQ-005]
+- The Story records no latency, throughput, availability, privacy, retention, or additional accessibility numeric targets at this specification phase.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+- None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+- A modern desktop browser is the initial target platform.
+- The supplied image is visual evidence of the desired layout and is not a claim that every control in the image must be implemented.
+- `x^2 + y^2 = 36` is the canonical expression for the radius-6 circle.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+- Authentication or sign-in.
+- Saved graphs, cloud sharing, and account-dependent features.
+- 3D plotting.
+- Implementing controls that are visible in the reference image but not committed by the pinned request or recorded answers.
+- Numeric zoom limits, pan limits, expression-language limits, and latency targets beyond those stated above.
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+- DOC-001 — graphsc: supplied JPEG of a GeoGebra-style graphing calculator, inspected for layout and initial axes.
+- Pinned Story source: `singularity/work-items/ash-ashok/source.json`, SHA-256 `d7517e90918b014cc399d68ced64f62197dd6989b716f58167b2d471a14f54b3`.

@@ -1,0 +1,180 @@
+{
+  "clauses": [
+    {
+      "anchor": "[ASH-ASHOK:REQ-001]",
+      "body": "The browser interface shall display a coordinate grid modeled on the supplied graphing-calculator image, including the initial -10 to 10 horizontal and -5 to 5 vertical ranges. *(S1, S3)*",
+      "bodySha256": "b6fffea6b71332d98c8f09d13e2decf5720f53c928ff2f741ddf690bdc455a2a",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:REQ-001",
+      "namespace": "ASH-ASHOK",
+      "number": 1,
+      "source": {
+        "line": 222,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-002",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:REQ-002]",
+      "body": "The browser interface shall accept valid algebraic expressions and update the graph canvas to render each entered expression. *(S2)*",
+      "bodySha256": "903479ba741f5e19822a7c4cab7ec5d0312d0367c5739fa2a5a27aa724a56519",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:REQ-002",
+      "namespace": "ASH-ASHOK",
+      "number": 2,
+      "source": {
+        "line": 223,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:REQ-003]",
+      "body": "The browser interface shall render a circle of radius 6 centered at the origin when entered as `x^2 + y^2 = 36`. *(S1)* [scope:SRI-15d4e5bd263a]",
+      "bodySha256": "f4efb6de46737e68e310375c19e83430b4c2d93567667a559ebf397a15e90ad5",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:REQ-003",
+      "namespace": "ASH-ASHOK",
+      "number": 3,
+      "source": {
+        "line": 224,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:REQ-004]",
+      "body": "The browser interface shall preserve a previously rendered valid expression when a second valid expression is entered. *(S2)*",
+      "bodySha256": "c92943c279a5b68bef4f6a195f75596b08395426b573ea2fcd6ad9391bc320cd",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:REQ-004",
+      "namespace": "ASH-ASHOK",
+      "number": 4,
+      "source": {
+        "line": 225,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:AC-001]",
+      "body": "A Playwright test shall enter `x^2 + y^2 = 36` and establish that the rendered circle is centered at the origin and has radius 6. *(S1)* [scope:SRI-15d4e5bd263a]",
+      "bodySha256": "ea2a2d3d8b287defb78ec9aec0d4be2efdffba96e0fcde525346421a39867fa5",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:AC-001",
+      "namespace": "ASH-ASHOK",
+      "number": 1,
+      "source": {
+        "line": 227,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:AC-002]",
+      "body": "Visual inspection shall confirm that the standalone page has a graph canvas, coordinate grid, expression input, and controls presented with the supplied calculator layout. *(S1, S3)*",
+      "bodySha256": "91709bc44ab07c9b00fa74a4bd94bb7485e08178a6ea346092d43f7b45636658",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:AC-002",
+      "namespace": "ASH-ASHOK",
+      "number": 2,
+      "source": {
+        "line": 228,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-002",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:AC-003]",
+      "body": "Keyboard inspection and browser testing shall confirm that a user can enter an expression and operate the plotter with the keyboard in a normal modern desktop browser. *(S1, S2)*",
+      "bodySha256": "934bd560df97bba3f660c90e1206459fc46433103d10282b6fe7c842e9a8ca3a",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:AC-003",
+      "namespace": "ASH-ASHOK",
+      "number": 3,
+      "source": {
+        "line": 229,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-003",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASH-ASHOK:REQ-005]",
+      "body": "The browser interface shall remain keyboard usable for expression entry and interaction in a normal modern desktop browser. *(S1, S2)*",
+      "bodySha256": "4885aea526c1c3c529a820efb50239ad36ce0523af6928bbcce958b7fbc39b82",
+      "dependsOn": [],
+      "id": "ASH-ASHOK:REQ-005",
+      "namespace": "ASH-ASHOK",
+      "number": 5,
+      "source": {
+        "line": 246,
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "ASH-ASHOK:AC-003",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "17d07a5deeecabc7d11a014c22c5f8767d9c34ccb5c3338cd7aec691498baf6c",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 10975,
+    "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md",
+    "sha256": "c020b9e9e78f790ff299c77bb3013bb834298af9db6b1b066a6705250ca881be"
+  },
+  "workId": "ash-ashok"
+}
