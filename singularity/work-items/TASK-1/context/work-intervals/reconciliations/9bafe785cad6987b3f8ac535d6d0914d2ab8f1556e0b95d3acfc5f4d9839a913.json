@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "TASK-1",
+  "workType": "task-change",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "e43413068c7d635b43643382bbeed2b9a36d0fce236ac940117815d304318daa",
+  "baseline": {
+    "path": "singularity/work-items/TASK-1/context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "e43413068c7d635b43643382bbeed2b9a36d0fce236ac940117815d304318daa",
+    "verified": true,
+    "sourceBaseCommit": "b16d55b0acf486e8d7b776f3bcbe629673ebe86a"
+  },
+  "sourceBaseCommit": "b16d55b0acf486e8d7b776f3bcbe629673ebe86a",
+  "target": {
+    "branch": "TASK-1",
+    "head": "8dcc6851465733d060758f505c3526f48cd95cc1",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "dad6362e6f5bcf2fb382db393ee7f1b23d249a4e02b02db87fc6e53af09764a8",
+      "bytes": 10727,
+      "verdict": "planned",
+      "clauseIds": [
+        "TASK-1:AC-001",
+        "TASK-1:AC-002",
+        "TASK-1:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "db46f7cc796c5dcd55f8a6b1969d2c07449521d0bcdaee8ffdd99cce72184a77",
+      "bytes": 8263,
+      "verdict": "planned",
+      "clauseIds": [
+        "TASK-1:AC-001",
+        "TASK-1:AC-002",
+        "TASK-1:REQ-001"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 3,
+    "planned": 2,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "9bafe785cad6987b3f8ac535d6d0914d2ab8f1556e0b95d3acfc5f4d9839a913",
+  "reconciledAt": "2026-11-30T01:08:51.252Z",
+  "final": true,
+  "recordedAt": "2026-11-30T01:08:51.252Z",
+  "path": "singularity/work-items/TASK-1/context/work-intervals/reconciliations/9bafe785cad6987b3f8ac535d6d0914d2ab8f1556e0b95d3acfc5f4d9839a913.json"
+}
