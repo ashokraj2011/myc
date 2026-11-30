@@ -12,7 +12,7 @@ const PRESETS = [
 ];
 
 const CIRCLE_PATTERN = /^x\s*\^\s*2\s*\+\s*y\s*\^\s*2\s*=\s*([0-9]+(?:\.[0-9]+)?)$/i;
-const CIRCLE_GRAPH_MARGIN_UNITS = 14;
+const CIRCLE_GRAPH_MARGIN_UNITS = 15;
 
 /**
  * Calculates equal-axis canvas geometry for the approved initial graph ranges.

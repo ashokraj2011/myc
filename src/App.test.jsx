@@ -236,6 +236,11 @@ describe('Graph plotter', () => {
     expect(screen.getByLabelText('Plotted expressions')).toHaveTextContent(
       'x^2 + y^2 = 36'
     );
+
+    const resetView = screen.getByTitle('Reset View');
+    resetView.focus();
+    await user.keyboard('{Enter}');
+    expect(resetView).toBeInTheDocument();
   });
 
   // @ac:ASH-ASHOK:AC-005

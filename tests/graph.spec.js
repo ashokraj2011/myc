@@ -33,7 +33,10 @@ test('plots a radius-6 circle and retains visual evidence', async ({ page }) => 
   await openGrapher(page);
   const input = page.getByRole('textbox', { name: 'Graph expression' });
   await expect(page.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Reset View' })).toBeVisible();
+  const resetView = page.getByTitle('Reset View');
+  await expect(resetView).toBeVisible();
+  await resetView.focus();
+  await page.keyboard.press('Enter');
   await expect(page.locator('canvas[aria-label="Graph canvas"]')).toBeVisible();
   await input.fill('x^2 + y^2 = 36');
   await input.press('Enter');

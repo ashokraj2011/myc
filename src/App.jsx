@@ -156,8 +156,7 @@ export default function App() {
   // Global Keyboard listener
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (e.isComposing || e.defaultPrevented) return;
-      if (e.repeat) return;
+      if (e.isComposing || e.defaultPrevented || e.repeat) return;
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
 
       const key = e.key;

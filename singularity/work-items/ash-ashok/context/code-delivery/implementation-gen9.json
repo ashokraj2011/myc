@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "ash-ashok",
+  "phase": "implementation",
+  "generation": 9,
+  "generationIntentId": "c2a824bc-18d9-4975-9baf-17ddeaf31226",
+  "changeSet": {
+    "path": "singularity/work-items/ash-ashok/context/code-delivery/implementation-gen9-changes.json",
+    "digest": "sha256:0c0ad5986494c32748f8858ff83e200b8956308d77e06708a55ebc30a134808b",
+    "sourcePaths": [
+      "src/App.css",
+      "src/App.jsx",
+      "src/components/FunctionGrapher.jsx",
+      "src/index.css"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "tests/graph.spec.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 4,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:882b00a85c595b5a2f63f32bd2872337148e8fd00013c314e5baede40ef2b8f0",
+        "status": "modified",
+        "oldPath": "src/App.css",
+        "newPath": "src/App.css",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:62357ee5f783d064c28f2514510f70729130c466a611fcadf71cf03927000862",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:4bbac71546924ff809d7fec5d4e2381fd3629be9a7698e851d2e7ef663b12243",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:eff896308524d9c649b7ebe500c44335652e21f573d87d9a0ebfc4e1c4f57ee8",
+        "status": "modified",
+        "oldPath": "src/components/FunctionGrapher.jsx",
+        "newPath": "src/components/FunctionGrapher.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:b1b3bc194ed8d871ecea1c51140605b860273210cad40b2cb31ff4940785448c",
+        "status": "modified",
+        "oldPath": "src/index.css",
+        "newPath": "src/index.css",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:e6a157c5905545f1fdddf1b03c444806645ed25697e6b6c427dca02d52b4b9ae",
+        "status": "modified",
+        "oldPath": "tests/graph.spec.js",
+        "newPath": "tests/graph.spec.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "ASH-ASHOK:AC-001",
+      "ASH-ASHOK:AC-003",
+      "ASH-ASHOK:AC-004",
+      "ASH-ASHOK:AC-005"
+    ],
+    "bound": [
+      "ASH-ASHOK:AC-001",
+      "ASH-ASHOK:AC-002",
+      "ASH-ASHOK:AC-003",
+      "ASH-ASHOK:AC-004",
+      "ASH-ASHOK:AC-005"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "testSource": "tests/graph.spec.js",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "testSource": "tests/graph.spec.js",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-003",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-004",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-005",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-005",
+        "testSource": "tests/graph.spec.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "uses equal unit scales and exact initial graph ranges"
+        },
+        "logicalTestId": "sha256:ee345fd4fdaea9d1fe086ded0802732074be5cfd05cb7e3ddbc9ad8f10045484",
+        "declarationSha256": "sha256:0ae5a5af7ac000c94f538285e0e4d771e428bcf2f6f22654bc3b2cfceea350e3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "getGraphGeometry"
+          ]
+        },
+        "line": 34,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Graph plotter"
+          ],
+          "name": "renders the graph canvas and keeps expression entry usable"
+        },
+        "logicalTestId": "sha256:bf400f5a92395864f2fb382315a9ec3dc9713d872796757a325158da07f8d98b",
+        "declarationSha256": "sha256:23469e827fbaf427b24b463dfbd01bba228ae6fca64c4df6b6b384ff77b4db38",
+        "supportSha256": null,
+        "assertions": {
+          "count": 7,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "focus",
+            "getAllByRole",
+            "getByLabelText",
+            "getByRole",
+            "getByTitle",
+            "keyboard",
+            "querySelector",
+            "render",
+            "selectOptions",
+            "setup",
+            "type"
+          ]
+        },
+        "line": 221,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "identity": {
+          "framework": "playwright",
+          "suitePath": [],
+          "name": "plots a radius-6 circle and retains visual evidence"
+        },
+        "logicalTestId": "sha256:9cf02137b925d4b8c5c698f2db7f912ec857805135e06a0dabd82d29206bcc09",
+        "declarationSha256": "sha256:4ea316a843c2c9ac81ee1286acc1f73d7b593a8f10142897a19cce842b222f4c",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "countCanvasPixels",
+            "evaluate",
+            "fill",
+            "focus",
+            "getByLabel",
+            "getByRole",
+            "getByTitle",
+            "locator",
+            "objectContaining",
+            "openGrapher",
+            "press",
+            "screenshot"
+          ]
+        },
+        "line": 32,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "uses equal unit scales and exact initial graph ranges"
+        },
+        "logicalTestId": "sha256:ee345fd4fdaea9d1fe086ded0802732074be5cfd05cb7e3ddbc9ad8f10045484",
+        "declarationSha256": "sha256:0ae5a5af7ac000c94f538285e0e4d771e428bcf2f6f22654bc3b2cfceea350e3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "getGraphGeometry"
+          ]
+        },
+        "line": 34,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Graph plotter"
+          ],
+          "name": "renders the graph canvas and keeps expression entry usable"
+        },
+        "logicalTestId": "sha256:bf400f5a92395864f2fb382315a9ec3dc9713d872796757a325158da07f8d98b",
+        "declarationSha256": "sha256:23469e827fbaf427b24b463dfbd01bba228ae6fca64c4df6b6b384ff77b4db38",
+        "supportSha256": null,
+        "assertions": {
+          "count": 7,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "focus",
+            "getAllByRole",
+            "getByLabelText",
+            "getByRole",
+            "getByTitle",
+            "keyboard",
+            "querySelector",
+            "render",
+            "selectOptions",
+            "setup",
+            "type"
+          ]
+        },
+        "line": 221,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "identity": {
+          "framework": "playwright",
+          "suitePath": [],
+          "name": "plots a radius-6 circle and retains visual evidence"
+        },
+        "logicalTestId": "sha256:9cf02137b925d4b8c5c698f2db7f912ec857805135e06a0dabd82d29206bcc09",
+        "declarationSha256": "sha256:4ea316a843c2c9ac81ee1286acc1f73d7b593a8f10142897a19cce842b222f4c",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "countCanvasPixels",
+            "evaluate",
+            "fill",
+            "focus",
+            "getByLabel",
+            "getByRole",
+            "getByTitle",
+            "locator",
+            "objectContaining",
+            "openGrapher",
+            "press",
+            "screenshot"
+          ]
+        },
+        "line": 32,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-003",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Graph plotter"
+          ],
+          "name": "renders the graph canvas and keeps expression entry usable"
+        },
+        "logicalTestId": "sha256:bf400f5a92395864f2fb382315a9ec3dc9713d872796757a325158da07f8d98b",
+        "declarationSha256": "sha256:23469e827fbaf427b24b463dfbd01bba228ae6fca64c4df6b6b384ff77b4db38",
+        "supportSha256": null,
+        "assertions": {
+          "count": 7,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "focus",
+            "getAllByRole",
+            "getByLabelText",
+            "getByRole",
+            "getByTitle",
+            "keyboard",
+            "querySelector",
+            "render",
+            "selectOptions",
+            "setup",
+            "type"
+          ]
+        },
+        "line": 221,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-004",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Graph plotter"
+          ],
+          "name": "keeps grapher controls available after a viewport resize"
+        },
+        "logicalTestId": "sha256:7f7a98c2108ad4926e6c4d0629ef7224baf7caa39842d42cb70f9152249ca008",
+        "declarationSha256": "sha256:6888643653bf7f8a981df0eb501bd3763e0add446412e4ff5dbfc8782016f9c3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "Event",
+            "async",
+            "dispatchEvent",
+            "getAllByRole",
+            "getByTitle",
+            "querySelector",
+            "render",
+            "selectOptions",
+            "setup"
+          ]
+        },
+        "line": 269,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-005",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Graph plotter"
+          ],
+          "name": "preserves multiple valid expressions"
+        },
+        "logicalTestId": "sha256:e9f10a0357755ef1b6ba05a032c1cdcb06cfac70832d105edec4d7ff5c850926",
+        "declarationSha256": "sha256:1de6a4c000815efff575f1fb46955e3746918b6a49bb1a2dc9932826ec107f88",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clear",
+            "getAllByRole",
+            "getByLabelText",
+            "getByRole",
+            "keyboard",
+            "render",
+            "selectOptions",
+            "setup",
+            "type"
+          ]
+        },
+        "line": 247,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-005",
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "identity": {
+          "framework": "playwright",
+          "suitePath": [],
+          "name": "plots linear and quadratic expressions and retains viewport evidence"
+        },
+        "logicalTestId": "sha256:3d8df6cb5ec6f8a449fe03a3c2a3df1ed3437d6b41e5e266a2dee868aebdaf81",
+        "declarationSha256": "sha256:29bdf7d70aaac6753ce749912d5368b8832ec68f110d240f05da225fbc792feb",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "countCanvasPixels",
+            "fill",
+            "getByLabel",
+            "getByRole",
+            "openGrapher",
+            "press",
+            "screenshot",
+            "setViewportSize"
+          ]
+        },
+        "line": 68,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "tests/graph.spec.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "ASH-ASHOK:REQ-001",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-002",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-003",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-004",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-005",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/FunctionGrapher.jsx"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "expectedPaths": [
+          "src/App.css",
+          "src/components/FunctionGrapher.jsx",
+          "src/index.css"
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-007",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "ASH-ASHOK:REQ-001",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 40,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-002",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 41,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-003",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 42,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-004",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 43,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-005",
+        "sourcePath": "src/App.jsx",
+        "line": 155,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-005",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 44,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "sourcePath": "src/App.css",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 45,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "sourcePath": "src/index.css",
+        "line": 3,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-007",
+        "sourcePath": "src/components/FunctionGrapher.jsx",
+        "line": 46,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/ash-ashok/evidence/circle-render.png",
+            "state": "present",
+            "sha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/ash-ashok/evidence/graph-layout.png",
+            "state": "present",
+            "sha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-003",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/ash-ashok/evidence/keyboard-usability.png",
+            "state": "present",
+            "sha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-004",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/ash-ashok/evidence/responsive-layout.png",
+            "state": "present",
+            "sha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "ASH-ASHOK:REQ-001",
+        "explanation": {
+          "text": "The canvas grid and axes use the approved -10 through 10 and -5 through 5 ranges.",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 40
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-002",
+        "explanation": {
+          "text": "The expression input compiles and redraws each valid entered algebraic expression.",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 41
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-003",
+        "explanation": {
+          "text": "The implicit circle pattern renders a parametric circle centered at the origin.",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 42
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-004",
+        "explanation": {
+          "text": "Added expressions accumulate in the equations list instead of replacing previous curves.",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 43
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-005",
+        "explanation": {
+          "text": "Global keyboard shortcuts and input guards keep graph expression entry usable.",
+          "path": "src/App.jsx",
+          "line": 155
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 159,
+                "beforeLines": 2,
+                "afterStart": 159,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "explanation": {
+          "text": "App-level styles keep the grapher surface and controls visible during viewport resizing.",
+          "path": "src/App.css",
+          "line": 1
+        },
+        "regions": [
+          {
+            "path": "src/App.css",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "unsupported-language"
+          },
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/index.css",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 9,
+                "beforeLines": 0,
+                "afterStart": 10,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "unsupported-language"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-007",
+        "explanation": {
+          "text": "Entered y=x and y=x^2 expressions are compiled and plotted as standard curves.",
+          "path": "src/components/FunctionGrapher.jsx",
+          "line": 46
+        },
+        "regions": [
+          {
+            "path": "src/components/FunctionGrapher.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 1,
+                "afterStart": 15,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:8e7f55b241a6dddfe4c22dd426d19a529a516a8b0a8a294a45826a366c90b991"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:978f4dc1a16cd403a096adbea75a942bf9578410d49e40b51fbe19b50eb2081c",
+    "codeTreeSha256": "sha256:0c2a954b832dbe967ee7c3bdf921f0f5ad4441524044e6c69b5a2b5186202544",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-11-30T05:41:59.191Z"
+}
