@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-11-30T03:54:30.300Z",
+  "claims": {
+    "ASH-ASHOK:AC-001": {
+      "expectedPaths": [
+        "singularity/work-items/ash-ashok/evidence/circle-render.png"
+      ],
+      "tests": [
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "A Playwright run enters `x^2 + y^2 = 36` and the retained screen proves a radius-6 circle at the origin."
+    },
+    "ASH-ASHOK:AC-002": {
+      "expectedPaths": [
+        "singularity/work-items/ash-ashok/evidence/graph-layout.png"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The graph mode shows the canvas, coordinate grid, expression input, and calculator-style controls."
+    },
+    "ASH-ASHOK:AC-003": {
+      "expectedPaths": [
+        "singularity/work-items/ash-ashok/evidence/keyboard-usability.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Keyboard focus and expression entry remain usable in the graph mode."
+    },
+    "ASH-ASHOK:AC-004": {
+      "expectedPaths": [
+        "singularity/work-items/ash-ashok/evidence/responsive-layout.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The graph canvas and expression controls remain visible after viewport resizing."
+    },
+    "ASH-ASHOK:AC-005": {
+      "expectedPaths": [],
+      "tests": [
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Playwright enters linear and quadratic expressions and observes two distinct curves."
+    },
+    "ASH-ASHOK:REQ-001": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The grapher opens with the requested initial coordinate ranges and grid."
+    },
+    "ASH-ASHOK:REQ-002": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Entering a valid expression updates the plotted canvas."
+    },
+    "ASH-ASHOK:REQ-003": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Entering `x^2 + y^2 = 36` produces an origin-centered radius-6 circle."
+    },
+    "ASH-ASHOK:REQ-004": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A second valid expression does not remove the prior rendered curve."
+    },
+    "ASH-ASHOK:REQ-005": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Users can enter expressions and operate graph controls by keyboard in a desktop browser."
+    },
+    "ASH-ASHOK:REQ-006": {
+      "expectedPaths": [
+        "src/App.css",
+        "src/components/FunctionGrapher.jsx",
+        "src/index.css"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Resizing the normal desktop viewport preserves a usable canvas and controls."
+    },
+    "ASH-ASHOK:REQ-007": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [
+        "tests/graph.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Linear and quadratic standard algebraic expressions render rather than being restricted to the circle."
+    }
+  },
+  "supportingFiles": [
+    "package-lock.json",
+    "package.json",
+    "playwright.config.js"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "package-lock.json",
+      "class": "dependency-lock",
+      "reason": "record the approved Playwright dependency and its transitive lock entries."
+    },
+    {
+      "path": "package.json",
+      "class": "build-configuration",
+      "reason": "add Playwright tooling and browser test scripts required by [ASH-ASHOK:AC-001] and [ASH-ASHOK:AC-005]."
+    },
+    {
+      "path": "playwright.config.js",
+      "class": "build-configuration",
+      "reason": "configure the local browser test runner used for graph acceptance and evidence capture."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "ASH-ASHOK:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "circle-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Graph plotter page"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "circle-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/graph.spec.js"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASH-ASHOK:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "layout-inspection",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/FunctionGrapher.jsx"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "layout-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Graph plotter page"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASH-ASHOK:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "keyboard-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Graph plotter page"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "keyboard-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASH-ASHOK:AC-004",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "responsive-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Graph plotter page"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "responsive-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASH-ASHOK:AC-005",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "expression-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/graph.spec.js"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "ash-ashok",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/ash-ashok/artifacts/planning/plan.md",
+    "sha256": "20fb4fdbe569fc8aab242c737e4cec1ecfe893021e9f8726cc4901c69f7e27eb",
+    "bytes": 19160
+  }
+}
