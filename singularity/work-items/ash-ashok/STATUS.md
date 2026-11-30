@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-30T04:41:31.214Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes src/App.test.jsx. Replace the incorrect FunctionGrapher.jsx plan test mapping with src/App.test.jsx, which now asserts the graph canvas, expression controls, and layout rendering.
 - 2026-11-30T04:39:24.567Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (review-corrections) settled for the person (STL-006; only the reviewer had seen version 2)
 - 2026-11-30T04:39:24.567Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-006 (review-corrections) settled by SFlow: Started version 3 of implementation to fix the review's findings on version 2
 - 2026-11-30T04:39:25.978Z — **work_interval_started** (implementation) by system: baseline 5671f7403d25 at 6b24f85d9592
@@ -33,4 +34,3 @@
 - 2026-11-30T04:09:25.919Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests. Evidence: vite.config.js names it in Vitest's test.setupFiles (vite.config.js); the runner loads it around the tests, not into the product (src/test/setup.js)
 - 2026-11-30T04:02:59.889Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-11-30T04:02:51.836Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
-- 2026-11-30T04:01:04.138Z — **work_interval_started** (implementation) by system: baseline ec80c7e1a99f at 12aa82d354ce
