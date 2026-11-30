@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "TASK-1",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "5e9117b4-49a7-4448-a0ff-a56f3fa5b83f",
+  "changeSet": {
+    "path": "singularity/work-items/TASK-1/context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:4dd36c0eed7b75b166dd23c0ff4a74f7e8b98f51eb3ad10f9dca5dffd7cb1700",
+    "sourcePaths": [
+      "src/App.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:2a0214f2dcacdfb55f1018e1523aaa0ed4828ebe447cd46414cf2ad51b076288",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:e5fc444c8ac909ee80ec9559bdd88956457e6c13c9f2611e6c1aab8613b5d782",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "TASK-1:AC-001",
+      "TASK-1:AC-002"
+    ],
+    "bound": [
+      "TASK-1:AC-001",
+      "TASK-1:AC-002"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "TASK-1:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "TASK-1:AC-002",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "TASK-1:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "default theme selection"
+          ],
+          "name": "defaults to the Clean Light theme when no preference is saved"
+        },
+        "logicalTestId": "sha256:bb2a6048a30c187583c832434ed09f044c7c5df84b802766636c04334bdf5f6d",
+        "declarationSha256": "sha256:15ca5aa037adf6788db56e9cb4d59402cf12b8ce35c8ec9c694e276ed13a26f8",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "find",
+            "getAllByRole",
+            "getAttribute",
+            "render",
+            "some"
+          ]
+        },
+        "line": 134,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "TASK-1:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "default theme selection"
+          ],
+          "name": "keeps an explicitly saved theme preference"
+        },
+        "logicalTestId": "sha256:096b369fcb25111e1279d17287490a008c6032c4c07c885b162e61de652ba11a",
+        "declarationSha256": "sha256:fcae22a62f9c9a18a66e470dd94f8d16783292dcb718a1906ca32fec4fe04af0",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "find",
+            "getAllByRole",
+            "getAttribute",
+            "render",
+            "setItem",
+            "some"
+          ]
+        },
+        "line": 146,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "TASK-1:AC-001",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "TASK-1:AC-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "TASK-1:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "TASK-1:AC-001",
+        "sourcePath": "src/App.jsx",
+        "line": 24,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "TASK-1:AC-002",
+        "sourcePath": "src/App.jsx",
+        "line": 25,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "TASK-1:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 23,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "TASK-1:AC-001",
+        "explanation": {
+          "text": "The `light` fallback applies when apex_theme is absent.",
+          "path": "src/App.jsx",
+          "line": 24
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 23,
+                "beforeLines": 1,
+                "afterStart": 23,
+                "afterLines": 4
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "TASK-1:AC-002",
+        "explanation": {
+          "text": "The saved preference remains the first choice.",
+          "path": "src/App.jsx",
+          "line": 25
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 23,
+                "beforeLines": 1,
+                "afterStart": 23,
+                "afterLines": 4
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "TASK-1:REQ-001",
+        "explanation": {
+          "text": "Use Clean Light when no saved theme preference exists.",
+          "path": "src/App.jsx",
+          "line": 23
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 23,
+                "beforeLines": 1,
+                "afterStart": 23,
+                "afterLines": 4
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:8e9043a8a9c97d9d2feed93667a5074328405fef0da49759273805c313c761d8"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:b8098a65332b82db51ef41867bfb8929bc5b8ec6e3491c32170cc30713f3fb90",
+    "codeTreeSha256": "sha256:fd6d61d344535768df48a031b33f916d261babb906e0c30cca30ad0d641c1a93",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-11-30T01:07:26.811Z"
+}

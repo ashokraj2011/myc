@@ -125,6 +125,37 @@ describe('App functional regression (all modes/features unchanged)', () => {
   });
 });
 
+describe('default theme selection', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:TASK-1:AC-001
+  it('defaults to the Clean Light theme when no preference is saved', () => {
+    render(<App />);
+
+    const themeSelect = screen.getAllByRole('combobox').find((el) =>
+      [...el.options].some((option) => option.value === 'light')
+    );
+
+    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+    expect(themeSelect.value).toBe('light');
+  });
+
+  // @ac:TASK-1:AC-002
+  it('keeps an explicitly saved theme preference', () => {
+    localStorage.setItem('apex_theme', 'midnight');
+    render(<App />);
+
+    const themeSelect = screen.getAllByRole('combobox').find((el) =>
+      [...el.options].some((option) => option.value === 'light')
+    );
+
+    expect(document.documentElement.getAttribute('data-theme')).toBe('midnight');
+    expect(themeSelect.value).toBe('midnight');
+  });
+});
+
 // Verifies WRK-1978:AC-001 and WRK-1978:AC-002: the new win11-light/win11-dark
 // themes are selectable app-wide (not just in Standard/Scientific) and are
 // applied via the shared data-theme token mechanism, and every mode continues

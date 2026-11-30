@@ -20,7 +20,10 @@ export default function App() {
   const [memoryValue, setMemoryValue] = useState(0);
 
   // Customization & UI state
-  const [theme, setTheme] = useState(() => localStorage.getItem('apex_theme') || 'classic');
+  // @clause:TASK-1:REQ-001 Use Clean Light when no saved theme preference exists.
+  // @clause:TASK-1:AC-001 The `light` fallback applies when apex_theme is absent.
+  // @clause:TASK-1:AC-002 The saved preference remains the first choice.
+  const [theme, setTheme] = useState(() => localStorage.getItem('apex_theme') || 'light');
   const [soundEnabled, setSoundEnabled] = useState(() => {
     const saved = localStorage.getItem('apex_sound');
     return saved !== null ? JSON.parse(saved) : true;
