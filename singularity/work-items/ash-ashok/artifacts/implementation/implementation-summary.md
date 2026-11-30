@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 2,
+  "generation": 3,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "8e8d1e3bb855cf085166e8589554b47f2adc4d87d56ca40ca9d34902f17003be",
-      "bytes": 2738
+      "sha256": "1ec9460ab6956380cfc565df314cbcc7d103324784d1fd89999c465eef5e9172",
+      "bytes": 2610
     },
-    "generation": 2,
-    "publishedAt": "2026-11-30T04:20:13.578Z"
+    "generation": 3,
+    "publishedAt": "2026-11-30T04:44:40.552Z"
   },
-  "sourceCommit": "e4157f0e344391c5a6b4a63ebe1f625f9496b1d5",
+  "sourceCommit": "aa4c7e933431fb566569949ddab24b7f683d35e1",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 2,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen2.json",
-    "sha256": "6156d6cf342d2e2553304328306ec422b20039dbdcfe7ed031489c7f547725e6",
+    "generation": 3,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen3.json",
+    "sha256": "8585049239c530b2177ab8bd132010fa1a636f53799d88c230e99408d1c96e0d",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -112,6 +112,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 3,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen3.json",
+      "sha256": "eaa7d82d81d18efc22779b5fe47122cb456b048561ef52876dd096111a5439f2",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38436,
+        "estimatedTokens": 9609,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38436,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -157,6 +177,27 @@
       "completedAt": "2026-11-30T04:20:13.578Z",
       "agent": "developer",
       "generation": 2
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T04:44:40.551Z",
+      "completedAt": "2026-11-30T04:44:40.551Z",
+      "agent": "developer",
+      "generation": 3
     }
   ],
   "sequenceOverrides": [],
@@ -170,13 +211,13 @@
 
 ## Agent brief
 
-The React grapher now renders the approved coordinate grid, standard linear and quadratic expressions, multiple valid curves, and the origin-centered radius-6 circle. Generation 2 uses one equal coordinate scale for both axes and exact grid metadata. The implementation remains in the existing grapher component and is verified by Vitest and Playwright, with retained screenshots in the Story evidence directory. Remaining visual human review is separate from automated checks.
+Generation 3 preserves the React grapher and corrects the review gaps found in generation 2. The graph scale keeps the radius-6 circle clear of the canvas edge, and browser tests now inspect painted canvas pixels for the circle and both standard curves rather than relying only on labels or metadata. The implementation remains keyboard-operable and responsive.
 
 ## Changed components and decisions
 
-- `src/components/FunctionGrapher.jsx` — rewrote the graph renderer and expression handling for the approved grid, circle, multiple curves, and viewport resizing; generation 2 uses equal X/Y unit scaling and exact -10 to 10 / -5 to 5 metadata. Bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
-- `src/App.test.jsx` — added grapher rendering, multi-expression, and resize regression coverage. Bound to `@ac:ASH-ASHOK:AC-001`, `@ac:ASH-ASHOK:AC-002`, `@ac:ASH-ASHOK:AC-003`, `@ac:ASH-ASHOK:AC-004`, and `@ac:ASH-ASHOK:AC-005`.
-- `tests/graph.spec.js` — added Playwright browser coverage for the circle, linear and quadratic expressions, and viewport evidence. Bound to `@ac:ASH-ASHOK:AC-001` and `@ac:ASH-ASHOK:AC-005`.
+- `src/components/FunctionGrapher.jsx` — corrected equal-axis scaling to leave margin around the radius-6 circle while retaining exact -10 to 10 / -5 to 5 grid metadata. Bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
+- `src/App.test.jsx` — expanded layout, keyboard, multi-expression, and resize regression coverage. Bound to `@ac:ASH-ASHOK:AC-001`, `@ac:ASH-ASHOK:AC-002`, `@ac:ASH-ASHOK:AC-003`, `@ac:ASH-ASHOK:AC-004`, and `@ac:ASH-ASHOK:AC-005`.
+- `tests/graph.spec.js` — strengthened Playwright coverage to inspect painted canvas pixels for the radius-6 circle and for distinct linear/quadratic curves, while retaining viewport evidence. Bound to `@ac:ASH-ASHOK:AC-001` and `@ac:ASH-ASHOK:AC-005`.
 - `package.json` and `package-lock.json` — add and lock Playwright tooling for browser verification.
 - `playwright.config.js` — configure the local Playwright server and browser test scope.
 - `vite.config.js` — keep Vitest discovery separate from Playwright tests.

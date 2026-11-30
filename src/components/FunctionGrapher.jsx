@@ -13,8 +13,17 @@ const PRESETS = [
 
 const CIRCLE_PATTERN = /^x\s*\^\s*2\s*\+\s*y\s*\^\s*2\s*=\s*([0-9]+(?:\.[0-9]+)?)$/i;
 
+/**
+ * Calculates equal-axis canvas geometry for the approved initial graph ranges.
+ * @param {number} width Canvas width in CSS pixels.
+ * @param {number} height Canvas height in CSS pixels.
+ * @param {number} zoom Zoom multiplier.
+ * @param {{x: number, y: number}} offset Canvas pan offset.
+ * @returns {{scaleX: number, scaleY: number, centerX: number, centerY: number, xMin: number, xMax: number, yMin: number, yMax: number}} Graph geometry.
+ */
 export const getGraphGeometry = (width, height, zoom = 1, offset = { x: 0, y: 0 }) => {
-  const unitScale = Math.min(width / 20, height / 10) * zoom;
+  // Keep a 12-unit-tall circle clear of the canvas edge while preserving equal X/Y scale.
+  const unitScale = Math.min(width / 24, height / 14) * zoom;
   return {
     scaleX: unitScale,
     scaleY: unitScale,

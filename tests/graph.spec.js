@@ -6,6 +6,27 @@ async function openGrapher(page) {
   await expect(page.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
 }
 
+async function countCanvasPixels(page, predicate) {
+  return page.locator('canvas[aria-label="Graph canvas"]').evaluate((canvas, predicateName) => {
+    const context = canvas.getContext('2d');
+    if (!context) return 0;
+    const pixels = context.getImageData(0, 0, canvas.width, canvas.height).data;
+    let count = 0;
+    for (let index = 0; index < pixels.length; index += 4) {
+      const red = pixels[index];
+      const green = pixels[index + 1];
+      const blue = pixels[index + 2];
+      const alpha = pixels[index + 3];
+      const matches =
+        predicateName === 'pink'
+          ? red > 180 && green < 140 && blue > 100
+          : red < 100 && green > 150 && blue > 180;
+      if (alpha > 0 && matches) count += 1;
+    }
+    return count;
+  }, predicate);
+}
+
 // @ac:ASH-ASHOK:AC-001
 test('plots a radius-6 circle and retains visual evidence', async ({ page }) => {
   await openGrapher(page);
@@ -31,6 +52,7 @@ test('plots a radius-6 circle and retains visual evidence', async ({ page }) => 
     circleCenter: '0,0',
     circleRadius: '6',
   }));
+  expect(await countCanvasPixels(page, 'pink')).toBeGreaterThan(100);
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/circle-render.png', fullPage: true });
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/graph-layout.png', fullPage: true });
 });
@@ -45,6 +67,8 @@ test('plots linear and quadratic expressions and retains viewport evidence', asy
   await input.press('Enter');
   await expect(page.getByLabel('Plotted expressions')).toContainText('y = x');
   await expect(page.getByLabel('Plotted expressions')).toContainText('y = x^2');
+  expect(await countCanvasPixels(page, 'pink')).toBeGreaterThan(100);
+  expect(await countCanvasPixels(page, 'cyan')).toBeGreaterThan(100);
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(page.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/responsive-layout.png', fullPage: true });

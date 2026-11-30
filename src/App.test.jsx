@@ -223,7 +223,12 @@ describe('Graph plotter', () => {
     const { container } = render(<App />);
 
     await user.selectOptions(screen.getAllByRole('combobox')[0], 'grapher');
-    expect(container.querySelector('canvas[aria-label="Graph canvas"]')).toBeInTheDocument();
+    const canvas = container.querySelector('canvas[aria-label="Graph canvas"]');
+    expect(canvas).toBeInTheDocument();
+    expect(screen.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
+    expect(screen.getByTitle('Zoom In')).toBeInTheDocument();
+    expect(screen.getByTitle('Zoom Out')).toBeInTheDocument();
+    expect(screen.getByTitle('Reset View')).toBeInTheDocument();
 
     const input = screen.getByRole('textbox', { name: 'Graph expression' });
     await user.type(input, 'x^2 + y^2 = 36');
