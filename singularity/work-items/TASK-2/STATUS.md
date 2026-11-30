@@ -9,11 +9,12 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Requirement (`intake`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Requirement (`intake`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
 | 2 | Investigate (`design`) | architect | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T14:14:12.365Z — **phase_submitted** (intake) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-11-30T14:13:45.190Z — **source_review_submitted** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 6504ccfa612676be11deae9e1d4fa579b9efff34d3fbd2558240ffbb95712497
 - 2026-11-30T14:12:22.126Z — **phase_generated** (intake) by ashokraj2011 · agent product-owner: generation 1
 - 2026-11-30T14:07:09.341Z — **work_started** (intake) by ashokraj2011 · agent product-owner: Created task-investigate branch TASK-2
