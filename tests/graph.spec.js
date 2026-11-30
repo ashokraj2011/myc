@@ -32,7 +32,9 @@ async function countCanvasPixels(page, predicate) {
 test('plots a radius-6 circle and retains visual evidence', async ({ page }) => {
   await openGrapher(page);
   const input = page.getByRole('textbox', { name: 'Graph expression' });
+  await expect(page.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Reset View' })).toBeVisible();
+  await expect(page.locator('canvas[aria-label="Graph canvas"]')).toBeVisible();
   await input.fill('x^2 + y^2 = 36');
   await input.press('Enter');
   await expect(page.getByLabel('Plotted expressions')).toContainText('x^2 + y^2 = 36');

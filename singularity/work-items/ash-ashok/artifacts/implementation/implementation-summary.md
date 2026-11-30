@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 4,
+  "generation": 5,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "14d817eb35594b6470d02bc7e6003a99293fbda274e5c210dbcc030f0e543917",
-      "bytes": 2632
+      "sha256": "2d77a173fcf03f0b3bdcf74f4554f9017bc10c653d1e019fadb2fa8cbcd20af5",
+      "bytes": 2604
     },
-    "generation": 4,
-    "publishedAt": "2026-11-30T04:50:26.076Z"
+    "generation": 5,
+    "publishedAt": "2026-11-30T04:55:37.202Z"
   },
-  "sourceCommit": "2113d4c9c19a5fdaab898c3f1b3b96b0bf2ddf10",
+  "sourceCommit": "7786fc449956b712ffe35d4d5d940e7328e98a2e",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 4,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen4.json",
-    "sha256": "42ec7807f03d2050bccedd148870661f79aca4be54d840fccde9785f0ce16279",
+    "generation": 5,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen5.json",
+    "sha256": "27bee39197d59f9bb7ae189d085760ea974708a37f6cb022fbb51fad08f99dab",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -137,6 +137,26 @@
       "generation": 4,
       "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen4.json",
       "sha256": "06f9b4155830e612d6ebb9a805a24e9f2ae1c36ca04984dcf3fe2d6744469a5e",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38436,
+        "estimatedTokens": 9609,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38436,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 5,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen5.json",
+      "sha256": "316deefb63a288c138423cda09614cf82090f2b7a4be81d7d309e85f9ebf92ae",
       "status": "pending",
       "models": [],
       "providerCost": null,
@@ -239,6 +259,27 @@
       "completedAt": "2026-11-30T04:50:26.076Z",
       "agent": "developer",
       "generation": 4
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T04:55:37.202Z",
+      "completedAt": "2026-11-30T04:55:37.202Z",
+      "agent": "developer",
+      "generation": 5
     }
   ],
   "sequenceOverrides": [],
@@ -252,7 +293,7 @@
 
 ## Agent brief
 
-Generation 4 preserves the React grapher and corrects the remaining AC-002 test-mapping gap found in generation 3. The graph layout test now explicitly tags AC-002 and proves the canvas, expression input, and controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. The implementation remains keyboard-operable and responsive.
+Generation 5 preserves the React grapher and completes the AC-002 correction. The Playwright layout witness explicitly proves the canvas, expression input, grid metadata, and graph controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. The implementation remains keyboard-operable and responsive.
 
 ## Changed components and decisions
 
