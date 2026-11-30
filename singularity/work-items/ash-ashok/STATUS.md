@@ -16,10 +16,11 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T09:50:40.597Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-11-30T09:50:18.993Z — **upstream_issue_raised** (release) by ashokraj2011 · agent qa: UPI-002 against implementation (release-review-v1): Review of release version 1, a document SFlow wrote from implementation s records: story-request, The release artifact lists the attachment as merely informative and kept out of the clauses, while the answered spec / reference-image, The release calls this attachment informative and kept out of the clauses, but specification-v2 Q-001 and Q-003 sett / layout-evidence, The release marks AC-002 matched using this capture, but it does not reflect the reference arrangement of a left alg / keyboard-evidence, The release cites this still image for the keyboard-usability sign-off, but a static capture cannot establish keyboa / attachment-layout-not-reconciled, The Story says Create graph plotter like the one attached story line 8 , and the attached DOC-001 image shows a d / keyboard-evidence-not-demonstrated, The release claims keyboard-usability evidence for AC-003, but WIT-009 is a static screen capture showing an input f
 - 2026-11-30T09:49:41.068Z — **source_review_submitted** (release) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 52c898c74358190b9b894a4e34e859fbe1fbde8ff9e0499bf8ae58f857177f6c
 - 2026-11-30T09:47:32.107Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
@@ -34,4 +35,3 @@
 - 2026-11-30T09:39:29.671Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
 - 2026-11-30T09:39:29.671Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G11-011 closed after phase approval
 - 2026-11-30T09:39:29.343Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-010: visual of singularity/work-items/ash-ashok/evidence/responsive-layout.png for ASH-ASHOK:AC-004 slot responsive-screen, given with the approval of implementation. Signed off with the approval of Implementation v11: singularity/work-items/ash-ashok/evidence/responsive-layout.png shows AC-004.
-- 2026-11-30T09:39:29.343Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-009: visual of singularity/work-items/ash-ashok/evidence/keyboard-usability.png for ASH-ASHOK:AC-003 slot keyboard-screen, given with the approval of implementation. Signed off with the approval of Implementation v11: singularity/work-items/ash-ashok/evidence/keyboard-usability.png shows AC-003.
