@@ -4163,6 +4163,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-003 (plan-accounting) settled by SFlow: Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests. Evidence: vite.config.js names it in Vitest's test.setupFiles (vite.config.js); the runner loads it around the tests, not into the product (src/test/setup.js)"
+    },
+    {
+      "at": "2026-11-30T04:11:18.294Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-004 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)"
     }
   ],
   "measurement": {
@@ -4451,21 +4459,29 @@
       "storyIdentity": "40b99e1d008decccd90fddf1d2279b1e597d643ce317b8b5eb4aef4b96b6a76c",
       "id": "WT-c7feb6429a59e188ecd01816dbe4ddeba34c8f0298a7eeeb56744319024b7b91",
       "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
-      "revision": 3,
-      "state": "author-draft",
+      "revision": 6,
+      "state": "publish-ready",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
+      "conditions": [
+        "f7e0cd429b7fe923d099ca579eb5be3096ca8bde5b0f707203e0b0308fc81f25",
+        "ab309f0c1a8fcafff76b0bd44bbb166952d96dbef803a1d7c2699d7618f65ec5"
+      ],
       "checkpoints": [
         {
           "kind": "prepared",
           "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
           "fingerprint": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
+          "fingerprint": "2bcd1df0f10730b483c2d5fa1a0705eb3396adb547f4ef68eed58301bf20a080"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "71cd7e008991582a77daeb7e8836f1e6c30ee9fdd285a6457051defedebc630f"
+      "recordSha256": "09dd5f4c9477233e5540665cd1e8b2ff5d0e24e32decafc177f1d632ee2317b1"
     }
   },
   "publicationProjections": [
@@ -6499,6 +6515,140 @@
         },
         "createdAt": "2026-11-30T04:09:25.954Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "9e21015a-d6a8-4a0b-b61d-a4903f8ae83f",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "ash-ashok",
+          "branch": "ash-ashok"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-004",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T04:11:18.329Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "9e21015a-d6a8-4a0b-b61d-a4903f8ae83f",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "ash-ashok"
+          ],
+          "branch": "ash-ashok",
+          "canonicalBranch": "ash-ashok",
+          "createdAt": "2026-11-30T02:24:08.431Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph (copy)",
+          "updatedAt": "2026-11-30T04:11:18.294Z",
+          "workId": "ash-ashok",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "9e21015a-d6a8-4a0b-b61d-a4903f8ae83f",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-004",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "9e21015a-d6a8-4a0b-b61d-a4903f8ae83f",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "ash-ashok",
+              "branch": "ash-ashok"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-004",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T04:11:18.329Z"
+          }
+        },
+        "createdAt": "2026-11-30T04:11:18.333Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -6617,6 +6767,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-11-30T04:09:25.919Z"
+    },
+    {
+      "id": "STL-004",
+      "kind": "plan-accounting",
+      "subject": "file:vite.config.js",
+      "phase": "implementation",
+      "answer": "Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written.",
+      "evidence": [
+        {
+          "what": "no row of the approved plan names vite.config.js",
+          "where": "the approved plan"
+        },
+        {
+          "what": "SFlow's hook saw a Copilot terminal command leave it as it is now",
+          "where": "SFlow's hook records"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "vite.config.js",
+        "class": "out-of-plan",
+        "writer": "copilot",
+        "basis": "shell-write",
+        "reason": null,
+        "kind": "build"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-11-30T04:11:18.294Z"
     }
   ],
   "scopeRevisions": [
