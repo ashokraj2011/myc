@@ -96,7 +96,7 @@ Removed: nothing.
 - New test "renders the graph layout and coordinate grid", covers `ASH-ASHOK:AC-002`
 - New test "plots linear and quadratic expressions and retains viewport evidence", covers `ASH-ASHOK:AC-005`
 
-SFlow ran them on the delivered code (Implementation version 11): 38 passed.
+SFlow ran them on the delivered code (Verification version 1): 38 passed.
 
 ## 6. Outside the plan
 
