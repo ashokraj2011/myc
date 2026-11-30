@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **verification**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -15,11 +15,12 @@
 | 3 | Implementation (`implementation`) | developer | **approved** | 11 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T09:45:47.678Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-11-30T09:45:38.025Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-11-30T09:45:18.856Z — **upstream_issue_raised** (verification) by ashokraj2011 · agent qa: UPI-001 against implementation (verification-review-v1): Review of verification version 1, a document SFlow wrote from implementation s records: doc-layout-reference, WIT-008 is recorded as proof of AC-002 s supplied calculator layout, but the inspected pixels show a different ApexCalc-style layout. / layout-visual-evidence, This image does not substantiate AC-002 s confirmation of the supplied calculator layout. / keyboard-visual-evidence, The pixels show the keyboard-operated interface region but do not establish keyboard operation the report relies on a human visual sign-off a / responsive-visual-evidence, The static pixels show visibility at that viewport, but do not prove that the canvas and controls remain usable after a resize. / layout-evidence-mismatch, The verification report marks AC-002 verified and identifies WIT-008 as its layout-screen sign-off, but WIT-008 shows an ApexCalc-style interf
 - 2026-11-30T09:44:13.872Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 161a0540c0840cd0c83e7868f14406e0d696b37b948064379226efc32074867d
@@ -34,4 +35,3 @@
 - 2026-11-30T09:39:29.343Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-008: visual of singularity/work-items/ash-ashok/evidence/graph-layout.png for ASH-ASHOK:AC-002 slot layout-screen, given with the approval of implementation. Signed off with the approval of Implementation v11: singularity/work-items/ash-ashok/evidence/graph-layout.png shows AC-002.
 - 2026-11-30T09:39:29.343Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-007: inspection of tests/graph.spec.js for ASH-ASHOK:AC-002 slot layout-inspection, given with the approval of implementation. Signed off with the approval of Implementation v11: tests/graph.spec.js shows AC-002.
 - 2026-11-30T09:39:29.343Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-006: visual of singularity/work-items/ash-ashok/evidence/circle-render.png for ASH-ASHOK:AC-001 slot circle-screen, given with the approval of implementation. Signed off with the approval of Implementation v11: singularity/work-items/ash-ashok/evidence/circle-render.png shows AC-001.
-- 2026-11-30T08:11:45.475Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 13 artifacts
