@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 7,
+  "generation": 8,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "a2e75c639e286d1bba5ef305a2dec5c39b017d1558e2ffee6418ebda458eb079",
-      "bytes": 2627
+      "sha256": "e8011694ae4f21d010097af999eb5d756862f43402f1b3cd9daa924693eaecb7",
+      "bytes": 2710
     },
-    "generation": 7,
-    "publishedAt": "2026-11-30T05:12:28.063Z"
+    "generation": 8,
+    "publishedAt": "2026-11-30T05:31:53.682Z"
   },
-  "sourceCommit": "ef35eadf6f64c34c9be7cb36bdbb342e0dac943b",
+  "sourceCommit": "5c547c1c0aec979e42d2b545cbe7ecdf34cb057d",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 7,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen7.json",
-    "sha256": "d6a968673f3f3e3a845c64461ad2e48937a870bbacd32f2f428fee13640da93f",
+    "generation": 8,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen8.json",
+    "sha256": "5025310feffcd574e7f531135df0d3d6c196f2318841a73f926e4e31af723f05",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -197,6 +197,26 @@
       "generation": 7,
       "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen7.json",
       "sha256": "d9eaeb7865be4410f28c579af31a39079070cf714e5f9c0b19ced7eb94054d21",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38436,
+        "estimatedTokens": 9609,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38436,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 8,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen8.json",
+      "sha256": "5138e1dedbf514c97870121c1167d5578cec19b6e06b9695ebb4753d8884e3bb",
       "status": "pending",
       "models": [],
       "providerCost": null,
@@ -362,6 +382,27 @@
       "completedAt": "2026-11-30T05:12:28.063Z",
       "agent": "developer",
       "generation": 7
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T05:31:53.682Z",
+      "completedAt": "2026-11-30T05:31:53.682Z",
+      "agent": "developer",
+      "generation": 8
     }
   ],
   "sequenceOverrides": [],
@@ -375,7 +416,7 @@
 
 ## Agent brief
 
-Generation 6 preserves the React grapher and completes the AC-002 correction. The Playwright layout witness explicitly proves the canvas, expression input, grid metadata, and graph controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. The planned test mapping is recorded as DEP-002 for human decision before approval.
+Generation 8 preserves the React grapher and completes the AC-002 correction. The Playwright layout witness explicitly proves the canvas, expression input, grid metadata, and graph controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. PRC-001 replaced the AC-002 planned test with `tests/graph.spec.js` because `src/components/FunctionGrapher.jsx` is implementation source rather than a runnable test.
 
 ## Changed components and decisions
 
