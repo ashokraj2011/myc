@@ -157,6 +157,7 @@ export default function App() {
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.isComposing || e.defaultPrevented) return;
+      if (e.repeat) return;
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
 
       const key = e.key;

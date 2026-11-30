@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 5,
+  "generation": 6,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "2d77a173fcf03f0b3bdcf74f4554f9017bc10c653d1e019fadb2fa8cbcd20af5",
-      "bytes": 2604
+      "sha256": "a2e75c639e286d1bba5ef305a2dec5c39b017d1558e2ffee6418ebda458eb079",
+      "bytes": 2627
     },
-    "generation": 5,
-    "publishedAt": "2026-11-30T04:55:37.202Z"
+    "generation": 6,
+    "publishedAt": "2026-11-30T05:02:15.914Z"
   },
-  "sourceCommit": "7786fc449956b712ffe35d4d5d940e7328e98a2e",
+  "sourceCommit": "2bfb9c28713bd443da490500a3a04ffd9ee3ef08",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 5,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen5.json",
-    "sha256": "27bee39197d59f9bb7ae189d085760ea974708a37f6cb022fbb51fad08f99dab",
+    "generation": 6,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen6.json",
+    "sha256": "104f335312216b9e7bf10190ced2c729092450fa1c43f0096951b104d9dcf689",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -157,6 +157,26 @@
       "generation": 5,
       "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen5.json",
       "sha256": "316deefb63a288c138423cda09614cf82090f2b7a4be81d7d309e85f9ebf92ae",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38436,
+        "estimatedTokens": 9609,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38436,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 6,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen6.json",
+      "sha256": "4a2e8fb2c635582474adf70dba5976590218facb3ad14485d19494a66b675bf2",
       "status": "pending",
       "models": [],
       "providerCost": null,
@@ -280,6 +300,27 @@
       "completedAt": "2026-11-30T04:55:37.202Z",
       "agent": "developer",
       "generation": 5
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T05:02:15.914Z",
+      "completedAt": "2026-11-30T05:02:15.914Z",
+      "agent": "developer",
+      "generation": 6
     }
   ],
   "sequenceOverrides": [],
@@ -293,7 +334,7 @@
 
 ## Agent brief
 
-Generation 5 preserves the React grapher and completes the AC-002 correction. The Playwright layout witness explicitly proves the canvas, expression input, grid metadata, and graph controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. The implementation remains keyboard-operable and responsive.
+Generation 6 preserves the React grapher and completes the AC-002 correction. The Playwright layout witness explicitly proves the canvas, expression input, grid metadata, and graph controls are visible; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. The planned test mapping is recorded as DEP-002 for human decision before approval.
 
 ## Changed components and decisions
 

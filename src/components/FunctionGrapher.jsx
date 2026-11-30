@@ -12,6 +12,7 @@ const PRESETS = [
 ];
 
 const CIRCLE_PATTERN = /^x\s*\^\s*2\s*\+\s*y\s*\^\s*2\s*=\s*([0-9]+(?:\.[0-9]+)?)$/i;
+const CIRCLE_GRAPH_MARGIN_UNITS = 14;
 
 /**
  * Calculates equal-axis canvas geometry for the approved initial graph ranges.
@@ -23,7 +24,7 @@ const CIRCLE_PATTERN = /^x\s*\^\s*2\s*\+\s*y\s*\^\s*2\s*=\s*([0-9]+(?:\.[0-9]+)?
  */
 export const getGraphGeometry = (width, height, zoom = 1, offset = { x: 0, y: 0 }) => {
   // Keep a 12-unit-tall circle clear of the canvas edge while preserving equal X/Y scale.
-  const unitScale = Math.min(width / 24, height / 14) * zoom;
+  const unitScale = Math.min(width / 24, height / CIRCLE_GRAPH_MARGIN_UNITS) * zoom;
   return {
     scaleX: unitScale,
     scaleY: unitScale,
@@ -224,6 +225,7 @@ export const FunctionGrapher = ({ soundEnabled }) => {
               value={equation}
               onChange={(event) => setEquation(event.target.value)}
               onKeyDown={(event) => {
+                if (event.repeat) return;
                 if (event.key === 'Enter') {
                   event.preventDefault();
                   addEquation(equation);
