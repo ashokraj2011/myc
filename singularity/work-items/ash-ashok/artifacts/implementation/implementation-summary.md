@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 6,
+  "generation": 7,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -45,10 +45,10 @@
       "sha256": "a2e75c639e286d1bba5ef305a2dec5c39b017d1558e2ffee6418ebda458eb079",
       "bytes": 2627
     },
-    "generation": 6,
-    "publishedAt": "2026-11-30T05:02:15.914Z"
+    "generation": 7,
+    "publishedAt": "2026-11-30T05:12:28.063Z"
   },
-  "sourceCommit": "2bfb9c28713bd443da490500a3a04ffd9ee3ef08",
+  "sourceCommit": "ef35eadf6f64c34c9be7cb36bdbb342e0dac943b",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 6,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen6.json",
-    "sha256": "104f335312216b9e7bf10190ced2c729092450fa1c43f0096951b104d9dcf689",
+    "generation": 7,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen7.json",
+    "sha256": "d6a968673f3f3e3a845c64461ad2e48937a870bbacd32f2f428fee13640da93f",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -177,6 +177,26 @@
       "generation": 6,
       "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen6.json",
       "sha256": "4a2e8fb2c635582474adf70dba5976590218facb3ad14485d19494a66b675bf2",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38436,
+        "estimatedTokens": 9609,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38436,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 7,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen7.json",
+      "sha256": "d9eaeb7865be4410f28c579af31a39079070cf714e5f9c0b19ced7eb94054d21",
       "status": "pending",
       "models": [],
       "providerCost": null,
@@ -321,6 +341,27 @@
       "completedAt": "2026-11-30T05:02:15.914Z",
       "agent": "developer",
       "generation": 6
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T05:12:28.063Z",
+      "completedAt": "2026-11-30T05:12:28.063Z",
+      "agent": "developer",
+      "generation": 7
     }
   ],
   "sequenceOverrides": [],
