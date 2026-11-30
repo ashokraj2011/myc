@@ -5,17 +5,20 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **verification**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Requirement (`intake`) | product-owner | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via product-approvers; agent product-owner | **warning** |  |  |  |
-| 2 | Implement and test (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 3 | Tests (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
+| 2 | Implement and test (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
+| 3 | Tests (`verification`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T01:15:57.307Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to verification
+- 2026-11-30T01:15:57.307Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G1-001 closed after phase approval
 - 2026-11-30T01:08:51.253Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 4 artifacts
 - 2026-11-30T01:08:51.252Z — **work_interval_reconciled** (implementation) by system: review; 3 changed path(s)
 - 2026-11-30T01:08:37.939Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: ea539c3fb483de32fd278475fa8d6212e90f7873fffc6218dbdfeb10dca93f7a

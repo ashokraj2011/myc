@@ -1873,7 +1873,7 @@
     "policySha256": "sha256:56f17ee2024eafe65dba28251b710dd79c3562b7e1ee300cc3280bbeab1a66f4"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "verification",
   "phaseOrder": [
     "intake",
     "implementation",
@@ -2188,7 +2188,7 @@
       "label": "Implement and test",
       "order": 1,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -2247,8 +2247,8 @@
       "qualityCommands": [],
       "startedAt": "2026-11-30T01:05:49.881Z",
       "submittedAt": "2026-11-30T01:08:51.253Z",
-      "approvedAt": null,
-      "approvedBy": null,
+      "approvedAt": "2026-11-30T01:15:57.307Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
@@ -2342,7 +2342,169 @@
           "captureGap": "no-metered-session"
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "phase": "implementation",
+          "at": "2026-11-30T01:15:57.307Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": "developer",
+          "authorityGroup": "engineering-reviewers",
+          "identityAssurance": "configured-local",
+          "channel": "copilot-selection-receipt",
+          "confirmedBy": "bound-yes",
+          "generation": 1,
+          "artifactSha256": [
+            {
+              "path": ".nvmrc",
+              "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+            },
+            {
+              "path": "singularity/work-items/TASK-1/artifacts/implementation/implementation-summary.md",
+              "sha256": "17b1ca323af3f6fcbc4a4c39069f24f62853cddfb0df09003a3caca5d94741a3"
+            },
+            {
+              "path": "src/App.jsx",
+              "sha256": "dad6362e6f5bcf2fb382db393ee7f1b23d249a4e02b02db87fc6e53af09764a8"
+            },
+            {
+              "path": "src/App.test.jsx",
+              "sha256": "db46f7cc796c5dcd55f8a6b1969d2c07449521d0bcdaee8ffdd99cce72184a77"
+            }
+          ],
+          "reviewPacketSha256": "a2c46702e3200bb79e24a895d4669b1542a199240926db0f3f22b5787357d185",
+          "evidenceCommit": "e0338ffa5c86d3831292be8ff9fb998152361569",
+          "artifactSetSha256": "63aec4168a6932996dcfecf07fb9fe3106c020c38ec0f7a6261e3fe337dafb64",
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "reviewEvidenceCommit": "e0338ffa5c86d3831292be8ff9fb998152361569",
+          "implementationBindings": {
+            "bindingsSha256": "sha256:8e9043a8a9c97d9d2feed93667a5074328405fef0da49759273805c313c761d8",
+            "decisions": [
+              {
+                "clauseId": "TASK-1:AC-001",
+                "decision": "accepted"
+              },
+              {
+                "clauseId": "TASK-1:AC-002",
+                "decision": "accepted"
+              },
+              {
+                "clauseId": "TASK-1:REQ-001",
+                "decision": "accepted"
+              }
+            ]
+          },
+          "witnessMappings": [
+            {
+              "mappingSha256": "sha256:243711e82c3eaca5afe092355dab09c7ad401ff4ab3aa3db42994e47b275de51",
+              "clauseId": "TASK-1:AC-002",
+              "clauseBodySha256": "sha256:da9000cb3d72bf9588cfce8305a40fb24675a12cf99bf9c346ef8e06338973e7",
+              "logicalTestId": "sha256:096b369fcb25111e1279d17287490a008c6032c4c07c885b162e61de652ba11a",
+              "sourcePath": "src/App.test.jsx",
+              "sourceDeclarationSha256": "sha256:fcae22a62f9c9a18a66e470dd94f8d16783292dcb718a1906ca32fec4fe04af0",
+              "slot": "tests",
+              "decision": "satisfied",
+              "reason": null,
+              "expiresAt": null,
+              "adequacy": {
+                "setup": "adequate",
+                "action": "adequate",
+                "assertions": "adequate",
+                "boundaries": "adequate",
+                "implementation": "adequate"
+              },
+              "source": "batch"
+            },
+            {
+              "mappingSha256": "sha256:ebe10991737dbaa34b1e5bfbc95a70d8354feacedeefd8489c9e1652d361cc0f",
+              "clauseId": "TASK-1:AC-001",
+              "clauseBodySha256": "sha256:c171cd0f86557b341f1bca13fbf8c1d3358c7d1e146cce64cbd7e9d041c42305",
+              "logicalTestId": "sha256:bb2a6048a30c187583c832434ed09f044c7c5df84b802766636c04334bdf5f6d",
+              "sourcePath": "src/App.test.jsx",
+              "sourceDeclarationSha256": "sha256:15ca5aa037adf6788db56e9cb4d59402cf12b8ce35c8ec9c694e276ed13a26f8",
+              "slot": "tests",
+              "decision": "satisfied",
+              "reason": null,
+              "expiresAt": null,
+              "adequacy": {
+                "setup": "adequate",
+                "action": "adequate",
+                "assertions": "adequate",
+                "boundaries": "adequate",
+                "implementation": "adequate"
+              },
+              "source": "batch"
+            }
+          ],
+          "witnessMappingsSha256": "sha256:9d04b19642e8e6de33c89d4257d54f7efad40f17df368872cdd6282ac7c67090",
+          "actionContext": {
+            "phase": "implementation",
+            "label": "Implement and test",
+            "generation": 1,
+            "submittedAt": "2026-11-30T01:08:51.253Z",
+            "artifacts": [
+              {
+                "path": ".nvmrc",
+                "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+              },
+              {
+                "path": "singularity/work-items/TASK-1/artifacts/implementation/implementation-summary.md",
+                "sha256": "17b1ca323af3f6fcbc4a4c39069f24f62853cddfb0df09003a3caca5d94741a3"
+              },
+              {
+                "path": "src/App.jsx",
+                "sha256": "dad6362e6f5bcf2fb382db393ee7f1b23d249a4e02b02db87fc6e53af09764a8"
+              },
+              {
+                "path": "src/App.test.jsx",
+                "sha256": "db46f7cc796c5dcd55f8a6b1969d2c07449521d0bcdaee8ffdd99cce72184a77"
+              }
+            ],
+            "agentBriefs": [],
+            "reviewPacketSha256": "a2c46702e3200bb79e24a895d4669b1542a199240926db0f3f22b5787357d185",
+            "submittedSourceCommit": "913c5e11028d8f185bce82d623dc0451df098b3c",
+            "planId": "caa698d119536ebab993dc7a"
+          },
+          "upstream": {
+            "sha256": "sha256:2d49c9777883e4c4ed20de13230f5b19499c6f2ca8e73619dfd9bcaaec8f2cbe",
+            "refs": [
+              {
+                "kind": "input",
+                "ref": "intake",
+                "sha256": "sha256:5561b73f5a229119c27f8da436d56ef410c626143e13bc45ee229e0fec03b7bf",
+                "authoredSha256": "sha256:1cb22c24e099a7b23e66b4c089d85b14b4daf2c37e8064e31ba7fad7cd8780a8"
+              },
+              {
+                "kind": "candidate",
+                "ref": "HEAD",
+                "sha256": "sha256:73805aa855a0e7f963a4fd45dc57657dc90196dd2261992de1d888b5930f42d9"
+              },
+              {
+                "kind": "specification",
+                "ref": "records",
+                "sha256": "sha256:10a427a20b79ab4d3819dc3cb3212f8ec4a29fec766aac6c79a3777cb05b498d"
+              },
+              {
+                "kind": "documents",
+                "ref": "implementation",
+                "sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+              },
+              {
+                "kind": "decisions",
+                "ref": "story",
+                "sha256": "sha256:03c51cec8eccf21b714b1c99e5232a5c375ce0f93052999211759662a9b3ce62"
+              }
+            ]
+          },
+          "selfApproval": true
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -2375,12 +2537,14 @@
         {
           "path": "singularity/work-items/TASK-1/artifacts/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 8882,
-          "sha256": "17b1ca323af3f6fcbc4a4c39069f24f62853cddfb0df09003a3caca5d94741a3",
+          "size": 15211,
+          "sha256": "8444ceffd1667e55cfc9c0214e3622a0661d244a827cec4b2dc2351776f224e6",
           "registeredAt": "2026-11-30T01:07:24.225Z",
-          "updatedAt": "2026-11-30T01:08:51.254Z"
+          "updatedAt": "2026-11-30T01:15:57.311Z",
+          "approvedAt": "2026-11-30T01:15:57.307Z",
+          "approvedBy": "ashokraj2011"
         },
         {
           "path": "src/App.jsx",
@@ -3391,7 +3555,7 @@
       "label": "Tests",
       "order": 2,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "test-evidence",
         "path": "artifacts/verification/test-evidence.md",
@@ -3456,7 +3620,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-11-30T01:15:57.307Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3648,6 +3812,22 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "4 artifacts"
+    },
+    {
+      "at": "2026-11-30T01:15:57.307Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-11-30T01:15:57.307Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "phase_self_approved",
+      "phase": "implementation",
+      "detail": "threshold reached; advanced to verification"
     }
   ],
   "measurement": {
@@ -5339,6 +5519,143 @@
         },
         "createdAt": "2026-11-30T01:08:50.118Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "f6a0e87d-e93d-468f-9861-7cc8d34c36c7",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "TASK-1",
+          "branch": "TASK-1"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "a2c46702e3200bb79e24a895d4669b1542a199240926db0f3f22b5787357d185",
+          "evidenceCommit": "e0338ffa5c86d3831292be8ff9fb998152361569",
+          "artifactSetSha256": "63aec4168a6932996dcfecf07fb9fe3106c020c38ec0f7a6261e3fe337dafb64",
+          "witnessMappingsSha256": "sha256:9d04b19642e8e6de33c89d4257d54f7efad40f17df368872cdd6282ac7c67090"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T01:15:56.567Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "f6a0e87d-e93d-468f-9861-7cc8d34c36c7",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "TASK-1"
+          ],
+          "branch": "TASK-1",
+          "canonicalBranch": "TASK-1",
+          "createdAt": "2026-11-30T00:59:22.322Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 3,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "chage the color to defualt blue start from main branch",
+          "updatedAt": "2026-11-30T01:15:57.307Z",
+          "workId": "TASK-1",
+          "workType": "task-change"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6e22ce16089f67b6d0ade8ab90fbcef41502dcf8fe42e5630c2eda8966e48710",
+          "lifecycleEventId": "f6a0e87d-e93d-468f-9861-7cc8d34c36c7",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "a2c46702e3200bb79e24a895d4669b1542a199240926db0f3f22b5787357d185",
+            "evidenceCommit": "e0338ffa5c86d3831292be8ff9fb998152361569",
+            "artifactSetSha256": "63aec4168a6932996dcfecf07fb9fe3106c020c38ec0f7a6261e3fe337dafb64",
+            "witnessMappingsSha256": "sha256:9d04b19642e8e6de33c89d4257d54f7efad40f17df368872cdd6282ac7c67090"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "f6a0e87d-e93d-468f-9861-7cc8d34c36c7",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "TASK-1",
+              "branch": "TASK-1"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "a2c46702e3200bb79e24a895d4669b1542a199240926db0f3f22b5787357d185",
+              "evidenceCommit": "e0338ffa5c86d3831292be8ff9fb998152361569",
+              "artifactSetSha256": "63aec4168a6932996dcfecf07fb9fe3106c020c38ec0f7a6261e3fe337dafb64",
+              "witnessMappingsSha256": "sha256:9d04b19642e8e6de33c89d4257d54f7efad40f17df368872cdd6282ac7c67090"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T01:15:56.567Z"
+          }
+        },
+        "createdAt": "2026-11-30T01:15:56.574Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5352,13 +5669,14 @@
       "sourceBaseCommit": "b16d55b0acf486e8d7b776f3bcbe629673ebe86a",
       "escalationTarget": null,
       "path": "singularity/work-items/TASK-1/context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "9bafe785cad6987b3f8ac535d6d0914d2ab8f1556e0b95d3acfc5f4d9839a913",
         "path": "singularity/work-items/TASK-1/context/work-intervals/reconciliations/9bafe785cad6987b3f8ac535d6d0914d2ab8f1556e0b95d3acfc5f4d9839a913.json",
         "targetHead": "8dcc6851465733d060758f505c3526f48cd95cc1",
         "recordedAt": "2026-11-30T01:08:51.252Z"
-      }
+      },
+      "closedAt": "2026-11-30T01:15:57.307Z"
     },
     "history": [
       {
