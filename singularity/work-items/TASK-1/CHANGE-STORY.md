@@ -43,4 +43,4 @@ Removed: nothing.
 - New test "defaults to the Clean Light theme when no preference is saved", covers `TASK-1:AC-001`
 - New test "keeps an explicitly saved theme preference", covers `TASK-1:AC-002`
 
-SFlow ran them on the delivered code (Implement and test version 1): 33 passed.
+SFlow ran them on the delivered code (Tests version 1): 33 passed.
