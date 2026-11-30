@@ -5,16 +5,19 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **intake**
+- Current phase: **implementation**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Requirement (`intake`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
-| 2 | Implement and test (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 1 | Requirement (`intake`) | product-owner | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via product-approvers; agent product-owner | **warning** |  |  |  |
+| 2 | Implement and test (`implementation`) | developer | **in_progress** | 0 | 0 | unavailable |
 | 3 | Tests (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T01:05:49.920Z — **work_interval_started** (implementation) by system: baseline e43413068c7d at b16d55b0acf4
+- 2026-11-30T01:05:49.881Z — **phase_self_approved** (intake) by ashokraj2011 · agent product-owner: threshold reached; advanced to implementation
 - 2026-11-30T01:05:16.638Z — **phase_submitted** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: 1 artifacts
 - 2026-11-30T01:05:00.732Z — **source_review_submitted** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f6769b23fa54e720d3a8ede8faa816c3e321d8b95a57dda651580acb47a5f99c
 - 2026-11-30T01:04:12.551Z — **phase_generated** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: generation 1
