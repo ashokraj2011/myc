@@ -28,9 +28,11 @@ async function countCanvasPixels(page, predicate) {
 }
 
 // @ac:ASH-ASHOK:AC-001
+// @ac:ASH-ASHOK:AC-002
 test('plots a radius-6 circle and retains visual evidence', async ({ page }) => {
   await openGrapher(page);
   const input = page.getByRole('textbox', { name: 'Graph expression' });
+  await expect(page.getByRole('button', { name: 'Reset View' })).toBeVisible();
   await input.fill('x^2 + y^2 = 36');
   await input.press('Enter');
   await expect(page.getByLabel('Plotted expressions')).toContainText('x^2 + y^2 = 36');
