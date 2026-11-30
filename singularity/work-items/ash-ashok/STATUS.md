@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-30T05:30:23.403Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-003: a sign-off with no screenshot for ASH-ASHOK:AC-002 slot layout-screen satisfies it. i am good with this .there is no need
 - 2026-11-30T05:30:04.037Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: a sign-off with no screenshot for ASH-ASHOK:AC-002 slot layout-inspection satisfies it. i am good with this .there is no need
 - 2026-11-30T05:29:36.851Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: a sign-off with no screenshot for ASH-ASHOK:AC-001 slot circle-screen satisfies it. i am good with this .there is no need
 - 2026-11-30T05:27:10.396Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PRC-001 corrects planning: replace-test ASH-ASHOK:AC-002. i am good with this .there is no need
@@ -33,4 +34,3 @@
 - 2026-11-30T05:02:16.053Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 6
 - 2026-11-30T05:00:24.408Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-002 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes tests/graph.spec.js. The executable AC-002 layout witness is tests/graph.spec.js, which verifies the graph canvas, expression input, reset control, grid metadata, and retained visual evidence.
 - 2026-11-30T04:59:45.356Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 6 opened (review-corrections) settled for the person (STL-008; only the reviewer had seen version 5)
-- 2026-11-30T04:59:45.356Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-008 (review-corrections) settled by SFlow: Started version 6 of implementation to fix the review's findings on version 5
