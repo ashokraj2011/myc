@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "phase": "verification",
+  "generation": 1,
+  "reportSha256": "161a0540c0840cd0c83e7868f14406e0d696b37b948064379226efc32074867d",
+  "lifecycleEventId": "9de26683-381d-4d0e-8108-664df0171e5a",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "ash-ashok",
+      "phase": "verification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/ash-ashok/artifacts/implementation/implementation-summary.md",
+          "textSha256": "f05d9b31e343f40115a7dfe00e66d430c6cfe70cf9427d5fc2f0f6caab0671dd"
+        },
+        {
+          "id": "input:planning",
+          "path": "singularity/work-items/ash-ashok/artifacts/planning/plan.md",
+          "textSha256": "5acb6b47ff37bf6814b1be0c5151f112b04264acc1dcbc85f6dbaae648cec56f"
+        },
+        {
+          "id": "input:specification",
+          "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md",
+          "textSha256": "2a0d63d151e3e6227a163bbffa04f0302117c8e53d24ba4144bdc7942debffdb"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/ash-ashok/USER-STORY.md",
+          "textSha256": "8cbb90921be61d8eeead48691bcd42ee5f8e38b6da19a4354f7bfcae08f5d91f",
+          "originalSha256": "d7517e90918b014cc399d68ced64f62197dd6989b716f58167b2d471a14f54b3"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "DOC-001",
+          "path": "local-document:DOC-001",
+          "originalSha256": "04181cac1f32838a263e0ad3fa77546ea05c520b2911ba26e63cf89d62d95b58",
+          "mimeType": "image/jpeg"
+        },
+        {
+          "id": "WIT-006",
+          "path": "singularity/work-items/ash-ashok/evidence/circle-render.png",
+          "originalSha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-008",
+          "path": "singularity/work-items/ash-ashok/evidence/graph-layout.png",
+          "originalSha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-009",
+          "path": "singularity/work-items/ash-ashok/evidence/keyboard-usability.png",
+          "originalSha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-010",
+          "path": "singularity/work-items/ash-ashok/evidence/responsive-layout.png",
+          "originalSha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ash-ashok/artifacts/verification/test-evidence.md",
+        "sha256": "28bf5cfaa292815ff690248751dcce8c7a89faabef9c7edc5397126406eb94a6"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:specification",
+      "input:planning",
+      "input:implementation",
+      "DOC-001",
+      "WIT-006",
+      "WIT-008",
+      "WIT-009",
+      "WIT-010"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "DOC-001",
+        "method": "image-tool",
+        "locator": "full image",
+        "observations": "The supplied image shows a GeoGebra-style graphing calculator with a coordinate grid, expression controls, and a left tool rail."
+      },
+      {
+        "sourceId": "WIT-006",
+        "method": "image-tool",
+        "locator": "full image",
+        "observations": "The image shows an ApexCalc-style graph screen with x^2 + y^2 = 36 entered and a red circle centered on the plotted origin."
+      },
+      {
+        "sourceId": "WIT-008",
+        "method": "image-tool",
+        "locator": "full image",
+        "observations": "The image shows an ApexCalc-style layout with a graph, controls, and the entered expression, rather than the GeoGebra-style layout in DOC-001."
+      },
+      {
+        "sourceId": "WIT-009",
+        "method": "image-tool",
+        "locator": "full image",
+        "observations": "The image shows the ApexCalc grapher with the graph dropdown and expression entry area; the apparent keyboard focus is not established by the pixels alone."
+      },
+      {
+        "sourceId": "WIT-010",
+        "method": "image-tool",
+        "locator": "full image",
+        "observations": "The image shows the grapher canvas and expression controls within the screenshot; it does not itself establish the viewport-resize transition."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-circle-request",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "Palyright tests on cirlce of 6 unit radius in origin",
+        "outcome": "consistent",
+        "note": "The verification report includes a circle test and visual sign-off for radius 6 at the origin."
+      },
+      {
+        "id": "spec-verified-clauses",
+        "sourceId": "input:specification",
+        "line": 103,
+        "quote": "The browser interface shall render a circle of radius 6 centered at the origin when entered as `x^2 + y^2 = 36`.",
+        "outcome": "consistent",
+        "note": "The report records verified status for REQ-003 and AC-001 with matching test and visual evidence."
+      },
+      {
+        "id": "plan-test-mapping",
+        "sourceId": "input:planning",
+        "line": 31,
+        "quote": "Each authoritative clause is proved through the repository implementation and the exact test or witness named below.",
+        "outcome": "consistent",
+        "note": "The verification report retains the planned Playwright and Vitest runs and maps their evidence to the clauses."
+      },
+      {
+        "id": "implementation-evidence",
+        "sourceId": "input:implementation",
+        "line": 5,
+        "quote": "Generation 11 retains the existing grapher implementation and strengthens resize verification in response to the version-10 review.",
+        "outcome": "consistent",
+        "note": "The verification report's run records and evidence references correspond to the implementation summary's described evidence."
+      },
+      {
+        "id": "doc-layout-reference",
+        "sourceId": "DOC-001",
+        "outcome": "inconsistent",
+        "attestation": "Full image: a GeoGebra-style calculator is shown with a left rail and expression controls.",
+        "note": "WIT-008 is recorded as proof of AC-002's supplied calculator layout, but the inspected pixels show a different ApexCalc-style layout."
+      },
+      {
+        "id": "circle-visual-evidence",
+        "sourceId": "WIT-006",
+        "outcome": "consistent",
+        "attestation": "Full image: x^2 + y^2 = 36 is entered and a red circle is plotted around the origin.",
+        "note": "The visual sign-off supports AC-001's radius-6 circle."
+      },
+      {
+        "id": "layout-visual-evidence",
+        "sourceId": "WIT-008",
+        "outcome": "inconsistent",
+        "attestation": "Full image: ApexCalc-style controls and layout are shown, not the pinned GeoGebra-style reference.",
+        "note": "This image does not substantiate AC-002's confirmation of the supplied calculator layout."
+      },
+      {
+        "id": "keyboard-visual-evidence",
+        "sourceId": "WIT-009",
+        "outcome": "question",
+        "attestation": "Full image: the graph dropdown and expression entry area are visible.",
+        "note": "The pixels show the keyboard-operated interface region but do not establish keyboard operation; the report relies on a human visual sign-off and a module test."
+      },
+      {
+        "id": "responsive-visual-evidence",
+        "sourceId": "WIT-010",
+        "outcome": "question",
+        "attestation": "Full image: the canvas and expression controls are visible in the screenshot.",
+        "note": "The static pixels show visibility at that viewport, but do not prove that the canvas and controls remain usable after a resize."
+      }
+    ],
+    "findings": [
+      {
+        "id": "layout-evidence-mismatch",
+        "severity": "blocking",
+        "message": "The verification report marks AC-002 verified and identifies WIT-008 as its layout-screen sign-off, but WIT-008 shows an ApexCalc-style interface while DOC-001 shows the pinned GeoGebra-style calculator layout. The evidence therefore does not establish that the standalone page matches the supplied layout."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-30T09:44:13.872Z",
+  "recordSha256": "3c26ea67f7c920a9f9e6425bde4eac8b3785443c757b2d05f1563fe93f997092"
+}
