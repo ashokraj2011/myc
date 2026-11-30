@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "phase": "release",
+  "generation": 1,
+  "reportSha256": "52c898c74358190b9b894a4e34e859fbe1fbde8ff9e0499bf8ae58f857177f6c",
+  "lifecycleEventId": "915fc0fd-7d2e-41c8-b21f-8190eebf4018",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "ash-ashok",
+      "phase": "release",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:convergence",
+          "path": "singularity/work-items/ash-ashok/artifacts/convergence/convergence.md",
+          "textSha256": "b06796805e9c537dc251a2dae8f37150533e2d8be0ca26c61b2bc65bfd2b7f29"
+        },
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/ash-ashok/artifacts/implementation/implementation-summary.md",
+          "textSha256": "f05d9b31e343f40115a7dfe00e66d430c6cfe70cf9427d5fc2f0f6caab0671dd"
+        },
+        {
+          "id": "input:verification",
+          "path": "singularity/work-items/ash-ashok/artifacts/verification/test-evidence.md",
+          "textSha256": "28bf5cfaa292815ff690248751dcce8c7a89faabef9c7edc5397126406eb94a6"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/ash-ashok/USER-STORY.md",
+          "textSha256": "8cbb90921be61d8eeead48691bcd42ee5f8e38b6da19a4354f7bfcae08f5d91f",
+          "originalSha256": "d7517e90918b014cc399d68ced64f62197dd6989b716f58167b2d471a14f54b3"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "DOC-001",
+          "path": "local-document:DOC-001",
+          "originalSha256": "04181cac1f32838a263e0ad3fa77546ea05c520b2911ba26e63cf89d62d95b58",
+          "mimeType": "image/jpeg"
+        },
+        {
+          "id": "WIT-006",
+          "path": "singularity/work-items/ash-ashok/evidence/circle-render.png",
+          "originalSha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-008",
+          "path": "singularity/work-items/ash-ashok/evidence/graph-layout.png",
+          "originalSha256": "1a33ee696743071b6bd83d6adcbb58ff68ad280e0187a9f8f084d0c909d1d380",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-009",
+          "path": "singularity/work-items/ash-ashok/evidence/keyboard-usability.png",
+          "originalSha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26",
+          "mimeType": "image/png"
+        },
+        {
+          "id": "WIT-010",
+          "path": "singularity/work-items/ash-ashok/evidence/responsive-layout.png",
+          "originalSha256": "a7704f4cac1302d77c40458b446fa1c4a63c01ceb4dc8c3f76115484a8d8ed26",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ash-ashok/artifacts/release/conformance.md",
+        "sha256": "c1a40ffd057416b398a32dd282d960f49e3e31bb0510ecbf685cd4c3be45bca6"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:convergence",
+      "input:verification",
+      "input:implementation",
+      "DOC-001",
+      "WIT-006",
+      "WIT-008",
+      "WIT-009",
+      "WIT-010"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "DOC-001",
+        "method": "image-tool",
+        "locator": "Full image; GeoGebra Graphing Calculator screen",
+        "observations": "The reference shows an algebra/input panel on the left, a large coordinate grid with axes in the center/right, and a math keypad along the bottom."
+      },
+      {
+        "sourceId": "WIT-006",
+        "method": "image-tool",
+        "locator": "Full image; circle-render capture",
+        "observations": "The ApexCalc graphing screen shows x^2 + y^2 = 36 and a circle centered at the axes origin on a coordinate grid."
+      },
+      {
+        "sourceId": "WIT-008",
+        "method": "image-tool",
+        "locator": "Full image; graph-layout capture",
+        "observations": "This is the same captured image as WIT-006: a compact ApexCalc calculator panel with expression controls and a graph below, not the reference's large graph beside a left algebra panel and bottom keypad."
+      },
+      {
+        "sourceId": "WIT-009",
+        "method": "image-tool",
+        "locator": "Full portrait image; keyboard-usability capture",
+        "observations": "The narrow-screen ApexCalc view shows an expression input and graph controls above a graph; the still image does not itself demonstrate keyboard interaction."
+      },
+      {
+        "sourceId": "WIT-010",
+        "method": "image-tool",
+        "locator": "Full portrait image; responsive-layout capture",
+        "observations": "The narrow-screen ApexCalc view keeps the expression input, graph controls, and graph visible in a vertically stacked layout."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-request",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create graph plotter like the one attached",
+        "outcome": "inconsistent",
+        "note": "The release artifact lists the attachment as merely informative and kept out of the clauses, while the answered specification-v2 Q-001 and Q-003 clarify that the calculator layout is a priority and the plotter is to be modeled after the attached interface. The artifact's AC-002 matched verdict does not reconcile that clarified source intent."
+      },
+      {
+        "id": "story-acceptance",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "- Palyright tests on cirlce of 6 unit radius in origin",
+        "outcome": "consistent",
+        "note": "The release trace records a passed Playwright radius-6 circle test and visual evidence; specification-v2 Q-002 clarifies this as entering x^2 + y^2 = 36 and verifying the origin-centered radius-6 circle."
+      },
+      {
+        "id": "convergence-record",
+        "sourceId": "input:convergence",
+        "line": 14,
+        "quote": "- No deterministic trace-evidence gaps were found.",
+        "outcome": "consistent",
+        "note": "The release's no-deviations and matched trace is consistent with the convergence record's no-gap, no-blocker result."
+      },
+      {
+        "id": "verification-summary",
+        "sourceId": "input:verification",
+        "line": 8,
+        "quote": "12 of 12 requirements verified; 2 of 2 test runs passed. Recommendation: release: every requirement is verified by a passing run.",
+        "outcome": "consistent",
+        "note": "The release table carries the verification's verified clauses, named passing runs, and visual sign-offs."
+      },
+      {
+        "id": "implementation-tests",
+        "sourceId": "input:implementation",
+        "line": 25,
+        "quote": "The targeted `src/App.test.jsx` run passed 21/21 tests under Node 26.12.0 with `--localstorage-file` enabled, and the targeted Playwright resize flow passed 1/1.",
+        "outcome": "consistent",
+        "note": "The release records the cited passed component and Playwright acceptance runs; its AC-004 row documents the component test and visual sign-off."
+      },
+      {
+        "id": "reference-image",
+        "sourceId": "DOC-001",
+        "attestation": "Full image: the reference's overall screen layout, including left algebra panel, large graph area, and bottom keypad.",
+        "outcome": "inconsistent",
+        "note": "The release calls this attachment informative and kept out of the clauses, but specification-v2 Q-001 and Q-003 settle that its calculator layout is a priority and the target should be modeled after the interface. The WIT-008 capture differs materially in composition."
+      },
+      {
+        "id": "circle-evidence",
+        "sourceId": "WIT-006",
+        "attestation": "Full image: expression x^2 + y^2 = 36 and plotted circle centered on the coordinate axes.",
+        "outcome": "consistent",
+        "note": "This supports the release's AC-001 circle-render evidence."
+      },
+      {
+        "id": "layout-evidence",
+        "sourceId": "WIT-008",
+        "attestation": "Full image: compact calculator panel and graph below.",
+        "outcome": "inconsistent",
+        "note": "The release marks AC-002 matched using this capture, but it does not reflect the reference arrangement of a left algebra panel, dominant adjacent graph area, and bottom keypad; this fails to substantiate the clarified attached-layout priority (specification-v2 Q-001 and Q-003)."
+      },
+      {
+        "id": "keyboard-evidence",
+        "sourceId": "WIT-009",
+        "attestation": "Full portrait image: expression field and controls above a graph; no keyboard interaction is visible.",
+        "outcome": "question",
+        "note": "The release cites this still image for the keyboard-usability sign-off, but a static capture cannot establish keyboard operation. The release also cites a test titled 'keeps expression entry usable'; the report does not identify an observed keyboard interaction, so the claimed keyboard evidence is unclear."
+      },
+      {
+        "id": "responsive-evidence",
+        "sourceId": "WIT-010",
+        "attestation": "Full portrait image: input and controls remain above the graph in a narrow-screen layout.",
+        "outcome": "consistent",
+        "note": "This is consistent with the release's responsive-layout sign-off and AC-004 trace."
+      }
+    ],
+    "findings": [
+      {
+        "id": "attachment-layout-not-reconciled",
+        "severity": "blocking",
+        "message": "The Story says \"Create graph plotter like the one attached\" (story line 8), and the attached DOC-001 image shows a distinct graphing-calculator composition. The release instead classifies DOC-001 as informative/kept out of the clauses and marks AC-002 matched using WIT-008, whose captured composition is materially different. This conflicts with the already answered specification-v2 Q-001 and Q-003 (supporting the calculator layout and modeling the attached interface); reconcile the trace and evidence rather than treating the attachment as out of scope."
+      },
+      {
+        "id": "keyboard-evidence-not-demonstrated",
+        "severity": "blocking",
+        "message": "The release claims keyboard-usability evidence for AC-003, but WIT-009 is a static screen capture showing an input field, controls, and graph, not keyboard operation. The cited test title, 'renders the graph canvas and keeps expression entry usable', does not state that keyboard input was exercised. The source's answered specification-v2 Q-005 says to preserve keyboard usability. The release's current evidence therefore does not make that obligation verifiable; identify evidence that demonstrates keyboard use or qualify the conformance claim."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-30T09:49:41.068Z",
+  "recordSha256": "e2b6d74a2747f10707f7ed7eb6571ee68026585f38b27f2c37226bfdad08fad4"
+}
