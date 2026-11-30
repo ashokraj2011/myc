@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-30T04:15:09.761Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b28414dc2678c2e18e0af45a9662dbe8745a254e4f2395b77b5c667a8272238a
 - 2026-11-30T04:11:35.194Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-11-30T04:11:18.294Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
 - 2026-11-30T04:09:25.919Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests. Evidence: vite.config.js names it in Vitest's test.setupFiles (vite.config.js); the runner loads it around the tests, not into the product (src/test/setup.js)
@@ -33,4 +34,3 @@
 - 2026-11-30T03:51:06.375Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-11-30T02:34:30.761Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 8e0a7bcc627a340e8742b34add072e2b21d8dfe67e155cf855d580b485b1a289
 - 2026-11-30T02:32:52.091Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 2
-- 2026-11-30T02:31:03.434Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)
