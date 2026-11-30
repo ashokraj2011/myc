@@ -13,10 +13,11 @@
 |  | ⚠ self-approval | Ashok Raj via product-approvers; agent product-owner | **warning** |  |  |  |
 | 2 | Implement and test (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
-| 3 | Tests (`verification`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 3 | Tests (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T01:17:56.538Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-11-30T01:17:33.975Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 9e2823ab02fdb4089392c4eab783a58ce81575174a81317382f71595dbfc3f58
 - 2026-11-30T01:16:43.092Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
 - 2026-11-30T01:15:57.307Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to verification
@@ -31,4 +32,3 @@
 - 2026-11-30T01:05:49.881Z — **phase_self_approved** (intake) by ashokraj2011 · agent product-owner: threshold reached; advanced to implementation
 - 2026-11-30T01:05:16.638Z — **phase_submitted** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: 1 artifacts
 - 2026-11-30T01:05:00.732Z — **source_review_submitted** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f6769b23fa54e720d3a8ede8faa816c3e321d8b95a57dda651580acb47a5f99c
-- 2026-11-30T01:04:12.551Z — **phase_generated** (intake) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: generation 1
