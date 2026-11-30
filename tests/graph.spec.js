@@ -112,8 +112,47 @@ test('plots linear and quadratic expressions and retains viewport evidence', asy
   await expect(page.getByLabel('Plotted expressions')).toContainText('y = x^2');
   expect(await countCanvasPixels(page, 'pink')).toBeGreaterThan(100);
   expect(await countCanvasPixels(page, 'cyan')).toBeGreaterThan(100);
+  const canvas = page.locator('canvas[aria-label="Graph canvas"]');
+  await page.setViewportSize({ width: 1280, height: 844 });
+  await expect.poll(() => canvas.evaluate(
+    (element) => element.width === element.clientWidth * window.devicePixelRatio
+  )).toBe(true);
+  await canvas.evaluate((element) => {
+    element.getContext('2d').clearRect(0, 0, element.width, element.height);
+  });
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(page.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
+  await expect(canvas).toBeVisible();
+  await expect(page.getByTitle('Zoom In')).toBeVisible();
+  await expect(page.getByTitle('Zoom Out')).toBeVisible();
+  await expect(page.getByTitle('Reset View')).toBeVisible();
+  await expect.poll(() => canvas.evaluate(
+    (element) => element.width === element.clientWidth * window.devicePixelRatio
+  )).toBe(true);
+  await expect.poll(() => canvas.evaluate((element) => {
+    const context = element.getContext('2d');
+    const ratioX = element.width / element.clientWidth;
+    const ratioY = element.height / element.clientHeight;
+    const unitScale = Number(element.dataset.unitScale);
+    const gridX = Math.round((element.clientWidth / 2 + unitScale) * ratioX);
+    const gridY = Math.round((element.clientHeight / 2 - unitScale) * ratioY);
+    return context.getImageData(gridX, gridY, 1, 1).data[0];
+  })).toBeGreaterThan(5);
+  const resizedGridPixel = await canvas.evaluate((element) => {
+    const context = element.getContext('2d');
+    const ratioX = element.width / element.clientWidth;
+    const ratioY = element.height / element.clientHeight;
+    const unitScale = Number(element.dataset.unitScale);
+    const gridX = Math.round((element.clientWidth / 2 + unitScale) * ratioX);
+    const gridY = Math.round((element.clientHeight / 2 - unitScale) * ratioY);
+    return {
+      clientWidth: element.clientWidth,
+      pixel: [...context.getImageData(gridX, gridY, 1, 1).data],
+    };
+  });
+  expect(resizedGridPixel.clientWidth).toBeGreaterThan(0);
+  expect(resizedGridPixel.clientWidth).toBeLessThanOrEqual(390);
+  expect(resizedGridPixel.pixel[0]).toBeGreaterThan(5);
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/responsive-layout.png', fullPage: true });
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/keyboard-usability.png', fullPage: true });
 });

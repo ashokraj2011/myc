@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 10,
+  "generation": 11,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "b7b8c866a6d0d697dff69e4c6307d25320e7de0f3244972df3bb23c52716752b",
+      "sha256": "f05d9b31e343f40115a7dfe00e66d430c6cfe70cf9427d5fc2f0f6caab0671dd",
       "bytes": 2731
     },
-    "generation": 10,
-    "publishedAt": "2026-11-30T07:10:31.451Z"
+    "generation": 11,
+    "publishedAt": "2026-11-30T08:07:17.933Z"
   },
-  "sourceCommit": "cbf8c5018f1a222de265aa393ab91f8d32096ae3",
+  "sourceCommit": "86a0664926d7a52292a4f4e3c24bf26ce6d9f8ee",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 10,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen10.json",
-    "sha256": "7511c2a6a602eb156bf7550bce4559b4eb58c894cb8fa35bb63c423d21ebf0f6",
+    "generation": 11,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen11.json",
+    "sha256": "cb4d8f36dfd90c05df5abc0ffd9c6dfafb5442146fd93394c14095f0e04eac0d",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -269,6 +269,26 @@
         "maximumEstimatedTokens": 18000,
         "budgetMode": "observe",
         "originalBytes": 40492,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 11,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen11.json",
+      "sha256": "42c7a1de4c7cc17182c5d029a64774f2addc9df879b34b1761eb1d09081cb78c",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 40493,
+        "estimatedTokens": 10124,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 40493,
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
@@ -485,6 +505,27 @@
       "completedAt": "2026-11-30T07:10:31.451Z",
       "agent": "developer",
       "generation": 10
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T08:07:17.933Z",
+      "completedAt": "2026-11-30T08:07:17.933Z",
+      "agent": "developer",
+      "generation": 11
     }
   ],
   "sequenceOverrides": [],
@@ -498,13 +539,13 @@
 
 ## Agent brief
 
-Generation 10 preserves the existing React grapher and closes the AC-002 review gap with a Playwright layout test that inspects a rendered grid pixel, the approved coordinate ranges, expression input, and graph controls. Existing browser checks continue to inspect painted pixels for the radius-6 circle and both standard curves.
+Generation 11 retains the existing grapher implementation and strengthens resize verification in response to the version-10 review. The Vitest regression now checks canvas backing dimensions, redraw, and visible controls after resize; the Playwright flow checks the responsive canvas, graph controls, and rendered grid after a real viewport change.
 
 ## Changed components and decisions
 
-- `src/components/FunctionGrapher.jsx` — corrected equal-axis scaling to leave margin around the radius-6 circle while retaining exact -10 to 10 / -5 to 5 grid metadata. Bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
-- `src/App.test.jsx` — expanded layout, keyboard, multi-expression, and resize regression coverage. Bound to `@ac:ASH-ASHOK:AC-001`, `@ac:ASH-ASHOK:AC-002`, `@ac:ASH-ASHOK:AC-003`, `@ac:ASH-ASHOK:AC-004`, and `@ac:ASH-ASHOK:AC-005`.
-- `tests/graph.spec.js` — verifies the actual coordinate grid pixel and layout controls for `@ac:ASH-ASHOK:AC-002`, inspects the radius-6 circle for `@ac:ASH-ASHOK:AC-001`, and verifies distinct linear/quadratic curves for `@ac:ASH-ASHOK:AC-005`.
+- `src/components/FunctionGrapher.jsx` — retains the existing resize listener and redraw effect; no production-code change was needed for the review findings. Existing behavior remains bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
+- `src/App.test.jsx` — strengthens the planned `@ac:ASH-ASHOK:AC-004` resize regression to check the resized canvas backing dimensions, redraw call, and visibility of the graph input and controls.
+- `tests/graph.spec.js` — retains the grid-pixel check for `@ac:ASH-ASHOK:AC-002`, circle rendering for `@ac:ASH-ASHOK:AC-001`, and distinct standard curves for `@ac:ASH-ASHOK:AC-005`; the existing browser flow now also checks canvas sizing, grid redraw, and controls after narrowing the viewport, covering planned `@clause:ASH-ASHOK:REQ-006`.
 - `package.json` and `package-lock.json` — add and lock Playwright tooling for browser verification.
 - `playwright.config.js` — configure the local Playwright server and browser test scope.
 - `vite.config.js` — keep Vitest discovery separate from Playwright tests.
@@ -518,8 +559,7 @@ Generation 10 preserves the existing React grapher and closes the AC-002 review 
 
 ## Tests and operational notes
 
-The version 10 AC-002 grid/layout Playwright test passed as a targeted diagnostic under Node 22.14.0. Version 9's full test runs were 35 Vitest tests and 2 Playwright tests passed under Node 22.14.0; publication runs the configured full suites for this version.
-Production build: `npm run build` completed successfully; Vite reported only an existing large-chunk warning.
+The targeted `src/App.test.jsx` run passed 21/21 tests under Node 26.12.0 with `--localstorage-file` enabled, and the targeted Playwright resize flow passed 1/1. `.nvmrc` specifies Node 22; the publication gate still runs the configured full suites against the current source.
 Operator: use `npm run test:e2e` for browser acceptance and `npm test` for the component/unit suite.
 
 <!-- singularity-flow:inputs:start -->

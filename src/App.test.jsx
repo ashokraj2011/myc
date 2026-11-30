@@ -1,5 +1,5 @@
-import { describe, it, expect, beforeEach } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { act, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
 import { getGraphGeometry } from './components/FunctionGrapher';
@@ -271,10 +271,32 @@ describe('Graph plotter', () => {
     const { container } = render(<App />);
 
     await user.selectOptions(screen.getAllByRole('combobox')[0], 'grapher');
-    window.innerWidth = 390;
-    window.dispatchEvent(new Event('resize'));
+    const canvas = container.querySelector('canvas[aria-label="Graph canvas"]');
+    const context = canvas.getContext('2d');
+    const fillRect = vi.spyOn(context, 'fillRect');
+    vi.spyOn(canvas, 'getContext').mockReturnValue(context);
+    Object.defineProperties(canvas, {
+      clientWidth: { configurable: true, value: 640 },
+      clientHeight: { configurable: true, value: 280 },
+    });
 
-    expect(container.querySelector('canvas')).toBeInTheDocument();
-    expect(screen.getByTitle('Reset View')).toBeInTheDocument();
+    window.innerWidth = 640;
+    act(() => window.dispatchEvent(new Event('resize')));
+    const pixelRatio = window.devicePixelRatio || 1;
+    expect(canvas.width).toBe(640 * pixelRatio);
+    expect(canvas.height).toBe(280 * pixelRatio);
+    expect(fillRect).toHaveBeenLastCalledWith(0, 0, 640, 280);
+
+    Object.defineProperty(canvas, 'clientWidth', { configurable: true, value: 390 });
+    window.innerWidth = 390;
+    act(() => window.dispatchEvent(new Event('resize')));
+
+    expect(canvas.width).toBe(390 * pixelRatio);
+    expect(fillRect).toHaveBeenLastCalledWith(0, 0, 390, 280);
+    expect(canvas).toBeVisible();
+    expect(screen.getByRole('textbox', { name: 'Graph expression' })).toBeVisible();
+    expect(screen.getByTitle('Zoom In')).toBeVisible();
+    expect(screen.getByTitle('Zoom Out')).toBeVisible();
+    expect(screen.getByTitle('Reset View')).toBeVisible();
   });
 });
