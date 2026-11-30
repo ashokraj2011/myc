@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "spec.md",
       "mediaType": "text/markdown",
-      "sha256": "9cf6a4078723ea4c240979dd0483e8f06eb55eedeba6dd328fb023309021226a",
-      "bytes": 12406
+      "sha256": "2a0d63d151e3e6227a163bbffa04f0302117c8e53d24ba4144bdc7942debffdb",
+      "bytes": 8400
     },
-    "generation": 1,
-    "publishedAt": "2026-11-30T02:28:48.929Z"
+    "generation": 2,
+    "publishedAt": "2026-11-30T02:32:52.017Z"
   },
-  "sourceCommit": "9529e9bbb035d95dd41b5829877acc8acf1cdbf0",
+  "sourceCommit": "0e33da04b98be386cd9b3745a14ee5fde166b362",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -66,18 +66,18 @@
   },
   "remoteAgent": null,
   "clarification": {
-    "generation": 1,
-    "path": "singularity/work-items/ash-ashok/context/clarifications-specification-gen1.json",
-    "sha256": "a235190321386e3368ceddb651f06a65cf8948b19e36f5443c2c0a0726d98002",
-    "promptSha256": "e20be52304aabed471aa7595a4184618b9da98ac98c08ca8d4bdca93175be840",
+    "generation": 2,
+    "path": "singularity/work-items/ash-ashok/context/clarifications-specification-gen2.json",
+    "sha256": "7dfcc9e966ce6bf55b719e33ad87c5221d2e387fa328908ce25038316b33ed5c",
+    "promptSha256": "a71ee088f71100e4ed6fb201467d2d356a23977b4059aa701cfab883675c9092",
     "responses": 5,
     "markers": [],
-    "recordedAt": "2026-11-30T02:25:27.580Z",
+    "recordedAt": "2026-11-30T02:31:54.661Z",
     "recordedBy": {
       "name": "Ashok Raj",
       "email": "88361104+ashokraj2011@users.noreply.github.com",
-      "login": null,
-      "githubLookup": "not-checked"
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
     }
   },
   "telemetry": [
@@ -97,6 +97,26 @@
         "maximumEstimatedTokens": 18000,
         "budgetMode": "observe",
         "originalBytes": 29685,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/ash-ashok/telemetry/specification-gen2.json",
+      "sha256": "3c2a691772942fd1f1267fad9f839559ebdf84666653b51edb3202d3791e1de1",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 29470,
+        "estimatedTokens": 7368,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 29470,
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
@@ -124,6 +144,27 @@
       "completedAt": "2026-11-30T02:28:48.929Z",
       "agent": "product-owner",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T02:32:52.017Z",
+      "completedAt": "2026-11-30T02:32:52.017Z",
+      "agent": "product-owner",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -183,6 +224,16 @@ The calculator user may enter expressions, view plots, and perform the controls 
   **When** the page first opens
   **Then** the coordinate grid is visible with no plotted curve
 
+### S4 — Resize the browser window while using the plotter
+
+**Priority:** P2
+**Actor:** Calculator user
+**Context:** The browser is showing a plotted expression.
+
+- **Given** the plotter is displayed in a normal desktop browser
+  **When** the browser viewport is resized
+  **Then** the graph canvas and expression controls remain usable and visible
+
 ## Failure and empty states
 
 - **Empty:** No expression has been entered, so the grid is displayed and no curve is plotted.
@@ -205,6 +256,10 @@ The calculator user may enter expressions, view plots, and perform the controls 
 | `ASH-ASHOK:AC-002` | S3 | empty |
 | `ASH-ASHOK:AC-003` | S1 | success |
 | `ASH-ASHOK:AC-003` | S2 | success |
+| `ASH-ASHOK:AC-004` | S4 | success |
+| `ASH-ASHOK:AC-005` | S2 | success |
+| `ASH-ASHOK:REQ-006` | S4 | success |
+| `ASH-ASHOK:REQ-007` | S2 | success |
 
 ## Permissions
 
@@ -223,23 +278,31 @@ Not applicable: the requested graph plotter has no roles or permission-restricte
 - The browser interface shall accept valid algebraic expressions and update the graph canvas to render each entered expression. *(S2)* [ASH-ASHOK:REQ-002]
 - The browser interface shall render a circle of radius 6 centered at the origin when entered as `x^2 + y^2 = 36`. *(S1)* [ASH-ASHOK:REQ-003] [scope:SRI-15d4e5bd263a]
 - The browser interface shall preserve a previously rendered valid expression when a second valid expression is entered. *(S2)* [ASH-ASHOK:REQ-004]
+- The browser interface shall remain usable when the normal desktop browser viewport is resized. *(S4)* [ASH-ASHOK:REQ-006]
+- The browser interface shall accept standard algebraic expression syntax for arbitrary entered curves, including linear and quadratic expressions, rather than limiting plotting to the radius-6 circle. *(S2)* [ASH-ASHOK:REQ-007]
 
 - A Playwright test shall enter `x^2 + y^2 = 36` and establish that the rendered circle is centered at the origin and has radius 6. *(S1)* [ASH-ASHOK:AC-001] [scope:SRI-15d4e5bd263a]
 - Visual inspection shall confirm that the standalone page has a graph canvas, coordinate grid, expression input, and controls presented with the supplied calculator layout. *(S1, S3)* [ASH-ASHOK:AC-002]
 - Keyboard inspection and browser testing shall confirm that a user can enter an expression and operate the plotter with the keyboard in a normal modern desktop browser. *(S1, S2)* [ASH-ASHOK:AC-003]
+- Visual inspection and browser testing shall confirm that the graph canvas and expression controls remain visible and usable after the normal desktop browser viewport is resized. *(S4)* [ASH-ASHOK:AC-004]
+- An automated browser test shall enter `y = x` and `y = x^2` and establish that each standard algebraic expression renders as a distinct curve. *(S2)* [ASH-ASHOK:AC-005]
 
 ## Verification intent
 
 | Clause | Methods | Criterion |
 |---|---|---|
 | `ASH-ASHOK:REQ-001` | visual, inspection | `ASH-ASHOK:AC-002` |
-| `ASH-ASHOK:REQ-002` | test | - |
+| `ASH-ASHOK:REQ-002` | test | `ASH-ASHOK:AC-005` |
 | `ASH-ASHOK:REQ-003` | test, visual | `ASH-ASHOK:AC-001` |
 | `ASH-ASHOK:REQ-004` | test | - |
 | `ASH-ASHOK:REQ-005` | test, visual | `ASH-ASHOK:AC-003` |
+| `ASH-ASHOK:REQ-006` | test, visual | `ASH-ASHOK:AC-004` |
+| `ASH-ASHOK:REQ-007` | test | `ASH-ASHOK:AC-005` |
 | `ASH-ASHOK:AC-001` | test, visual | `ASH-ASHOK:AC-001` |
 | `ASH-ASHOK:AC-002` | visual, inspection | `ASH-ASHOK:AC-002` |
 | `ASH-ASHOK:AC-003` | test, visual | `ASH-ASHOK:AC-003` |
+| `ASH-ASHOK:AC-004` | test, visual | `ASH-ASHOK:AC-004` |
+| `ASH-ASHOK:AC-005` | test | `ASH-ASHOK:AC-005` |
 
 ## Non-functional requirements
 
