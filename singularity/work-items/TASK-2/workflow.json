@@ -1448,7 +1448,7 @@
     "policySha256": "sha256:20446d637dcf519796cef6fcf60dde91683acd94b7e19939a9c378c01ca7b399"
   },
   "status": "in_progress",
-  "currentPhase": "intake",
+  "currentPhase": "design",
   "phaseOrder": [
     "intake",
     "design"
@@ -1459,7 +1459,7 @@
       "label": "Requirement",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/intake/intake.md",
@@ -1511,7 +1511,7 @@
       "qualityCommands": [],
       "startedAt": "2026-11-30T14:07:09.341Z",
       "submittedAt": "2026-11-30T14:14:12.365Z",
-      "approvedAt": null,
+      "approvedAt": "2026-11-30T14:14:17.998Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -1629,12 +1629,14 @@
         {
           "path": "singularity/work-items/TASK-2/artifacts/intake/intake.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 8617,
-          "sha256": "a8b2044df4be6ba39d9cb262b4cdac10b7ed888fcb7ddb91167a60c6217c5f5e",
+          "size": 8608,
+          "sha256": "684227365f4f673efaff6788044c091d401c117e008e0f5884b232f377c17c63",
           "registeredAt": "2026-11-30T14:12:21.417Z",
-          "updatedAt": "2026-11-30T14:14:12.366Z"
+          "updatedAt": "2026-11-30T14:14:18.002Z",
+          "approvedAt": "2026-11-30T14:14:17.998Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -1674,8 +1676,8 @@
         "generation": 1,
         "path": "singularity/work-items/TASK-2/context/spec-indexes/intake-gen1.json",
         "clauses": 5,
-        "indexSha256": "b12598801bd74177f83e7a8623f680626f124e334b85085903a7683c6e622496",
-        "sourceSha256": "02fabad1bd9ca8f8d899888e82ef0559ef6e0611bc40613bd818b94131aa1fc0"
+        "indexSha256": "8a2003db175a5c41773e9efa73eadd8400cb86876608e507ce5c99b1db31528e",
+        "sourceSha256": "684227365f4f673efaff6788044c091d401c117e008e0f5884b232f377c17c63"
       },
       "dependencyRecords": [
         {
@@ -1686,14 +1688,44 @@
       ],
       "generationCommit": "2bfb2cbacdd208599a0af20c8f994d3bee9dae91",
       "publicationCommit": "2bfb2cbacdd208599a0af20c8f994d3bee9dae91",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": "6504ccfa612676be11deae9e1d4fa579b9efff34d3fbd2558240ffbb95712497",
+          "reportPath": "singularity/work-items/TASK-2/context/reviews/intake/gen-1/6504ccfa612676be11deae9e1d4fa579b9efff34d3fbd2558240ffbb95712497.json"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:0f2d4462850383ed07cd7cec88099195ee896899591c1b32988aa48ba092e93b",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-11-30T14:14:17.998Z",
+        "reviewPacketSha256": "b4d568c7bdfe4f76f74e7be6c45ed039660b657eaf4868700fe2a51d996a6ed7",
+        "evidenceCommit": "73c43b5d6ad05c98040838e343efe1d5343073c7"
+      }
     },
     "design": {
       "id": "design",
       "label": "Investigate",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/design/design.md",
@@ -1751,7 +1783,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-11-30T14:14:17.998Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -1859,6 +1891,26 @@
       "event": "phase_submitted",
       "phase": "intake",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-11-30T14:14:17.998Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "intake",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "b4d568c7bdfe4f76f74e7be6c45ed039660b657eaf4868700fe2a51d996a6ed7",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to design"
     }
   ],
   "measurement": {
@@ -2491,6 +2543,140 @@
         },
         "createdAt": "2026-11-30T14:14:11.502Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "db4d04b5-2e61-4e61-9c5f-daad6a544c4e",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "TASK-2",
+          "branch": "TASK-2"
+        },
+        "phaseId": "intake",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "b4d568c7bdfe4f76f74e7be6c45ed039660b657eaf4868700fe2a51d996a6ed7",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T14:14:17.112Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "db4d04b5-2e61-4e61-9c5f-daad6a544c4e",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "TASK-2"
+          ],
+          "branch": "TASK-2",
+          "canonicalBranch": "TASK-2",
+          "createdAt": "2026-11-30T14:07:09.341Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "design",
+          "generation": 1,
+          "phase": "intake",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 2,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "design",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "analyze the impact of adding a CFA like calucator",
+          "updatedAt": "2026-11-30T14:14:17.998Z",
+          "workId": "TASK-2",
+          "workType": "task-investigate"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6e22ce16089f67b6d0ade8ab90fbcef41502dcf8fe42e5630c2eda8966e48710",
+          "lifecycleEventId": "db4d04b5-2e61-4e61-9c5f-daad6a544c4e",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "b4d568c7bdfe4f76f74e7be6c45ed039660b657eaf4868700fe2a51d996a6ed7",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "e16cd8b47f472973823a1a53294c77ac6551285c4df75e916c739611c3bc1d23",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "db4d04b5-2e61-4e61-9c5f-daad6a544c4e",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "TASK-2",
+              "branch": "TASK-2"
+            },
+            "phaseId": "intake",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "b4d568c7bdfe4f76f74e7be6c45ed039660b657eaf4868700fe2a51d996a6ed7",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T14:14:17.112Z"
+          }
+        },
+        "createdAt": "2026-11-30T14:14:17.116Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -2499,5 +2685,79 @@
     "current": null,
     "history": [],
     "escalations": []
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "TASK-2:AC-001",
+          "bodySha256": "50a5c2b1e3240a9cd381548969a69f4391316048606a904cba31cede3ebad62c",
+          "definedIn": "intake",
+          "generation": 1
+        },
+        {
+          "id": "TASK-2:AC-002",
+          "bodySha256": "3aabccdf709661189f13ffb50a20cd2147adcd4e07e1378e79db7930f2ebf40c",
+          "definedIn": "intake",
+          "generation": 1
+        },
+        {
+          "id": "TASK-2:AC-003",
+          "bodySha256": "c5d4c6f903cf976122f78a4eb93d2e302593327c26720f4d22bb4b0bbf33b94e",
+          "definedIn": "intake",
+          "generation": 1
+        },
+        {
+          "id": "TASK-2:REQ-001",
+          "bodySha256": "ac8275aa3e17318b39b18864faa560fb16040ad57263247f38a9128c8caa3ce3",
+          "definedIn": "intake",
+          "generation": 1
+        },
+        {
+          "id": "TASK-2:REQ-002",
+          "bodySha256": "68d886e57b851a3ae00dba60d684e68ae2fd798b3403f57f99878c08de2236d6",
+          "definedIn": "intake",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:bd47bd9707f947b4b0078969a24fea512919adb35c81d5afe76d508bb87787b3",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "intake",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "design": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-11-30T14:14:17.998Z",
+      "stale": [
+        {
+          "clause": "TASK-2:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "TASK-2:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "TASK-2:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "TASK-2:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "TASK-2:REQ-002",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:3204cc61890d18dd96fb38293a47710deb7f2cbd12557d70225c427ffa85cdb6"
+    }
+  ]
 }
