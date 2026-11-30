@@ -5,7 +5,7 @@
   "workType": "spec-driven-standard",
   "phase": "implementation",
   "generation": 11,
-  "status": "in_progress",
+  "status": "awaiting_approval",
   "generatedBy": {
     "name": "Ashok Raj",
     "email": "88361104+ashokraj2011@users.noreply.github.com",
@@ -49,8 +49,8 @@
     "publishedAt": "2026-11-30T08:07:17.933Z"
   },
   "sourceCommit": "86a0664926d7a52292a4f4e3c24bf26ce6d9f8ee",
-  "generationCommit": null,
-  "publicationCommit": null,
+  "generationCommit": "2575e0ec9b876c51da5d2972438a02e1266b3a2d",
+  "publicationCommit": "2575e0ec9b876c51da5d2972438a02e1266b3a2d",
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
   "sourceSha256": "d7517e90918b014cc399d68ced64f62197dd6989b716f58167b2d471a14f54b3",
   "template": {
