@@ -5,7 +5,7 @@
   "workType": "task-change",
   "phase": "intake",
   "generation": 1,
-  "status": "in_progress",
+  "status": "awaiting_approval",
   "generatedBy": {
     "name": "Ashok Raj",
     "email": "88361104+ashokraj2011@users.noreply.github.com",
@@ -49,8 +49,8 @@
     "publishedAt": "2026-11-30T01:04:12.461Z"
   },
   "sourceCommit": "18accb2d5f00de53a29692a9a1b4d90f342fe8fb",
-  "generationCommit": null,
-  "publicationCommit": null,
+  "generationCommit": "b0d1416881303d62b35948b5d06fd74a236b6636",
+  "publicationCommit": "b0d1416881303d62b35948b5d06fd74a236b6636",
   "configSha256": "6e22ce16089f67b6d0ade8ab90fbcef41502dcf8fe42e5630c2eda8966e48710",
   "sourceSha256": "41b039db321671e857a9b0efe5f9853eadf2b9c64f7629ae7cee2a6bcb4ba42b",
   "template": {
