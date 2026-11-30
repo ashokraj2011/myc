@@ -10,10 +10,11 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Requirement (`intake`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Investigate (`design`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 2 | Investigate (`design`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-11-30T14:18:18.067Z — **phase_submitted** (design) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-11-30T14:18:00.774Z — **source_review_submitted** (design) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b8f274b033092adf26ce9c6fd53a11ab39aa287c48777e36eed40bee48d9c99a
 - 2026-11-30T14:16:04.029Z — **phase_generated** (design) by ashokraj2011 · agent architect: generation 1
 - 2026-11-30T14:14:17.998Z — **phase-approved-automatically** (intake) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to design

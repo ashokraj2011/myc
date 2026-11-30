@@ -5,7 +5,7 @@
   "workType": "task-investigate",
   "phase": "design",
   "generation": 1,
-  "status": "in_progress",
+  "status": "awaiting_approval",
   "generatedBy": {
     "name": "Ashok Raj",
     "email": "88361104+ashokraj2011@users.noreply.github.com",
@@ -49,8 +49,8 @@
     "publishedAt": "2026-11-30T14:16:03.953Z"
   },
   "sourceCommit": "43da6d1186b6484a220ea67df959b0bdd4355ef7",
-  "generationCommit": null,
-  "publicationCommit": null,
+  "generationCommit": "10e1e493ae868c84d1514eac4269b165c0a69952",
+  "publicationCommit": "10e1e493ae868c84d1514eac4269b165c0a69952",
   "configSha256": "6e22ce16089f67b6d0ade8ab90fbcef41502dcf8fe42e5630c2eda8966e48710",
   "sourceSha256": "7293d6f4b75b901f290c799cbd0a33ab8671a0d72740850c20e2b04ccce2b376",
   "template": {
