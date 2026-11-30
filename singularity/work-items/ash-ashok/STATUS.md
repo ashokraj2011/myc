@@ -19,6 +19,8 @@
 
 ## Recent history
 
+- 2026-11-30T04:48:51.616Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 4 opened (review-corrections) on the person's yes (question-tool)
+- 2026-11-30T04:48:52.945Z — **work_interval_started** (implementation) by system: baseline 8b7882ccfd18 at c6a9cfe6c2dc
 - 2026-11-30T04:47:47.647Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b1a82b719ca2a1b5be013a072ed8a3b8f4a4addc9277905b1f8cc2180301c5dc
 - 2026-11-30T04:44:40.702Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-11-30T04:41:31.214Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes src/App.test.jsx. Replace the incorrect FunctionGrapher.jsx plan test mapping with src/App.test.jsx, which now asserts the graph canvas, expression controls, and layout rendering.
@@ -32,5 +34,3 @@
 - 2026-11-30T04:15:50.236Z — **work_interval_started** (implementation) by system: baseline d2ad170a10f5 at de63dcf6c74d
 - 2026-11-30T04:15:09.761Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b28414dc2678c2e18e0af45a9662dbe8745a254e4f2395b77b5c667a8272238a
 - 2026-11-30T04:11:35.194Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
-- 2026-11-30T04:11:18.294Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (plan-accounting) settled by SFlow: Took vite.config.js up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names vite.config.js (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
-- 2026-11-30T04:09:25.919Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (plan-accounting) settled by SFlow: Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests. Evidence: vite.config.js names it in Vitest's test.setupFiles (vite.config.js); the runner loads it around the tests, not into the product (src/test/setup.js)
