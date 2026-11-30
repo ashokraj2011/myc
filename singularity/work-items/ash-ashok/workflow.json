@@ -3556,6 +3556,19 @@
           "operationId": "vo-3e382ebf99929c9377d4a0665e39f2b3"
         },
         "openedAt": "2026-11-30T04:02:51.836Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:6946567ee74a0f6e78d17107e6e65901855fbd0cbb2f75e25947d59b13216b00",
+        "bytes": 1316
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen1.json",
+        "sha256": "3427897ff77ff15d6810c44fbdd46ef8b2b669480db94bd84eed659554454d63",
+        "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -4142,6 +4155,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-002 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-11-30T04:09:25.919Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-003 (plan-accounting) settled by SFlow: Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests. Evidence: vite.config.js names it in Vitest's test.setupFiles (vite.config.js); the runner loads it around the tests, not into the product (src/test/setup.js)"
     }
   ],
   "measurement": {
@@ -4430,15 +4451,21 @@
       "storyIdentity": "40b99e1d008decccd90fddf1d2279b1e597d643ce317b8b5eb4aef4b96b6a76c",
       "id": "WT-c7feb6429a59e188ecd01816dbe4ddeba34c8f0298a7eeeb56744319024b7b91",
       "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
-      "revision": 1,
-      "state": "open-code-generation",
+      "revision": 3,
+      "state": "author-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
       "conditions": [],
-      "checkpoints": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
+          "fingerprint": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd"
+        }
+      ],
       "blockedCode": null,
-      "recordSha256": "59078c1dae9b06a6fce0222ba953fdfd48441dd5d981109fc1edcff34f91845a"
+      "recordSha256": "71cd7e008991582a77daeb7e8836f1e6c30ee9fdd285a6457051defedebc630f"
     }
   },
   "publicationProjections": [
@@ -6338,6 +6365,140 @@
         },
         "createdAt": "2026-11-30T04:02:59.923Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "cf0045b2-039b-4522-8753-000f1914e0a7",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "ash-ashok",
+          "branch": "ash-ashok"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-003",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T04:09:25.950Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "cf0045b2-039b-4522-8753-000f1914e0a7",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "ash-ashok"
+          ],
+          "branch": "ash-ashok",
+          "canonicalBranch": "ash-ashok",
+          "createdAt": "2026-11-30T02:24:08.431Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph (copy)",
+          "updatedAt": "2026-11-30T04:09:25.919Z",
+          "workId": "ash-ashok",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "cf0045b2-039b-4522-8753-000f1914e0a7",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-003",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "cf0045b2-039b-4522-8753-000f1914e0a7",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "ash-ashok",
+              "branch": "ash-ashok"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-003",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T04:09:25.950Z"
+          }
+        },
+        "createdAt": "2026-11-30T04:09:25.954Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -6427,6 +6588,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-11-30T04:02:59.889Z"
+    },
+    {
+      "id": "STL-003",
+      "kind": "plan-accounting",
+      "subject": "file:src/test/setup.js",
+      "phase": "implementation",
+      "answer": "Listed src/test/setup.js in the plan as a supporting test file: vite.config.js names it as test setup, for every requirement's tests.",
+      "evidence": [
+        {
+          "what": "vite.config.js names it in Vitest's test.setupFiles",
+          "where": "vite.config.js"
+        },
+        {
+          "what": "the runner loads it around the tests, not into the product",
+          "where": "src/test/setup.js"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "src/test/setup.js",
+        "class": "test-support",
+        "rule": "runner-setup",
+        "why": "vite.config.js names it as test setup, for every requirement's tests",
+        "writer": "copilot",
+        "basis": "shell-write"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-11-30T04:09:25.919Z"
     }
   ],
   "scopeRevisions": [
