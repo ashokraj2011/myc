@@ -2234,6 +2234,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-11-30T01:06:06.965Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implement and test's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
     }
   ],
   "measurement": {
@@ -3295,6 +3303,140 @@
         },
         "createdAt": "2026-11-30T01:06:01.989Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "e740c2d8-3b08-4917-9a2e-93be4ee80a08",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "TASK-1",
+          "branch": "TASK-1"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-001",
+          "kind": "node-version"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T01:06:06.998Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "e740c2d8-3b08-4917-9a2e-93be4ee80a08",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "TASK-1"
+          ],
+          "branch": "TASK-1",
+          "canonicalBranch": "TASK-1",
+          "createdAt": "2026-11-30T00:59:22.322Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 3,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "chage the color to defualt blue start from main branch",
+          "updatedAt": "2026-11-30T01:06:06.965Z",
+          "workId": "TASK-1",
+          "workType": "task-change"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6e22ce16089f67b6d0ade8ab90fbcef41502dcf8fe42e5630c2eda8966e48710",
+          "lifecycleEventId": "e740c2d8-3b08-4917-9a2e-93be4ee80a08",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-001",
+            "kind": "node-version"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "e740c2d8-3b08-4917-9a2e-93be4ee80a08",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "TASK-1",
+              "branch": "TASK-1"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-001",
+              "kind": "node-version"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T01:06:06.998Z"
+          }
+        },
+        "createdAt": "2026-11-30T01:06:07.003Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3390,6 +3532,39 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:4e4c95f931834feb018ccc6432ca9b67e17d9b1596f064584ae6e439e5f28ec8"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "node-version",
+      "subject": "Node 22 for implementation's tests",
+      "phase": "implementation",
+      "answer": "Pinned Node 22 in .nvmrc for Implement and test's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed.",
+      "evidence": [
+        {
+          "what": "Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest",
+          "where": "the repository's Vitest setup and its tests that use localStorage"
+        },
+        {
+          "what": "Node 22.14.0 is installed",
+          "where": "the Nodes installed on this machine"
+        },
+        {
+          "what": "tests would otherwise run on Node 26.12.0",
+          "where": "the Node on PATH"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": ".nvmrc",
+        "version": "22",
+        "node": "22.14.0",
+        "class": "build-configuration"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-11-30T01:06:06.965Z"
     }
   ]
 }
