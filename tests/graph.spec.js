@@ -64,6 +64,42 @@ test('plots a radius-6 circle and retains visual evidence', async ({ page }) => 
   await page.screenshot({ path: 'singularity/work-items/ash-ashok/evidence/graph-layout.png', fullPage: true });
 });
 
+// @ac:ASH-ASHOK:AC-002
+test('renders the graph layout and coordinate grid', async ({ page }) => {
+  await openGrapher(page);
+  const canvas = page.locator('canvas[aria-label="Graph canvas"]');
+  await expect(canvas).toBeVisible();
+  await expect(page.getByTitle('Zoom In')).toBeVisible();
+  await expect(page.getByTitle('Zoom Out')).toBeVisible();
+  await expect(page.getByTitle('Reset View')).toBeVisible();
+
+  const geometry = await canvas.evaluate((element) => {
+    const context = element.getContext('2d');
+    const ratioX = element.width / element.clientWidth;
+    const ratioY = element.height / element.clientHeight;
+    const unitScale = Number(element.dataset.unitScale);
+    const gridX = Math.round((element.clientWidth / 2 + unitScale) * ratioX);
+    const gridY = Math.round((element.clientHeight / 2 - unitScale) * ratioY);
+    const gridPixel = context && [...context.getImageData(gridX, gridY, 1, 1).data];
+    return {
+      gridXMin: element.dataset.gridXMin,
+      gridXMax: element.dataset.gridXMax,
+      gridYMin: element.dataset.gridYMin,
+      gridYMax: element.dataset.gridYMax,
+      gridPixel,
+    };
+  });
+
+  expect(geometry).toMatchObject({
+    gridXMin: '-10',
+    gridXMax: '10',
+    gridYMin: '-5',
+    gridYMax: '5',
+  });
+  expect(geometry.gridPixel).not.toBeNull();
+  expect(geometry.gridPixel[0]).toBeGreaterThan(5);
+});
+
 // @ac:ASH-ASHOK:AC-005
 test('plots linear and quadratic expressions and retains viewport evidence', async ({ page }) => {
   await openGrapher(page);

@@ -4,7 +4,7 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 9,
+  "generation": 10,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "6096fc5d46d7dd287752edb9832471fe2d7ac3edad9fd900f786a30c3a07b71b",
-      "bytes": 2737
+      "sha256": "b7b8c866a6d0d697dff69e4c6307d25320e7de0f3244972df3bb23c52716752b",
+      "bytes": 2731
     },
-    "generation": 9,
-    "publishedAt": "2026-11-30T05:41:59.191Z"
+    "generation": 10,
+    "publishedAt": "2026-11-30T07:10:31.451Z"
   },
-  "sourceCommit": "56a7adc6170b36ab52eaa30bb194b343e37fcc2c",
+  "sourceCommit": "cbf8c5018f1a222de265aa393ab91f8d32096ae3",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 9,
-    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen9.json",
-    "sha256": "b7c25d8ee3b07d1d9d1fc1175952ad93e3cbe9c23dac570d81177a6c1294e76c",
+    "generation": 10,
+    "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen10.json",
+    "sha256": "7511c2a6a602eb156bf7550bce4559b4eb58c894cb8fa35bb63c423d21ebf0f6",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -249,6 +249,26 @@
         "maximumEstimatedTokens": 18000,
         "budgetMode": "observe",
         "originalBytes": 40491,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 10,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen10.json",
+      "sha256": "4834b7d4a6ab304fd4fd201800b4818656ff0e894f9e83ee7e40ae16a50353db",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 40492,
+        "estimatedTokens": 10123,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 40492,
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
@@ -444,6 +464,27 @@
       "completedAt": "2026-11-30T05:41:59.191Z",
       "agent": "developer",
       "generation": 9
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T07:10:31.451Z",
+      "completedAt": "2026-11-30T07:10:31.451Z",
+      "agent": "developer",
+      "generation": 10
     }
   ],
   "sequenceOverrides": [],
@@ -457,13 +498,13 @@
 
 ## Agent brief
 
-Generation 9 preserves the React grapher and completes the AC-002 and REQ-005 corrections. The Playwright layout witness proves the canvas, expression input, grid metadata, and graph controls are visible and keyboard-activatable; browser tests also inspect painted pixels for the radius-6 circle and both standard curves. PRC-001 replaces the AC-002 planned test with `tests/graph.spec.js` because `src/components/FunctionGrapher.jsx` is implementation source rather than a runnable test.
+Generation 10 preserves the existing React grapher and closes the AC-002 review gap with a Playwright layout test that inspects a rendered grid pixel, the approved coordinate ranges, expression input, and graph controls. Existing browser checks continue to inspect painted pixels for the radius-6 circle and both standard curves.
 
 ## Changed components and decisions
 
 - `src/components/FunctionGrapher.jsx` — corrected equal-axis scaling to leave margin around the radius-6 circle while retaining exact -10 to 10 / -5 to 5 grid metadata. Bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
 - `src/App.test.jsx` — expanded layout, keyboard, multi-expression, and resize regression coverage. Bound to `@ac:ASH-ASHOK:AC-001`, `@ac:ASH-ASHOK:AC-002`, `@ac:ASH-ASHOK:AC-003`, `@ac:ASH-ASHOK:AC-004`, and `@ac:ASH-ASHOK:AC-005`.
-- `tests/graph.spec.js` — strengthened Playwright coverage to inspect painted canvas pixels for the radius-6 circle and for distinct linear/quadratic curves, while retaining viewport evidence. Bound to `@ac:ASH-ASHOK:AC-001` and `@ac:ASH-ASHOK:AC-005`.
+- `tests/graph.spec.js` — verifies the actual coordinate grid pixel and layout controls for `@ac:ASH-ASHOK:AC-002`, inspects the radius-6 circle for `@ac:ASH-ASHOK:AC-001`, and verifies distinct linear/quadratic curves for `@ac:ASH-ASHOK:AC-005`.
 - `package.json` and `package-lock.json` — add and lock Playwright tooling for browser verification.
 - `playwright.config.js` — configure the local Playwright server and browser test scope.
 - `vite.config.js` — keep Vitest discovery separate from Playwright tests.
@@ -477,8 +518,7 @@ Generation 9 preserves the React grapher and completes the AC-002 and REQ-005 co
 
 ## Tests and operational notes
 
-Vitest: `35` tests passed under Node 22.14.0.
-Playwright: `2` browser tests passed under Node 22.14.0.
+The version 10 AC-002 grid/layout Playwright test passed as a targeted diagnostic under Node 22.14.0. Version 9's full test runs were 35 Vitest tests and 2 Playwright tests passed under Node 22.14.0; publication runs the configured full suites for this version.
 Production build: `npm run build` completed successfully; Vite reported only an existing large-chunk warning.
 Operator: use `npm run test:e2e` for browser acceptance and `npm test` for the component/unit suite.
 

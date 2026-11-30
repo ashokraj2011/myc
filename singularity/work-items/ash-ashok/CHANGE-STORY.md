@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"9 files and 6 functions changed, 6 tests; SFlow's run: 37 passed.","steps":["implementation@9"]} -->
+<!-- singularity-flow:change-story {"summary":"9 files and 6 functions changed, 7 tests; SFlow's run: 38 passed.","steps":["implementation@10"]} -->
 # What this change does: ash-ashok, "ashok graph (copy)"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -93,9 +93,10 @@ Removed: nothing.
 **New** `tests/graph.spec.js` (covers `ASH-ASHOK:AC-001`, `ASH-ASHOK:AC-002`, `ASH-ASHOK:AC-005`)
 
 - New test "plots a radius-6 circle and retains visual evidence", covers `ASH-ASHOK:AC-001`, `ASH-ASHOK:AC-002`
+- New test "renders the graph layout and coordinate grid", covers `ASH-ASHOK:AC-002`
 - New test "plots linear and quadratic expressions and retains viewport evidence", covers `ASH-ASHOK:AC-005`
 
-SFlow ran them on the delivered code (Implementation version 9): 37 passed.
+SFlow ran them on the delivered code (Implementation version 10): 38 passed.
 
 ## 6. Outside the plan
 
