@@ -4,27 +4,51 @@
   "workId": "ash-ashok",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "developer",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "developer"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "implementation-summary.md",
+      "mediaType": "text/markdown",
+      "sha256": "d4d6a14ad5e5cb7dbfbc7bff9713aae86ac6b9ac42fcb1133fdd2cfc0721d1be",
+      "bytes": 3547
+    },
+    "generation": 1,
+    "publishedAt": "2026-11-30T04:11:34.996Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "c96bbf5199268c0dc7a98a2b32dc218e5ad2cd69",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
@@ -38,7 +62,7 @@
   "inputs": {
     "generation": 1,
     "path": "singularity/work-items/ash-ashok/context/inputs-implementation-gen1.json",
-    "sha256": "3427897ff77ff15d6810c44fbdd46ef8b2b669480db94bd84eed659554454d63",
+    "sha256": "cf2e2465f591e1a9fb2e9abd237aedba495dea5ee371465958f174eae86c34e8",
     "renderedSha256": "f06c83e3fd13b3815cc7b5d76f8f175d3db0952590a6a365f6de49348606b2fd",
     "mode": "enforce"
   },
@@ -48,9 +72,52 @@
   },
   "remoteAgent": null,
   "clarification": null,
-  "telemetry": [],
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/ash-ashok/telemetry/implementation-gen1.json",
+      "sha256": "2ae2b66bae3a1b2aa5396eca2927169533524f80476b85ebc611eac2616cfa55",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 38206,
+        "estimatedTokens": 9552,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 38206,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-11-30T04:11:34.996Z",
+      "completedAt": "2026-11-30T04:11:34.996Z",
+      "agent": "developer",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -60,17 +127,11 @@
 
 # ash-ashok — Implementation Summary
 
-<!-- sflow:guidance Say what changed, why, and the decisions made. Never restate the requirements or the plan; SFlow shows them, and records the test runs itself. -->
-
 ## Agent brief
-
-<!-- sflow:guidance Two or three sentences for later steps: what changed, why, and any limitation or rollout note. -->
 
 The React grapher now renders the approved coordinate grid, standard linear and quadratic expressions, multiple valid curves, and the origin-centered radius-6 circle. The implementation remains in the existing grapher component and is verified by Vitest and Playwright, with retained screenshots in the Story evidence directory. Remaining visual human review is separate from automated checks.
 
 ## Changed components and decisions
-
-<!-- sflow:guidance Each changed product-source path and why, citing the qualified `@clause:ASH-ASHOK:REQ-001`-style comment that binds a planned clause (a tag alone is not proof of behavior). Each decision the plan did not settle, with its reason. For a configuration or documentation outcome, cite the build or inspection result and write `Not applicable: <reason>` for tags. A file you changed that no plan row names goes under a `### Changes outside the plan` heading here, one line each: the file in backticks, then why. -->
 
 - `src/components/FunctionGrapher.jsx` — rewrote the graph renderer and expression handling for the approved grid, circle, multiple curves, and viewport resizing. Bound to `@clause:ASH-ASHOK:REQ-001`, `@clause:ASH-ASHOK:REQ-002`, `@clause:ASH-ASHOK:REQ-003`, `@clause:ASH-ASHOK:REQ-004`, `@clause:ASH-ASHOK:REQ-006`, and `@clause:ASH-ASHOK:REQ-007`.
 - `src/App.test.jsx` — added grapher rendering, multi-expression, and resize regression coverage. Bound to `@ac:ASH-ASHOK:AC-001`, `@ac:ASH-ASHOK:AC-002`, `@ac:ASH-ASHOK:AC-003`, `@ac:ASH-ASHOK:AC-004`, and `@ac:ASH-ASHOK:AC-005`.
@@ -87,8 +148,6 @@ The React grapher now renders the approved coordinate grid, standard linear and 
 - `test-results/` — Playwright's runner output from the acceptance run; the retained evidence is copied to the Story evidence directory.
 
 ## Tests and operational notes
-
-<!-- sflow:guidance The tests added or changed, tagged `@ac:ASH-ASHOK:AC-001` in test files, and what an operator must know (flags, limits, rollout). -->
 
 Vitest: `34` tests passed under Node 22.14.0.
 Playwright: `2` browser tests passed under Node 22.14.0.

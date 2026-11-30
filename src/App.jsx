@@ -152,6 +152,7 @@ export default function App() {
     [result, memoryValue]
   );
 
+  // @clause:ASH-ASHOK:REQ-005 Global keyboard shortcuts and input guards keep graph expression entry usable.
   // Global Keyboard listener
   useEffect(() => {
     const handleKeyDown = (e) => {

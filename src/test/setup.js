@@ -20,10 +20,12 @@ if (!window.matchMedia) {
 if (!HTMLCanvasElement.prototype.getContext || !HTMLCanvasElement.prototype.__mockedGetContext) {
   HTMLCanvasElement.prototype.__mockedGetContext = true;
   HTMLCanvasElement.prototype.getContext = () => ({
+    setTransform: () => {},
     scale: () => {},
     clearRect: () => {},
     fillRect: () => {},
     beginPath: () => {},
+    closePath: () => {},
     moveTo: () => {},
     lineTo: () => {},
     stroke: () => {},

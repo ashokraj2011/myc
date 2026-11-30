@@ -197,3 +197,62 @@ describe('Responsive navigation (desktop rail + mobile dropdown)', () => {
     expect(mobileSelect.value).toBe('financial');
   });
 });
+
+describe('Graph plotter', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:ASH-ASHOK:AC-001
+  // @ac:ASH-ASHOK:AC-002
+  // @ac:ASH-ASHOK:AC-003
+  it('renders the graph canvas and keeps expression entry usable', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'grapher');
+    expect(container.querySelector('canvas[aria-label="Graph canvas"]')).toBeInTheDocument();
+
+    const input = screen.getByRole('textbox', { name: 'Graph expression' });
+    await user.type(input, 'x^2 + y^2 = 36');
+    await user.keyboard('{Enter}');
+    expect(screen.getByLabelText('Plotted expressions')).toHaveTextContent(
+      'x^2 + y^2 = 36'
+    );
+  });
+
+  // @ac:ASH-ASHOK:AC-005
+  it('preserves multiple valid expressions', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'grapher');
+    const input = screen.getByRole('textbox', { name: 'Graph expression' });
+
+    await user.type(input, 'y = x');
+    await user.keyboard('{Enter}');
+    await user.clear(input);
+    await user.type(input, 'y = x^2');
+    await user.keyboard('{Enter}');
+
+    expect(screen.getByLabelText('Plotted expressions')).toHaveTextContent(
+      'y = x'
+    );
+    expect(screen.getByLabelText('Plotted expressions')).toHaveTextContent(
+      'y = x^2'
+    );
+  });
+
+  // @ac:ASH-ASHOK:AC-004
+  it('keeps grapher controls available after a viewport resize', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'grapher');
+    window.innerWidth = 390;
+    window.dispatchEvent(new Event('resize'));
+
+    expect(container.querySelector('canvas')).toBeInTheDocument();
+    expect(screen.getByTitle('Reset View')).toBeInTheDocument();
+  });
+});
