@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "c053c521c9dd58eed215728afe0f80a5076474fd1a4e0769043df72132719aa1",
+  "lifecycleEventId": "03e3c1a6-07d0-493c-b203-01a8fb5ceea1",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "ash-ashok",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/ash-ashok/USER-STORY.md",
+          "textSha256": "8cbb90921be61d8eeead48691bcd42ee5f8e38b6da19a4354f7bfcae08f5d91f",
+          "originalSha256": "d7517e90918b014cc399d68ced64f62197dd6989b716f58167b2d471a14f54b3"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "DOC-001",
+          "path": "local-document:DOC-001",
+          "originalSha256": "04181cac1f32838a263e0ad3fa77546ea05c520b2911ba26e63cf89d62d95b58",
+          "mimeType": "image/jpeg"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 2,
+          "path": "singularity/work-items/ash-ashok/context/clarifications-specification-gen2.json",
+          "sha256": "7dfcc9e966ce6bf55b719e33ad87c5221d2e387fa328908ce25038316b33ed5c"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ash-ashok/artifacts/planning/plan.md",
+        "sha256": "5acb6b47ff37bf6814b1be0c5151f112b04264acc1dcbc85f6dbaae648cec56f"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/ash-ashok/artifacts/specification/spec.md",
+        "sha256": "2a0d63d151e3e6227a163bbffa04f0302117c8e53d24ba4144bdc7942debffdb"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "DOC-001"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "DOC-001",
+        "method": "image-tool",
+        "locator": "Full image: 1384x768",
+        "observations": "The image shows a GeoGebra-style graphing calculator with a coordinate grid, x-axis labels from -10 through 10, y-axis labels from -5 through 5, a left expression/tools rail, and calculator-style controls along the bottom."
+      }
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "ASH-ASHOK:REQ-001",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx",
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The grapher opens with the requested initial coordinate ranges and grid.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-002",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx",
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Entering a valid expression updates the plotted canvas.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-003",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Entering `x^2 + y^2 = 36` produces an origin-centered radius-6 circle.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-004",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx",
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "A second valid expression does not remove the prior rendered curve.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-006",
+        "expectedPaths": [
+          "src/App.css",
+          "src/components/FunctionGrapher.jsx",
+          "src/index.css"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx",
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Resizing the normal desktop viewport preserves a usable canvas and controls.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-007",
+        "expectedPaths": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Linear and quadratic standard algebraic expressions render rather than being restricted to the circle.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-001",
+        "expectedPaths": [
+          "singularity/work-items/ash-ashok/evidence/circle-render.png"
+        ],
+        "plannedTests": [
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "A Playwright run enters `x^2 + y^2 = 36` and the retained screen proves a radius-6 circle at the origin.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-002",
+        "expectedPaths": [
+          "singularity/work-items/ash-ashok/evidence/graph-layout.png"
+        ],
+        "plannedTests": [
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "The graph mode shows the canvas, coordinate grid, expression input, and calculator-style controls.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-003",
+        "expectedPaths": [
+          "singularity/work-items/ash-ashok/evidence/keyboard-usability.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "Keyboard focus and expression entry remain usable in the graph mode.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-004",
+        "expectedPaths": [
+          "singularity/work-items/ash-ashok/evidence/responsive-layout.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "The graph canvas and expression controls remain visible after viewport resizing.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:AC-005",
+        "expectedPaths": [],
+        "plannedTests": [
+          "tests/graph.spec.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "test-only",
+        "observableResult": "Playwright enters linear and quadratic expressions and observes two distinct curves.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASH-ASHOK:REQ-005",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/FunctionGrapher.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Users can enter expressions and operate graph controls by keyboard in a desktop browser.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-11-30T03:58:38.573Z",
+  "recordSha256": "f16350006236df17249754dfc751bfa309aff99a8e308555d397edd880fda9d2"
+}
