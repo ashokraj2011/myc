@@ -19,6 +19,9 @@
 
 ## Recent history
 
+- 2026-11-30T04:59:45.356Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 6 opened (review-corrections) settled for the person (STL-008; only the reviewer had seen version 5)
+- 2026-11-30T04:59:45.356Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-008 (review-corrections) settled by SFlow: Started version 6 of implementation to fix the review's findings on version 5
+- 2026-11-30T04:59:46.940Z — **work_interval_started** (implementation) by system: baseline 5626f9b662a8 at ca241fad8b5e
 - 2026-11-30T04:58:58.756Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 231e70d6aa68d03bcaf9ac3defedd8eedeaf1026cc0fdf1bd9324561eed0cb95
 - 2026-11-30T04:55:37.327Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 5
 - 2026-11-30T04:54:05.252Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 5 opened (review-corrections) settled for the person (STL-007; only the reviewer had seen version 4)
@@ -31,6 +34,3 @@
 - 2026-11-30T04:47:47.647Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b1a82b719ca2a1b5be013a072ed8a3b8f4a4addc9277905b1f8cc2180301c5dc
 - 2026-11-30T04:44:40.702Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-11-30T04:41:31.214Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes src/App.test.jsx. Replace the incorrect FunctionGrapher.jsx plan test mapping with src/App.test.jsx, which now asserts the graph canvas, expression controls, and layout rendering.
-- 2026-11-30T04:39:24.567Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (review-corrections) settled for the person (STL-006; only the reviewer had seen version 2)
-- 2026-11-30T04:39:24.567Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-006 (review-corrections) settled by SFlow: Started version 3 of implementation to fix the review's findings on version 2
-- 2026-11-30T04:39:25.978Z — **work_interval_started** (implementation) by system: baseline 5671f7403d25 at 6b24f85d9592
