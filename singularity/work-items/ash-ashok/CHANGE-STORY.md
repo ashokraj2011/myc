@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"9 files and 4 functions changed, 5 tests; SFlow's run: 36 passed.","steps":["implementation@1"]} -->
+<!-- singularity-flow:change-story {"summary":"9 files and 6 functions changed, 6 tests; SFlow's run: 37 passed.","steps":["implementation@2"]} -->
 # What this change does: ash-ashok, "ashok graph (copy)"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -58,9 +58,11 @@ Not described yet: the code step wrote no explanation SFlow could show.
 **Edited** `src/App.jsx` (serves `ASH-ASHOK:REQ-005`)
 
 - **Edited** `App`: not described yet.
+- **Edited** `App.handleKeyDown`: not described yet.
 
 **Edited** `src/components/FunctionGrapher.jsx` (serves `ASH-ASHOK:REQ-001`, `ASH-ASHOK:REQ-002`, `ASH-ASHOK:REQ-003`, `ASH-ASHOK:REQ-004`, `ASH-ASHOK:REQ-005`, `ASH-ASHOK:REQ-006`, `ASH-ASHOK:REQ-007`)
 
+- **New** `getGraphGeometry`: not described yet.
 - **Edited** `FunctionGrapher`: not described yet.
 - **New** `FunctionGrapher.handleResize`: not described yet.
 - **New** `FunctionGrapher.addEquation`: not described yet.
@@ -79,6 +81,7 @@ Removed: nothing.
 
 **Edited** `src/App.test.jsx` (covers `ASH-ASHOK:AC-001`, `ASH-ASHOK:AC-002`, `ASH-ASHOK:AC-003`, `ASH-ASHOK:AC-004`, `ASH-ASHOK:AC-005`)
 
+- New test "uses equal unit scales and exact initial graph ranges", covers `ASH-ASHOK:AC-001`, `ASH-ASHOK:AC-002`
 - New test "renders the graph canvas and keeps expression entry usable", covers `ASH-ASHOK:AC-001`, `ASH-ASHOK:AC-002`, `ASH-ASHOK:AC-003`
 - New test "preserves multiple valid expressions", covers `ASH-ASHOK:AC-005`
 - New test "keeps grapher controls available after a viewport resize", covers `ASH-ASHOK:AC-004`
@@ -92,7 +95,7 @@ Removed: nothing.
 - New test "plots a radius-6 circle and retains visual evidence", covers `ASH-ASHOK:AC-001`
 - New test "plots linear and quadratic expressions and retains viewport evidence", covers `ASH-ASHOK:AC-005`
 
-SFlow ran them on the delivered code (Implementation version 1): 36 passed.
+SFlow ran them on the delivered code (Implementation version 2): 37 passed.
 
 ## 6. Outside the plan
 

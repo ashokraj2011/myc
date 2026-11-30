@@ -13,6 +13,20 @@ const PRESETS = [
 
 const CIRCLE_PATTERN = /^x\s*\^\s*2\s*\+\s*y\s*\^\s*2\s*=\s*([0-9]+(?:\.[0-9]+)?)$/i;
 
+export const getGraphGeometry = (width, height, zoom = 1, offset = { x: 0, y: 0 }) => {
+  const unitScale = Math.min(width / 20, height / 10) * zoom;
+  return {
+    scaleX: unitScale,
+    scaleY: unitScale,
+    centerX: width / 2 + offset.x,
+    centerY: height / 2 + offset.y,
+    xMin: -10,
+    xMax: 10,
+    yMin: -5,
+    yMax: 5,
+  };
+};
+
 // @clause:ASH-ASHOK:REQ-001 The canvas grid and axes use the approved -10 through 10 and -5 through 5 ranges.
 // @clause:ASH-ASHOK:REQ-002 The expression input compiles and redraws each valid entered algebraic expression.
 // @clause:ASH-ASHOK:REQ-003 The implicit circle pattern renders a parametric circle centered at the origin.
@@ -65,10 +79,16 @@ export const FunctionGrapher = ({ soundEnabled }) => {
     ctx.fillStyle = '#050a14';
     ctx.fillRect(0, 0, width, height);
 
-    const scaleX = (width / 20) * scale;
-    const scaleY = (height / 10) * scale;
-    const centerX = width / 2 + offset.x;
-    const centerY = height / 2 + offset.y;
+    const { scaleX, scaleY, centerX, centerY, xMin, xMax, yMin, yMax } =
+      getGraphGeometry(width, height, scale, offset);
+    canvas.dataset.gridXMin = String(xMin);
+    canvas.dataset.gridXMax = String(xMax);
+    canvas.dataset.gridYMin = String(yMin);
+    canvas.dataset.gridYMax = String(yMax);
+    canvas.dataset.unitScale = String(scaleX);
+    canvas.dataset.equalAxisScale = String(scaleX === scaleY);
+    delete canvas.dataset.circleCenter;
+    delete canvas.dataset.circleRadius;
 
     ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
     ctx.lineWidth = 1;
@@ -121,6 +141,8 @@ export const FunctionGrapher = ({ soundEnabled }) => {
       if (circleMatch) {
         const radiusSquared = Number(circleMatch[1]);
         const radius = Math.sqrt(radiusSquared);
+        canvas.dataset.circleCenter = '0,0';
+        canvas.dataset.circleRadius = String(radius);
         ctx.beginPath();
         const segments = 720;
         for (let segment = 0; segment <= segments; segment++) {

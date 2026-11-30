@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
+import { getGraphGeometry } from './components/FunctionGrapher';
 
 // Buttons and the live display can show the same digit/text, so scope
 // lookups to buttons (for input) and to the display panel (for output)
@@ -26,6 +27,17 @@ const getResultText = (container) => {
 describe('App functional regression (all modes/features unchanged)', () => {
   beforeEach(() => {
     localStorage.clear();
+  });
+
+  // @ac:ASH-ASHOK:AC-001
+  // @ac:ASH-ASHOK:AC-002
+  it('uses equal unit scales and exact initial graph ranges', () => {
+    const geometry = getGraphGeometry(800, 280);
+    expect(geometry.scaleX).toBe(geometry.scaleY);
+    expect(geometry.xMin).toBe(-10);
+    expect(geometry.xMax).toBe(10);
+    expect(geometry.yMin).toBe(-5);
+    expect(geometry.yMax).toBe(5);
   });
 
   it('performs digit entry and arithmetic in Standard mode', async () => {
