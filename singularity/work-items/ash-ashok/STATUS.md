@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-11-30T05:00:24.408Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-002 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes tests/graph.spec.js. The executable AC-002 layout witness is tests/graph.spec.js, which verifies the graph canvas, expression input, reset control, grid metadata, and retained visual evidence.
 - 2026-11-30T04:59:45.356Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 6 opened (review-corrections) settled for the person (STL-008; only the reviewer had seen version 5)
 - 2026-11-30T04:59:45.356Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-008 (review-corrections) settled by SFlow: Started version 6 of implementation to fix the review's findings on version 5
 - 2026-11-30T04:59:46.940Z — **work_interval_started** (implementation) by system: baseline 5626f9b662a8 at ca241fad8b5e
@@ -33,4 +34,3 @@
 - 2026-11-30T04:48:52.945Z — **work_interval_started** (implementation) by system: baseline 8b7882ccfd18 at c6a9cfe6c2dc
 - 2026-11-30T04:47:47.647Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b1a82b719ca2a1b5be013a072ed8a3b8f4a4addc9277905b1f8cc2180301c5dc
 - 2026-11-30T04:44:40.702Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
-- 2026-11-30T04:41:31.214Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes src/App.test.jsx. Replace the incorrect FunctionGrapher.jsx plan test mapping with src/App.test.jsx, which now asserts the graph canvas, expression controls, and layout rendering.

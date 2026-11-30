@@ -6706,6 +6706,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 6 opened (review-corrections) settled for the person (STL-008; only the reviewer had seen version 5)"
+    },
+    {
+      "at": "2026-11-30T05:00:24.408Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_recorded",
+      "phase": "implementation",
+      "detail": "DEP-002 (test): a planned test changes: ASH-ASHOK:AC-002's test src/components/FunctionGrapher.jsx becomes tests/graph.spec.js. The executable AC-002 layout witness is tests/graph.spec.js, which verifies the graph canvas, expression input, reset control, grid metadata, and retained visual evidence."
     }
   ],
   "measurement": {
@@ -7409,6 +7417,28 @@
       ],
       "blockedCode": null,
       "recordSha256": "c4f6bf6be3894a891c5cfcf6da5bb787b3a2115a9948c993a5181e9923da0cdb"
+    },
+    "WT-7ca882cb2417e9fb7b00b6e99e3fb21ad6e5e96e34d4a191f69d3df1d80b69b3": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "ash-ashok",
+      "phaseId": "implementation",
+      "generation": 6,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "40b99e1d008decccd90fddf1d2279b1e597d643ce317b8b5eb4aef4b96b6a76c",
+      "id": "WT-7ca882cb2417e9fb7b00b6e99e3fb21ad6e5e96e34d4a191f69d3df1d80b69b3",
+      "inputSha256": "19fe1f781b61e79ec63937220823d9948ac8291388e0dd824483ba962077dcfe",
+      "revision": 1,
+      "state": "validate-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [],
+      "blockedCode": null,
+      "recordSha256": "9fb26cbc8565eb7906471453a600b17bc2c6e582f29a451e4201753855703c2c"
     }
   },
   "publicationProjections": [
@@ -11873,6 +11903,143 @@
         },
         "createdAt": "2026-11-30T04:59:45.400Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "a488b9d1-c568-41f4-bd0b-f3666883acf7",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "ash-ashok",
+          "branch": "ash-ashok"
+        },
+        "phaseId": "implementation",
+        "generation": 5,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-002"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T05:00:24.473Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "a488b9d1-c568-41f4-bd0b-f3666883acf7",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "ash-ashok"
+          ],
+          "branch": "ash-ashok",
+          "canonicalBranch": "ash-ashok",
+          "createdAt": "2026-11-30T02:24:08.431Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 5,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 5
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph (copy)",
+          "updatedAt": "2026-11-30T05:00:24.408Z",
+          "workId": "ash-ashok",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "a488b9d1-c568-41f4-bd0b-f3666883acf7",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-002"
+            ]
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "a488b9d1-c568-41f4-bd0b-f3666883acf7",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "ash-ashok",
+              "branch": "ash-ashok"
+            },
+            "phaseId": "implementation",
+            "generation": 5,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-002"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T05:00:24.473Z"
+          }
+        },
+        "createdAt": "2026-11-30T05:00:24.482Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -12457,6 +12624,41 @@
       },
       "supersedes": null,
       "at": "2026-11-30T04:41:31.214Z"
+    },
+    {
+      "id": "DEP-002",
+      "kind": "test",
+      "phase": "implementation",
+      "generation": 6,
+      "paths": [],
+      "contentHashes": {},
+      "baseHashes": {},
+      "target": {
+        "phase": "planning",
+        "generation": 1,
+        "sha256": "5a1cb3a03b3c1444f202df3a25243ae2ae9bc3cb125e58ed370741a7ee379be8",
+        "path": "singularity/work-items/ash-ashok/artifacts/planning/plan.md"
+      },
+      "diff": null,
+      "clauses": [
+        "ASH-ASHOK:AC-002"
+      ],
+      "change": {
+        "op": "replace-test",
+        "clauseId": "ASH-ASHOK:AC-002",
+        "from": "src/components/FunctionGrapher.jsx",
+        "to": "tests/graph.spec.js"
+      },
+      "reason": "The executable AC-002 layout witness is tests/graph.spec.js, which verifies the graph canvas, expression input, reset control, grid metadata, and retained visual evidence.",
+      "findings": [],
+      "recordedBy": "agent",
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "supersedes": "DEP-001",
+      "at": "2026-11-30T05:00:24.408Z"
     }
   ]
 }
