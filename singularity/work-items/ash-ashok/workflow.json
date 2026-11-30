@@ -10013,6 +10013,14 @@
       "event": "source_review_submitted",
       "phase": "verification",
       "detail": "161a0540c0840cd0c83e7868f14406e0d696b37b948064379226efc32074867d"
+    },
+    {
+      "at": "2026-11-30T09:45:18.856Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "upstream_issue_raised",
+      "phase": "verification",
+      "detail": "UPI-001 against implementation (verification-review-v1): Review of verification version 1, a document SFlow wrote from implementation s records: doc-layout-reference, WIT-008 is recorded as proof of AC-002 s supplied calculator layout, but the inspected pixels show a different ApexCalc-style layout. / layout-visual-evidence, This image does not substantiate AC-002 s confirmation of the supplied calculator layout. / keyboard-visual-evidence, The pixels show the keyboard-operated interface region but do not establish keyboard operation the report relies on a human visual sign-off a / responsive-visual-evidence, The static pixels show visibility at that viewport, but do not prove that the canvas and controls remain usable after a resize. / layout-evidence-mismatch, The verification report marks AC-002 verified and identifies WIT-008 as its layout-screen sign-off, but WIT-008 shows an ApexCalc-style interf"
     }
   ],
   "measurement": {
@@ -11320,7 +11328,7 @@
       "storyIdentity": "40b99e1d008decccd90fddf1d2279b1e597d643ce317b8b5eb4aef4b96b6a76c",
       "id": "WT-74588a4643c6504692be88c4705395d9e33549666b4aee23ec5dfcc2a352a067",
       "inputSha256": "8564d04209b0ae54d9effdcf9a6a4d0c9637b1851b294ac1c02da49a29746a24",
-      "revision": 4,
+      "revision": 5,
       "state": "complete",
       "continuations": 0,
       "maximumContinuations": 2,
@@ -11340,11 +11348,11 @@
         {
           "kind": "retained-review",
           "inputSha256": "8564d04209b0ae54d9effdcf9a6a4d0c9637b1851b294ac1c02da49a29746a24",
-          "fingerprint": "f972eafa5f44ffe398b805247addfbb0616db46f47d015bb0ef955587e6188f4"
+          "fingerprint": "161a0540c0840cd0c83e7868f14406e0d696b37b948064379226efc32074867d"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "6bd6025a2bd2d8c41c4c6904e6d601c321096bee657a9042d639627a095fadf0"
+      "recordSha256": "586ee0e3c67d80c1f740f5db3caefde2afe2a93f2259a525645d7b3fc806f4ae"
     }
   },
   "publicationProjections": [
@@ -20226,6 +20234,137 @@
         },
         "createdAt": "2026-11-30T09:44:12.481Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "e1b6bde2-dec4-41d9-b987-bc2f3a879bbd",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "ash-ashok",
+          "branch": "ash-ashok"
+        },
+        "phaseId": "verification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-11-30T09:45:11.328Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "e1b6bde2-dec4-41d9-b987-bc2f3a879bbd",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "ash-ashok"
+          ],
+          "branch": "ash-ashok",
+          "canonicalBranch": "ash-ashok",
+          "createdAt": "2026-11-30T02:24:08.431Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "verification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok graph (copy)",
+          "updatedAt": "2026-11-30T09:45:18.856Z",
+          "workId": "ash-ashok",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "77dab191fa78ebdbe6f777cf68da8827f2447b711edc65a73b81e12b1b5fb8d2",
+          "lifecycleEventId": "e1b6bde2-dec4-41d9-b987-bc2f3a879bbd",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-001"
+          },
+          "templateSha256": "4f559684330b34b509cd27e959615ef48fdbda1bf0c44e05456bf70cb7754532",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "e1b6bde2-dec4-41d9-b987-bc2f3a879bbd",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "ash-ashok",
+              "branch": "ash-ashok"
+            },
+            "phaseId": "verification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-11-30T09:45:11.328Z"
+          }
+        },
+        "createdAt": "2026-11-30T09:45:11.333Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -21250,6 +21389,82 @@
       "authorityGroup": "engineering-reviewers",
       "identityAssurance": "configured-local",
       "at": "2026-11-30T09:39:29.343Z"
+    }
+  ],
+  "upstreamIssues": [
+    {
+      "id": "UPI-001",
+      "phase": "implementation",
+      "raisedIn": {
+        "phase": "verification",
+        "status": "in_progress",
+        "generation": 1
+      },
+      "about": "verification-review-v1",
+      "problem": "Review of verification version 1, a document SFlow wrote from implementation s records: doc-layout-reference, WIT-008 is recorded as proof of AC-002 s supplied calculator layout, but the inspected pixels show a different ApexCalc-style layout. / layout-visual-evidence, This image does not substantiate AC-002 s confirmation of the supplied calculator layout. / keyboard-visual-evidence, The pixels show the keyboard-operated interface region but do not establish keyboard operation the report relies on a human visual sign-off a / responsive-visual-evidence, The static pixels show visibility at that viewport, but do not prove that the canvas and controls remain usable after a resize. / layout-evidence-mismatch, The verification report marks AC-002 verified and identifies WIT-008 as its layout-screen sign-off, but WIT-008 shows an ApexCalc-style interf",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 11,
+      "producerArtifacts": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6"
+        },
+        {
+          "path": "package.json",
+          "sha256": "b56bad091f17168f950a71dee2ef55745f3249f56bc69f1e355565d6edda9cfe"
+        },
+        {
+          "path": "playwright.config.js",
+          "sha256": "451135daa4193af0efea01e6113979a20d2d91168dc97427782784e45872e3ed"
+        },
+        {
+          "path": "singularity/work-items/ash-ashok/artifacts/implementation/implementation-summary.md",
+          "sha256": "8312eda2485d75b182eb35c040d0cb92b72644f1252eff5db27b727f240516f4"
+        },
+        {
+          "path": "src/App.css",
+          "sha256": "25492ceb6839a53027043312850bbe7922bfd863c05818ee55914e8947e77304"
+        },
+        {
+          "path": "src/App.jsx",
+          "sha256": "57fcdda9a879eb55dab9fa87fbc71338878183c43f94cb47ed75fc0ae74f0692"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "b8ddfa90374b21653694e92e164ed0ca01572309af7ee60315e611bc327e5056"
+        },
+        {
+          "path": "src/components/FunctionGrapher.jsx",
+          "sha256": "824b9a712d995f4a9b6e2f616cd6b187a86bdc7c1eb56a0631a3f2764456ab85"
+        },
+        {
+          "path": "src/index.css",
+          "sha256": "6ee086231e9a5151e5a5fa1e362d89e0ebf5b2b1994cdfd47a3dc33184f11aa8"
+        },
+        {
+          "path": "src/test/setup.js",
+          "sha256": "5602b963bbb749e0cefa71882e5a2892440a6e3f0e3ec15e119c8e41eb5856cb"
+        },
+        {
+          "path": "tests/graph.spec.js",
+          "sha256": "0dc7533161bb7a1b728b1a222cf89bee6a6e29c07fafd6bdc2e377947337e045"
+        },
+        {
+          "path": "vite.config.js",
+          "sha256": "96132b00676e7acd08b5f862b4d9b9e378df668d561c996ed553ffeb3a1a4906"
+        }
+      ],
+      "source": null,
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "qa",
+      "at": "2026-11-30T09:45:18.856Z"
     }
   ]
 }
