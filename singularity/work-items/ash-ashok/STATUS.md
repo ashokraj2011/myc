@@ -18,6 +18,8 @@
 
 ## Recent history
 
+- 2026-11-30T02:31:03.434Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)
+- 2026-11-30T02:31:03.434Z — **decision_settled** (specification) by ashokraj2011 · agent product-owner: STL-001 (review-corrections) settled by SFlow: Started version 2 of specification to fix the review's findings on version 1
 - 2026-11-30T02:30:37.777Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: a9233e28c737457c016aac927712e4f58627bcfb3a7c7df3d5269e112ddc1467
 - 2026-11-30T02:28:49.005Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-11-30T02:24:08.621Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (graphsc)
