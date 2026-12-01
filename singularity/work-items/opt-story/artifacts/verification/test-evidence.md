@@ -4,7 +4,7 @@
   "workId": "opt-story",
   "workType": "spec-driven-standard",
   "phase": "verification",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "test-evidence.md",
       "mediaType": "text/markdown",
-      "sha256": "f2f7e353e598a5519c1507c75f7aa58754d3a6fc7d5fced4b2f245d2563ec55a",
-      "bytes": 2611
+      "sha256": "99ffcb68136fb8292ac58c5bc805a4abf78bf7d61d9e9c88a266a91c4fa29639",
+      "bytes": 2673
     },
-    "generation": 1,
-    "publishedAt": "2026-12-01T12:27:36.882Z"
+    "generation": 2,
+    "publishedAt": "2026-12-01T12:50:55.317Z"
   },
-  "sourceCommit": "9ad0f2dbcd72b704efeb62c7d0b31bec69da0522",
+  "sourceCommit": "f00c3a5c917ad87477e1c5957150ebef3367979f",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/verification.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/opt-story/context/inputs-verification-gen1.json",
-    "sha256": "836b90bae67780f4e493f6acd612e0b79ae468a69d2098c93c575e4f3861b958",
+    "generation": 2,
+    "path": "singularity/work-items/opt-story/context/inputs-verification-gen2.json",
+    "sha256": "4d0ffcd6b1b9839539ef9c865f05e4efccbbd3c9dc9876efaf91b77656a8bb80",
     "renderedSha256": "dcc60b0bb04857dbacad04cc5a0faf27aabb217448314b70a04d75317bd0ed73",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/opt-story/telemetry/verification-gen2.json",
+      "sha256": "3a6d17dd3563fbb885f43c3b5ea4dac69fbb0c5595f252a5740b354d7f73c564",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34667,
+        "estimatedTokens": 8667,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34667,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-12-01T12:27:36.882Z",
       "agent": "qa",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-01T12:50:55.317Z",
+      "completedAt": "2026-12-01T12:50:55.317Z",
+      "agent": "qa",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -125,7 +166,7 @@
 }
 -->
 
-<!-- singularity-flow:record-document sha256:54dd5af172382d59bb045581480aa5c93ea1e3fd4a9fe03b1d0e29c6aaf508fa -->
+<!-- singularity-flow:record-document sha256:48b9850c9ed74b2eaae5264699ad33d353c3e707dac899ebb9ca11e8bdf92432 -->
 # opt-story — Verification Evidence
 
 > Written by SFlow from its records. Leave it as it is: SFlow writes it again from those records when this step is published.
@@ -147,8 +188,8 @@ Verification ran the repository's tests itself, or reused a run on unchanged cod
 
 | Clause | Test evidence | Source | Result |
 |---|---|---|---|
-| `OPT-STORY:REQ-001` | no criterion to test; checked as implemented in its source | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
-| `OPT-STORY:REQ-002` | no criterion to test; checked as implemented in its source | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
+| `OPT-STORY:REQ-001` | planned tests `e2e/binary.pw.js` (run `TA-75438d6ced20524bfc8c`: passed), `src/App.test.jsx` (run `TA-155ea300e4d0ea55c997`: passed) | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
+| `OPT-STORY:REQ-002` | planned test `src/App.test.jsx` (run `TA-155ea300e4d0ea55c997`: passed) | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
 | `OPT-STORY:AC-001` | 'converts displayed two to binary' in e2e/binary.pw.js, run `TA-75438d6ced20524bfc8c`: passed; 'binary conversion › provides conversion in scientific mode' in src/App.test.jsx, run `TA-155ea300e4d0ea55c997`: passed | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
 | `OPT-STORY:AC-002` | 'binary conversion › converts zero' in src/App.test.jsx, run `TA-155ea300e4d0ea55c997`: passed | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
 | `OPT-STORY:AC-003` | 'binary conversion › rejects %s input' in src/App.test.jsx, run `TA-155ea300e4d0ea55c997`: passed | `src/App.jsx`, `src/components/StandardKeypad.jsx` | verified |
