@@ -6037,6 +6037,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-004 undoes STL-001 (node-version): Node 22 for implementation's tests is a question for a person again. om ok with this go head .no need to bloc"
+    },
+    {
+      "at": "2026-12-01T11:56:43.299Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "plan_amended",
+      "phase": "implementation",
+      "detail": "PAM-002: .nvmrc listed as build-configuration. om ok with this go head .no need to bloc"
     }
   ],
   "measurement": {
@@ -9476,6 +9484,137 @@
         },
         "createdAt": "2026-12-01T11:56:07.227Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "cc25459b-ecb9-4920-9913-7be304b005d4",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "plan",
+          "reviewPacketSha256": null,
+          "amendment": "PAM-002"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T11:56:42.530Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "cc25459b-ecb9-4920-9913-7be304b005d4",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T11:56:43.299Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "cc25459b-ecb9-4920-9913-7be304b005d4",
+          "lifecyclePayload": {
+            "decision": "plan",
+            "reviewPacketSha256": null,
+            "amendment": "PAM-002"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "cc25459b-ecb9-4920-9913-7be304b005d4",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "plan",
+              "reviewPacketSha256": null,
+              "amendment": "PAM-002"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T11:56:42.530Z"
+          }
+        },
+        "createdAt": "2026-12-01T11:56:42.530Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -9778,6 +9917,25 @@
       "reviewAssurance": "person-decision-answer",
       "at": "2026-12-01T09:28:29.153Z",
       "upstreamIssue": null
+    },
+    {
+      "id": "PAM-002",
+      "changes": [
+        {
+          "kind": "add-supporting",
+          "path": ".nvmrc",
+          "class": "build-configuration",
+          "reason": "om ok with this go head .no need to bloc"
+        }
+      ],
+      "contentHashes": {
+        ".nvmrc": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+      },
+      "reason": "om ok with this go head .no need to bloc",
+      "actor": "ashokraj2011",
+      "authorityGroup": "architecture-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-12-01T11:56:43.299Z"
     }
   ],
   "adviceOutcomes": [
@@ -9818,6 +9976,25 @@
       "surface": "card",
       "record": "DDC-001",
       "at": "2026-12-01T11:53:31.535Z"
+    },
+    {
+      "id": "ADV-003",
+      "kind": "node-pin",
+      "subject": null,
+      "phase": "implementation",
+      "recommended": {
+        "form": "option",
+        "option": "pin-node"
+      },
+      "chosen": {
+        "option": "pin-node",
+        "outcome": "accept"
+      },
+      "matched": true,
+      "reason": "typed",
+      "surface": "card",
+      "record": "PAM-002",
+      "at": "2026-12-01T11:56:43.299Z"
     }
   ],
   "askedFor": [

@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-12-01T11:56:43.299Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PAM-002: .nvmrc listed as build-configuration. om ok with this go head .no need to bloc
 - 2026-12-01T11:56:07.205Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 undoes STL-001 (node-version): Node 22 for implementation's tests is a question for a person again. om ok with this go head .no need to bloc
 - 2026-12-01T11:55:28.511Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 undoes STL-002 (review-corrections): implementation version 1: the review's findings is a question for a person again. om ok with this go head .no need to bloc
 - 2026-12-01T11:53:30.774Z — **departure_decided** (implementation) by ashokraj2011 · agent developer: DEP-002 accepted: ok i am ok with all these things
@@ -33,4 +34,3 @@
 - 2026-12-01T09:52:49.150Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: accounted for as a question: answered, nothing to change.
 - 2026-12-01T09:28:29.153Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PRC-001 corrects planning: add-test OPT-STORY:AC-001. this is ooog am ok wiht it
 - 2026-12-01T09:26:48.359Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: src/App.test.jsx is added to OPT-STORY:AC-001's tests. The existing scientific-mode component test in src/App.test.jsx supplements the planned Playwright test by exercising the evaluated two-to-binary flow in the shared keypad.
-- 2026-12-01T09:21:32.318Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
