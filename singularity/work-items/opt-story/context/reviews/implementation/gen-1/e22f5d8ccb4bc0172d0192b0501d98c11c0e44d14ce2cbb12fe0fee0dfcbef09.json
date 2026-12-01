@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "e22f5d8ccb4bc0172d0192b0501d98c11c0e44d14ce2cbb12fe0fee0dfcbef09",
+  "lifecycleEventId": "e1c934c2-4540-4963-8a5d-c92e5b3912bd",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "opt-story",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:e2e:binary.pw.js",
+          "path": "e2e/binary.pw.js",
+          "textSha256": "2f2a2b719620b961efe5e9b1d23a9ef5f4da1f78924edf5cd1c82c41f674523c"
+        },
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "88a74975e8da6b2b0c92423198be9419f2e1bbe614f8902d6d025ac9b17bc915"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "a13b5c37386cf494021753e3f7f1b6456bf8241a29339136430c2fc1de461e2b"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "1d58c5ab7964b21e43e0bc5fa1f305d56f39f1aa93f253815ea1cdf76d62ffb2"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/opt-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "a87505e5fc32f8c8e3407f91848c289b061fc7a8c922917089771bb4a07f85bd"
+      },
+      "plan": {
+        "path": "singularity/work-items/opt-story/artifacts/planning/plan.md",
+        "sha256": "06d4cc06778e7ba544960cfaa6af85e9df2c7aecb2969a6d7e12dc9ecfcd416e"
+      },
+      "evidenceSha256": "eea6883512c473cc7343f20d22e78981c481a55a83160f8391dbb6e9dc15ceb1"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:e2e:binary.pw.js",
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx"
+    ],
+    "rows": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 163,
+            "quote": "const value = lastEvaluated ? result : expression || result;"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 27,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:e2e:binary.pw.js",
+            "line": 13,
+            "quote": "await expect(page.locator('.calculator-display div.font-mono').last()).toHaveText('10');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 79,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 40,
+            "quote": "return BigInt(digits).toString(2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 32,
+            "quote": "expect(getResultText(container)).toBe('0');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 22,
+            "quote": "if (!match) return null;"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 34,
+            "quote": "if (!/^0*$/.test(digits.slice(-decimalPlaces))) return null;"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 165,
+            "quote": "setResult(binary === null ? 'Error' : binary);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 47,
+            "quote": "it.each(['negative', 'fractional', 'invalid'])('rejects %s input', async (kind) => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 40,
+            "quote": "return BigInt(digits).toString(2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 41,
+            "quote": "expect(getResultText(container)).toBe('101');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 163,
+            "quote": "const value = lastEvaluated ? result : expression || result;"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 27,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 60,
+            "quote": "it('converts evaluated formatted results and large entries exactly', async () => {"
+          },
+          {
+            "sourceId": "code:e2e:binary.pw.js",
+            "line": 13,
+            "quote": "await expect(page.locator('.calculator-display div.font-mono').last()).toHaveText('10');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 22,
+            "quote": "if (!match) return null;"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 165,
+            "quote": "setResult(binary === null ? 'Error' : binary);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 47,
+            "quote": "it.each(['negative', 'fractional', 'invalid'])('rejects %s input', async (kind) => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "F-001",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "OPT-STORY:REQ-001",
+        "sourceId": "code:src:App.jsx",
+        "line": 163,
+        "quote": "const value = lastEvaluated ? result : expression || result;",
+        "message": "After evaluating 2+3, clearing, and selecting that history entry, the displayed result is 5 but lastEvaluated is false and expression is 2 + 3. Binary converts the expression and shows Error instead of 101. This violates the displayed-value requirement and the plan's history coherence; specification generation 1 Q-001 settled use of the current displayed value."
+      },
+      {
+        "id": "F-002",
+        "severity": "blocking",
+        "check": "use",
+        "use": "breaks-use",
+        "clauseId": "OPT-STORY:REQ-001",
+        "sourceId": "code:src:App.jsx",
+        "line": 38,
+        "quote": "digits += '0'.repeat(scale);",
+        "message": "Entering 1e1000000000000 and activating Binary makes repeat throw RangeError: Invalid string length; the handler does not catch it, so no conversion or error is displayed. Smaller large exponents can allocate enormous strings and freeze the UI. The approved specification sets no numeric maximum."
+      },
+      {
+        "id": "F-003",
+        "severity": "blocking",
+        "check": "tests",
+        "clauseId": "OPT-STORY:REQ-001",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 60,
+        "quote": "it('converts evaluated formatted results and large entries exactly', async () => {",
+        "message": "The passing planned tests cover ordinary entries and evaluated results but not a selected history result or a large exponent. They pass despite the displayed-value and unhandled-exception defects, so they do not prove the full clause."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T11:36:40.904Z",
+  "recordSha256": "3684c9586864b4cc802c44730d70851866c0de98db6d3ea4361e5d8a3bab5582"
+}
