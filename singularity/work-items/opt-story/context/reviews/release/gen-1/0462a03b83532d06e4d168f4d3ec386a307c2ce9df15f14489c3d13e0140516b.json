@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "phase": "release",
+  "generation": 1,
+  "reportSha256": "0462a03b83532d06e4d168f4d3ec386a307c2ce9df15f14489c3d13e0140516b",
+  "lifecycleEventId": "3fc02c34-4f75-4694-8319-100c34a1319a",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "opt-story",
+      "phase": "release",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:convergence",
+          "path": "singularity/work-items/opt-story/artifacts/convergence/convergence.md",
+          "textSha256": "98feb33e99041d9dbfb2ee71db721626df1da01d9b64c4bc96dbbffac64f2e04"
+        },
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/opt-story/artifacts/implementation/implementation-summary.md",
+          "textSha256": "556a2fa4fe5530648314488b57e3b8d4fc4107ed890a942add63d8354e1afc38"
+        },
+        {
+          "id": "input:verification",
+          "path": "singularity/work-items/opt-story/artifacts/verification/test-evidence.md",
+          "textSha256": "5dd3395f833ebcf4742dfeef59c2ab0d6a8801437585ad8714a84f28a44f747d"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/opt-story/USER-STORY.md",
+          "textSha256": "ac36fe29b717d0cf0be3b227f7904ebd8dbdce3f976436feb72d2802182710b5",
+          "originalSha256": "8c6d9aebd82a808112eec6ccb5884546faa547bb8a1488096ec16b178b3f521b"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/opt-story/artifacts/release/conformance.md",
+        "sha256": "370bf1cfb7bd89f3f154bae2b746a713122de09e2b9efcb3bbb9ef9fe5abfc4b"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:convergence",
+      "input:verification",
+      "input:implementation"
+    ],
+    "rows": [
+      {
+        "id": "D-001",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "Palyright tests and show 2's binaryas 10",
+        "outcome": "consistent"
+      },
+      {
+        "id": "D-002",
+        "sourceId": "input:convergence",
+        "line": 28,
+        "quote": "- None.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "D-003",
+        "sourceId": "input:verification",
+        "line": 23,
+        "quote": "`OPT-STORY:REQ-001`",
+        "outcome": "consistent"
+      },
+      {
+        "id": "D-004",
+        "sourceId": "input:implementation",
+        "line": 19,
+        "quote": "An implementation allocation guard rejects values that would expand beyond one million resulting decimal digits",
+        "outcome": "inconsistent",
+        "note": "The release calls REQ-001 matched without disclosing this limit on the non-negative whole-number scope. The implementation upstream issue UPI-001 records acceptance of this risk; that decision does not amend the specification generation 1 Q-002 answer or make the guarded values convertible."
+      }
+    ],
+    "findings": [
+      {
+        "id": "R-001",
+        "severity": "blocking",
+        "message": "The release marks OPT-STORY:REQ-001 matched and says no clause is partial or deviated, but input:implementation line 19 says the allocation guard rejects values expanding beyond one million decimal digits. Specification generation 1 Q-002 settled support for non-negative whole numbers including zero, so those rejected values expose a gap in the unqualified matched verdict. Implementation upstream issue UPI-001 accepted this specific risk; it did not amend the scope. The release should accurately disclose the limitation and the accepted risk rather than imply full conformance."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T12:59:36.365Z",
+  "recordSha256": "45d0a1a586697e93650aa2b7327e68ef0f1b018a05738160a7745a681a70ea1d"
+}
