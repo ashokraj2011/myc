@@ -129,6 +129,26 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  const isBinaryConversionEnabled =
+    result !== '' &&
+    result !== 'Error' &&
+    /^-?\d+$/.test(result) &&
+    Number.isSafeInteger(Number(result));
+
+  // @clause:ASHOK-DEC:REQ-001: expose binary conversion for the current integer
+  // @clause:ASHOK-DEC:REQ-002: replace the current result with the binary representation
+  // @clause:ASHOK-DEC:REQ-003: keep conversion unavailable for invalid values
+  const handleBinaryConversion = useCallback(() => {
+    if (!isBinaryConversionEnabled) return;
+    const decimalValue = Number(result);
+    const binaryValue = decimalValue < 0
+      ? `-${Math.abs(decimalValue).toString(2)}`
+      : decimalValue.toString(2);
+    setResult(binaryValue);
+    setExpression(binaryValue);
+    setLastEvaluated(true);
+  }, [isBinaryConversionEnabled, result]);
+
   const handleMemory = useCallback(
     (type) => {
       const currentNum = parseFloat(result) || 0;
@@ -251,6 +271,8 @@ export default function App() {
               soundEnabled={soundEnabled}
               onBackspace={handleBackspace}
               onClear={handleClear}
+              onBinaryConversion={handleBinaryConversion}
+              binaryConversionEnabled={isBinaryConversionEnabled}
             />
             <StandardKeypad
               onDigit={handleDigit}
@@ -277,6 +299,8 @@ export default function App() {
               soundEnabled={soundEnabled}
               onBackspace={handleBackspace}
               onClear={handleClear}
+              onBinaryConversion={handleBinaryConversion}
+              binaryConversionEnabled={isBinaryConversionEnabled}
             />
             <ScientificKeypad
               onDigit={handleDigit}

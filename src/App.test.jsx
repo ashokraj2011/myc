@@ -123,6 +123,28 @@ describe('App functional regression (all modes/features unchanged)', () => {
     await user.click(soundToggle);
     expect(localStorage.getItem('apex_sound')).toBeDefined();
   });
+
+  // @ac:ASHOK-DEC:AC-001 @ac:ASHOK-DEC:AC-002 @ac:ASHOK-DEC:AC-003
+  it('converts valid decimal results to binary and disables invalid conversion', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    await user.click(screen.getByTitle('Convert to Binary'));
+    expect(getResultText(container)).toBe('10');
+
+    await clickButton(container, 'AC');
+    await clickButton(container, '4');
+    await clickButton(container, '3');
+    await user.keyboard('{enter}');
+    await user.click(screen.getByTitle('Convert to Binary'));
+    expect(getResultText(container)).toBe('101011');
+
+    await clickButton(container, 'AC');
+    await user.keyboard('1/0{enter}');
+    expect(screen.getByTitle('Convert to Binary')).toBeDisabled();
+  });
 });
 
 // Verifies WRK-1978:AC-001 and WRK-1978:AC-002: the new win11-light/win11-dark

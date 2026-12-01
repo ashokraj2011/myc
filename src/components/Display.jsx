@@ -11,6 +11,8 @@ export const Display = ({
   soundEnabled,
   onBackspace,
   onClear,
+  onBinaryConversion,
+  binaryConversionEnabled,
 }) => {
   const [copied, setCopied] = useState(false);
 
@@ -23,6 +25,8 @@ export const Display = ({
     setTimeout(() => setCopied(false), 2000);
   };
 
+  // @clause:ASHOK-DEC:REQ-001: show the shared binary conversion action
+  // @clause:ASHOK-DEC:REQ-003: reflect invalid-state disablement in the control
   return (
     <div className="calculator-display w-full flex flex-col justify-between mb-4 transition-all relative overflow-hidden">
       {/* Top Status Bar */}
@@ -79,6 +83,14 @@ export const Display = ({
             ) : (
               <Copy className="w-3.5 h-3.5" />
             )}
+          </button>
+          <button
+            onClick={onBinaryConversion}
+            disabled={!binaryConversionEnabled}
+            title="Convert to Binary"
+            className="px-2 py-1 rounded-lg u-hbg-btn-func-bg u-text-text-muted u-htext-text-main disabled:opacity-40 disabled:cursor-not-allowed font-mono text-xs"
+          >
+            BIN
           </button>
         </div>
       </div>
