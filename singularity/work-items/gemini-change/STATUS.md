@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **verification**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -16,11 +16,12 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
-| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-01T05:01:36.896Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-01T05:01:30.452Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-01T04:37:49.500Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0
 - 2026-12-01T04:36:30.366Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
@@ -35,4 +36,3 @@
 - 2026-12-01T04:31:00.170Z — **work_interval_reconciled** (implementation) by system: review; 9 changed path(s)
 - 2026-12-01T04:30:29.672Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: a2d2c2999a9a05ab56b3a63640aebb5c94731cbc1eba5e584497798a00fdc27e
 - 2026-12-01T04:26:45.464Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
-- 2026-12-01T04:21:08.655Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
