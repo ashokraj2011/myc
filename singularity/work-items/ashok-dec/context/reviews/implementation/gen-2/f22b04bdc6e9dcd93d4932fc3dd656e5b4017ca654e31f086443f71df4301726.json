@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 2,
+  "reportSha256": "f22b04bdc6e9dcd93d4932fc3dd656e5b4017ca654e31f086443f71df4301726",
+  "lifecycleEventId": "3702a583-c1b1-4b24-9c46-52338dc4e578",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "ashok-dec",
+      "phase": "implementation",
+      "generation": 2,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "7940ee1c84a310dabfc6dcbb9e746708a5c5c37eab92c95c04c38688db5c35c7"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "d947d0f6a129b517d41999625308b3af9f9543070811c11e9cd57d37cb5640a3"
+        },
+        {
+          "id": "code:src:components:Display.jsx",
+          "path": "src/components/Display.jsx",
+          "textSha256": "38eca041660bd2f1451260ee29c2b34e6830398015cd72720edf77b39f135762"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:ashok-dec:evidence:binary-2-10.png",
+          "path": "singularity/work-items/ashok-dec/evidence/binary-2-10.png",
+          "originalSha256": "ff3a389004a84999913ffdb2aade88ee26dde8a10701bc4004bba6d71cea4945",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ashok-dec/artifacts/implementation/implementation-summary.md",
+        "sha256": "e5691128a699559e14dff108fb949186938415e07c607db9b9051dcdbcc73f50"
+      },
+      "plan": {
+        "path": "singularity/work-items/ashok-dec/artifacts/planning/plan.md",
+        "sha256": "01db1fd895fb829d8a40f01258c82da2e9f76ae045312d6241db7f6a3f6c5703"
+      },
+      "evidenceSha256": "a575911b1569f43092da84346ff24361154a12ee07136ec1ed11cc774651b3c0"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:Display.jsx",
+      "code:singularity:work-items:ashok-dec:evidence:binary-2-10.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:ashok-dec:evidence:binary-2-10.png",
+        "method": "image-tool",
+        "locator": "full-screen calculator display region",
+        "observations": "The retained screenshot shows the decimal-2 expression and result as 10 in the main display, beside the BIN control."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "ASHOK-DEC:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 90,
+            "quote": "title=\"Convert to Binary\""
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 126,
+            "quote": "setResult(binaryValue);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 128,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:ashok-dec:evidence:binary-2-10.png",
+            "attestation": "The full calculator display region shows 10 as the displayed result after decimal 2 conversion."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "decimalValue.toString(2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 140,
+            "quote": "expect(getResultText(container)).toBe('101011');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 119,
+            "quote": "const isBinaryConversionEnabled ="
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 88,
+            "quote": "disabled={!binaryConversionEnabled}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 144,
+            "quote": "expect(container.querySelector('.calculator-display [title=\"Convert to Binary\"]')).toBeDisabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 124,
+            "quote": "const decimalValue = Number(result);"
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 90,
+            "quote": "title=\"Convert to Binary\""
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 124,
+            "quote": "it('converts valid decimal results to binary and disables invalid conversion', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 126,
+            "quote": "setResult(binaryValue);"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "setExpression(binaryValue);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 128,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 119,
+            "quote": "const isBinaryConversionEnabled ="
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 88,
+            "quote": "disabled={!binaryConversionEnabled}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 144,
+            "quote": "expect(container.querySelector('.calculator-display [title=\"Convert to Binary\"]')).toBeDisabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-004",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 128,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:ashok-dec:evidence:binary-2-10.png",
+            "attestation": "The full calculator display region shows 10 as the displayed result after decimal 2 conversion."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "ASHOK-DEC-USE-DUPLICATE-BIN",
+        "severity": "blocking",
+        "check": "use",
+        "use": "breaks-use",
+        "runtimeFinding": "duplicate-bin-control",
+        "clauseId": "ASHOK-DEC:REQ-001",
+        "sourceId": "code:src:components:Display.jsx",
+        "line": 96,
+        "quote": "title=\"Convert to Binary\"",
+        "message": "The shared display contains a duplicate BIN button: the two adjacent button blocks both expose the same title and callback, so callers and users can encounter two identical conversion controls instead of the one action required."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T14:06:31.930Z",
+  "recordSha256": "58e5afa1e419eb6295d9042d73eb7fd8d6d529c1d01407eb61dafc20dbfaa2c8"
+}
