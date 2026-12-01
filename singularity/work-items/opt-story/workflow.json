@@ -3933,6 +3933,14 @@
       "event": "instruction_accounted",
       "phase": "implementation",
       "detail": "Instruction 1 of implementation: accounted for as a question: answered, nothing to change."
+    },
+    {
+      "at": "2026-12-01T09:53:00.006Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "instruction_accounted",
+      "phase": "implementation",
+      "detail": "Instruction 2 of implementation: within the plan: OPT-STORY:AC-001."
     }
   ],
   "measurement": {
@@ -6031,6 +6039,140 @@
         },
         "createdAt": "2026-12-01T09:52:49.211Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "73f2463e-c3e0-4cb6-aab9-967fafd363da",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "action": "instruction-account",
+          "instruction": 2,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T09:53:00.052Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "73f2463e-c3e0-4cb6-aab9-967fafd363da",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T09:53:00.006Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "73f2463e-c3e0-4cb6-aab9-967fafd363da",
+          "lifecyclePayload": {
+            "action": "instruction-account",
+            "decision": null,
+            "instruction": 2,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "73f2463e-c3e0-4cb6-aab9-967fafd363da",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "action": "instruction-account",
+              "instruction": 2,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T09:53:00.052Z"
+          }
+        },
+        "createdAt": "2026-12-01T09:53:00.059Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -6304,6 +6446,23 @@
         "agent": "developer"
       },
       "at": "2026-12-01T09:52:49.150Z"
+    },
+    {
+      "id": "IAC-002",
+      "phase": "implementation",
+      "instruction": 2,
+      "generation": 1,
+      "as": "within-plan",
+      "clauses": [
+        "OPT-STORY:AC-001"
+      ],
+      "departure": null,
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "at": "2026-12-01T09:53:00.006Z"
     }
   ]
 }
