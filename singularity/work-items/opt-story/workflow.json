@@ -8121,6 +8121,14 @@
       "event": "source_review_submitted",
       "phase": "release",
       "detail": "0462a03b83532d06e4d168f4d3ec386a307c2ce9df15f14489c3d13e0140516b"
+    },
+    {
+      "at": "2026-12-01T13:00:03.432Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "upstream_issue_raised",
+      "phase": "release",
+      "detail": "UPI-002 against implementation (release-review-v1): Review of release version 1, a document SFlow wrote from implementation s records: D-004, The release calls REQ-001 matched without disclosing this limit on the non-negative whole-number scope. The implementation upstream issue UPI-001 records acceptance of this risk that decision does not amend the specification generation 1 Q-002 answer or make the guarded values convertible. / R-001, The release marks OPT-STORY:REQ-001 matched and says no clause is partial or deviated, but input:implementation line 19 says the allocation guard rejects values expanding beyond one million decimal digits. Specification generation 1 Q-002 settled support for non-negative whole numbers including zero, so those rejected values expose a gap in the unqualified matched verdict. Implementatio"
     }
   ],
   "measurement": {
@@ -8833,7 +8841,7 @@
       "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
       "id": "WT-ca80c661c259db5cff266b706c9b8a993725a4b8e95c7e50561fe88971da56e3",
       "inputSha256": "6d52de2566c4243687c64613cd92fc9bb5351f08262d929e8c7b068de2986c1a",
-      "revision": 5,
+      "revision": 6,
       "state": "complete",
       "continuations": 0,
       "maximumContinuations": 2,
@@ -8855,11 +8863,11 @@
         {
           "kind": "retained-review",
           "inputSha256": "6d52de2566c4243687c64613cd92fc9bb5351f08262d929e8c7b068de2986c1a",
-          "fingerprint": "a25affcb18687956f7821a409c2a76197976ad7a9a65e4cc51193553face59a0"
+          "fingerprint": "0462a03b83532d06e4d168f4d3ec386a307c2ce9df15f14489c3d13e0140516b"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "9f767f883ee86341ba6259615904a4eb65e6de893e5c6a18110656ff5b914260"
+      "recordSha256": "20fb03d997212ccfc3c6f22cf0d4f167fb2dffe55f9bf5187510d9a3d8e4f753"
     }
   },
   "publicationProjections": [
@@ -15083,6 +15091,137 @@
         },
         "createdAt": "2026-12-01T12:59:35.842Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "8a67a57a-2fc0-43c7-b0da-70f3c278f538",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-002"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T13:00:02.469Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "8a67a57a-2fc0-43c7-b0da-70f3c278f538",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T13:00:03.432Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "8a67a57a-2fc0-43c7-b0da-70f3c278f538",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-002"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "8a67a57a-2fc0-43c7-b0da-70f3c278f538",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-002"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T13:00:02.469Z"
+          }
+        },
+        "createdAt": "2026-12-01T13:00:02.474Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -15816,6 +15955,64 @@
       "authored": "human",
       "agent": "qa",
       "at": "2026-12-01T12:52:50.891Z"
+    },
+    {
+      "id": "UPI-002",
+      "phase": "implementation",
+      "raisedIn": {
+        "phase": "release",
+        "status": "in_progress",
+        "generation": 1
+      },
+      "about": "release-review-v1",
+      "problem": "Review of release version 1, a document SFlow wrote from implementation s records: D-004, The release calls REQ-001 matched without disclosing this limit on the non-negative whole-number scope. The implementation upstream issue UPI-001 records acceptance of this risk that decision does not amend the specification generation 1 Q-002 answer or make the guarded values convertible. / R-001, The release marks OPT-STORY:REQ-001 matched and says no clause is partial or deviated, but input:implementation line 19 says the allocation guard rejects values expanding beyond one million decimal digits. Specification generation 1 Q-002 settled support for non-negative whole numbers including zero, so those rejected values expose a gap in the unqualified matched verdict. Implementatio",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 3,
+      "producerArtifacts": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "e2e/binary.pw.js",
+          "sha256": "2f2a2b719620b961efe5e9b1d23a9ef5f4da1f78924edf5cd1c82c41f674523c"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6"
+        },
+        {
+          "path": "package.json",
+          "sha256": "b56bad091f17168f950a71dee2ef55745f3249f56bc69f1e355565d6edda9cfe"
+        },
+        {
+          "path": "playwright.config.js",
+          "sha256": "00a53dd4e67666f855119d70d84970b0bd81f966b14fb9d8b2ebf9b22ce01198"
+        },
+        {
+          "path": "singularity/work-items/opt-story/artifacts/implementation/implementation-summary.md",
+          "sha256": "89b9d2364e3c67fa14bf5f46a566bf514377ddcebcc3a4f1dddba01897bd75db"
+        },
+        {
+          "path": "src/App.jsx",
+          "sha256": "26dcd316d699e7e15673f0f9fbeee2b3492813073d4927dd2e16755010b20134"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "b458de0acd0c48230250a1c5ce86bbb23916e678b5d37b7816c7e63d0ea72d49"
+        },
+        {
+          "path": "src/components/StandardKeypad.jsx",
+          "sha256": "1d58c5ab7964b21e43e0bc5fa1f305d56f39f1aa93f253815ea1cdf76d62ffb2"
+        }
+      ],
+      "source": null,
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "qa",
+      "at": "2026-12-01T13:00:03.432Z"
     }
   ],
   "upstreamIssueDecisions": [
