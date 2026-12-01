@@ -1,0 +1,157 @@
+{
+  "clauses": [
+    {
+      "anchor": "[GEMINI-CHANGE:REQ-001]",
+      "body": "The plotter must plot valid 2D Cartesian expressions entered by a public visitor. *(S1)*",
+      "bodySha256": "08ac6763c232c89114dafc6d55ccfcb64b0d011d398f2af85dfe0382888e007b",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:REQ-001",
+      "namespace": "GEMINI-CHANGE",
+      "number": 1,
+      "source": {
+        "line": 209,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:REQ-002]",
+      "body": "The plotter must plot `x^2 + y^2 = 36` with center `(0, 0)` and radius 6 units. [scope:SRI-15d4e5bd263a] *(S1, S2)*",
+      "bodySha256": "52d74b999cd0bf824e9a8f65fbeee1549b771dc3f24a08882d4447dd80b3469c",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:REQ-002",
+      "namespace": "GEMINI-CHANGE",
+      "number": 2,
+      "source": {
+        "line": 210,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:REQ-003]",
+      "body": "The plotter must accept no more than 10 expressions and no expression longer than 500 characters; the eleventh expression and over-length expressions must leave the existing graph unchanged. *(S1)*",
+      "bodySha256": "cf545ac3081bf316653c094ec2c45dfcbb20872dcf8b9e2d48f935cd837fdcaf",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:REQ-003",
+      "namespace": "GEMINI-CHANGE",
+      "number": 3,
+      "source": {
+        "line": 211,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:REQ-004]",
+      "body": "The plotter must be available to public visitors without a sign-in requirement. *(S1)*",
+      "bodySha256": "2487194232ac20e64fb9776718f0c54604fec9963057da7052829097599e6ba0",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:REQ-004",
+      "namespace": "GEMINI-CHANGE",
+      "number": 4,
+      "source": {
+        "line": 212,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-003",
+        "methods": [
+          "inspection"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:AC-001]",
+      "body": "When a public visitor enters `x^2 + y^2 = 36`, the rendered browser graph is visually verified to show an origin-centered circle with radius 6 units. *(S2)*",
+      "bodySha256": "3aa56003e0e30a5b8b4b096a757dbab45cde10fcf4decba759e67de847ead4fa",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:AC-001",
+      "namespace": "GEMINI-CHANGE",
+      "number": 1,
+      "source": {
+        "line": 214,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:AC-002]",
+      "body": "A Playwright test enters `x^2 + y^2 = 36` and verifies that the rendered circle is centered at `(0, 0)` and has radius 6 units. [scope:SRI-15d4e5bd263a] *(S2)*",
+      "bodySha256": "ced26979f584fc9c9f78f42a4e565d86e7c4cd488a6376f428f5e194a23561d4",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:AC-002",
+      "namespace": "GEMINI-CHANGE",
+      "number": 2,
+      "source": {
+        "line": 215,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEMINI-CHANGE:AC-003]",
+      "body": "Inspection of the public plotter entry point confirms that no sign-in step is required. *(S1)*",
+      "bodySha256": "fd41b02b30deec408314225ee45f98a6d720c01d64f415638ea9d9f46052dbc3",
+      "dependsOn": [],
+      "id": "GEMINI-CHANGE:AC-003",
+      "namespace": "GEMINI-CHANGE",
+      "number": 3,
+      "source": {
+        "line": 216,
+        "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEMINI-CHANGE:AC-003",
+        "methods": [
+          "inspection"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "af06cd3def496aaae553a6e9bcacfa5f8eacafb43b4aac5e035ac13d2e0b7a7e",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 10177,
+    "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md",
+    "sha256": "10dcf3ef40ae40271b8ef80f27799194a38a2d6ff08c380c8f888b465b3f1d12"
+  },
+  "workId": "gemini-change"
+}

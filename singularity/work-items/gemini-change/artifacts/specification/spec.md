@@ -4,27 +4,51 @@
   "workId": "gemini-change",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "19d07327a96661707a530e18ba43f59c9198d229b23240c8872860c65eddd57e",
+      "bytes": 11595
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-01T03:43:52.246Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "d74b39932d15e27b0d3c78f04fd1459d193bb36b",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/gemini-change/context/clarifications-specification-gen1.json",
+    "sha256": "6db7dabeb17c8f8685f910d988ee4a9ab409fbe2b47ce6e58de7232c717dad00",
+    "promptSha256": "d083e1c9037d5802c33600efbd18576dee5e62c169b7648cb8d825c4f5692b81",
+    "responses": 5,
+    "markers": [],
+    "recordedAt": "2026-12-01T02:49:41.617Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/gemini-change/telemetry/specification-gen1.json",
+      "sha256": "066a3c72f37db71e10ba61686605182cee7aaee411d9d4c717e95846c29b1bfb",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 29482,
+        "estimatedTokens": 7371,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 29482,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-01T03:43:52.246Z",
+      "completedAt": "2026-12-01T03:43:52.246Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,121 @@
 
 # Specification — gemini-change
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+The change provides a 2D Cartesian graph plotter for public visitors. It must plot 2D expressions, including the origin-centered circle `x^2 + y^2 = 36`, and prove the circle with both Playwright and visual verification. The plotter supports at most 10 expressions, each containing at most 500 characters. Authentication, exports, polar and parametric graphing, and additional graphing features are out of scope.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+| Actor | Authority |
+|---|---|
+| Public visitor | May open the plotter and enter expressions to plot; no account or elevated authority is required. |
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Plot a valid Cartesian expression
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Public visitor
+**Context:** The plotter is open and no expression has been entered yet.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the public visitor is viewing an empty plot
+  **When** the visitor enters a valid 2D Cartesian expression
+  **Then** the expression is represented on the graph
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+- **Given** a valid expression is already plotted
+  **When** the visitor enters an expression longer than 500 characters or attempts to add an eleventh expression
+  **Then** the expression is not plotted and the existing graph remains unchanged
 
-### S2 — <the next situation>
+### S2 — Verify the origin-centered radius-6 circle
 
 **Priority:** P2
+**Actor:** Public visitor
+**Context:** The plotter is open and supports Cartesian expressions.
 
-- **Given** … **When** … **Then** …
+- **Given** the origin-centered circle expression `x^2 + y^2 = 36`
+  **When** the public visitor enters it and the plot is rendered
+  **Then** the browser displays a circle whose center is at the origin and whose radius is 6 units
+
+- **Given** a Playwright test has loaded the plotter
+  **When** the test enters `x^2 + y^2 = 36` and observes the rendered graph
+  **Then** the test verifies the circle is centered at the origin and has radius 6 units
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** Before any expression is entered, the plotter is available with no expression and no plotted graph result.
+- **Failure:** When an expression is invalid or exceeds the 500-character limit, it is not added to the plot and the existing graph remains unchanged.
+- **Partial:** When the plotter already contains expressions and an eleventh valid expression is attempted, none of the existing expressions is removed or replaced.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `GEMINI-CHANGE:REQ-001` | S1 | TODO |
-| `GEMINI-CHANGE:REQ-002` | S2 | TODO |
-| `GEMINI-CHANGE:AC-001` | S1 | TODO |
+| `GEMINI-CHANGE:REQ-001` | S1 | success |
+| `GEMINI-CHANGE:REQ-002` | S1 | boundary |
+| `GEMINI-CHANGE:REQ-002` | S2 | success |
+| `GEMINI-CHANGE:REQ-003` | S1 | boundary |
+| `GEMINI-CHANGE:REQ-004` | S1 | success |
+| `GEMINI-CHANGE:AC-001` | S2 | success |
+| `GEMINI-CHANGE:AC-002` | S2 | success |
+| `GEMINI-CHANGE:AC-003` | S1 | success |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+A public visitor may view the plotter and add expressions within the configured limits. No identity or permission check is required. There is no authenticated-only or administrative action in this change.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+- The plotter accepts at most 10 expressions. Attempting to add an expression when 10 are already present leaves the existing expressions unchanged and does not add the eleventh.
+- An expression may contain at most 500 characters. At 500 characters it is accepted subject to validity; beyond 500 characters it is not added.
+- The circle acceptance case is a 2D Cartesian expression with center `(0, 0)` and radius 6.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- The plotter must plot valid 2D Cartesian expressions entered by a public visitor. *(S1)* [GEMINI-CHANGE:REQ-001]
+- The plotter must plot `x^2 + y^2 = 36` with center `(0, 0)` and radius 6 units. [scope:SRI-15d4e5bd263a] *(S1, S2)* [GEMINI-CHANGE:REQ-002]
+- The plotter must accept no more than 10 expressions and no expression longer than 500 characters; the eleventh expression and over-length expressions must leave the existing graph unchanged. *(S1)* [GEMINI-CHANGE:REQ-003]
+- The plotter must be available to public visitors without a sign-in requirement. *(S1)* [GEMINI-CHANGE:REQ-004]
 
-- <requirement>. *(S1)* [GEMINI-CHANGE:REQ-001]
-- <requirement>. *(S1, S2)* [GEMINI-CHANGE:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [GEMINI-CHANGE:AC-001]
+- When a public visitor enters `x^2 + y^2 = 36`, the rendered browser graph is visually verified to show an origin-centered circle with radius 6 units. *(S2)* [GEMINI-CHANGE:AC-001]
+- A Playwright test enters `x^2 + y^2 = 36` and verifies that the rendered circle is centered at `(0, 0)` and has radius 6 units. [scope:SRI-15d4e5bd263a] *(S2)* [GEMINI-CHANGE:AC-002]
+- Inspection of the public plotter entry point confirms that no sign-in step is required. *(S1)* [GEMINI-CHANGE:AC-003]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `GEMINI-CHANGE:REQ-001` | TODO | - |
-| `GEMINI-CHANGE:REQ-002` | TODO | - |
-| `GEMINI-CHANGE:AC-001` | TODO | `GEMINI-CHANGE:AC-001` |
+| `GEMINI-CHANGE:REQ-001` | test, visual | `GEMINI-CHANGE:AC-001` |
+| `GEMINI-CHANGE:REQ-002` | test, visual | `GEMINI-CHANGE:AC-001` |
+| `GEMINI-CHANGE:REQ-003` | test | - |
+| `GEMINI-CHANGE:REQ-004` | inspection | `GEMINI-CHANGE:AC-003` |
+| `GEMINI-CHANGE:AC-001` | test, visual | `GEMINI-CHANGE:AC-001` |
+| `GEMINI-CHANGE:AC-002` | test | `GEMINI-CHANGE:AC-002` |
+| `GEMINI-CHANGE:AC-003` | inspection | `GEMINI-CHANGE:AC-003` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[GEMINI-CHANGE:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+No additional non-functional requirements are established by the pinned request or recorded clarification.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+- None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+- The external Desmos reference demonstrates the style of graph plotter requested, but the implementation details and live page behavior are not assumed because no supporting export was attached.
+- “Palyright” in the pinned acceptance text is interpreted as Playwright and requires automated browser verification for the radius-6 circle.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+- Authentication or account roles
+- Polar and parametric graphing
+- Export or download of plotted graphs
+- Administrative controls
+- Limits or features beyond the recorded 10-expression and 500-character boundaries
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+- `DOC-001 — plot`: External reference at https://www.desmos.com/calculator?lang=en. Its live content was not fetched or treated as a pinned export.
+- Pinned Story source: `singularity/work-items/gemini-change/source.json`, SHA-256 `688e27fc2d8118d704a8bda37dd04ee8d216d5d48d8d64bf5055d8f1056a88a3`.
+
