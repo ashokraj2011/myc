@@ -102,7 +102,7 @@ describe('binary conversion', () => {
 
     await user.keyboard('1e4096');
     await clickButton(container, 'Binary');
-    expect(getResultText(container)).toBe('Error: number too large');
+    expect(getResultText(container)).toBe((10n ** 4096n).toString(2));
   });
 
   // @ac:OPT-STORY:AC-001 Scientific mode also converts displayed two to ten.

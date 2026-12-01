@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"6 files and 3 functions changed, 7 tests; SFlow's run: 41 passed.","steps":["implementation@2"]} -->
+<!-- singularity-flow:change-story {"summary":"6 files and 3 functions changed, 7 tests; SFlow's run: 41 passed.","steps":["implementation@3"]} -->
 # What this change does: opt-story, "gemin (copy)"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -72,4 +72,4 @@ Removed: nothing.
 - New test "bounds exponent expansion without losing valid zeros or manageable numbers"
 - New test "provides conversion in scientific mode", covers `OPT-STORY:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 2): 41 passed.
+SFlow ran them on the delivered code (Implementation version 3): 41 passed.

@@ -37,10 +37,11 @@ const toBinary = (value) => {
       digits = digits.slice(0, -decimalPlaces);
     }
   } else {
-    if (digits.replace(/^0+/, '').length + scale > 4096) return 'Error: number too large';
+    if (digits.replace(/^0+/, '').length + scale > 1_000_000) {
+      return 'Error: number too large';
+    }
     digits += '0'.repeat(scale);
   }
-  if (digits.replace(/^0+/, '').length > 4096) return 'Error: number too large';
   return BigInt(digits).toString(2);
 };
 

@@ -4,7 +4,7 @@
   "workId": "opt-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 2,
+  "generation": 3,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "b03ef69bd321302978219526381ad6fe74bf67e3c5edc78ac7f5ca68107603b0",
-      "bytes": 2958
+      "sha256": "556a2fa4fe5530648314488b57e3b8d4fc4107ed890a942add63d8354e1afc38",
+      "bytes": 2912
     },
-    "generation": 2,
-    "publishedAt": "2026-12-01T11:58:09.678Z"
+    "generation": 3,
+    "publishedAt": "2026-12-01T12:06:59.991Z"
   },
-  "sourceCommit": "dc717e763fe5bfacfbe62dc116d6dd2a40d89e12",
+  "sourceCommit": "c2154728fe5e505b84c4dd4d0548c29268872e77",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 2,
-    "path": "singularity/work-items/opt-story/context/inputs-implementation-gen2.json",
-    "sha256": "5b5cc84ad4aee4250886adc551713aae91b0b8664cfd1447d0f452d34b4f3aa1",
+    "generation": 3,
+    "path": "singularity/work-items/opt-story/context/inputs-implementation-gen3.json",
+    "sha256": "983298c193375a77af416bbb79d37ffe912e3e6d7ba691258fc755c739cfbcc8",
     "renderedSha256": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b",
     "mode": "enforce"
   },
@@ -112,6 +112,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 3,
+      "path": "singularity/work-items/opt-story/telemetry/implementation-gen3.json",
+      "sha256": "a4b885192e8b15c3d8454353c5f3fc65422f77bf87cabff724ead054a07b92f3",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 30463,
+        "estimatedTokens": 7616,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 30463,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -157,6 +177,27 @@
       "completedAt": "2026-12-01T11:58:09.678Z",
       "agent": "developer",
       "generation": 2
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-01T12:06:59.991Z",
+      "completedAt": "2026-12-01T12:06:59.991Z",
+      "agent": "developer",
+      "generation": 3
     }
   ],
   "sequenceOverrides": [],
@@ -184,7 +225,7 @@ None: this Story pinned no constitution.
 - `e2e/binary.pw.js` exercises entering and evaluating 2, activating Binary, and observing 10 in the display; it binds `OPT-STORY:REQ-001` and `OPT-STORY:AC-001`.
 - `.nvmrc` selects Node 22 for verification because the newer local Node runtime does not provide the expected test `localStorage` behavior. PAM-002 added it to the plan as a supporting build-configuration change; it is not product code.
 - For an unfinished entry the expression is converted; after evaluation or history recall the result is converted. Grouping separators and scientific notation in evaluated results are interpreted as decimal values.
-- To prevent unbounded allocation, conversion reports `Error: number too large` beyond 4096 significant decimal digits; zero remains valid regardless of exponent. Departure DEP-002 records that the approved specification sets no maximum and requires a person's decision before approval.
+- Conversion uses exact integer arithmetic without a 4096-significant-digit maximum. An implementation allocation guard rejects values that would expand beyond one million resulting decimal digits; zero remains valid regardless of exponent.
 
 ### Changes outside the plan
 
