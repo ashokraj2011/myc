@@ -3,10 +3,10 @@
 > Deterministic code explanation stored by Singularity Flow. Observe-only evidence — does not replace human review or approval authority.
 
 - **Story:** opt-story
-- **Phase:** verification
+- **Phase:** release
 - **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
-- **Explanation digest:** `sha256:f01685a23e7a4332d7d3835ee304c39ea07a04b267bc3a2cae549d1cf720ebce`
-- **Change units:** 23 total (0 explained, 23 unexplained; 271 SFlow internal files hidden)
+- **Explanation digest:** `sha256:cdcccd6088523cd939d3974d6b1250f6b2f3f7ad42a042b282561a4b90b357e2`
+- **Change units:** 23 total (0 explained, 23 unexplained; 286 SFlow internal files hidden)
 
 ## Evidence Availability
 
