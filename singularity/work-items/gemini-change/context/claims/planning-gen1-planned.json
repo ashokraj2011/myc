@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-01T04:15:03.336Z",
+  "claims": {
+    "GEMINI-CHANGE:AC-001": {
+      "expectedPaths": [
+        "singularity/work-items/gemini-change/evidence/circle-radius-6.png"
+      ],
+      "tests": [
+        "e2e/grapher-circle.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Retained screenshot shows the rendered 2D Cartesian graph for `x^2 + y^2 = 36` centered at `(0, 0)` with radius 6 units"
+    },
+    "GEMINI-CHANGE:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "e2e/grapher-circle.spec.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Playwright test loads the plotter, enters `x^2 + y^2 = 36`, and asserts plotted circle geometry centered at `(0, 0)` with radius 6 units"
+    },
+    "GEMINI-CHANGE:AC-003": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "GEMINI-CHANGE:AC-003",
+      "deviation": null,
+      "fulfillment": "existing",
+      "observableResult": "Inspection of `src/App.jsx` and `src/components/FunctionGrapher.jsx` confirms public visitors reach the plotter with no sign-in step"
+    },
+    "GEMINI-CHANGE:REQ-001": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx",
+        "src/utils/graphPlotter.js"
+      ],
+      "tests": [
+        "e2e/grapher-circle.spec.js",
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Public visitor enters a valid 2D Cartesian expression and sees it plotted on the graph"
+    },
+    "GEMINI-CHANGE:REQ-002": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx",
+        "src/utils/graphPlotter.js"
+      ],
+      "tests": [
+        "e2e/grapher-circle.spec.js",
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Entering `x^2 + y^2 = 36` renders a circle centered at `(0, 0)` with radius 6 units"
+    },
+    "GEMINI-CHANGE:REQ-003": {
+      "expectedPaths": [
+        "src/components/FunctionGrapher.jsx",
+        "src/utils/graphPlotter.js"
+      ],
+      "tests": [
+        "src/components/FunctionGrapher.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Plotter accepts up to 10 expressions of up to 500 characters and leaves existing expressions and graph unchanged when an 11th or >500-character expression is entered"
+    },
+    "GEMINI-CHANGE:REQ-004": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/FunctionGrapher.jsx"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "GEMINI-CHANGE:AC-003",
+      "deviation": null,
+      "fulfillment": "existing",
+      "observableResult": "Public visitor opens the plotter directly without authentication"
+    }
+  },
+  "supportingFiles": [
+    "package-lock.json",
+    "package.json",
+    "playwright.config.js",
+    "vite.config.js"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "package-lock.json",
+      "class": "dependency-lock",
+      "reason": "locks `@playwright/test` dependency tree"
+    },
+    {
+      "path": "package.json",
+      "class": "build-configuration",
+      "reason": "adds `@playwright/test` devDependency and `test:e2e` script for running Playwright tests"
+    },
+    {
+      "path": "playwright.config.js",
+      "class": "build-configuration",
+      "reason": "configures Playwright webServer (Vite) and output directory (`test-results/`)"
+    },
+    {
+      "path": "vite.config.js",
+      "class": "build-configuration",
+      "reason": "excludes `e2e/**` from Vitest discovery so `npm test` runs only unit/component tests"
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "GEMINI-CHANGE:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "circle-e2e",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "e2e/grapher-circle.spec.js"
+          },
+          "requiredAssurance": "exact-local-observed"
+        },
+        {
+          "slot": "circle-plot",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Rendered 2D Cartesian graph showing x^2 + y^2 = 36 centered at (0, 0) with radius 6"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEMINI-CHANGE:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "playwright-circle",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "e2e/grapher-circle.spec.js"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEMINI-CHANGE:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "public-entry",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.jsx"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "gemini-change",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/gemini-change/artifacts/planning/plan.md",
+    "sha256": "b3345812244e426ae78cd0f662443998563e4968873517a001de9b6ba9ceda07",
+    "bytes": 19235
+  }
+}
