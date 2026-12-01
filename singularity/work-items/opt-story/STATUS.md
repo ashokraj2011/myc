@@ -20,6 +20,8 @@
 
 ## Recent history
 
+- 2026-12-01T12:50:10.642Z — **version_opened** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent qa: version 2 opened (review-corrections) settled for the person (STL-005; only the reviewer had seen version 1)
+- 2026-12-01T12:50:10.642Z — **decision_settled** (verification) by ashokraj2011 · agent qa: STL-005 (review-corrections) settled by SFlow: Started version 2 of verification to fix the review's findings on version 1
 - 2026-12-01T12:29:13.860Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 6a04d1f0414a57b3561a82bdac1b44e626292f08bbd2c052b274c50cbc82ca89
 - 2026-12-01T12:27:36.939Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
 - 2026-12-01T12:23:46.465Z — **phase-approved-automatically** (convergence) by sflow-approved-automatically: approved automatically: the convergence check found every requirement delivered and nothing to decide; its checks passed; nothing was open for it; advanced to verification
@@ -33,5 +35,3 @@
 - 2026-12-01T12:10:24.933Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 625f1e8b15123f05f21dcd632dab19ba8111167f2435222c6efe2c433363ce7c
 - 2026-12-01T12:07:00.104Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-12-01T12:04:27.465Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (review-corrections) on the person's yes (question-tool)
-- 2026-12-01T12:04:28.673Z — **work_interval_started** (implementation) by system: baseline 9184db046a30 at 660aed38e6fd
-- 2026-12-01T12:00:35.486Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 54df8a4eff269de2e6b22e9355c019d7ec084929cd2d0b518fb3c8a504f42d0e
