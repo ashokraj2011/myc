@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-12-01T11:38:29.280Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-002 (finding): src/App.jsx carries the fix for F-002 from the findings register. Protect the browser from impractically large output by showing an explicit size error when exact conversion would exceed 4096 significant decimal digits; the approved specification sets no numeric maximum.
 - 2026-12-01T11:36:59.846Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-002; only the reviewer had seen version 1)
 - 2026-12-01T11:36:59.846Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
 - 2026-12-01T11:37:00.776Z — **work_interval_started** (implementation) by system: baseline 025a7414bf50 at 14c61e6902cb
@@ -33,4 +34,3 @@
 - 2026-12-01T09:21:25.950Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-01T09:20:32.159Z — **work_interval_started** (implementation) by system: baseline 56f1e8c0c30a at df4561307758
 - 2026-12-01T09:20:32.142Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
-- 2026-12-01T09:19:09.397Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts

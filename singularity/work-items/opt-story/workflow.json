@@ -6005,6 +6005,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 2 opened (review-corrections) settled for the person (STL-002; only the reviewer had seen version 1)"
+    },
+    {
+      "at": "2026-12-01T11:38:29.280Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_recorded",
+      "phase": "implementation",
+      "detail": "DEP-002 (finding): src/App.jsx carries the fix for F-002 from the findings register. Protect the browser from impractically large output by showing an explicit size error when exact conversion would exceed 4096 significant decimal digits; the approved specification sets no numeric maximum."
     }
   ],
   "measurement": {
@@ -6283,6 +6291,28 @@
       ],
       "blockedCode": null,
       "recordSha256": "f879bda40a8082efe22108eac3be57e5877999923880b81f9f1304e95524ac0b"
+    },
+    "WT-18dacce085b0e7b83506c8e6c95d295211f4f4e6abfb75c5a4ff223d3f401ff5": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "opt-story",
+      "phaseId": "implementation",
+      "generation": 2,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
+      "id": "WT-18dacce085b0e7b83506c8e6c95d295211f4f4e6abfb75c5a4ff223d3f401ff5",
+      "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
+      "revision": 1,
+      "state": "validate-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [],
+      "blockedCode": null,
+      "recordSha256": "43a0e35231e46f7e97d30890a40197ca6ea2b2d7aab2289d8d4c82600960d12a"
     }
   },
   "publicationProjections": [
@@ -8867,6 +8897,143 @@
         },
         "createdAt": "2026-12-01T11:36:59.887Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "e16f4426-760f-491e-b5a1-eb774991dd00",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-002"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T11:38:29.316Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "e16f4426-760f-491e-b5a1-eb774991dd00",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T11:38:29.280Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "e16f4426-760f-491e-b5a1-eb774991dd00",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-002"
+            ]
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "e16f4426-760f-491e-b5a1-eb774991dd00",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-002"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T11:38:29.316Z"
+          }
+        },
+        "createdAt": "2026-12-01T11:38:29.320Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -9091,6 +9258,43 @@
       },
       "supersedes": null,
       "at": "2026-12-01T09:26:48.359Z"
+    },
+    {
+      "id": "DEP-002",
+      "kind": "finding",
+      "phase": "implementation",
+      "generation": 2,
+      "paths": [
+        "src/App.jsx"
+      ],
+      "contentHashes": {
+        "src/App.jsx": "c272dcf15836560736ea5196cb45da65fc3c4fd367cc7d96ff5cf81dc3650424"
+      },
+      "baseHashes": {
+        "src/App.jsx": "88a74975e8da6b2b0c92423198be9419f2e1bbe614f8902d6d025ac9b17bc915"
+      },
+      "target": {
+        "phase": "planning",
+        "generation": 1,
+        "sha256": "4419928d847afe545097bdfcec529800210d4d7151dc55aee69c295572982c2c",
+        "path": "singularity/work-items/opt-story/artifacts/planning/plan.md"
+      },
+      "diff": null,
+      "clauses": [
+        "OPT-STORY:REQ-001"
+      ],
+      "reason": "Protect the browser from impractically large output by showing an explicit size error when exact conversion would exceed 4096 significant decimal digits; the approved specification sets no numeric maximum.",
+      "findings": [
+        "F-002"
+      ],
+      "recordedBy": "agent",
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "supersedes": null,
+      "at": "2026-12-01T11:38:29.280Z"
     }
   ],
   "planAmendments": [
