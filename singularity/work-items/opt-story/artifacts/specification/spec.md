@@ -4,27 +4,51 @@
   "workId": "opt-story",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "c17a2ffcf0c15076e1fac8ae67963a45e298f9ed79a5ce1394f4961d229c21cc",
+      "bytes": 9785
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-01T09:13:36.927Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "bdb1888568f1ef812a73ec10678d54fd8bbba689",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/opt-story/context/clarifications-specification-gen1.json",
+    "sha256": "012d18570ffa24d6843e4a06e8c2e611a750a603e3c9deda5ba030e7f2afccbc",
+    "promptSha256": "9a4606af43de69a8c005d702224ad4a8f62b2839db4ac0c0e11e4e3421f3c9de",
+    "responses": 3,
+    "markers": [],
+    "recordedAt": "2026-12-01T09:12:39.927Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/opt-story/telemetry/specification-gen1.json",
+      "sha256": "6fd1f3ffd74f0f5b3200f6ea1c6e281716d40edc7a6cce89213d14bc4ea1403f",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 28148,
+        "estimatedTokens": 7037,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 28148,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-01T09:13:36.927Z",
+      "completedAt": "2026-12-01T09:13:36.927Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,114 @@
 
 # Specification — opt-story
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+Add a binary conversion button for a calculator user. It converts the current displayed non-negative whole number and displays its binary representation in the same display. Invalid or unsupported input produces an error. Playwright coverage must demonstrate that 2 converts to 10. Negative and fractional conversions are outside the supported domain.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+The calculator user can enter a value and invoke the binary conversion button. No new roles or permissions are specified.
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Convert a displayed whole number
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Calculator user
+**Context:** The calculator displays a non-negative whole number.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the display contains 2
+  **When** the user activates the binary conversion button
+  **Then** the same display shows 10.
+- **Given** the display contains 5
+  **When** the user activates the binary conversion button
+  **Then** the same display shows 101.
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+### S2 — Convert zero
 
-### S2 — <the next situation>
+**Priority:** P1
 
-**Priority:** P2
+- **Given** the display contains 0
+  **When** the user activates the binary conversion button
+  **Then** the same display shows 0.
 
-- **Given** … **When** … **Then** …
+### S3 — Reject invalid or unsupported input
+
+**Priority:** P1
+
+- **Given** the display contains a negative number
+  **When** the user activates the binary conversion button
+  **Then** an error is shown.
+- **Given** the display contains a fractional number
+  **When** the user activates the binary conversion button
+  **Then** an error is shown.
+- **Given** the display contains an invalid value
+  **When** the user activates the binary conversion button
+  **Then** an error is shown.
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** An empty display is invalid input and results in an error when conversion is requested.
+- **Failure:** Invalid, negative, or fractional input produces an error; its wording is not prescribed.
+- **Partial:** Not applicable: this is a single conversion action.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `OPT-STORY:REQ-001` | S1 | TODO |
-| `OPT-STORY:REQ-002` | S2 | TODO |
-| `OPT-STORY:AC-001` | S1 | TODO |
+| `OPT-STORY:REQ-001` | S1 | success |
+| `OPT-STORY:REQ-001` | S2 | boundary |
+| `OPT-STORY:REQ-002` | S3 | failure |
+| `OPT-STORY:AC-001` | S1 | success |
+| `OPT-STORY:AC-002` | S2 | boundary |
+| `OPT-STORY:AC-003` | S3 | failure |
+| `OPT-STORY:AC-004` | S1 | success |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+Calculator users may invoke conversion. No additional permission or role is specified for this action.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+Zero is included. Negative numbers, fractional numbers and invalid values are outside the supported input domain and produce an error. The Story specifies no numeric maximum or timeout.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- A binary conversion button converts the currently displayed non-negative whole number to base two and shows the result in the same calculator display. *(S1, S2)* [OPT-STORY:REQ-001]
+- Invoking the conversion button on invalid or unsupported input shows an error. *(S3)* [OPT-STORY:REQ-002]
 
-- <requirement>. *(S1)* [OPT-STORY:REQ-001]
-- <requirement>. *(S1, S2)* [OPT-STORY:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [OPT-STORY:AC-001]
+- A Playwright test exercises the button with displayed input 2 and verifies that the display shows 10. [scope:SRI-4a85034273d9] *(S1)* [OPT-STORY:AC-001]
+- With displayed input 0, activating the button shows 0 in the display. *(S2)* [OPT-STORY:AC-002]
+- Activating the button with a negative, fractional or invalid displayed value shows an error. *(S3)* [OPT-STORY:AC-003]
+- With displayed input 5, activating the button shows 101 in the display. *(S1)* [OPT-STORY:AC-004]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `OPT-STORY:REQ-001` | TODO | - |
-| `OPT-STORY:REQ-002` | TODO | - |
-| `OPT-STORY:AC-001` | TODO | `OPT-STORY:AC-001` |
+| `OPT-STORY:REQ-001` | test | - |
+| `OPT-STORY:REQ-002` | test | - |
+| `OPT-STORY:AC-001` | test | `OPT-STORY:AC-001` |
+| `OPT-STORY:AC-002` | test | `OPT-STORY:AC-002` |
+| `OPT-STORY:AC-003` | test | `OPT-STORY:AC-003` |
+| `OPT-STORY:AC-004` | test | `OPT-STORY:AC-004` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[OPT-STORY:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+None for this change.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+The calculator has a display that can provide the current input and show the result.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+Conversion of negative numbers or fractions is not supported. This Story does not prescribe error wording or add new roles.
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+The pinned Story request and recorded clarification answers are the sources. No supporting documents were supplied; the copied Story's notes say supporting documents were not copied.
