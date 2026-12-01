@@ -10,7 +10,7 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-01T04:18:40.974Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-01T04:17:49.361Z — **source_review_disposition** (planning) by ashokraj2011: unreadable:DOC-001 ad3ade5722c25792d7c7ed4542d64255b1e5e170801d6bdda3eb288ecaa2ef09
 - 2026-12-01T04:16:09.493Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: ad3ade5722c25792d7c7ed4542d64255b1e5e170801d6bdda3eb288ecaa2ef09
 - 2026-12-01T04:15:03.395Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
