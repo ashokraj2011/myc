@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "70abcf9a94ee972d0d97e94066d2b4708f4aa6607d891104fa31a51a2a8aef1e",
+  "lifecycleEventId": "91d455e4-a372-45b1-a54a-5ffe73b14b05",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "ashok-dec",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "50e5a0b9d17685aee1b8801d8d9af4c6357325804e3ac18d76d2b0ba4afde772"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "d950a7133943f8ca22b260a97f1bd5a92edb900a1b81e1a4e4efd57cd19e12f4"
+        },
+        {
+          "id": "code:src:components:Display.jsx",
+          "path": "src/components/Display.jsx",
+          "textSha256": "08dc039e0337ea9616d5ffb576cc3b6548397bfdd309b6431e5c7ba61717327d"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ashok-dec/artifacts/implementation/implementation-summary.md",
+        "sha256": "e5691128a699559e14dff108fb949186938415e07c607db9b9051dcdbcc73f50"
+      },
+      "plan": {
+        "path": "singularity/work-items/ashok-dec/artifacts/planning/plan.md",
+        "sha256": "01db1fd895fb829d8a40f01258c82da2e9f76ae045312d6241db7f6a3f6c5703"
+      },
+      "evidenceSha256": "7cc339d68e073d803a773344357958d2affa6cf60b6203702bba4570949cbbd8"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:Display.jsx"
+    ],
+    "rows": [
+      {
+        "clauseId": "ASHOK-DEC:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 130,
+            "quote": "const decimalValue = Number(result);"
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 91,
+            "quote": "title=\"Convert to Binary\""
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 123,
+            "quote": "it('converts valid decimal results to binary and disables invalid conversion', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 130,
+            "quote": "const decimalValue = Number(result);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 134,
+            "quote": "expect(getResultText(container)).toBe('101011');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 126,
+            "quote": "const isBinaryConversionEnabled ="
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 89,
+            "quote": "disabled={!binaryConversionEnabled}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 139,
+            "quote": "expect(screen.getByTitle('Convert to Binary')).toBeDisabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "const handleBinaryConversion = useCallback(() => {"
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 91,
+            "quote": "title=\"Convert to Binary\""
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 127,
+            "quote": "await user.click(screen.getByTitle('Convert to Binary'));"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 135,
+            "quote": "setResult(binaryValue);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 128,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 126,
+            "quote": "const isBinaryConversionEnabled ="
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 89,
+            "quote": "disabled={!binaryConversionEnabled}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 139,
+            "quote": "expect(screen.getByTitle('Convert to Binary')).toBeDisabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-004",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 128,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "ashok-dec-missing-binary-evidence",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "ASHOK-DEC:AC-001",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 128,
+        "quote": "expect(getResultText(container)).toBe('10');",
+        "message": "ASHOK-DEC:AC-001 and ASHOK-DEC:REQ-004 require retained screenshot evidence for decimal 2 displaying 10, but the planned evidence file singularity/work-items/ashok-dec/evidence/binary-2-10.png is absent. The test proves 2 -> 10 only at module level: the exact result assertion at line 128 does not provide the retained visual screenshot."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T13:58:29.472Z",
+  "recordSha256": "d23cff0f0e47e50599c2d91c34aa5132a8b58b008220925449c072b2e096e620"
+}
