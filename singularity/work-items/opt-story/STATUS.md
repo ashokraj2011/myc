@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-12-01T11:33:56.110Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instructions 3, 4, 5.
 - 2026-12-01T09:53:00.006Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 2 of implementation: within the plan: OPT-STORY:AC-001.
 - 2026-12-01T09:52:49.150Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: accounted for as a question: answered, nothing to change.
 - 2026-12-01T09:28:29.153Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PRC-001 corrects planning: add-test OPT-STORY:AC-001. this is ooog am ok wiht it
@@ -33,4 +34,3 @@
 - 2026-12-01T09:15:55.229Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-01T09:15:49.188Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-01T09:15:25.008Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f3b45828326c0609edade6dbf27a53cbb116fbf5d07d84973ab87d299ec31f35
-- 2026-12-01T09:13:36.995Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
