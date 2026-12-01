@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 7,
+  "workId": "gemini-change",
+  "phase": "release",
+  "generation": 1,
+  "agent": "qa",
+  "modelCommit": null,
+  "matchedRules": 0,
+  "mode": "off",
+  "applied": false,
+  "depth": "standard",
+  "evidence": false,
+  "groundingAvailability": {
+    "status": "unavailable",
+    "reasonCode": "BRIEF_NOT_FOR_THIS_STEP"
+  },
+  "sourceComparison": {
+    "status": "unavailable",
+    "reasonCode": "WORLD_MODEL_GROUNDING_DISABLED"
+  },
+  "requiredViews": [],
+  "requiredSelections": [],
+  "task": null,
+  "supportingEvidence": [
+    {
+      "id": "DOC-001",
+      "name": "plot",
+      "type": "url",
+      "url": "https://www.desmos.com/calculator?lang=en",
+      "sha256": null,
+      "kind": "reference"
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:gemini-change:8734ebdfdd5a616ea066f5460ab6a8e772faaca9e8750ee0092d7e2d3973185a",
+      "phase": "specification",
+      "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md",
+      "rawSha256": "10dcf3ef40ae40271b8ef80f27799194a38a2d6ff08c380c8f888b465b3f1d12",
+      "rawBytes": 10177,
+      "previewSha256": "587901843665b4fb6e98fafd57333a73a4d56da300be363f9176dd07db1da95e",
+      "previewBytes": 553,
+      "renderer": {
+        "id": "markdown-outline",
+        "version": 1
+      },
+      "truncated": false
+    },
+    {
+      "handle": "sfref:v1:story:gemini-change:b720f892d7c13a7c77e065ab36de893b1023bd43c418fb45059452bab413fc5a",
+      "phase": "planning",
+      "path": "singularity/work-items/gemini-change/artifacts/planning/plan.md",
+      "rawSha256": "b3345812244e426ae78cd0f662443998563e4968873517a001de9b6ba9ceda07",
+      "rawBytes": 19235,
+      "previewSha256": "89502f40a1c0d841ad4b4069f1b72957491e08b6ff2f1c9b4d34410d48993ea7",
+      "previewBytes": 1252,
+      "renderer": {
+        "id": "markdown-outline",
+        "version": 1
+      },
+      "truncated": false
+    }
+  ],
+  "modelSourceTreeSha256": null,
+  "composedSourceTreeSha256": null,
+  "worldModelCommit": null,
+  "manifestSha256": null,
+  "fresh": true,
+  "renderedSha256": "568bde59582bad86f401040bf1d41a4ec6450e137fb64efbc3feedce64bd1c88",
+  "promptStudy": null,
+  "promptDefinition": null,
+  "structuralContext": null,
+  "workSource": {
+    "path": "singularity/work-items/gemini-change/source.json",
+    "sha256": "688e27fc2d8118d704a8bda37dd04ee8d216d5d48d8d64bf5055d8f1056a88a3",
+    "bytes": 1424
+  },
+  "promptBudget": {
+    "policy": {
+      "mode": "observe",
+      "profile": "standard",
+      "maximumBytes": 72000,
+      "maximumEstimatedPromptTokens": 18000,
+      "policyOnBudgetBreach": "refuse",
+      "assurance": "estimated-prompt-text"
+    },
+    "admission": {
+      "model": null,
+      "logicalPromptBytes": 46753,
+      "logicalPromptTokens": {
+        "value": 11689,
+        "assurance": "estimated"
+      },
+      "systemAndToolReserveTokens": {
+        "value": null,
+        "assurance": "unavailable"
+      },
+      "historyTokens": {
+        "value": null,
+        "assurance": "unavailable"
+      },
+      "totalAdmissionTokens": {
+        "value": 11689,
+        "assurance": "partial"
+      },
+      "maximumInputTokens": 18000,
+      "safeToEnforce": false,
+      "admitted": null,
+      "policyApprovedConservativeUpperBound": false
+    },
+    "compliance": "compliant",
+    "originalBytes": 46753,
+    "originalEstimatedTokens": 11689,
+    "finalBytes": 46753,
+    "finalEstimatedTokens": 11689,
+    "overflow": false,
+    "warnings": [],
+    "economics": {
+      "prompt": {
+        "candidatePromptBytes": 46753,
+        "deduplicatedPromptBytes": 3112,
+        "budgetEvictedPromptBytes": 0,
+        "finalPromptBytes": 46753,
+        "tkrCandidatePromptBytes": null,
+        "tkrCandidateByteDelta": null,
+        "tkrCandidateAssurance": "unavailable",
+        "clauseInputBytesSaved": 308
+      },
+      "provider": {
+        "inputTokens": null,
+        "cachedInputTokens": null,
+        "uncachedInputTokens": null,
+        "assurance": "unavailable"
+      },
+      "system": {
+        "totalSystemTokens": null,
+        "assurance": "unavailable"
+      },
+      "source": {
+        "sourceBytes": 76767,
+        "authoredSourceBytes": 8335,
+        "managedSourceBytesExcluded": 68432,
+        "managedReferenceBytesExcluded": 14048,
+        "deliveredSourceBytes": 7659,
+        "assurance": "sflow-measured"
+      }
+    },
+    "sections": [
+      {
+        "id": "phase-contract",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 8502,
+        "estimatedTokens": 2126,
+        "sha256": "460128dfe11ec5079fca16bd0a4c8008d072f254efc17b0d89b7ae9b83b65cb0",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "approved-phase-inputs",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 9398,
+        "estimatedTokens": 2350,
+        "sha256": "d78a092fe0e24e0a831bdf4fe86b8105736f3fec41ea85aff0b39c43f04caf16",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "work-source",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 1675,
+        "estimatedTokens": 419,
+        "sha256": "a99d186c22363de37a96ca497c86407fbdad4eec283ffa697d2cd17d14b78de8",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "active-clause-capsule",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 2597,
+        "estimatedTokens": 650,
+        "sha256": "aa38049d47ca27803397fd36472b8dac76a7a59eb7a7feaafecf3c67d1c149f1",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "clarification-protocol",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 3498,
+        "estimatedTokens": 875,
+        "sha256": "c5ee5ae3be63bb8ea6115279b5a1ce2f5d075832bd9db3fec2207a004255edbb",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "governed-agent-policy",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 1813,
+        "estimatedTokens": 454,
+        "sha256": "6072ffdeb49e099da8931eaa7f1ee9f9d2d2f16c9800e3ed3c9381354c097cdb",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "pinned-constitution",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 279,
+        "estimatedTokens": 70,
+        "sha256": "c2bca305dec54257e342fd76fd3ba28043e73a0c8df132fcba273acddcfc4fe9",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "world-model-grounding",
+        "mandatory": false,
+        "priority": 40,
+        "bytes": 2243,
+        "estimatedTokens": 561,
+        "sha256": "3576d75a6624d18e7c6539246f4e593adc1d4ef7f94e6ee7e0f9ce67699fef31",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "active-story-evidence",
+        "mandatory": true,
+        "priority": 5,
+        "bytes": 504,
+        "estimatedTokens": 126,
+        "sha256": "ac595ebeebeae53a18272f4b0fa5cbd86612746e7a432e28319eb5dffd2e8141",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "approved-reference-previews",
+        "mandatory": false,
+        "priority": 80,
+        "bytes": 2543,
+        "estimatedTokens": 636,
+        "sha256": "d102d3fed61d3301a8651985db1095ab10797fc72ae36deec4dedb07da2fbcd8",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [
+          "sfref:v1:story:gemini-change:8734ebdfdd5a616ea066f5460ab6a8e772faaca9e8750ee0092d7e2d3973185a",
+          "sfref:v1:story:gemini-change:b720f892d7c13a7c77e065ab36de893b1023bd43c418fb45059452bab413fc5a"
+        ],
+        "expandability": "available"
+      },
+      {
+        "id": "governed-execution-evidence",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 9099,
+        "estimatedTokens": 2275,
+        "sha256": "564fda14caa1f8e514c4c4d8453432901544d41d711719ee790c04da50d17094",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "evidence-consistency",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 4245,
+        "estimatedTokens": 1062,
+        "sha256": "8fd9ca5db1f6c1fe968a7d5e29c2d020b0c0167ba08048cdf6357f3b61fa9a76",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "final-clarification-guard",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 332,
+        "estimatedTokens": 83,
+        "sha256": "15dd6cbe4d8b9e66f789a1142473e39205ebf13216ec8c74aff4a70632e2b8d5",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      }
+    ],
+    "omitted": [],
+    "tokenReduction": {
+      "mode": "shadow",
+      "record": {
+        "kind": "tkr/shadow-evaluation",
+        "version": 1,
+        "status": "unavailable",
+        "scope": {
+          "workId": "gemini-change",
+          "phase": "release",
+          "generation": 1,
+          "sourceRevision": null,
+          "configurationSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "executionMode": "workflow-snapshot"
+        },
+        "code": "TKR_CONTRACT_UNSUPPORTED",
+        "diagnosticSha256": "sha256:bbc1b387ff023d8937e8a5b0c40df298562be324edfc06f94b67a2867c751bce",
+        "delivery": {
+          "state": "shadow-not-delivered",
+          "candidateDelivered": false
+        },
+        "receiptSha256": null,
+        "shadowSha256": "sha256:83bfd9f10a86e13a2ddd8bd0899c05b7337c8c589020bec1e3395bbe99907e56"
+      }
+    },
+    "deduplicatedReferences": [
+      {
+        "handle": "sfref:v1:story:gemini-change:e633c43b44ee8eb0ba09ed607a81744594e93a5e4879692f0df8a4e6eb0ac0f0",
+        "path": "singularity/work-items/gemini-change/artifacts/implementation/implementation-summary.md",
+        "rawSha256": "ec7ad1c1d5f184aab601dbb66d574e140d77c390bca193edaf7c3d248906faa1",
+        "rawBytes": 18539,
+        "previewBytes": 847,
+        "reason": "same-governed-reference-handle"
+      },
+      {
+        "handle": "sfref:v1:story:gemini-change:725d24aca7958e200036f747d60fc2fc5d620e18399f65c151c981d845da7ddf",
+        "path": "singularity/work-items/gemini-change/artifacts/convergence/convergence.md",
+        "rawSha256": "2476e5e7b1bf5a32f5f4c8e2e4809e3bd79596e8c3e28a1293936f2b83781935",
+        "rawBytes": 20658,
+        "previewBytes": 1997,
+        "reason": "same-governed-reference-handle"
+      },
+      {
+        "handle": "sfref:v1:story:gemini-change:b2c804a87a01a40615fc0413233cfb12f30136da42e72ec1aa49a7f9ce3f02be",
+        "path": "singularity/work-items/gemini-change/artifacts/verification/test-evidence.md",
+        "rawSha256": "11aec5a80a911825e3bf6800c3de52dea0537a04c282bd5e236c81933d02aa94",
+        "rawBytes": 22824,
+        "previewBytes": 268,
+        "reason": "same-governed-reference-handle"
+      }
+    ],
+    "inputLinearization": {
+      "sourceBytes": 76767,
+      "authoredBytes": 8335,
+      "managedBytesExcluded": 68432,
+      "injectedBytes": 7967
+    },
+    "inputProjection": {
+      "renderer": "approved-inputs-v3",
+      "capsuleSha256": "sha256:72ff1d49d9f2b36ec3dd69a44ff799e58eef979dd18474e4cb79d9531b393c3f",
+      "originalSha256": "72354de598f53c9f8d7f7fa3618bb746d59cb78e22890cb84af98cd01b826da2",
+      "renderedSha256": "daea2b336601a3e0e5ac68bffd4bc084b075e761142ab53bcbf8dac032eb90d0",
+      "originalBytes": 10379,
+      "renderedBytes": 9021,
+      "originalContentBytes": 7967,
+      "renderedContentBytes": 7659,
+      "savedBytes": 308,
+      "metadataBytesSaved": 1050,
+      "inputs": [
+        {
+          "phase": "verification",
+          "path": "singularity/work-items/gemini-change/artifacts/verification/test-evidence.md",
+          "sourceSha256": "d5c89224b73dfeaf20a98787f872366ff9e40b96a7c8cb051e1cd20d26b67e3e",
+          "briefSha256": "e1f71c869871c95233243f7d2d5fea1aae5093ccb6996a5c240c1101e8d78514",
+          "originalSha256": "sha256:e1f71c869871c95233243f7d2d5fea1aae5093ccb6996a5c240c1101e8d78514",
+          "renderedSha256": "sha256:3b01edbdcbd3172e151c82fac06fc56a798f48d4e7b8208b657b88d7c1142408",
+          "deduplicatedClauseIds": [],
+          "savedBytes": 308
+        }
+      ]
+    },
+    "inputDigests": [
+      {
+        "phase": "convergence",
+        "path": "singularity/work-items/gemini-change/artifacts/convergence/convergence.md",
+        "status": "captured",
+        "sha256": "3d071a2bb36a94457757d841196afb124b50d6bf45a71260a1de391bc75a9ae9",
+        "briefSha256": null
+      },
+      {
+        "phase": "verification",
+        "path": "singularity/work-items/gemini-change/artifacts/verification/test-evidence.md",
+        "status": "captured",
+        "sha256": "d5c89224b73dfeaf20a98787f872366ff9e40b96a7c8cb051e1cd20d26b67e3e",
+        "briefSha256": "e1f71c869871c95233243f7d2d5fea1aae5093ccb6996a5c240c1101e8d78514"
+      },
+      {
+        "phase": "implementation",
+        "path": "singularity/work-items/gemini-change/artifacts/implementation/implementation-summary.md",
+        "status": "captured",
+        "sha256": "d7967f4d34c81c2eee23adfec23e3c22e02ae8dcc23d6a4b07191f05f80a26b4",
+        "briefSha256": null
+      }
+    ],
+    "stakeholderProjection": {
+      "renderer": "stakeholder-requests-v2",
+      "referencedRequestIds": [],
+      "requests": [],
+      "capsuleBytesSaved": 0
+    },
+    "lessons": {
+      "count": 6,
+      "pinnedCount": 0,
+      "conceptCount": 0,
+      "items": [
+        {
+          "id": "K-4e7a8690728b",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        },
+        {
+          "id": "K-cc317b274ce7",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        },
+        {
+          "id": "K-a0d38a47a78f",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        },
+        {
+          "id": "K-ed58d105c3f3",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        },
+        {
+          "id": "K-c9a4021626ef",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        },
+        {
+          "id": "K-8bd224a5f449",
+          "kind": "finding",
+          "trust": "noticed",
+          "pinned": false,
+          "matchedBy": "path",
+          "stale": false,
+          "from": "ash-ashok"
+        }
+      ]
+    },
+    "executionEvidence": {
+      "projectionSha256": "sha256:1ddf09a58717f0b0b92a71f52879a52805222590b542722bea4a0bb23ef55533",
+      "packets": 5,
+      "omittedPackets": 0,
+      "diagnostics": []
+    },
+    "visualReviews": {
+      "projectionSha256": "sha256:19e7be360f813106f413ce65d4dbb55ca57c41bf0b2e6b2dd07b4305a69be710",
+      "reviews": 2,
+      "valid": 2
+    },
+    "evidenceConsistency": {
+      "projectionSha256": "sha256:23389f4a040881b3e61cca9b599cbc94f7f15c04879f89aa1b4307832cf7e4c3"
+    },
+    "skillLoading": [],
+    "structuralContext": null,
+    "referenceRepositories": [],
+    "workSource": {
+      "path": "singularity/work-items/gemini-change/source.json",
+      "sha256": "688e27fc2d8118d704a8bda37dd04ee8d216d5d48d8d64bf5055d8f1056a88a3",
+      "bytes": 1424
+    },
+    "activeClauseCapsule": {
+      "renderer": "clause-capsule-v4",
+      "renderedSha256": "sha256:aa38049d47ca27803397fd36472b8dac76a7a59eb7a7feaafecf3c67d1c149f1",
+      "sha256": "sha256:72ff1d49d9f2b36ec3dd69a44ff799e58eef979dd18474e4cb79d9531b393c3f",
+      "clauses": 7,
+      "openRisks": 0,
+      "clarifications": 0,
+      "clauseRevisions": [
+        {
+          "id": "GEMINI-CHANGE:AC-001",
+          "statementSha256": "3aa56003e0e30a5b8b4b096a757dbab45cde10fcf4decba759e67de847ead4fa"
+        },
+        {
+          "id": "GEMINI-CHANGE:AC-002",
+          "statementSha256": "ced26979f584fc9c9f78f42a4e565d86e7c4cd488a6376f428f5e194a23561d4"
+        },
+        {
+          "id": "GEMINI-CHANGE:AC-003",
+          "statementSha256": "fd41b02b30deec408314225ee45f98a6d720c01d64f415638ea9d9f46052dbc3"
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-001",
+          "statementSha256": "08ac6763c232c89114dafc6d55ccfcb64b0d011d398f2af85dfe0382888e007b"
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-002",
+          "statementSha256": "52d74b999cd0bf824e9a8f65fbeee1549b771dc3f24a08882d4447dd80b3469c"
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-003",
+          "statementSha256": "cf545ac3081bf316653c094ec2c45dfcbb20872dcf8b9e2d48f935cd837fdcaf"
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-004",
+          "statementSha256": "2487194232ac20e64fb9776718f0c54604fec9963057da7052829097599e6ba0"
+        }
+      ]
+    }
+  },
+  "persistedGrounding": null,
+  "tokenReduction": null,
+  "repositoryBrief": null,
+  "remoteSkills": [],
+  "executionContext": {
+    "mode": "workflow-snapshot",
+    "snapshotHash": "sha256:dec82b16efe128337598d8fdcd503d23382bb5b1a18a38dae2445d14ce8dc9bb",
+    "agentId": "qa",
+    "agentBlobSha256": "sha256:1118ffb38a5b55e05cbc45f85ed9eb2e716b7ad4a559251b50187d69438d8bab",
+    "dependencies": [],
+    "instructions": [],
+    "parserProfile": "sflow-agent-document-v1",
+    "composerProfile": "story-snapshot-agent-v1",
+    "overrideSha256": null
+  },
+  "compositionCache": {
+    "key": "53e24cbe3eea8bc524fdfacbecddd33fc45f9d640bf9feadc4d81a8d926fc540",
+    "promptSha256": "568bde59582bad86f401040bf1d41a4ec6450e137fb64efbc3feedce64bd1c88"
+  },
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:fd683de72a38de8867726f4684e66f5a15213c77a17221d77983b2e611909da2",
+    "amendment": null
+  },
+  "promptPath": "singularity/work-items/gemini-change/context/prompts/release-gen1.md",
+  "files": [
+    {
+      "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md",
+      "sha256": "10dcf3ef40ae40271b8ef80f27799194a38a2d6ff08c380c8f888b465b3f1d12",
+      "bytes": 10177,
+      "injectedBytes": 553,
+      "truncated": false,
+      "category": "reference",
+      "level": null,
+      "reason": "specification:sfref:v1:story:gemini-change:8734ebdfdd5a616ea066f5460ab6a8e772faaca9e8750ee0092d7e2d3973185a",
+      "evidenceId": null,
+      "mimeType": null,
+      "packageId": null,
+      "handle": "sfref:v1:story:gemini-change:8734ebdfdd5a616ea066f5460ab6a8e772faaca9e8750ee0092d7e2d3973185a",
+      "previewSha256": "587901843665b4fb6e98fafd57333a73a4d56da300be363f9176dd07db1da95e",
+      "previewBytes": 553,
+      "renderer": {
+        "id": "markdown-outline",
+        "version": 1
+      }
+    },
+    {
+      "path": "singularity/work-items/gemini-change/artifacts/planning/plan.md",
+      "sha256": "b3345812244e426ae78cd0f662443998563e4968873517a001de9b6ba9ceda07",
+      "bytes": 19235,
+      "injectedBytes": 1252,
+      "truncated": false,
+      "category": "reference",
+      "level": null,
+      "reason": "planning:sfref:v1:story:gemini-change:b720f892d7c13a7c77e065ab36de893b1023bd43c418fb45059452bab413fc5a",
+      "evidenceId": null,
+      "mimeType": null,
+      "packageId": null,
+      "handle": "sfref:v1:story:gemini-change:b720f892d7c13a7c77e065ab36de893b1023bd43c418fb45059452bab413fc5a",
+      "previewSha256": "89502f40a1c0d841ad4b4069f1b72957491e08b6ff2f1c9b4d34410d48993ea7",
+      "previewBytes": 1252,
+      "renderer": {
+        "id": "markdown-outline",
+        "version": 1
+      }
+    }
+  ],
+  "injectedAt": "2026-12-01T05:01:49.052Z"
+}
