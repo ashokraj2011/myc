@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "phase": "release",
+  "generation": 1,
+  "reportSha256": "b9f7a446753a45242465c07bc71c7ccf2b327b69be9518a6d82e2b5ca29354e6",
+  "lifecycleEventId": "7000fa36-e98c-4820-be83-9973d9a2600f",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "gemini-change",
+      "phase": "release",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:convergence",
+          "path": "singularity/work-items/gemini-change/artifacts/convergence/convergence.md",
+          "textSha256": "b29feb1bde5f3354707213ff4676bba79f342ae7aaadf44a1126e65b36f54a16"
+        },
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/gemini-change/artifacts/implementation/implementation-summary.md",
+          "textSha256": "c11f4173dc809b064b100ac4e38abf68959c3dc1a18d642abc937f33eff6a21a"
+        },
+        {
+          "id": "input:verification",
+          "path": "singularity/work-items/gemini-change/artifacts/verification/test-evidence.md",
+          "textSha256": "531ad689ef940b7c7190006eb4dd74ad5539da63484bab4cb4ee657842c59ac8"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/gemini-change/USER-STORY.md",
+          "textSha256": "0e81d56c21a57ca6dded0041a218c29ed4991070c5f1e9e6af6d32ba38cfd38c",
+          "originalSha256": "688e27fc2d8118d704a8bda37dd04ee8d216d5d48d8d64bf5055d8f1056a88a3"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "WIT-001",
+          "path": "singularity/work-items/gemini-change/evidence/circle-radius-6.png",
+          "originalSha256": "7fc227dfd26868ac78c2e36b9175b50d028c68973ee19dd28f2ac79e95d2c163",
+          "mimeType": "image/png"
+        }
+      ],
+      "unreadableSources": [
+        {
+          "id": "DOC-001",
+          "code": "external-reference"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/gemini-change/artifacts/release/conformance.md",
+        "sha256": "927975cd254af8c40b3a2192aa9abbf2dc2ca5b6f4cf4f2c76cce1e38c91e30b"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:convergence",
+      "input:verification",
+      "input:implementation",
+      "WIT-001"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "WIT-001",
+        "method": "image-tool",
+        "locator": "Full image frame",
+        "observations": "The input shows x^2 + y^2 = 36. The complete circle is centered where the axes cross and reaches approximately +6 and -6 on both axes without clipping."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-description",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create graph plotter like the one given in the link",
+        "outcome": "consistent"
+      },
+      {
+        "id": "story-acceptance",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "Palyright tests on cirlce of 6 unit radius in origin",
+        "outcome": "consistent"
+      },
+      {
+        "id": "convergence-disposition",
+        "sourceId": "input:convergence",
+        "line": 33,
+        "quote": "| GF-5ee4d1b64ce8 | CF-fcfa04dc67b1 | — | accepted-deviation | all are fine to go with .go ahead |",
+        "outcome": "consistent"
+      },
+      {
+        "id": "verification-circle",
+        "sourceId": "input:verification",
+        "line": 27,
+        "quote": "public visitor plots x^2 + y^2 = 36 as an origin-centered radius-6 circle",
+        "outcome": "consistent"
+      },
+      {
+        "id": "implementation-scope",
+        "sourceId": "input:implementation",
+        "line": 5,
+        "quote": "Implemented a multi-expression 2D Cartesian graph plotter",
+        "outcome": "consistent"
+      },
+      {
+        "id": "visual-signoff",
+        "sourceId": "WIT-001",
+        "attestation": "Full image frame: the entered equation is x^2 + y^2 = 36; the whole plotted circle is origin-centered at the axes intersection and reaches the ±6 ticks on both axes.",
+        "outcome": "consistent"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T05:04:33.908Z",
+  "recordSha256": "54381e99e4af7b80b15449c020f138b1982e4479e0695b433eb6d4de3f12ecb0"
+}
