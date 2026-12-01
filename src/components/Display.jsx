@@ -25,6 +25,9 @@ export const Display = ({
     setTimeout(() => setCopied(false), 2000);
   };
 
+  // @clause:ASHOK-DEC:REQ-001 Rationale: the display exposes the binary conversion control.
+  // @clause:ASHOK-DEC:REQ-003 Rationale: the control reflects invalid-state disablement.
+
   // @clause:ASHOK-DEC:REQ-001: show the shared binary conversion action
   // @clause:ASHOK-DEC:REQ-003: reflect invalid-state disablement in the control
   return (
@@ -83,6 +86,14 @@ export const Display = ({
             ) : (
               <Copy className="w-3.5 h-3.5" />
             )}
+          </button>
+          <button
+            onClick={onBinaryConversion}
+            disabled={!binaryConversionEnabled}
+            title="Convert to Binary"
+            className="px-2 py-1 rounded-lg u-hbg-btn-func-bg u-text-text-muted u-htext-text-main disabled:opacity-40 disabled:cursor-not-allowed font-mono text-xs"
+          >
+            BIN
           </button>
           <button
             onClick={onBinaryConversion}

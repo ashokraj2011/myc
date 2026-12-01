@@ -129,15 +129,17 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:ASHOK-DEC:AC-002 Rationale: general decimal integers are converted to binary and replace the result.
+  // @clause:ASHOK-DEC:AC-003 Rationale: invalid or non-integer results disable binary conversion.
+  // @clause:ASHOK-DEC:REQ-001 Rationale: the shared action converts the calculator's current integer result.
+  // @clause:ASHOK-DEC:REQ-002 Rationale: the binary representation replaces the current result.
+  // @clause:ASHOK-DEC:REQ-003 Rationale: unavailable, invalid, or non-integer values leave conversion disabled.
   const isBinaryConversionEnabled =
     result !== '' &&
     result !== 'Error' &&
     /^-?\d+$/.test(result) &&
     Number.isSafeInteger(Number(result));
 
-  // @clause:ASHOK-DEC:REQ-001: expose binary conversion for the current integer
-  // @clause:ASHOK-DEC:REQ-002: replace the current result with the binary representation
-  // @clause:ASHOK-DEC:REQ-003: keep conversion unavailable for invalid values
   const handleBinaryConversion = useCallback(() => {
     if (!isBinaryConversionEnabled) return;
     const decimalValue = Number(result);

@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 1 test; SFlow's run: 32 passed.","steps":["implementation@1"]} -->
+<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 1 test; SFlow's run: 32 passed.","steps":["implementation@2"]} -->
 # What this change does: ashok-dec, "ashok-dec"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -34,11 +34,11 @@ Not described yet: the code step wrote no explanation SFlow could show.
 
 - Functions not listed for this kind of file; see the file itself.
 
-**Edited** `src/App.jsx`
+**Edited** `src/App.jsx` (serves `ASHOK-DEC:AC-002`, `ASHOK-DEC:AC-003`, `ASHOK-DEC:REQ-001`, `ASHOK-DEC:REQ-002`, `ASHOK-DEC:REQ-003`)
 
 - **Edited** `App`: not described yet.
 
-**Edited** `src/components/Display.jsx`
+**Edited** `src/components/Display.jsx` (serves `ASHOK-DEC:REQ-001`, `ASHOK-DEC:REQ-003`)
 
 - **Edited** `Display`: not described yet.
 
@@ -50,14 +50,4 @@ Removed: nothing.
 
 - New test "converts valid decimal results to binary and disables invalid conversion", covers `ASHOK-DEC:AC-001`, `ASHOK-DEC:AC-002`, `ASHOK-DEC:AC-003`
 
-SFlow ran them on the delivered code (Implementation version 1): 32 passed.
-
-## Flags to review
-
-- Implementation version 1: ASHOK-DEC:AC-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 1: ASHOK-DEC:AC-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 1: ASHOK-DEC:REQ-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 1: ASHOK-DEC:REQ-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 1: ASHOK-DEC:REQ-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 1: planned product source does not contain required clause comments: @clause:ASHOK-DEC:AC-002 in src/App.jsx or src/components/Display.jsx; @clause:ASHOK-DEC:AC-003 in src/App.jsx or src/components/Display.jsx; @clause:ASHOK-DEC:REQ-001 in src/App.jsx or src/components/Display.jsx; @clause:ASHOK-DEC:REQ-002 in src/App.jsx; @clause:ASHOK-DEC:REQ-003 in src/App.jsx or src/components/Display.jsx
-- Implementation version 1: Planned delivery is incomplete: ASHOK-DEC:AC-001 (source paths: singularity/work-items/ashok-dec/evidence/binary-2-10.png; test paths/bindings: src/App.test.jsx); ASHOK-DEC:REQ-004 (source paths: singularity/work-items/ashok-dec/evidence/binary-2-10.png; test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue).
+SFlow ran them on the delivered code (Implementation version 2): 32 passed.

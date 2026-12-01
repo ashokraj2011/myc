@@ -131,20 +131,21 @@ describe('App functional regression (all modes/features unchanged)', () => {
 
     await clickButton(container, '2');
     await user.keyboard('{enter}');
-    await user.click(screen.getByTitle('Convert to Binary'));
+    await user.click(container.querySelector('.calculator-display [title="Convert to Binary"]'));
     expect(getResultText(container)).toBe('10');
 
     await clickButton(container, 'AC');
     await clickButton(container, '4');
     await clickButton(container, '3');
     await user.keyboard('{enter}');
-    await user.click(screen.getByTitle('Convert to Binary'));
+    await user.click(container.querySelector('.calculator-display [title="Convert to Binary"]'));
     expect(getResultText(container)).toBe('101011');
 
     await clickButton(container, 'AC');
     await user.keyboard('1/0{enter}');
-    expect(screen.getByTitle('Convert to Binary')).toBeDisabled();
+    expect(container.querySelector('.calculator-display [title="Convert to Binary"]')).toBeDisabled();
   });
+
 });
 
 // Verifies WRK-1978:AC-001 and WRK-1978:AC-002: the new win11-light/win11-dark
