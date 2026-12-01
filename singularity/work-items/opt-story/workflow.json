@@ -3458,10 +3458,10 @@
           "kind": "document",
           "status": "pending",
           "exists": true,
-          "size": 14600,
-          "sha256": "b6ba51b397183b5a59fa45eb2f02745ee0b51fb28da181b3eac006eb5563918c",
+          "size": 14998,
+          "sha256": "ce2ba37c7d7d8857216d86b8d8625183497665acb8c3fd22cd316b212ec9d1d8",
           "registeredAt": "2026-12-01T11:34:02.924Z",
-          "updatedAt": "2026-12-01T11:34:08.654Z"
+          "updatedAt": "2026-12-01T11:40:19.552Z"
         },
         {
           "path": "src/App.jsx",
@@ -3551,9 +3551,9 @@
         "bytes": 1316
       },
       "inputContext": {
-        "generation": 1,
-        "path": "singularity/work-items/opt-story/context/inputs-implementation-gen1.json",
-        "sha256": "4988ca7e42d2e00014f921399251226a259d3ae3e1e67349c6b19fdce37b37d7",
+        "generation": 2,
+        "path": "singularity/work-items/opt-story/context/inputs-implementation-gen2.json",
+        "sha256": "3ea5c6e22129183dc974b1ae1b170f68328b078b27dc12936661287073a163f3",
         "renderedSha256": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b",
         "mode": "enforce"
       },
@@ -6013,6 +6013,14 @@
       "event": "departure_recorded",
       "phase": "implementation",
       "detail": "DEP-002 (finding): src/App.jsx carries the fix for F-002 from the findings register. Protect the browser from impractically large output by showing an explicit size error when exact conversion would exceed 4096 significant decimal digits; the approved specification sets no numeric maximum."
+    },
+    {
+      "at": "2026-12-01T11:53:30.774Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_decided",
+      "phase": "implementation",
+      "detail": "DEP-002 accepted: ok i am ok with all these things"
     }
   ],
   "measurement": {
@@ -6304,15 +6312,28 @@
       "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
       "id": "WT-18dacce085b0e7b83506c8e6c95d295211f4f4e6abfb75c5a4ff223d3f401ff5",
       "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
-      "revision": 1,
-      "state": "validate-draft",
+      "revision": 3,
+      "state": "author-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
-      "checkpoints": [],
+      "conditions": [
+        "6157c118fa1aa82665ab42bb5cdfb1fdf947704d917e0c98964ce75340e37965"
+      ],
+      "checkpoints": [
+        {
+          "kind": "validation",
+          "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
+          "fingerprint": "6157c118fa1aa82665ab42bb5cdfb1fdf947704d917e0c98964ce75340e37965"
+        },
+        {
+          "kind": "prepared",
+          "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
+          "fingerprint": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b"
+        }
+      ],
       "blockedCode": null,
-      "recordSha256": "43a0e35231e46f7e97d30890a40197ca6ea2b2d7aab2289d8d4c82600960d12a"
+      "recordSha256": "91a45cc56689bc8590600740e90c962e14737b192b0b2cc8485938944ac7fd28"
     }
   },
   "publicationProjections": [
@@ -9034,6 +9055,143 @@
         },
         "createdAt": "2026-12-01T11:38:29.320Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "3db3ca59-1854-4e77-a628-6ec8c60de0e2",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-002"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T11:53:30.791Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "3db3ca59-1854-4e77-a628-6ec8c60de0e2",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T11:53:30.774Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "3db3ca59-1854-4e77-a628-6ec8c60de0e2",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-002"
+            ]
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "3db3ca59-1854-4e77-a628-6ec8c60de0e2",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-002"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T11:53:30.791Z"
+          }
+        },
+        "createdAt": "2026-12-01T11:53:30.792Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -9341,6 +9499,25 @@
       "surface": "card",
       "record": "PRC-001",
       "at": "2026-12-01T09:28:29.153Z"
+    },
+    {
+      "id": "ADV-002",
+      "kind": "departure",
+      "subject": "DEP-002",
+      "phase": "implementation",
+      "recommended": {
+        "form": "option",
+        "option": "accept"
+      },
+      "chosen": {
+        "option": "accept",
+        "outcome": "accept"
+      },
+      "matched": true,
+      "reason": "typed",
+      "surface": "card",
+      "record": "DDC-001",
+      "at": "2026-12-01T11:53:31.535Z"
     }
   ],
   "askedFor": [
@@ -9518,6 +9695,23 @@
         "attemptId": "TA-520bcfde70ae38e07723"
       },
       "at": "2026-12-01T11:34:08.345Z"
+    }
+  ],
+  "departureDecisions": [
+    {
+      "id": "DDC-001",
+      "departures": [
+        "DEP-002"
+      ],
+      "decision": "accepted",
+      "reason": "ok i am ok with all these things",
+      "actor": "ashokraj2011",
+      "authorityGroup": "architecture-reviewers",
+      "identityAssurance": "configured-local",
+      "hashes": {
+        "src/App.jsx": "c272dcf15836560736ea5196cb45da65fc3c4fd367cc7d96ff5cf81dc3650424"
+      },
+      "at": "2026-12-01T11:53:30.774Z"
     }
   ]
 }
