@@ -72,4 +72,4 @@ Removed: nothing.
 - New test "bounds exponent expansion without losing valid zeros or manageable numbers"
 - New test "provides conversion in scientific mode", covers `OPT-STORY:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 3): 41 passed.
+SFlow ran them on the delivered code (Verification version 1): 41 passed.
