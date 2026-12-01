@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "phase": "verification",
+  "generation": 1,
+  "reportSha256": "c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0",
+  "lifecycleEventId": "5b90d09a-f1df-496f-a3b0-95cd098bcd7d",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "gemini-change",
+      "phase": "verification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/gemini-change/artifacts/implementation/implementation-summary.md",
+          "textSha256": "c11f4173dc809b064b100ac4e38abf68959c3dc1a18d642abc937f33eff6a21a"
+        },
+        {
+          "id": "input:planning",
+          "path": "singularity/work-items/gemini-change/artifacts/planning/plan.md",
+          "textSha256": "cc7ac20a477ce98b2886163f0de8bda9cb4ad2f8177e2dbc26aa5c88fb0cb0d4"
+        },
+        {
+          "id": "input:specification",
+          "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md",
+          "textSha256": "032f00f024c31df3d31c0461eda0f60bba68d427dd5db57cf0e771876e86e7f9"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/gemini-change/USER-STORY.md",
+          "textSha256": "0e81d56c21a57ca6dded0041a218c29ed4991070c5f1e9e6af6d32ba38cfd38c",
+          "originalSha256": "688e27fc2d8118d704a8bda37dd04ee8d216d5d48d8d64bf5055d8f1056a88a3"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "WIT-001",
+          "path": "singularity/work-items/gemini-change/evidence/circle-radius-6.png",
+          "originalSha256": "7fc227dfd26868ac78c2e36b9175b50d028c68973ee19dd28f2ac79e95d2c163",
+          "mimeType": "image/png"
+        }
+      ],
+      "unreadableSources": [
+        {
+          "id": "DOC-001",
+          "code": "external-reference"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/gemini-change/artifacts/verification/test-evidence.md",
+        "sha256": "531ad689ef940b7c7190006eb4dd74ad5539da63484bab4cb4ee657842c59ac8"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:specification",
+      "input:planning",
+      "input:implementation",
+      "WIT-001"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "WIT-001",
+        "method": "image-tool",
+        "locator": "Full screenshot (singularity/work-items/gemini-change/evidence/circle-radius-6.png)",
+        "observations": "Top UI shows 'Expressions (1/10, max 500 chars)' with 'x^2 + y^2 = 36' listed; bottom 2D Cartesian canvas renders a pink circle centered at (0, 0) crossing +/-6 on both axes."
+      }
+    ],
+    "rows": [
+      {
+        "id": "R-001",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "- Palyright tests on cirlce of 6 unit radius in origin",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-002",
+        "sourceId": "input:specification",
+        "line": 74,
+        "quote": "- The plotter must plot valid 2D Cartesian expressions entered by a public visitor. *(S1)* [GEMINI-CHANGE:REQ-001]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-003",
+        "sourceId": "input:specification",
+        "line": 75,
+        "quote": "- The plotter must plot `x^2 + y^2 = 36` with center `(0, 0)` and radius 6 units. [scope:SRI-15d4e5bd263a] *(S1, S2)* [GEMINI-CHANGE:REQ-002]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-004",
+        "sourceId": "input:specification",
+        "line": 76,
+        "quote": "- The plotter must accept no more than 10 expressions and no expression longer than 500 characters; the eleventh expression and over-length expressions must leave the existing graph unchanged. *(S1)* [GEMINI-CHANGE:REQ-003]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-005",
+        "sourceId": "input:specification",
+        "line": 77,
+        "quote": "- The plotter must be available to public visitors without a sign-in requirement. *(S1)* [GEMINI-CHANGE:REQ-004]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-006",
+        "sourceId": "input:specification",
+        "line": 79,
+        "quote": "- When a public visitor enters `x^2 + y^2 = 36`, the rendered browser graph is visually verified to show an origin-centered circle with radius 6 units. *(S2)* [GEMINI-CHANGE:AC-001]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-007",
+        "sourceId": "input:specification",
+        "line": 80,
+        "quote": "- A Playwright test enters `x^2 + y^2 = 36` and verifies that the rendered circle is centered at `(0, 0)` and has radius 6 units. [scope:SRI-15d4e5bd263a] *(S2)* [GEMINI-CHANGE:AC-002]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-008",
+        "sourceId": "input:specification",
+        "line": 81,
+        "quote": "- Inspection of the public plotter entry point confirms that no sign-in step is required. *(S1)* [GEMINI-CHANGE:AC-003]",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-009",
+        "sourceId": "input:planning",
+        "line": 44,
+        "quote": "| `GEMINI-CHANGE:AC-001` | `singularity/work-items/gemini-change/evidence/circle-radius-6.png` | `e2e/grapher-circle.spec.js` | evidence | Retained screenshot shows the rendered 2D Cartesian graph for `x^2 + y^2 = 36` centered at `(0, 0)` with radius 6 units |",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-010",
+        "sourceId": "input:planning",
+        "line": 45,
+        "quote": "| `GEMINI-CHANGE:AC-002` | - | `e2e/grapher-circle.spec.js` | test-only | Playwright test loads the plotter, enters `x^2 + y^2 = 36`, and asserts plotted circle geometry centered at `(0, 0)` with radius 6 units |",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-011",
+        "sourceId": "input:planning",
+        "line": 46,
+        "quote": "| `GEMINI-CHANGE:AC-003` | `src/App.jsx` `src/components/FunctionGrapher.jsx` | verification: GEMINI-CHANGE:AC-003 | existing | Inspection of `src/App.jsx` and `src/components/FunctionGrapher.jsx` confirms public visitors reach the plotter with no sign-in step |",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-012",
+        "sourceId": "input:implementation",
+        "line": 16,
+        "quote": "- `src/components/FunctionGrapher.test.jsx` (`@clause:GEMINI-CHANGE:REQ-001`, `@clause:GEMINI-CHANGE:REQ-002`, `@clause:GEMINI-CHANGE:REQ-003`): Added 5 Vitest + Testing Library tests covering empty initial state, plotting explicit 2D expressions, plotting `x^2 + y^2 = 36` as an origin-centered radius-6 circle, rejecting an 11th expression without altering the 10 existing expressions, and rejecting a 501-character or invalid expression without altering the existing graph.",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-013",
+        "sourceId": "input:implementation",
+        "line": 17,
+        "quote": "- `e2e/grapher-circle.spec.js` (`@ac:GEMINI-CHANGE:AC-001`, `@ac:GEMINI-CHANGE:AC-002`): Added a Playwright test that opens the app as a public visitor without sign-in, switches to Grapher mode, enters `x^2 + y^2 = 36`, verifies rendered canvas pixels at cardinal and diagonal radius-6 coordinates around `(0, 0)` (with `(0, 0)` unplotted and full circle unclipped), and captures `test-results/circle-radius-6.png` (copied to `singularity/work-items/gemini-change/evidence/circle-radius-6.png`).",
+        "outcome": "consistent"
+      },
+      {
+        "id": "R-014",
+        "sourceId": "WIT-001",
+        "attestation": "Full screenshot of the plotter shows expression 'x^2 + y^2 = 36' active and a 2D Cartesian canvas with an origin-centered circle of radius 6 units, matching GEMINI-CHANGE:AC-001 in test-evidence.md.",
+        "outcome": "consistent"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T04:37:49.500Z",
+  "recordSha256": "fcc4f4e7a40d05fce962756384c8693a626d8628ecf76054b2018ee7891873b1"
+}

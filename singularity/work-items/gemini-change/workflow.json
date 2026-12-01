@@ -7819,6 +7819,14 @@
       "event": "phase_generated",
       "phase": "verification",
       "detail": "generation 1"
+    },
+    {
+      "at": "2026-12-01T04:37:49.500Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "sflow-source-reviewer",
+      "event": "source_review_submitted",
+      "phase": "verification",
+      "detail": "c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0"
     }
   ],
   "measurement": {
@@ -8181,6 +8189,44 @@
       ],
       "blockedCode": null,
       "recordSha256": "9578f740457b879ff508bc436cb10c17d2d9f659c3d5bbbadf670de58fadba49"
+    },
+    "WT-02038ea5c41660d96516bba4a9f7ae2cac6ecf9459a7e972e080489707668931": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "gemini-change",
+      "phaseId": "verification",
+      "generation": 1,
+      "role": "source-reviewer",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "0da71a84fb03494087a1715c2ff28c5ca7e334e45f90c9b806c917d9bab7e6a9",
+      "id": "WT-02038ea5c41660d96516bba4a9f7ae2cac6ecf9459a7e972e080489707668931",
+      "inputSha256": "29de51836a872f4480912f831867ab711c47409e67128fc20a6d45e40391ed45",
+      "revision": 4,
+      "state": "complete",
+      "continuations": 0,
+      "maximumContinuations": 2,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "review-check",
+          "inputSha256": "29de51836a872f4480912f831867ab711c47409e67128fc20a6d45e40391ed45",
+          "fingerprint": "e77f21f330c06c94b7db555995d57474c0e5cd13f84b76e8a94adae7369721ee"
+        },
+        {
+          "kind": "retention-requested",
+          "inputSha256": "29de51836a872f4480912f831867ab711c47409e67128fc20a6d45e40391ed45",
+          "fingerprint": "29de51836a872f4480912f831867ab711c47409e67128fc20a6d45e40391ed45"
+        },
+        {
+          "kind": "retained-review",
+          "inputSha256": "29de51836a872f4480912f831867ab711c47409e67128fc20a6d45e40391ed45",
+          "fingerprint": "e86004965fec40fb5c5407e85a2f5dfd60ef9b703c4585e5d0e03e36fe8b32cb"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "2064a2d3dbe6fddbeb212d989b8136873803ea283d607cffa098ae3de669d352"
     }
   },
   "publicationProjections": [
@@ -11285,6 +11331,140 @@
           }
         },
         "createdAt": "2026-12-01T04:36:27.479Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "5b90d09a-f1df-496f-a3b0-95cd098bcd7d",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "gemini-change",
+          "branch": "gemini-change"
+        },
+        "phaseId": "verification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "sflow-source-reviewer",
+        "authorityGroup": null,
+        "payload": {
+          "kind": "source-grounded-review",
+          "reportSha256": "c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0",
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T04:37:48.595Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "5b90d09a-f1df-496f-a3b0-95cd098bcd7d",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "gemini-change"
+          ],
+          "branch": "gemini-change",
+          "canonicalBranch": "gemini-change",
+          "createdAt": "2026-12-01T02:46:41.932Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "verification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin",
+          "updatedAt": "2026-12-01T04:37:49.500Z",
+          "workId": "gemini-change",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "sflow-source-reviewer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "5b90d09a-f1df-496f-a3b0-95cd098bcd7d",
+          "lifecyclePayload": {
+            "decision": null,
+            "kind": "source-grounded-review",
+            "reportSha256": "c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0",
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "4f559684330b34b509cd27e959615ef48fdbda1bf0c44e05456bf70cb7754532",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "5b90d09a-f1df-496f-a3b0-95cd098bcd7d",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "gemini-change",
+              "branch": "gemini-change"
+            },
+            "phaseId": "verification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "sflow-source-reviewer",
+            "authorityGroup": null,
+            "payload": {
+              "kind": "source-grounded-review",
+              "reportSha256": "c15b4a209655e759b2dd8e02cfddd75d70877250d04dd9fc233a430ff6378ea0",
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T04:37:48.595Z"
+          }
+        },
+        "createdAt": "2026-12-01T04:37:48.602Z"
       }
     }
   ],
