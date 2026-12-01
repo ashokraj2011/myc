@@ -19,6 +19,7 @@
 
 ## Recent history
 
+- 2026-12-01T04:21:08.655Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-12-01T04:21:03.409Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-01T04:20:42.231Z — **work_interval_started** (implementation) by system: baseline 53303eb3cae6 at 1c61d6781e35
 - 2026-12-01T04:20:42.213Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
@@ -33,4 +34,3 @@
 - 2026-12-01T03:44:51.935Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: fe2292877ef7c2d4781a399e7b19b04dd4b9c2051ae27130d9a3237d45bb957e
 - 2026-12-01T03:43:52.319Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-01T02:53:09.081Z — **asked_for_recorded** (specification) by ashokraj2011 · agent product-owner: What the person asked for in specification generation 1: instruction 1.
-- 2026-12-01T02:46:42.133Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (plot)
