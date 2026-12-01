@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "978ff885ac26e87e9bcf5374e49e8c0069e3cf2a6464ebf198d6cba352dbe3b3",
+  "lifecycleEventId": "cfd56aa0-46c9-4150-b5e7-247a627c61f0",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "opt-story",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/opt-story/USER-STORY.md",
+          "textSha256": "ac36fe29b717d0cf0be3b227f7904ebd8dbdce3f976436feb72d2802182710b5",
+          "originalSha256": "8c6d9aebd82a808112eec6ccb5884546faa547bb8a1488096ec16b178b3f521b"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/opt-story/context/clarifications-specification-gen1.json",
+          "sha256": "012d18570ffa24d6843e4a06e8c2e611a750a603e3c9deda5ba030e7f2afccbc"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/opt-story/artifacts/planning/plan.md",
+        "sha256": "06d4cc06778e7ba544960cfaa6af85e9df2c7aecb2969a6d7e12dc9ecfcd416e"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/opt-story/artifacts/specification/spec.md",
+        "sha256": "2bf84fa65507cacbee5646e0006ab58cf435974c8c6d9fc4bed9c2584e9a421a"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "e2e/binary.pw.js",
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The button converts the displayed non-negative whole number to binary in the same display.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Invalid or unsupported input shows an error.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "e2e/binary.pw.js"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Playwright observes 2 become 10 in the display.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Zero converts to 0.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Negative, fractional and invalid values show an error.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Five converts to 101.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T09:18:50.948Z",
+  "recordSha256": "044e04d08866a6d7b0a0e90c2452210e5e519653f33568cd1284a73a44007ada"
+}
