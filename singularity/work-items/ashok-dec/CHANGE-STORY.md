@@ -50,4 +50,4 @@ Removed: nothing.
 
 - New test "converts valid decimal results to binary and disables invalid conversion", covers `ASHOK-DEC:AC-001`, `ASHOK-DEC:AC-002`, `ASHOK-DEC:AC-003`
 
-SFlow ran them on the delivered code (Implementation version 2): 32 passed.
+SFlow ran them on the delivered code (Verification version 1): 32 passed.
