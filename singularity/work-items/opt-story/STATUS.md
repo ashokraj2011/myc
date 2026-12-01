@@ -5,19 +5,22 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **planning**
+- Current phase: **implementation**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
-| 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
+| 3 | Implementation (`implementation`) | developer | **in_progress** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-01T09:20:32.159Z — **work_interval_started** (implementation) by system: baseline 56f1e8c0c30a at df4561307758
+- 2026-12-01T09:20:32.142Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
 - 2026-12-01T09:19:09.397Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-01T09:18:50.948Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 978ff885ac26e87e9bcf5374e49e8c0069e3cf2a6464ebf198d6cba352dbe3b3
 - 2026-12-01T09:17:37.508Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
