@@ -6389,6 +6389,14 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "9 artifacts"
+    },
+    {
+      "at": "2026-12-01T12:15:47.653Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_decided",
+      "phase": "implementation",
+      "detail": "DEP-002 accepted: we are good with ths .just go ahead"
     }
   ],
   "measurement": {
@@ -10936,6 +10944,143 @@
         },
         "createdAt": "2026-12-01T12:10:54.364Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "79c4f16c-9e2e-41a2-814b-6c7d8839c672",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 3,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-002"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T12:15:47.687Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "79c4f16c-9e2e-41a2-814b-6c7d8839c672",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 3,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "awaiting_approval",
+              "generation": 3
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T12:15:47.653Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "79c4f16c-9e2e-41a2-814b-6c7d8839c672",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-002"
+            ]
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "79c4f16c-9e2e-41a2-814b-6c7d8839c672",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 3,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-002"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T12:15:47.687Z"
+          }
+        },
+        "createdAt": "2026-12-01T12:15:47.690Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -11332,6 +11477,25 @@
       "surface": "card",
       "record": "PAM-002",
       "at": "2026-12-01T11:56:43.299Z"
+    },
+    {
+      "id": "ADV-004",
+      "kind": "departure",
+      "subject": "DEP-002",
+      "phase": "implementation",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "accept",
+        "outcome": "accept"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "DDC-002",
+      "at": "2026-12-01T12:15:48.657Z"
     }
   ],
   "askedFor": [
@@ -11526,6 +11690,21 @@
         "src/App.jsx": "c272dcf15836560736ea5196cb45da65fc3c4fd367cc7d96ff5cf81dc3650424"
       },
       "at": "2026-12-01T11:53:30.774Z"
+    },
+    {
+      "id": "DDC-002",
+      "departures": [
+        "DEP-002"
+      ],
+      "decision": "accepted",
+      "reason": "we are good with ths .just go ahead",
+      "actor": "ashokraj2011",
+      "authorityGroup": "architecture-reviewers",
+      "identityAssurance": "configured-local",
+      "hashes": {
+        "src/App.jsx": "26dcd316d699e7e15673f0f9fbeee2b3492813073d4927dd2e16755010b20134"
+      },
+      "at": "2026-12-01T12:15:47.653Z"
     }
   ]
 }
