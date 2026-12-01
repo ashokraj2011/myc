@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "phase": "release",
+  "generation": 1,
+  "reportSha256": "f17e8920a6500681c38022b6ff5fcd00e770a7ad194a18f48b208e5a0b1cb012",
+  "lifecycleEventId": "816500c4-8e3b-497a-8af3-337abdf57a90",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "ashok-dec",
+      "phase": "release",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:convergence",
+          "path": "singularity/work-items/ashok-dec/artifacts/convergence/convergence.md",
+          "textSha256": "33ed042bd1f280eda2ed5dc272d0613735e18936717e9a8cccdbf3cec2c76480"
+        },
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/ashok-dec/artifacts/implementation/implementation-summary.md",
+          "textSha256": "e5691128a699559e14dff108fb949186938415e07c607db9b9051dcdbcc73f50"
+        },
+        {
+          "id": "input:verification",
+          "path": "singularity/work-items/ashok-dec/artifacts/verification/test-evidence.md",
+          "textSha256": "1aa36861c6f7bdf78e31a32edfe1fef36df8bcbd51cb71ee920677e68d981cb1"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/ashok-dec/USER-STORY.md",
+          "textSha256": "9d88dcec2562b70ce4367675d0edb6eb3470b2decc3f7e54ac9e4852ee2a97ba",
+          "originalSha256": "598d9be1dd83bfe588bf723859659ad5319c466ffba2e840217539dcdfd51be3"
+        },
+        {
+          "id": "WIT-002",
+          "path": "witness-records/WIT-002",
+          "textSha256": "7f67344fa5321c208def09a2fdf5bb5b588d90f4660c7e4077d97125ddab10e4"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "WIT-001",
+          "path": "singularity/work-items/ashok-dec/evidence/binary-2-10.png",
+          "originalSha256": "ff3a389004a84999913ffdb2aade88ee26dde8a10701bc4004bba6d71cea4945",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ashok-dec/artifacts/release/conformance.md",
+        "sha256": "665c871c3e7694c771a28be2952746074d3b43c54c1929d98ac241e02c7b514f"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:convergence",
+      "input:verification",
+      "input:implementation",
+      "WIT-002",
+      "WIT-001"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "WIT-001",
+        "method": "image-tool",
+        "locator": "full calculator screen",
+        "observations": "The screenshot displays the ApexCalc result as 10 after the binary conversion view is selected."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-row",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "npm tests and screenshot of binary value for 2 as 10",
+        "outcome": "consistent",
+        "note": "The release conformance records passing npm test evidence and an authoritative screenshot sign-off for decimal 2 displayed as 10."
+      },
+      {
+        "id": "convergence-row",
+        "sourceId": "input:convergence",
+        "line": 10,
+        "quote": "No deterministic trace-evidence gaps were found.",
+        "outcome": "consistent",
+        "note": "The release artifact contains a complete clause table and no accepted deviation; this agrees with the convergence record's no-gap result."
+      },
+      {
+        "id": "verification-row",
+        "sourceId": "input:verification",
+        "line": 6,
+        "quote": "7 of 7 requirements verified; 1 of 1 test run passed.",
+        "outcome": "consistent",
+        "note": "The release requirement trace preserves the verified requirement and acceptance-clause evidence from verification."
+      },
+      {
+        "id": "implementation-row",
+        "sourceId": "input:implementation",
+        "line": 5,
+        "quote": "The shared calculator display now exposes a binary conversion action",
+        "outcome": "consistent",
+        "note": "The release evidence is consistent with the implementation summary's description of the BIN action and display conversion."
+      },
+      {
+        "id": "wit002-row",
+        "sourceId": "WIT-002",
+        "line": 1,
+        "quote": "Accepted without a screenshot",
+        "outcome": "consistent",
+        "note": "The release trace explicitly preserves this human sign-off for ASHOK-DEC:AC-002 and does not contradict the recorded accepted condition."
+      },
+      {
+        "id": "wit001-row",
+        "sourceId": "WIT-001",
+        "attestation": "full calculator screen, native image/PDF inspection; observed decimal 2 converted and the displayed result is 10",
+        "outcome": "consistent",
+        "note": "The release artifact accurately reports WIT-001 as the visual sign-off for ASHOK-DEC:AC-001."
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T14:20:35.114Z",
+  "recordSha256": "2f732192ffe0c72fa9dc6f923442c8b5ca354abafb104f368c81e32accc03914"
+}
