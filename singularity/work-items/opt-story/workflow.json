@@ -3351,6 +3351,19 @@
           "operationId": "vo-3652cce54cf4bcd6227e6b707f8540e3"
         },
         "openedAt": "2026-12-01T09:21:25.950Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:2d1ab93744aa177bcc9628996b247586d6dc135c5763d40905ef8d82ec9ad4ce",
+        "bytes": 1316
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "singularity/work-items/opt-story/context/inputs-implementation-gen1.json",
+        "sha256": "02d7143bb27c217547eb4771a0b59ec4b419292e0c3ffb9cf4086a34541fe877",
+        "renderedSha256": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3896,6 +3909,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-01T09:26:48.359Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_recorded",
+      "phase": "implementation",
+      "detail": "DEP-001 (test): a planned test changes: src/App.test.jsx is added to OPT-STORY:AC-001's tests. The existing scientific-mode component test in src/App.test.jsx supplements the planned Playwright test by exercising the evaluated two-to-binary flow in the shared keypad."
     }
   ],
   "measurement": {
@@ -4097,15 +4118,28 @@
       "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
       "id": "WT-ba42ee607ebd5e8a10575a11de8fc54203fa9f34315653f64a94065ce7b05249",
       "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
-      "revision": 1,
-      "state": "open-code-generation",
+      "revision": 4,
+      "state": "repair-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
-      "checkpoints": [],
+      "conditions": [
+        "04fce877ec78b41422a39ee0986a5da909022a611fdde53a2a44858997ed32c2"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
+          "fingerprint": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
+          "fingerprint": "04fce877ec78b41422a39ee0986a5da909022a611fdde53a2a44858997ed32c2"
+        }
+      ],
       "blockedCode": null,
-      "recordSha256": "97ab383a8a69f231a9600ecbd874423e99581631688574dd6a0d8a50d79439fd"
+      "recordSha256": "764f86ed594e393cca4f40096c549b9a7d77a9a16826042348dd5fe81c8c8b2b"
     }
   },
   "publicationProjections": [
@@ -5576,6 +5610,143 @@
         },
         "createdAt": "2026-12-01T09:21:32.355Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "0035c344-4ace-436d-a052-f4a1504f9eeb",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-001"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T09:26:48.391Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "0035c344-4ace-436d-a052-f4a1504f9eeb",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T09:26:48.359Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "0035c344-4ace-436d-a052-f4a1504f9eeb",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-001"
+            ]
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "0035c344-4ace-436d-a052-f4a1504f9eeb",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-001"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T09:26:48.391Z"
+          }
+        },
+        "createdAt": "2026-12-01T09:26:48.395Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5724,6 +5895,42 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-01T09:21:32.318Z"
+    }
+  ],
+  "departures": [
+    {
+      "id": "DEP-001",
+      "kind": "test",
+      "phase": "implementation",
+      "generation": 1,
+      "paths": [],
+      "contentHashes": {},
+      "baseHashes": {},
+      "target": {
+        "phase": "planning",
+        "generation": 1,
+        "sha256": "4419928d847afe545097bdfcec529800210d4d7151dc55aee69c295572982c2c",
+        "path": "singularity/work-items/opt-story/artifacts/planning/plan.md"
+      },
+      "diff": null,
+      "clauses": [
+        "OPT-STORY:AC-001"
+      ],
+      "change": {
+        "op": "add-test",
+        "clauseId": "OPT-STORY:AC-001",
+        "test": "src/App.test.jsx"
+      },
+      "reason": "The existing scientific-mode component test in src/App.test.jsx supplements the planned Playwright test by exercising the evaluated two-to-binary flow in the shared keypad.",
+      "findings": [],
+      "recordedBy": "agent",
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "supersedes": null,
+      "at": "2026-12-01T09:26:48.359Z"
     }
   ]
 }
