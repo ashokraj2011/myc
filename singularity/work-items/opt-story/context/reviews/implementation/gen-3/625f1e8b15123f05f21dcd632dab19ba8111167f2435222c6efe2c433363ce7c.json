@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 3,
+  "reportSha256": "625f1e8b15123f05f21dcd632dab19ba8111167f2435222c6efe2c433363ce7c",
+  "lifecycleEventId": "9f792e51-9c3d-4124-9380-a86fe25c3d76",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "opt-story",
+      "phase": "implementation",
+      "generation": 3,
+      "sources": [
+        {
+          "id": "code:e2e:binary.pw.js",
+          "path": "e2e/binary.pw.js",
+          "textSha256": "2f2a2b719620b961efe5e9b1d23a9ef5f4da1f78924edf5cd1c82c41f674523c"
+        },
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "26dcd316d699e7e15673f0f9fbeee2b3492813073d4927dd2e16755010b20134"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "b458de0acd0c48230250a1c5ce86bbb23916e678b5d37b7816c7e63d0ea72d49"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "1d58c5ab7964b21e43e0bc5fa1f305d56f39f1aa93f253815ea1cdf76d62ffb2"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/opt-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "556a2fa4fe5530648314488b57e3b8d4fc4107ed890a942add63d8354e1afc38"
+      },
+      "plan": {
+        "path": "singularity/work-items/opt-story/artifacts/planning/plan.md",
+        "sha256": "06d4cc06778e7ba544960cfaa6af85e9df2c7aecb2969a6d7e12dc9ecfcd416e"
+      },
+      "evidenceSha256": "bd2ed30007f31623643d7c62ebfafc2bfa39f189f2e2a9a491cb961104ca0ddc"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:e2e:binary.pw.js",
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx"
+    ],
+    "rows": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 20,
+            "quote": "const toBinary = (value) => {"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 27,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:e2e:binary.pw.js",
+            "line": 13,
+            "quote": "await expect(page.locator('.calculator-display div.font-mono').last()).toHaveText('10');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 116,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 26,
+            "quote": "if (/^0+$/.test(digits)) return '0';"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 32,
+            "quote": "expect(getResultText(container)).toBe('0');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 21,
+            "quote": "const match = value.trim().match(/^((?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d*)?|\\.\\d+)(?:e([+-]?\\d+))?$/i);"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 36,
+            "quote": "if (!/^0*$/.test(digits.slice(-decimalPlaces))) return null;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 57,
+            "quote": "expect(getResultText(container)).toBe('Error');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 45,
+            "quote": "return BigInt(digits).toString(2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 41,
+            "quote": "expect(getResultText(container)).toBe('101');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 176,
+            "quote": "const value = lastEvaluated || recalledResult ? result : expression || result;"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 178,
+            "quote": "setResult(binary === null ? 'Error' : binary);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 27,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:e2e:binary.pw.js",
+            "line": 13,
+            "quote": "await expect(page.locator('.calculator-display div.font-mono').last()).toHaveText('10');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 68,
+            "quote": "expect(getResultText(container)).toBe(BigInt('9007199254740993').toString(2));"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 21,
+            "quote": "const match = value.trim().match(/^((?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d*)?|\\.\\d+)(?:e([+-]?\\d+))?$/i);"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 178,
+            "quote": "setResult(binary === null ? 'Error' : binary);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 57,
+            "quote": "expect(getResultText(container)).toBe('Error');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 93,
+            "quote": "expect(getResultText(container)).toBe('Error: number too large');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T12:10:24.933Z",
+  "recordSha256": "f399956e82b967d044f128616815eec76e5b6d890bd7868fa6eff9de20493b9b"
+}
