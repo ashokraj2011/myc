@@ -7397,6 +7397,14 @@
       "event": "source_review_submitted",
       "phase": "verification",
       "detail": "0659489765edbdc41c25ea08fca5cc8211cfe9c2be79d3fa5824030e4cddb218"
+    },
+    {
+      "at": "2026-12-01T12:52:50.891Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "upstream_issue_raised",
+      "phase": "verification",
+      "detail": "UPI-001 against implementation (verification-review-v2): Review of verification version 2, a document SFlow wrote from implementation s records: R-002, The verification declares REQ-001 verified without disclosing that the implementation input says an allocation guard rejects certain non-negat / R-003, The verification reports two passing test runs but no build run or build result. / R-004, The verification reports REQ-001 verified and no recorded residual risk without acknowledging this limit on the approved non-negative whole-nu / F-001, The evidence marks OPT-STORY:REQ-001 verified and reports no residual risk, although the implementation summary states that the allocation gua / F-002, The approved plan s sequencing requires running the existing build and reporting actual results, but the verification evidence reports only co"
     }
   ],
   "measurement": {
@@ -8026,7 +8034,7 @@
       "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
       "id": "WT-1a3fcdab5721498611eef91b577ee5a4cd865a5ee770d64494096d47f493a190",
       "inputSha256": "cafa1a455c54b8b10dc41ff7dbefd7fee84df976c41ba55778ebc757806a5f8b",
-      "revision": 5,
+      "revision": 6,
       "state": "complete",
       "continuations": 0,
       "maximumContinuations": 2,
@@ -8048,11 +8056,11 @@
         {
           "kind": "retained-review",
           "inputSha256": "cafa1a455c54b8b10dc41ff7dbefd7fee84df976c41ba55778ebc757806a5f8b",
-          "fingerprint": "20c0e10842a43d2664693d02f747e16daa71d887fe0dbd21094527b6e538a8a9"
+          "fingerprint": "0659489765edbdc41c25ea08fca5cc8211cfe9c2be79d3fa5824030e4cddb218"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "18374587523fa61aff5313c1339d6b9693a0820d4ca59919570d4c411a77d899"
+      "recordSha256": "f11f6564c92635ab3eaf987b6e03c7095937dc5cc29ef87511026c4cf806a21f"
     }
   },
   "publicationProjections": [
@@ -13490,6 +13498,137 @@
         },
         "createdAt": "2026-12-01T12:52:25.219Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "33eec205-18c4-405f-9286-20e7555e9aca",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "verification",
+        "generation": 2,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T12:52:49.920Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "33eec205-18c4-405f-9286-20e7555e9aca",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 2,
+          "phase": "verification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 2
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T12:52:50.891Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "33eec205-18c4-405f-9286-20e7555e9aca",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-001"
+          },
+          "templateSha256": "4f559684330b34b509cd27e959615ef48fdbda1bf0c44e05456bf70cb7754532",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "33eec205-18c4-405f-9286-20e7555e9aca",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "verification",
+            "generation": 2,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T12:52:49.920Z"
+          }
+        },
+        "createdAt": "2026-12-01T12:52:49.925Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -14145,6 +14284,66 @@
         "src/App.jsx": "26dcd316d699e7e15673f0f9fbeee2b3492813073d4927dd2e16755010b20134"
       },
       "at": "2026-12-01T12:15:47.653Z"
+    }
+  ],
+  "upstreamIssues": [
+    {
+      "id": "UPI-001",
+      "phase": "implementation",
+      "raisedIn": {
+        "phase": "verification",
+        "status": "in_progress",
+        "generation": 2
+      },
+      "about": "verification-review-v2",
+      "problem": "Review of verification version 2, a document SFlow wrote from implementation s records: R-002, The verification declares REQ-001 verified without disclosing that the implementation input says an allocation guard rejects certain non-negat / R-003, The verification reports two passing test runs but no build run or build result. / R-004, The verification reports REQ-001 verified and no recorded residual risk without acknowledging this limit on the approved non-negative whole-nu / F-001, The evidence marks OPT-STORY:REQ-001 verified and reports no residual risk, although the implementation summary states that the allocation gua / F-002, The approved plan s sequencing requires running the existing build and reporting actual results, but the verification evidence reports only co",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 3,
+      "producerArtifacts": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "e2e/binary.pw.js",
+          "sha256": "2f2a2b719620b961efe5e9b1d23a9ef5f4da1f78924edf5cd1c82c41f674523c"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6"
+        },
+        {
+          "path": "package.json",
+          "sha256": "b56bad091f17168f950a71dee2ef55745f3249f56bc69f1e355565d6edda9cfe"
+        },
+        {
+          "path": "playwright.config.js",
+          "sha256": "00a53dd4e67666f855119d70d84970b0bd81f966b14fb9d8b2ebf9b22ce01198"
+        },
+        {
+          "path": "singularity/work-items/opt-story/artifacts/implementation/implementation-summary.md",
+          "sha256": "89b9d2364e3c67fa14bf5f46a566bf514377ddcebcc3a4f1dddba01897bd75db"
+        },
+        {
+          "path": "src/App.jsx",
+          "sha256": "26dcd316d699e7e15673f0f9fbeee2b3492813073d4927dd2e16755010b20134"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "b458de0acd0c48230250a1c5ce86bbb23916e678b5d37b7816c7e63d0ea72d49"
+        },
+        {
+          "path": "src/components/StandardKeypad.jsx",
+          "sha256": "1d58c5ab7964b21e43e0bc5fa1f305d56f39f1aa93f253815ea1cdf76d62ffb2"
+        }
+      ],
+      "source": null,
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "qa",
+      "at": "2026-12-01T12:52:50.891Z"
     }
   ]
 }
