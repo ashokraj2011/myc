@@ -5,8 +5,8 @@
 - **Story:** opt-story
 - **Phase:** implementation
 - **Baseline:** `6271aff8ef0bc1f5c33cca0bced70911d8af7eb1`
-- **Explanation digest:** `sha256:26ad7bcdb5e1c752e006759ef190be9fe9b8e5ffa1a4d5b5186340fad5051370`
-- **Change units:** 2 total (0 explained, 2 unexplained; 38 SFlow internal files hidden)
+- **Explanation digest:** `sha256:b7bf3379bfa677affb65c346e8265e1c0a921e99f1a75f8af6a52668aa4895d3`
+- **Change units:** 2 total (0 explained, 2 unexplained; 48 SFlow internal files hidden)
 
 ## Evidence Availability
 
