@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-01T13:49:55.823Z",
+  "claims": {
+    "ASHOK-DEC:AC-001": {
+      "expectedPaths": [
+        "singularity/work-items/ashok-dec/evidence/binary-2-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Decimal 2 is converted to `10` and is visibly displayed; the npm test passes and the screenshot is retained."
+    },
+    "ASHOK-DEC:AC-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "General valid decimal integers are replaced with their correct binary representation."
+    },
+    "ASHOK-DEC:AC-003": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid or non-integer displayed values leave the control disabled and the result unchanged."
+    },
+    "ASHOK-DEC:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The shared display exposes the action and activating it converts the current displayed integer."
+    },
+    "ASHOK-DEC:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The existing result value is replaced atomically with the binary string."
+    },
+    "ASHOK-DEC:REQ-003": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The control is disabled rather than performing conversion for invalid or missing values."
+    },
+    "ASHOK-DEC:REQ-004": {
+      "expectedPaths": [
+        "singularity/work-items/ashok-dec/evidence/binary-2-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "A screenshot and npm test evidence show decimal 2 producing `10`."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "ASHOK-DEC:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "decimal-2-binary-10",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "decimal-2-binary-10-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Binary conversion result screen"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASHOK-DEC:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "general-integer-binary",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "general-integer-binary-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Calculator result display"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASHOK-DEC:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "invalid-disabled",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "ashok-dec",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/ashok-dec/artifacts/planning/plan.md",
+    "sha256": "530e89243c272162a9337b4883fa78e79d528df0f4ac9b085e09f5435c018969",
+    "bytes": 15701
+  }
+}
