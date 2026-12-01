@@ -19,6 +19,9 @@
 
 ## Recent history
 
+- 2026-12-01T11:36:59.846Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-002; only the reviewer had seen version 1)
+- 2026-12-01T11:36:59.846Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
+- 2026-12-01T11:37:00.776Z — **work_interval_started** (implementation) by system: baseline 025a7414bf50 at 14c61e6902cb
 - 2026-12-01T11:36:40.904Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: e22f5d8ccb4bc0172d0192b0501d98c11c0e44d14ce2cbb12fe0fee0dfcbef09
 - 2026-12-01T11:34:08.708Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-01T11:33:56.110Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instructions 3, 4, 5.
@@ -31,6 +34,3 @@
 - 2026-12-01T09:20:32.159Z — **work_interval_started** (implementation) by system: baseline 56f1e8c0c30a at df4561307758
 - 2026-12-01T09:20:32.142Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
 - 2026-12-01T09:19:09.397Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-01T09:18:50.948Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 978ff885ac26e87e9bcf5374e49e8c0069e3cf2a6464ebf198d6cba352dbe3b3
-- 2026-12-01T09:17:37.508Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-01T09:15:55.229Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
