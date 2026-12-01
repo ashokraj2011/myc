@@ -2195,7 +2195,7 @@
     "policySha256": "sha256:1194cdec8dfeb045e1bab12d2c0f2879221b6b383e862b891ef5e2bb93f0719a"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2210,7 +2210,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2262,7 +2262,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-01T02:46:41.932Z",
       "submittedAt": "2026-12-01T04:12:27.471Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-01T04:12:32.670Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2380,12 +2380,14 @@
         {
           "path": "singularity/work-items/gemini-change/artifacts/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 10259,
-          "sha256": "41081217fd2527226f0807a69135ca43ce90a7c87dddabddd692330c8d2daaf3",
+          "size": 10250,
+          "sha256": "b4588f7c0cbd73ecac5f97ed2fcc82fb3c137807bbe8657ec8927ad0aaf84802",
           "registeredAt": "2026-12-01T03:43:51.603Z",
-          "updatedAt": "2026-12-01T04:12:27.472Z"
+          "updatedAt": "2026-12-01T04:12:32.680Z",
+          "approvedAt": "2026-12-01T04:12:32.670Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2521,8 +2523,8 @@
         "generation": 1,
         "path": "singularity/work-items/gemini-change/context/spec-indexes/specification-gen1.json",
         "clauses": 7,
-        "indexSha256": "af06cd3def496aaae553a6e9bcacfa5f8eacafb43b4aac5e035ac13d2e0b7a7e",
-        "sourceSha256": "10dcf3ef40ae40271b8ef80f27799194a38a2d6ff08c380c8f888b465b3f1d12"
+        "indexSha256": "269ef7e3c9d51fff7632459f9f8cba74e79e7a89a6df2d63f39f3514a7bf3580",
+        "sourceSha256": "b4588f7c0cbd73ecac5f97ed2fcc82fb3c137807bbe8657ec8927ad0aaf84802"
       },
       "dependencyRecords": [
         {
@@ -2533,14 +2535,44 @@
       ],
       "generationCommit": "cc3a07ef4ce5c33df12a60bbdf52c56f2ba2c11d",
       "publicationCommit": "cc3a07ef4ce5c33df12a60bbdf52c56f2ba2c11d",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": "fe2292877ef7c2d4781a399e7b19b04dd4b9c2051ae27130d9a3237d45bb957e",
+          "reportPath": "singularity/work-items/gemini-change/context/reviews/specification/gen-1/fe2292877ef7c2d4781a399e7b19b04dd4b9c2051ae27130d9a3237d45bb957e.json"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:66a0b9529785e8540e4a83d02b2e0fb0bb4298bcbfb8c0051eec9fb2bc25d7a1",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-01T04:12:32.670Z",
+        "reviewPacketSha256": "bc4ff5fa08f43859112a3ac10aba84666a2f1951833e1b28229b52a647ce4834",
+        "evidenceCommit": "8a24e69d7792d9f49eac8c61bea1b3c5d54eca9c"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2612,7 +2644,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-01T04:12:32.670Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3236,6 +3268,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-01T04:12:32.670Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "bc4ff5fa08f43859112a3ac10aba84666a2f1951833e1b28229b52a647ce4834",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -4299,6 +4351,140 @@
         },
         "createdAt": "2026-12-01T04:12:26.669Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "49038f2e-ce12-4829-8798-f3086f98609d",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "gemini-change",
+          "branch": "gemini-change"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "bc4ff5fa08f43859112a3ac10aba84666a2f1951833e1b28229b52a647ce4834",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T04:12:31.698Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "49038f2e-ce12-4829-8798-f3086f98609d",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "gemini-change"
+          ],
+          "branch": "gemini-change",
+          "canonicalBranch": "gemini-change",
+          "createdAt": "2026-12-01T02:46:41.932Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin",
+          "updatedAt": "2026-12-01T04:12:32.670Z",
+          "workId": "gemini-change",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "49038f2e-ce12-4829-8798-f3086f98609d",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "bc4ff5fa08f43859112a3ac10aba84666a2f1951833e1b28229b52a647ce4834",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "49038f2e-ce12-4829-8798-f3086f98609d",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "gemini-change",
+              "branch": "gemini-change"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "bc4ff5fa08f43859112a3ac10aba84666a2f1951833e1b28229b52a647ce4834",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T04:12:31.698Z"
+          }
+        },
+        "createdAt": "2026-12-01T04:12:31.701Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4352,6 +4538,104 @@
       "reason": "typed",
       "surface": "card",
       "at": "2026-12-01T04:10:28.407Z"
+    }
+  ],
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "GEMINI-CHANGE:AC-001",
+          "bodySha256": "3aa56003e0e30a5b8b4b096a757dbab45cde10fcf4decba759e67de847ead4fa",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:AC-002",
+          "bodySha256": "ced26979f584fc9c9f78f42a4e565d86e7c4cd488a6376f428f5e194a23561d4",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:AC-003",
+          "bodySha256": "fd41b02b30deec408314225ee45f98a6d720c01d64f415638ea9d9f46052dbc3",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-001",
+          "bodySha256": "08ac6763c232c89114dafc6d55ccfcb64b0d011d398f2af85dfe0382888e007b",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-002",
+          "bodySha256": "52d74b999cd0bf824e9a8f65fbeee1549b771dc3f24a08882d4447dd80b3469c",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-003",
+          "bodySha256": "cf545ac3081bf316653c094ec2c45dfcbb20872dcf8b9e2d48f935cd837fdcaf",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GEMINI-CHANGE:REQ-004",
+          "bodySha256": "2487194232ac20e64fb9776718f0c54604fec9963057da7052829097599e6ba0",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:b7cb1a50d09cc64bb03e27f187ee7f3ef11a989d24b86a7a349f779c81ea0a78",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-01T04:12:32.670Z",
+      "stale": [
+        {
+          "clause": "GEMINI-CHANGE:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GEMINI-CHANGE:REQ-004",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:fd683de72a38de8867726f4684e66f5a15213c77a17221d77983b2e611909da2"
     }
   ]
 }
