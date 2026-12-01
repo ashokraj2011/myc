@@ -12,13 +12,14 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
-| 3 | Implementation (`implementation`) | developer | **in_progress** | 1 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **in_progress** | 2 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-01T11:58:09.787Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 2
 - 2026-12-01T11:56:43.299Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PAM-002: .nvmrc listed as build-configuration. om ok with this go head .no need to bloc
 - 2026-12-01T11:56:07.205Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 undoes STL-001 (node-version): Node 22 for implementation's tests is a question for a person again. om ok with this go head .no need to bloc
 - 2026-12-01T11:55:28.511Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 undoes STL-002 (review-corrections): implementation version 1: the review's findings is a question for a person again. om ok with this go head .no need to bloc
@@ -33,4 +34,3 @@
 - 2026-12-01T09:53:00.006Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 2 of implementation: within the plan: OPT-STORY:AC-001.
 - 2026-12-01T09:52:49.150Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: accounted for as a question: answered, nothing to change.
 - 2026-12-01T09:28:29.153Z — **plan_amended** (implementation) by ashokraj2011 · agent developer: PRC-001 corrects planning: add-test OPT-STORY:AC-001. this is ooog am ok wiht it
-- 2026-12-01T09:26:48.359Z — **departure_recorded** (implementation) by ashokraj2011 · agent developer: DEP-001 (test): a planned test changes: src/App.test.jsx is added to OPT-STORY:AC-001's tests. The existing scientific-mode component test in src/App.test.jsx supplements the planned Playwright test by exercising the evaluated two-to-binary flow in the shared keypad.

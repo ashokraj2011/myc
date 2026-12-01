@@ -4,7 +4,7 @@
   "workId": "opt-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "64fa4d0b1c284ee62a0e86d0a61894dcedbbdb4ff4a9f33211aaff79e370cd93",
-      "bytes": 3443
+      "sha256": "b03ef69bd321302978219526381ad6fe74bf67e3c5edc78ac7f5ca68107603b0",
+      "bytes": 2958
     },
-    "generation": 1,
-    "publishedAt": "2026-12-01T11:34:08.573Z"
+    "generation": 2,
+    "publishedAt": "2026-12-01T11:58:09.678Z"
   },
-  "sourceCommit": "502bf160e0138b8bd225328f4e9086f2a7dfc33d",
+  "sourceCommit": "dc717e763fe5bfacfbe62dc116d6dd2a40d89e12",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -62,7 +62,7 @@
   "inputs": {
     "generation": 2,
     "path": "singularity/work-items/opt-story/context/inputs-implementation-gen2.json",
-    "sha256": "3ea5c6e22129183dc974b1ae1b170f68328b078b27dc12936661287073a163f3",
+    "sha256": "5b5cc84ad4aee4250886adc551713aae91b0b8664cfd1447d0f452d34b4f3aa1",
     "renderedSha256": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/opt-story/telemetry/implementation-gen2.json",
+      "sha256": "4b718b19fe60a1c64f63aa31b8ed1046306e86dfaea696e849bb5628154d7b29",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 30343,
+        "estimatedTokens": 7586,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 30343,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-12-01T11:34:08.572Z",
       "agent": "developer",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-01T11:58:09.678Z",
+      "completedAt": "2026-12-01T11:58:09.678Z",
+      "agent": "developer",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -141,6 +182,7 @@ None: this Story pinned no constitution.
 - `src/components/StandardKeypad.jsx` adds the shared Binary button using existing sound and style conventions, bound to `@clause:OPT-STORY:REQ-001`.
 - `src/App.test.jsx` verifies the supported examples, invalid values, precision, subsequent entry, and shared scientific-mode behavior.
 - `e2e/binary.pw.js` exercises entering and evaluating 2, activating Binary, and observing 10 in the display; it binds `OPT-STORY:REQ-001` and `OPT-STORY:AC-001`.
+- `.nvmrc` selects Node 22 for verification because the newer local Node runtime does not provide the expected test `localStorage` behavior. PAM-002 added it to the plan as a supporting build-configuration change; it is not product code.
 - For an unfinished entry the expression is converted; after evaluation or history recall the result is converted. Grouping separators and scientific notation in evaluated results are interpreted as decimal values.
 - To prevent unbounded allocation, conversion reports `Error: number too large` beyond 4096 significant decimal digits; zero remains valid regardless of exponent. Departure DEP-002 records that the approved specification sets no maximum and requires a person's decision before approval.
 
@@ -149,7 +191,6 @@ None: this Story pinned no constitution.
 - `package.json`: adds the Playwright dependency and `test:e2e` script. Inspection confirms the script invokes the configured Playwright runner. Not applicable: test tooling is not product code.
 - `package-lock.json`: records the Playwright dependency tree. Inspection confirms it matches the manifest. Not applicable: dependency lock data is not product code.
 - `playwright.config.js`: configures the E2E test location and a loopback Vite server. Inspection confirms the test URL and server command match. Not applicable: test configuration is not product code.
-- `.nvmrc`: selects the existing Node 22 runtime used for verification. Not applicable: this runtime selector does not implement product behavior.
 
 ## Tests and operational notes
 

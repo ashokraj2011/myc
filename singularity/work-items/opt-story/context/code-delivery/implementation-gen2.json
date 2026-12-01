@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "opt-story",
+  "phase": "implementation",
+  "generation": 2,
+  "generationIntentId": "8a58de4f-176e-4d4e-9d6b-a83b7fdab026",
+  "changeSet": {
+    "path": "singularity/work-items/opt-story/context/code-delivery/implementation-gen2-changes.json",
+    "digest": "sha256:c7875cf2aeba42d7cf7352fb18b76dba5b3cb0e4a83ac95a33b45982dad07795",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "e2e/binary.pw.js",
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:0e6923dddaa5bb4bc01ddbb5d6bbaffd4ff18a5ba71e13ea63d9f4ff27f7dc53",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:7c6b0c4e71a18f34d5d6acb3c7135315cffd3a77c125406834e13f971f88bbdf",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "OPT-STORY:AC-001",
+      "OPT-STORY:AC-002",
+      "OPT-STORY:AC-003",
+      "OPT-STORY:AC-004"
+    ],
+    "bound": [
+      "OPT-STORY:AC-001",
+      "OPT-STORY:AC-002",
+      "OPT-STORY:AC-003",
+      "OPT-STORY:AC-004"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "testSource": "e2e/binary.pw.js",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "testSource": "e2e/binary.pw.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "identity": {
+          "framework": "playwright",
+          "suitePath": [],
+          "name": "converts displayed two to binary"
+        },
+        "logicalTestId": "sha256:46cb6a0b7794c73a8e32f3fc592bab843b0e84b75e27fd02e21aac88b9dd0b9e",
+        "declarationSha256": "sha256:2536ca7097baae1b3f846e2843a24708b4e1952af8f4b1906b0b49dad8703999",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "getByRole",
+            "goto",
+            "last",
+            "locator",
+            "press"
+          ]
+        },
+        "line": 5,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "provides conversion in scientific mode"
+        },
+        "logicalTestId": "sha256:d71a500e878643330aa65356334955c644a2cb8db66188cb65939bde781e0979",
+        "declarationSha256": "sha256:ede2a0be9c651c6576491ab8422224de80150f901f0ea3267ae33300e12d490f",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getAllByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "selectOptions",
+            "setup"
+          ]
+        },
+        "line": 109,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "converts zero"
+        },
+        "logicalTestId": "sha256:3f00bf9c99e229a3b9e61f38113a6af3eae3644823ef16c3b81eaeaa2142b252",
+        "declarationSha256": "sha256:3a84e66e3cc93733ff79d879191682c1d43d2d56c30435451c928353809380dd",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "render"
+          ]
+        },
+        "line": 29,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "rejects %s input"
+        },
+        "logicalTestId": "sha256:cb13e2d8a957c201951c3554179e7ede5404379c7f39bfdcedb78ac2843a746a",
+        "declarationSha256": "sha256:4389e4ad19a7a6ebd64ecb7f5bb8e70c039f057eade74121e0c66a95794d3832",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "if",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 47,
+        "parameters": {
+          "kind": "static",
+          "count": 3,
+          "titlePattern": "^rejects .*? input$"
+        },
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "converts five and accepts a new calculation afterward"
+        },
+        "logicalTestId": "sha256:635e3b95883616e29ab93f1cae77027f03bd7cc823f8730f97d47e87e4983b70",
+        "declarationSha256": "sha256:33a6d1d9de16e86630af464496d3ee10e6445075c72c51c27e39dc8a9e301d04",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 36,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "e2e/binary.pw.js",
+        "profile": "playwright-json-v1",
+        "commandId": "playwright-tests",
+        "resultAdapter": "playwright-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "sourcePath": "src/App.jsx",
+        "line": 16,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "sourcePath": "src/App.jsx",
+        "line": 17,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "sourcePath": "src/App.jsx",
+        "line": 18,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "sourcePath": "src/App.jsx",
+        "line": 19,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 14,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 25,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 15,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "OPT-STORY:AC-001",
+        "explanation": {
+          "text": "The displayed decimal two converts to binary ten.",
+          "path": "src/App.jsx",
+          "line": 16
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-002",
+        "explanation": {
+          "text": "Zero remains zero.",
+          "path": "src/App.jsx",
+          "line": 17
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-003",
+        "explanation": {
+          "text": "Negative, fractional and invalid values are rejected.",
+          "path": "src/App.jsx",
+          "line": 18
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:AC-004",
+        "explanation": {
+          "text": "The displayed decimal five converts to binary 101.",
+          "path": "src/App.jsx",
+          "line": 19
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-001",
+        "explanation": {
+          "text": "Convert displayed whole numbers without numeric rounding.",
+          "path": "src/App.jsx",
+          "line": 14
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "OPT-STORY:REQ-002",
+        "explanation": {
+          "text": "Reject invalid and unsupported values.",
+          "path": "src/App.jsx",
+          "line": 15
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 27,
+                "beforeLines": 1,
+                "afterStart": 28,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 37,
+                "beforeLines": 0,
+                "afterStart": 40,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 39,
+                "beforeLines": 0,
+                "afterStart": 43,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 48,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 108,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 118,
+                "beforeLines": 0,
+                "afterStart": 127,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 132,
+                "beforeLines": 0,
+                "afterStart": 142,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 141,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 147,
+                "beforeLines": 0,
+                "afterStart": 159,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 163,
+                "beforeLines": 1,
+                "afterStart": 175,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 168,
+                "beforeLines": 1,
+                "afterStart": 180,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 177,
+                "beforeLines": 0,
+                "afterStart": 191,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 349,
+                "beforeLines": 0,
+                "afterStart": 364,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 48
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:9780fce2fa9f40a3431add53a89719e3fb9799cfa9feb53af53c9d8d689864ac"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:0ed51f65c39d682cac1fe6135c9a3c0211c82ec2f91f4bbb4a35aad4a2b38de8",
+    "codeTreeSha256": "sha256:5d42f8d6ded88d4b51a6e9fc7f8bbdf188bc9d66850a581a21076eda604fc884",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-01T11:58:09.678Z"
+}

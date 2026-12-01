@@ -68,6 +68,43 @@ describe('binary conversion', () => {
     expect(getResultText(container)).toBe(BigInt('9007199254740993').toString(2));
   });
 
+  it('converts a recalled result and returns to entry conversion after editing it', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.keyboard('2+3{Enter}{Escape}');
+    await user.click(screen.getByTitle('Calculation History'));
+    await user.click(screen.getByText('2 + 3 ='));
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('101');
+
+    await user.keyboard('{Escape}');
+    await user.click(screen.getByTitle('Calculation History'));
+    await user.click(screen.getByText('2 + 3 ='));
+    await user.keyboard('4');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('Error');
+  });
+
+  it('bounds exponent expansion without losing valid zeros or manageable numbers', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.keyboard('1e1000000000000');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('Error: number too large');
+
+    await user.keyboard('0.0e1000000000000');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('0');
+
+    await user.keyboard('1e4095');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe((10n ** 4095n).toString(2));
+
+    await user.keyboard('1e4096');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('Error: number too large');
+  });
+
   // @ac:OPT-STORY:AC-001 Scientific mode also converts displayed two to ten.
   it('provides conversion in scientific mode', async () => {
     const user = userEvent.setup();

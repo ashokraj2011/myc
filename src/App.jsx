@@ -23,8 +23,10 @@ const toBinary = (value) => {
 
   const [whole, fraction = ''] = match[1].replace(/,/g, '').split('.');
   let digits = (whole || '0') + fraction;
+  if (/^0+$/.test(digits)) return '0';
   const scale = Number(match[2] || 0) - fraction.length;
-  if (!Number.isSafeInteger(scale)) return null;
+  if (scale === -Infinity || scale < -digits.length) return null;
+  if (!Number.isSafeInteger(scale)) return 'Error: number too large';
   if (scale < 0) {
     const decimalPlaces = -scale;
     if (decimalPlaces >= digits.length) {
@@ -35,8 +37,10 @@ const toBinary = (value) => {
       digits = digits.slice(0, -decimalPlaces);
     }
   } else {
+    if (digits.replace(/^0+/, '').length + scale > 4096) return 'Error: number too large';
     digits += '0'.repeat(scale);
   }
+  if (digits.replace(/^0+/, '').length > 4096) return 'Error: number too large';
   return BigInt(digits).toString(2);
 };
 
@@ -46,6 +50,7 @@ export default function App() {
   const [expression, setExpression] = useState('');
   const [result, setResult] = useState('0');
   const [lastEvaluated, setLastEvaluated] = useState(false);
+  const [recalledResult, setRecalledResult] = useState(false);
   const [angleUnit, setAngleUnit] = useState('DEG');
   const [memoryValue, setMemoryValue] = useState(0);
 
@@ -85,6 +90,7 @@ export default function App() {
   // Handlers for digit, operator, clear, backspace, equals
   const handleDigit = useCallback(
     (digit) => {
+      setRecalledResult(false);
       if (lastEvaluated) {
         setExpression(digit);
         setResult(digit);
@@ -99,6 +105,7 @@ export default function App() {
 
   const handleOperator = useCallback(
     (op) => {
+      setRecalledResult(false);
       setLastEvaluated(false);
       if (!expression && result && result !== '0' && result !== 'Error') {
         setExpression(result + ' ' + op + ' ');
@@ -113,9 +120,11 @@ export default function App() {
     setExpression('');
     setResult('0');
     setLastEvaluated(false);
+    setRecalledResult(false);
   }, []);
 
   const handleBackspace = useCallback(() => {
+    setRecalledResult(false);
     if (lastEvaluated) {
       handleClear();
       return;
@@ -130,6 +139,7 @@ export default function App() {
 
   const handleNegate = useCallback(() => {
     if (!expression) return;
+    setRecalledResult(false);
     if (expression.startsWith('-(') && expression.endsWith(')')) {
       setExpression(expression.slice(2, -1));
     } else {
@@ -139,12 +149,14 @@ export default function App() {
 
   const handlePercent = useCallback(() => {
     if (!expression) return;
+    setRecalledResult(false);
     setExpression((prev) => prev + '%');
   }, [expression]);
 
   const handleEquals = useCallback(() => {
     if (!expression || expression.trim() === '') return;
 
+    setRecalledResult(false);
     const evalRes = evaluateExpression(expression, angleUnit);
     setResult(evalRes.result);
     setLastEvaluated(true);
@@ -160,12 +172,13 @@ export default function App() {
   }, [expression, angleUnit]);
 
   const handleBinary = useCallback(() => {
-    const value = lastEvaluated ? result : expression || result;
+    const value = lastEvaluated || recalledResult ? result : expression || result;
     const binary = toBinary(value);
     setResult(binary === null ? 'Error' : binary);
     setExpression('');
     setLastEvaluated(true);
-  }, [expression, lastEvaluated, result]);
+    setRecalledResult(false);
+  }, [expression, lastEvaluated, recalledResult, result]);
 
   const handleMemory = useCallback(
     (type) => {
@@ -175,6 +188,7 @@ export default function App() {
           setMemoryValue(0);
           break;
         case 'MR':
+          setRecalledResult(false);
           setExpression((prev) => prev + memoryValue.toString());
           break;
         case 'M+':
@@ -347,6 +361,7 @@ export default function App() {
         onSelectHistory={(item) => {
           setExpression(item.expression);
           setResult(item.result);
+          setRecalledResult(true);
           setIsHistoryOpen(false);
         }}
         onClearHistory={() => setHistory([])}
