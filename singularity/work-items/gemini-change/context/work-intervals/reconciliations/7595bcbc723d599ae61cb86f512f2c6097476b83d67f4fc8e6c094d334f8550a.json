@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "gemini-change",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "53303eb3cae6df6e8fabd34363f356ffd6ed5873c5d4012a31bf697c71e13992",
+  "baseline": {
+    "path": "singularity/work-items/gemini-change/context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "53303eb3cae6df6e8fabd34363f356ffd6ed5873c5d4012a31bf697c71e13992",
+    "verified": true,
+    "sourceBaseCommit": "1c61d6781e351d5620d79319cf652b5045b2db36"
+  },
+  "sourceBaseCommit": "1c61d6781e351d5620d79319cf652b5045b2db36",
+  "target": {
+    "branch": "gemini-change",
+    "head": "eb9e7dde725a1d2e08479f13f60b969e330efec5",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "e2e/grapher-circle.spec.js",
+      "status": "present",
+      "sha256": "fe7f8b43c2d86c04cb53982d07c57e57e8823136dfa2eed4a526ad0c7c5f8504",
+      "bytes": 3498,
+      "verdict": "planned",
+      "clauseIds": [
+        "GEMINI-CHANGE:AC-001",
+        "GEMINI-CHANGE:AC-002",
+        "GEMINI-CHANGE:REQ-001",
+        "GEMINI-CHANGE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "package-lock.json",
+      "status": "present",
+      "sha256": "89f271a59e1be831ed464e77506638e20755520a8509c825941be4cfc961d4f6",
+      "bytes": 126376,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "package.json",
+      "status": "present",
+      "sha256": "b56bad091f17168f950a71dee2ef55745f3249f56bc69f1e355565d6edda9cfe",
+      "bytes": 935,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "playwright.config.js",
+      "status": "present",
+      "sha256": "a9b5a3547292e980ba39857bd302a713c596bd21337a0adbea286dc5b3e29ab8",
+      "bytes": 416,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/components/FunctionGrapher.jsx",
+      "status": "present",
+      "sha256": "ac4b472b321b7fe0e5c347ca63a1024631662b944eac79f97b891b7ee3c158e8",
+      "bytes": 11170,
+      "verdict": "planned",
+      "clauseIds": [
+        "GEMINI-CHANGE:AC-003",
+        "GEMINI-CHANGE:REQ-001",
+        "GEMINI-CHANGE:REQ-002",
+        "GEMINI-CHANGE:REQ-003",
+        "GEMINI-CHANGE:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/FunctionGrapher.test.jsx",
+      "status": "present",
+      "sha256": "b19cf66306be202c3b00fe082ec05ca9a40ca77ae00f6d40272db41c34474811",
+      "bytes": 5029,
+      "verdict": "planned",
+      "clauseIds": [
+        "GEMINI-CHANGE:REQ-001",
+        "GEMINI-CHANGE:REQ-002",
+        "GEMINI-CHANGE:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/graphPlotter.js",
+      "status": "present",
+      "sha256": "e6d8ff03bf7c7050f6f4eba5b7065ce7ef6494d39d62edf4a62baf9335382be1",
+      "bytes": 6396,
+      "verdict": "planned",
+      "clauseIds": [
+        "GEMINI-CHANGE:REQ-001",
+        "GEMINI-CHANGE:REQ-002",
+        "GEMINI-CHANGE:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "vite.config.js",
+      "status": "present",
+      "sha256": "c76a028386a812aa9ff18ed961f540e5bfd61d519f31e5deb72c45c6d75b6df2",
+      "bytes": 326,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 9,
+    "planned": 4,
+    "unplanned": 5,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "7595bcbc723d599ae61cb86f512f2c6097476b83d67f4fc8e6c094d334f8550a",
+  "reconciledAt": "2026-12-01T04:31:00.168Z",
+  "final": true,
+  "recordedAt": "2026-12-01T04:31:00.170Z",
+  "path": "singularity/work-items/gemini-change/context/work-intervals/reconciliations/7595bcbc723d599ae61cb86f512f2c6097476b83d67f4fc8e6c094d334f8550a.json"
+}
