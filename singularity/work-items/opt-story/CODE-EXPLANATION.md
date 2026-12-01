@@ -3,25 +3,88 @@
 > Deterministic code explanation stored by Singularity Flow. Observe-only evidence — does not replace human review or approval authority.
 
 - **Story:** opt-story
-- **Phase:** implementation
-- **Baseline:** `6271aff8ef0bc1f5c33cca0bced70911d8af7eb1`
-- **Explanation digest:** `sha256:b7bf3379bfa677affb65c346e8265e1c0a921e99f1a75f8af6a52668aa4895d3`
-- **Change units:** 2 total (0 explained, 2 unexplained; 48 SFlow internal files hidden)
+- **Phase:** convergence
+- **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
+- **Explanation digest:** `sha256:7bc7887c15ae59aa2eacb7dd322d223940a08784126c7055067e97c0b41561f8`
+- **Change units:** 23 total (0 explained, 23 unexplained; 233 SFlow internal files hidden)
 
 ## Evidence Availability
 
 | Dimension | Status | Detail |
 | --- | --- | --- |
 | Diff | available | — |
-| Structure | unavailable | cache-miss |
+| Structure | unavailable | cache-has-no-symbols |
 | Cause | unavailable | hunk-cause-authority-unavailable |
 | Impact | unavailable | repository-impact-not-projected |
 | Proof | unavailable | candidate-bound-hunk-proof-not-projected |
 
 ## Changed Units
 
-### `H-001` — `src/App.jsx` (modified, L37–47)
+### `H-001` — `.nvmrc` (added, L1)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.test.jsx` (modified, L102–108)
+### `H-002` — `e2e/binary.pw.js` (added, L1–15)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-003` — `package-lock.json` (modified, L15–21)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-004` — `package-lock.json` (modified, L763–784)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-005` — `package-lock.json` (modified, L2855–2889)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-006` — `package.json` (modified, L8–15)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-007` — `package.json` (modified, L19–25)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-008` — `playwright.config.js` (added, L1–12)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-009` — `src/App.jsx` (modified, L11–57)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-010` — `src/App.jsx` (modified, L91–97)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-011` — `src/App.jsx` (modified, L106–112)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-012` — `src/App.jsx` (modified, L121–131)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-013` — `src/App.jsx` (modified, L140–146)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-014` — `src/App.jsx` (modified, L150–163)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-015` — `src/App.jsx` (modified, L172–186)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-016` — `src/App.jsx` (modified, L189–195)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-017` — `src/App.jsx` (modified, L314–320)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-018` — `src/App.jsx` (modified, L341–347)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-019` — `src/App.jsx` (modified, L362–368)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-020` — `src/App.test.jsx` (modified, L20–122)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-021` — `src/components/StandardKeypad.jsx` (modified, L2–8)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-022` — `src/components/StandardKeypad.jsx` (modified, L12–18)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-023` — `src/components/StandardKeypad.jsx` (modified, L22–34)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
