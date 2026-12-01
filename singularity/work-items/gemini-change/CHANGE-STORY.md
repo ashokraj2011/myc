@@ -83,4 +83,4 @@ Removed: nothing.
 - New test "accepts a 500-character expression and rejects a 501-character expression without changing existing graph"
 - New test "rejects invalid expressions without modifying existing plotted expressions"
 
-SFlow ran them on the delivered code (Implementation version 1): 37 passed.
+SFlow ran them on the delivered code (Verification version 1): 37 passed.
