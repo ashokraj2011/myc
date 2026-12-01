@@ -1,0 +1,146 @@
+{
+  "allowedNext": [
+    "advance-to-verification"
+  ],
+  "bindings": {
+    "clauseIndexSha256": [
+      "269ef7e3c9d51fff7632459f9f8cba74e79e7a89a6df2d63f39f3514a7bf3580"
+    ],
+    "configurationRevision": "01f47dcaff13692eceecde1dca2b3870835a58f6",
+    "configurationSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+    "constitutionSha256": null,
+    "evidenceSha256": [],
+    "iteration": 1,
+    "observedClaimsSha256": [
+      "50b5aab479de6074d4c3eadb0eaea4e9ffde9dcda46aca469c7d0ea8ea5d6a8f"
+    ],
+    "plannedClaimsSha256": [
+      "9fe8ab69c585b845c934b3e6340290a703dc578bf48b394414ed3ec1cb0bd6de",
+      "f949eac1c187894a567f8acfca5c00d652bb41a532df4390c54496e1f999454f"
+    ],
+    "planning": {
+      "generation": 1,
+      "sha256": "df4a6dce0e96655765d085d649cb779369a033c7ab226a4181c3fddb13d2e441"
+    },
+    "reconciliation": {
+      "intervalId": "INT-implementation-G1-001",
+      "path": "singularity/work-items/gemini-change/context/work-intervals/reconciliations/7595bcbc723d599ae61cb86f512f2c6097476b83d67f4fc8e6c094d334f8550a.json",
+      "sha256": "7595bcbc723d599ae61cb86f512f2c6097476b83d67f4fc8e6c094d334f8550a"
+    },
+    "sourceBaseCommit": "1c61d6781e351d5620d79319cf652b5045b2db36",
+    "sourceTargetCommit": "eb9e7dde725a1d2e08479f13f60b969e330efec5",
+    "specification": {
+      "generation": 1,
+      "sha256": "b4588f7c0cbd73ecac5f97ed2fcc82fb3c137807bbe8657ec8927ad0aaf84802"
+    }
+  },
+  "candidateRecordBindings": [],
+  "candidateRecords": [],
+  "candidateSnapshot": [],
+  "candidates": [],
+  "convergenceSha256": "5a85072ed76f82e7b405ec0d51db29c706c6062de24b82fe3c91af97cabcc2da",
+  "facts": [
+    {
+      "clauseIds": [],
+      "detail": ".nvmrc changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        ".nvmrc"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "classification": null,
+      "clauseIds": [],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-01T04:33:17.616Z",
+        "reason": "all are fine to go with .go ahead"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-5ee4d1b64ce8",
+      "itemId": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "source": "deterministic"
+    }
+  ],
+  "iteration": 1,
+  "legacyMigration": null,
+  "resultType": "convergence",
+  "schemaVersion": 6,
+  "settledByPlan": [
+    {
+      "clauseIds": [],
+      "detail": "vite.config.js changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-1532e6380eb3",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "vite.config.js"
+      ],
+      "settledBy": {
+        "class": "build-configuration",
+        "generation": 1,
+        "kind": "supporting",
+        "phase": "planning",
+        "text": "excludes `e2e/**` from Vitest discovery so `npm test` runs only unit/component tests"
+      }
+    },
+    {
+      "clauseIds": [],
+      "detail": "package.json changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-21034d278357",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "package.json"
+      ],
+      "settledBy": {
+        "class": "build-configuration",
+        "generation": 1,
+        "kind": "supporting",
+        "phase": "planning",
+        "text": "adds `@playwright/test` devDependency and `test:e2e` script for running Playwright tests"
+      }
+    },
+    {
+      "clauseIds": [],
+      "detail": "package-lock.json changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-418b395c70fc",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "package-lock.json"
+      ],
+      "settledBy": {
+        "class": "dependency-lock",
+        "generation": 1,
+        "kind": "supporting",
+        "phase": "planning",
+        "text": "locks `@playwright/test` dependency tree"
+      }
+    },
+    {
+      "clauseIds": [],
+      "detail": "playwright.config.js changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-82d0ecf747f0",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "playwright.config.js"
+      ],
+      "settledBy": {
+        "class": "build-configuration",
+        "generation": 1,
+        "kind": "supporting",
+        "phase": "planning",
+        "text": "configures Playwright webServer (Vite) and output directory (`test-results/`)"
+      }
+    }
+  ],
+  "unresolvedBlockers": [],
+  "workId": "gemini-change"
+}
