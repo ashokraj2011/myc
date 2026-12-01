@@ -16,10 +16,11 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-01T14:21:35.637Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-01T14:20:35.114Z — **source_review_submitted** (release) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f17e8920a6500681c38022b6ff5fcd00e770a7ad194a18f48b208e5a0b1cb012
 - 2026-12-01T14:18:28.581Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-01T14:17:11.692Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
@@ -34,4 +35,3 @@
 - 2026-12-01T14:08:38.870Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: a sign-off with no screenshot for ASHOK-DEC:AC-002 slot general-integer-binary-screen, given with the approval of implementation. Accepted without a screenshot with the approval of Implementation v2: the plan names no screenshot for it, and none of this version was taken here.
 - 2026-12-01T14:08:38.870Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of singularity/work-items/ashok-dec/evidence/binary-2-10.png for ASHOK-DEC:AC-001 slot decimal-2-binary-10-screen, given with the approval of implementation. Signed off with the approval of Implementation v2: singularity/work-items/ashok-dec/evidence/binary-2-10.png shows AC-001.
 - 2026-12-01T14:07:36.486Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 5 artifacts
-- 2026-12-01T14:07:36.485Z — **work_interval_reconciled** (implementation) by system: aligned; 3 changed path(s)
