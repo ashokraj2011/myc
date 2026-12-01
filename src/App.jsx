@@ -11,6 +11,36 @@ import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
 import { evaluateExpression } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
+// @clause:OPT-STORY:REQ-001 Convert displayed whole numbers without numeric rounding.
+// @clause:OPT-STORY:REQ-002 Reject invalid and unsupported values.
+// @clause:OPT-STORY:AC-001 The displayed decimal two converts to binary ten.
+// @clause:OPT-STORY:AC-002 Zero remains zero.
+// @clause:OPT-STORY:AC-003 Negative, fractional and invalid values are rejected.
+// @clause:OPT-STORY:AC-004 The displayed decimal five converts to binary 101.
+const toBinary = (value) => {
+  const match = value.trim().match(/^((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)(?:e([+-]?\d+))?$/i);
+  if (!match) return null;
+
+  const [whole, fraction = ''] = match[1].replace(/,/g, '').split('.');
+  let digits = (whole || '0') + fraction;
+  const scale = Number(match[2] || 0) - fraction.length;
+  if (!Number.isSafeInteger(scale)) return null;
+  if (scale < 0) {
+    const decimalPlaces = -scale;
+    if (decimalPlaces >= digits.length) {
+      if (!/^0+$/.test(digits)) return null;
+      digits = '0';
+    } else {
+      if (!/^0*$/.test(digits.slice(-decimalPlaces))) return null;
+      digits = digits.slice(0, -decimalPlaces);
+    }
+  } else {
+    digits += '0'.repeat(scale);
+  }
+  return BigInt(digits).toString(2);
+};
+
+/** Render and coordinate calculator modes, state, and user interactions. */
 export default function App() {
   const [activeMode, setActiveMode] = useState('standard');
   const [expression, setExpression] = useState('');
@@ -128,6 +158,14 @@ export default function App() {
       setHistory((prev) => [newEntry, ...prev.slice(0, 49)]); // Keep last 50 items
     }
   }, [expression, angleUnit]);
+
+  const handleBinary = useCallback(() => {
+    const value = lastEvaluated ? result : expression || result;
+    const binary = toBinary(value);
+    setResult(binary === null ? 'Error' : binary);
+    setExpression('');
+    setLastEvaluated(true);
+  }, [expression, lastEvaluated, result]);
 
   const handleMemory = useCallback(
     (type) => {
@@ -261,6 +299,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +326,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>

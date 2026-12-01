@@ -2,6 +2,7 @@ import React from 'react';
 import { Delete, Divide, X, Minus, Plus, Equal, Percent } from 'lucide-react';
 import { playSound } from '../utils/audio';
 
+/** Render calculator controls using the supplied action callbacks and sound setting. */
 export const StandardKeypad = ({
   onDigit,
   onOperator,
@@ -11,6 +12,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -20,6 +22,13 @@ export const StandardKeypad = ({
 
   return (
     <div className="w-full flex flex-col gap-2.5 sm:gap-3">
+      {/* @clause:OPT-STORY:REQ-001 The shared keypad exposes conversion in both calculator modes. */}
+      <button
+        onClick={() => handleBtn('operator', onBinary)}
+        className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+      >
+        Binary
+      </button>
       {/* Memory Strip: slim row docked above the main keypad, mirroring
           Windows 11 Calculator's memory row placement. */}
       <div className="memory-strip">

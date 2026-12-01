@@ -20,6 +20,66 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+describe('binary conversion', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:OPT-STORY:AC-002 Zero is a supported input.
+  it('converts zero', async () => {
+    const { container } = render(<App />);
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:OPT-STORY:AC-004 The current entry converts to binary.
+  it('converts five and accepts a new calculation afterward', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.keyboard('5');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('101');
+    await user.keyboard('3{Enter}');
+    expect(getResultText(container)).toBe('3');
+  });
+
+  // @ac:OPT-STORY:AC-003 Unsupported and malformed inputs show an error.
+  it.each(['negative', 'fractional', 'invalid'])('rejects %s input', async (kind) => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    if (kind === 'negative') {
+      await user.keyboard('2');
+      await clickButton(container, '±');
+    } else {
+      await user.keyboard(kind === 'fractional' ? '1.5' : '2+');
+    }
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('Error');
+  });
+
+  it('converts evaluated formatted results and large entries exactly', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.keyboard('1000{Enter}');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('1111101000');
+    await user.keyboard('9007199254740993');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe(BigInt('9007199254740993').toString(2));
+  });
+
+  // @ac:OPT-STORY:AC-001 Scientific mode also converts displayed two to ten.
+  it('provides conversion in scientific mode', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'scientific');
+    await clickButton(container, '2');
+    await user.keyboard('{Enter}');
+    await clickButton(container, 'Binary');
+    expect(getResultText(container)).toBe('10');
+  });
+});
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003
