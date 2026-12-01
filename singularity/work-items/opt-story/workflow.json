@@ -3917,6 +3917,14 @@
       "event": "departure_recorded",
       "phase": "implementation",
       "detail": "DEP-001 (test): a planned test changes: src/App.test.jsx is added to OPT-STORY:AC-001's tests. The existing scientific-mode component test in src/App.test.jsx supplements the planned Playwright test by exercising the evaluated two-to-binary flow in the shared keypad."
+    },
+    {
+      "at": "2026-12-01T09:28:29.153Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "plan_amended",
+      "phase": "implementation",
+      "detail": "PRC-001 corrects planning: add-test OPT-STORY:AC-001. this is ooog am ok wiht it"
     }
   ],
   "measurement": {
@@ -4118,13 +4126,14 @@
       "storyIdentity": "bcedfb06b8d31fc4b5b936fa20eaf0dc5519f43b42a612534d4939c062f3ef6e",
       "id": "WT-ba42ee607ebd5e8a10575a11de8fc54203fa9f34315653f64a94065ce7b05249",
       "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
-      "revision": 4,
+      "revision": 5,
       "state": "repair-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
       "conditions": [
-        "04fce877ec78b41422a39ee0986a5da909022a611fdde53a2a44858997ed32c2"
+        "04fce877ec78b41422a39ee0986a5da909022a611fdde53a2a44858997ed32c2",
+        "9eda8b0a2f87dda53fc5e80b3520297c2d78186a2a385b1349102ee3bece2a52"
       ],
       "checkpoints": [
         {
@@ -4135,11 +4144,11 @@
         {
           "kind": "validation",
           "inputSha256": "eea986e6dec51130bf5c516f05c2d04f414e07ed875eb247023edceab31b9e97",
-          "fingerprint": "04fce877ec78b41422a39ee0986a5da909022a611fdde53a2a44858997ed32c2"
+          "fingerprint": "9eda8b0a2f87dda53fc5e80b3520297c2d78186a2a385b1349102ee3bece2a52"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "764f86ed594e393cca4f40096c549b9a7d77a9a16826042348dd5fe81c8c8b2b"
+      "recordSha256": "65093958e494b5dca0c2fba7213258a022680d5689f4c6e5851f7a3a23a5f196"
     }
   },
   "publicationProjections": [
@@ -5747,6 +5756,137 @@
         },
         "createdAt": "2026-12-01T09:26:48.395Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "4f34ad57-6e6c-4a83-b2c8-fe691417422e",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "opt-story",
+          "branch": "opt-story"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "plan",
+          "reviewPacketSha256": null,
+          "amendment": "PRC-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-01T09:28:28.383Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "4f34ad57-6e6c-4a83-b2c8-fe691417422e",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "opt-story"
+          ],
+          "branch": "opt-story",
+          "canonicalBranch": "opt-story",
+          "createdAt": "2026-12-01T09:10:29.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "gemin (copy)",
+          "updatedAt": "2026-12-01T09:28:29.153Z",
+          "workId": "opt-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "4f34ad57-6e6c-4a83-b2c8-fe691417422e",
+          "lifecyclePayload": {
+            "decision": "plan",
+            "reviewPacketSha256": null,
+            "amendment": "PRC-001"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "4f34ad57-6e6c-4a83-b2c8-fe691417422e",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "opt-story",
+              "branch": "opt-story"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "plan",
+              "reviewPacketSha256": null,
+              "amendment": "PRC-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-01T09:28:28.383Z"
+          }
+        },
+        "createdAt": "2026-12-01T09:28:28.383Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5931,6 +6071,52 @@
       },
       "supersedes": null,
       "at": "2026-12-01T09:26:48.359Z"
+    }
+  ],
+  "planAmendments": [
+    {
+      "id": "PRC-001",
+      "kind": "plan-row-correction",
+      "ownerPhase": "planning",
+      "ownerGeneration": 1,
+      "ownerMapSha256": "97ed718b0cd59f8aef5e9c3fb3eb0d53d2f74dca9950992fd3f57e08e249c409",
+      "operations": [
+        {
+          "op": "add-test",
+          "clauseId": "OPT-STORY:AC-001",
+          "test": "src/App.test.jsx",
+          "previousClaimSha256": "a55dce841e33c9440aaf4f1e2931d4a1647f6e441fcf5befbf77ba95a9b2fc4a"
+        }
+      ],
+      "reason": "this is ooog am ok wiht it",
+      "actor": "ashokraj2011",
+      "authorityGroup": "architecture-reviewers",
+      "identityAssurance": "configured-local",
+      "authorizationId": null,
+      "reviewAssurance": "person-decision-answer",
+      "at": "2026-12-01T09:28:29.153Z",
+      "upstreamIssue": null
+    }
+  ],
+  "adviceOutcomes": [
+    {
+      "id": "ADV-001",
+      "kind": "departure",
+      "subject": "DEP-001",
+      "phase": "implementation",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "accept",
+        "outcome": "accept"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "PRC-001",
+      "at": "2026-12-01T09:28:29.153Z"
     }
   ]
 }
