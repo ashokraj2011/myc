@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/opt-story/context/inputs-implementation-gen1.json",
-    "sha256": "4988ca7e42d2e00014f921399251226a259d3ae3e1e67349c6b19fdce37b37d7",
+    "generation": 2,
+    "path": "singularity/work-items/opt-story/context/inputs-implementation-gen2.json",
+    "sha256": "3ea5c6e22129183dc974b1ae1b170f68328b078b27dc12936661287073a163f3",
     "renderedSha256": "3229c859f114e2346f0eb96867e0624b14c25fb85292556782bec2f6d7bad20b",
     "mode": "enforce"
   },
@@ -129,7 +129,7 @@
 
 ## Agent brief
 
-The shared standard/scientific keypad now exposes a Binary action. It converts the current entry or evaluated display using exact decimal digits, shows the result in the calculator display, and enters the normal post-result state. Unsupported values use the calculator's existing `Error` display.
+The shared standard/scientific keypad exposes a Binary action. It converts the current entry, evaluated result, or recalled history result using exact decimal digits and enters the normal post-result state. Unsupported values use the calculator's existing `Error` display; values exceeding the resource limit show a distinct size error.
 
 ## Constitution articles
 
@@ -137,11 +137,12 @@ None: this Story pinned no constitution.
 
 ## Changed components and decisions
 
-- `src/App.jsx` converts the current entry or evaluated display to binary using integer arithmetic, rejecting negative, fractional, and invalid values. The source binds `@clause:OPT-STORY:REQ-001`, `@clause:OPT-STORY:REQ-002`, and all four acceptance clauses.
+- `src/App.jsx` converts the current entry, evaluated result, or recalled result to binary using integer arithmetic, rejecting negative, fractional, and invalid values. The source binds `@clause:OPT-STORY:REQ-001`, `@clause:OPT-STORY:REQ-002`, and all four acceptance clauses.
 - `src/components/StandardKeypad.jsx` adds the shared Binary button using existing sound and style conventions, bound to `@clause:OPT-STORY:REQ-001`.
 - `src/App.test.jsx` verifies the supported examples, invalid values, precision, subsequent entry, and shared scientific-mode behavior.
 - `e2e/binary.pw.js` exercises entering and evaluating 2, activating Binary, and observing 10 in the display; it binds `OPT-STORY:REQ-001` and `OPT-STORY:AC-001`.
-- For an unfinished entry the expression is converted; after evaluation the result is converted. Grouping separators and scientific notation in evaluated results are interpreted as decimal values.
+- For an unfinished entry the expression is converted; after evaluation or history recall the result is converted. Grouping separators and scientific notation in evaluated results are interpreted as decimal values.
+- To prevent unbounded allocation, conversion reports `Error: number too large` beyond 4096 significant decimal digits; zero remains valid regardless of exponent. Departure DEP-002 records that the approved specification sets no maximum and requires a person's decision before approval.
 
 ### Changes outside the plan
 
@@ -152,7 +153,7 @@ None: this Story pinned no constitution.
 
 ## Tests and operational notes
 
-`src/App.test.jsx` covers zero, five, rejected inputs, large and formatted values, subsequent entry, and scientific mode. `e2e/binary.pw.js` verifies 2 converts to 10 through the real browser interface. The Playwright configuration starts Vite on loopback at `127.0.0.1:4177`; no external service or rollout change is required.
+`src/App.test.jsx` covers zero, five, rejected inputs, large and formatted values, history recall, the resource limit, subsequent entry, and scientific mode. `e2e/binary.pw.js` verifies 2 converts to 10 through the real browser interface. The Playwright configuration starts Vite on loopback at `127.0.0.1:4177`; no external service or rollout change is required.
 
 <!-- singularity-flow:inputs:start -->
 
