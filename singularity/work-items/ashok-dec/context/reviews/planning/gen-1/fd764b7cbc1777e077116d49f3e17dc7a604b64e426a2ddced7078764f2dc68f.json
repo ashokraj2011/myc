@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "fd764b7cbc1777e077116d49f3e17dc7a604b64e426a2ddced7078764f2dc68f",
+  "lifecycleEventId": "bf6aef8b-d53c-45e8-acf1-f6d762d18b91",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "ashok-dec",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/ashok-dec/USER-STORY.md",
+          "textSha256": "9d88dcec2562b70ce4367675d0edb6eb3470b2decc3f7e54ac9e4852ee2a97ba",
+          "originalSha256": "598d9be1dd83bfe588bf723859659ad5319c466ffba2e840217539dcdfd51be3"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/ashok-dec/context/clarifications-specification-gen1.json",
+          "sha256": "8ecf6316bfc3d73d6c7abcfcc5573245fb064011c328c0be39fb5e03a3d37506"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/ashok-dec/artifacts/planning/plan.md",
+        "sha256": "01db1fd895fb829d8a40f01258c82da2e9f76ae045312d6241db7f6a3f6c5703"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/ashok-dec/artifacts/specification/spec.md",
+        "sha256": "e31221e237316393f435039a39c0941799b05abcd319eea7c7cf00ccd62617d3"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "ASHOK-DEC:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The shared display exposes the action and activating it converts the current displayed integer.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The existing result value is replaced atomically with the binary string.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The control is disabled rather than performing conversion for invalid or missing values.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:REQ-004",
+        "expectedPaths": [
+          "singularity/work-items/ashok-dec/evidence/binary-2-10.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "A screenshot and npm test evidence show decimal 2 producing `10`.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-001",
+        "expectedPaths": [
+          "singularity/work-items/ashok-dec/evidence/binary-2-10.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "Decimal 2 is converted to `10` and is visibly displayed; the npm test passes and the screenshot is retained.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "General valid decimal integers are replaced with their correct binary representation.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ASHOK-DEC:AC-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Invalid or non-integer displayed values leave the control disabled and the result unchanged.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-01T13:50:49.936Z",
+  "recordSha256": "0bfbe256f32137587f31317129aba96244caa8c3ab4e4a0be1c29b8eca266546"
+}
