@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 1 test; SFlow's run: 32 passed.","steps":["implementation@1"]} -->
+<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 2 tests; SFlow's run: 33 passed.","steps":["implementation@2"]} -->
 # What this change does: r-story, "rstor"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -47,11 +47,16 @@ Removed: nothing.
 **Edited** `src/App.test.jsx` (covers `R-STORY:AC-001`)
 
 - New test "converts the displayed value 2 to binary 10", covers `R-STORY:AC-001`
+- New test "leaves unsupported display values unchanged"
 
-SFlow ran them on the delivered code (Implementation version 1): 32 passed.
+SFlow ran them on the delivered code (Implementation version 2): 33 passed.
+
+Visual evidence:
+
+- [binary-value-2.png](singularity/work-items/r-story/evidence/binary-value-2.png) _(captured before latest code publication — re-verify)_
 
 ## Flags to review
 
-- Implementation version 1: R-STORY:REQ-001 needs an explanation of how the change meets it, after its @clause tag in src/components/StandardKeypad.jsx:55 (10 to 300 characters)
-- Implementation version 1: R-STORY:REQ-004 needs an explanation of how the change meets it, after its @clause tag in src/App.jsx:115 (10 to 300 characters)
-- Implementation version 1: Planned delivery is incomplete: R-STORY:AC-001 (source paths: singularity/work-items/r-story/evidence/binary-value-2.png; test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue).
+- Implementation version 2: no product source path changed; a summary, configuration or test-only edit is not an implementation
+- Implementation version 2: required clause comments are only in planned source this generation does not deliver: @clause:R-STORY:REQ-001 at src/components/StandardKeypad.jsx:55; @clause:R-STORY:REQ-002 at src/App.jsx:115; @clause:R-STORY:REQ-003 at src/App.jsx:115; @clause:R-STORY:REQ-004 at src/App.jsx:115. A clause comment counts in planned source the generation changes, or in the previous generation's unchanged source wh
+- Implementation version 2: Planned delivery is incomplete: R-STORY:REQ-001 (source paths: src/components/StandardKeypad.jsx); R-STORY:REQ-002 (source paths: src/App.jsx); R-STORY:REQ-003 (source paths: src/App.jsx); R-STORY:REQ-004 (source paths: src/App.jsx). Flagged for review (Story gate mode: Flag & continue).

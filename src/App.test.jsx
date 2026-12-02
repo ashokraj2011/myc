@@ -20,6 +20,12 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+const convertButtonSequence = async (container, inputButtons) => {
+  for (const label of inputButtons) {
+    await clickButton(container, label);
+  }
+};
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003
@@ -32,10 +38,19 @@ describe('App functional regression (all modes/features unchanged)', () => {
   it('converts the displayed value 2 to binary 10', async () => {
     const { container } = render(<App />);
 
-    await clickButton(container, '2');
-    await clickButton(container, 'BIN');
+    await convertButtonSequence(container, ['2', 'BIN']);
 
     expect(getResultText(container)).toBe('10');
+  });
+
+  // @ac:R-STORY:REQ-003
+  it('leaves unsupported display values unchanged', async () => {
+    const { container } = render(<App />);
+
+    await convertButtonSequence(container, ['.', 'BIN']);
+
+    expect(getResultText(container)).toBe('0');
+    expect(screen.queryByText(/error/i)).not.toBeInTheDocument();
   });
 
   it('performs digit entry and arithmetic in Standard mode', async () => {

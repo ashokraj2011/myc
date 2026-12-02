@@ -4,7 +4,7 @@
   "workId": "r-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "3a54ca992f8e08858c93ffde208e788cd8147517406b718c4d4269a42c8c1ba6",
-      "bytes": 2206
+      "sha256": "c752837cd56b4ee90face5078da0369db03bcc9a077d23c35b2ccb3a7a346297",
+      "bytes": 1493
     },
-    "generation": 1,
-    "publishedAt": "2026-12-02T11:47:03.365Z"
+    "generation": 2,
+    "publishedAt": "2026-12-02T11:53:27.217Z"
   },
-  "sourceCommit": "a58512ecbe5b054f9fbef9ecdb7ba766d89127bf",
+  "sourceCommit": "c9ebdd4565b1ab4cf78279727b280ff9a03a815d",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/r-story/context/inputs-implementation-gen1.json",
-    "sha256": "dc97c56aa2ed2b7d3adc2b9890fedc3359ac17ad1b26f97e883fec49d7a8016d",
+    "generation": 2,
+    "path": "singularity/work-items/r-story/context/inputs-implementation-gen2.json",
+    "sha256": "97a53d2c190559b9169496d0e227458b21a4ae803d7e9393bb209e881ec2450e",
     "renderedSha256": "1a0f514d8a5713d346829a4a2cfa5a8c92c3a4453820f74271f8fc672679d349",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/r-story/telemetry/implementation-gen2.json",
+      "sha256": "42989b3de7c296cc2700fe14ed88f86fbab07738f030239712972fceb138d424",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34168,
+        "estimatedTokens": 8542,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34168,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-12-02T11:47:03.365Z",
       "agent": "developer",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T11:53:27.217Z",
+      "completedAt": "2026-12-02T11:53:27.217Z",
+      "agent": "developer",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -135,12 +176,12 @@ Implemented an additional Standard-mode `BIN` control that converts a currently 
 
 - `src/components/StandardKeypad.jsx` — added the Standard-mode `BIN` control for `R-STORY:REQ-001`.
 - `src/App.jsx` — added app-level binary conversion for `R-STORY:REQ-002`, `R-STORY:REQ-003`, and `R-STORY:REQ-004`.
-- `src/App.test.jsx` — added the 2 to 10 regression and tagged it for `R-STORY:AC-001`.
+- `src/App.test.jsx` — added the 2 to 10 regression for `R-STORY:AC-001` and unsupported-display preservation coverage for `R-STORY:REQ-003`.
 - No change was made to `src/components/Display.jsx`; it already renders the existing `result` state.
 
 ## Tests and operational notes
 
-Added one Vitest case in `src/App.test.jsx` that clicks `2` and `BIN` and asserts the visible result is `10`. Diagnostic run: `PATH=/opt/homebrew/opt/node@22/bin:$PATH npm test -- src/App.test.jsx --reporter=verbose` passed 18 of 18 tests. Node 22 is required for the Vitest localStorage environment in this checkout; no repository configuration was changed.
+`R-STORY:AC-001` is attested by the executable test in `src/App.test.jsx` and the screenshot `singularity/work-items/r-story/evidence/binary-value-2.png`, which shows the calculator display as `10` after `BIN` conversion. `R-STORY:REQ-003` is covered by the unsupported-display Vitest case in `src/App.test.jsx`. Diagnostic run: `PATH=/opt/homebrew/opt/node@22/bin:$PATH npm test -- src/App.test.jsx --reporter=verbose` passed 19 of 19 tests. Node 22 is required for the Vitest localStorage environment in this checkout; no repository configuration was changed.
 
 <!-- singularity-flow:inputs:start -->
 
