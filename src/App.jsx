@@ -16,6 +16,7 @@ export default function App() {
   const [expression, setExpression] = useState('');
   const [result, setResult] = useState('0');
   const [lastEvaluated, setLastEvaluated] = useState(false);
+  const [binaryMessage, setBinaryMessage] = useState('');
   const [angleUnit, setAngleUnit] = useState('DEG');
   const [memoryValue, setMemoryValue] = useState(0);
 
@@ -113,23 +114,20 @@ export default function App() {
   }, [expression]);
 
   const handleBinary = useCallback(() => {
-    const value = (lastEvaluated
-      ? result
-      : expression.trim() || result
-    ).trim();
+    // @clause:RAGHU-FAST:REQ-001 rationale: use the evaluated display or direct entered integer.
+    const value = (lastEvaluated ? result : expression.trim()).trim();
+    setBinaryMessage('');
     if (!/^\d+$/.test(value)) {
-      setExpression('Invalid binary input');
-      setLastEvaluated(true);
+      // @clause:RAGHU-FAST:REQ-002 rationale: preserve unsupported display and report separately.
+      setBinaryMessage('Invalid binary input');
       return;
     }
 
     try {
-      setExpression('');
       setResult(BigInt(value).toString(2));
       setLastEvaluated(true);
     } catch {
-      setExpression('Invalid binary input');
-      setLastEvaluated(true);
+      setBinaryMessage('Invalid binary input');
     }
   }, [result, expression, lastEvaluated]);
 
@@ -266,6 +264,7 @@ export default function App() {
             <Display
               expression={expression}
               result={result}
+              binaryMessage={binaryMessage}
               angleUnit={angleUnit}
               setAngleUnit={setAngleUnit}
               memoryValue={memoryValue}
@@ -293,6 +292,7 @@ export default function App() {
             <Display
               expression={expression}
               result={result}
+              binaryMessage={binaryMessage}
               angleUnit={angleUnit}
               setAngleUnit={setAngleUnit}
               memoryValue={memoryValue}

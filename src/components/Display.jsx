@@ -5,6 +5,7 @@ import { playSound } from '../utils/audio';
 export const Display = ({
   expression,
   result,
+  binaryMessage,
   angleUnit,
   setAngleUnit,
   memoryValue,
@@ -92,6 +93,11 @@ export const Display = ({
       <div className="w-full text-right font-mono text-3xl sm:text-4xl font-bold u-text-text-main overflow-x-auto whitespace-nowrap scrollbar-none tracking-tight mt-1 transition-all">
         {result || '0'}
       </div>
+      {binaryMessage && (
+        <div role="alert" className="w-full text-right text-sm text-rose-400 mt-1">
+          {binaryMessage}
+        </div>
+      )}
     </div>
   );
 };

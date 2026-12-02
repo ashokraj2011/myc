@@ -4,7 +4,7 @@
   "workId": "raghu-fast",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "e921b441dcc06def53f8ca818d04beba39fbd1030046b2b425bd65baca14d90f",
-      "bytes": 2684
+      "sha256": "bfb90ccfa0219a2aecd9787edee75f7694cf2ddd10bd640b22a1fcc9dd8a79e1",
+      "bytes": 1675
     },
-    "generation": 1,
-    "publishedAt": "2026-12-02T08:30:18.421Z"
+    "generation": 2,
+    "publishedAt": "2026-12-02T08:36:30.773Z"
   },
-  "sourceCommit": "4869b8560c07bee3c13d0824dd9a33ce5a9a085e",
+  "sourceCommit": "b95b004b89f0be5a145bdc97c54dd7e12f6262cd",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/raghu-fast/context/inputs-implementation-gen1.json",
-    "sha256": "d904290daff82f28a14a2b9977da4bcfbadf72cfdda8f2791d115b9d26fcf68a",
+    "generation": 2,
+    "path": "singularity/work-items/raghu-fast/context/inputs-implementation-gen2.json",
+    "sha256": "4e0e195bffe1a954eb040fd39bd4590d1618ecb52d87cb88412f1a8da5c6eee3",
     "renderedSha256": "391bb4bcb75229f65cd617006d21e08b80eea92dcbc2963fdc3142f3f5df62dc",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/raghu-fast/telemetry/implementation-gen2.json",
+      "sha256": "7ba67dfdad15b1e9227baf1fb1d5860bfe27f34f3e8007ab19ef30bb1bf870ee",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34201,
+        "estimatedTokens": 8551,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34201,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-12-02T08:30:18.421Z",
       "agent": "developer",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T08:36:30.773Z",
+      "completedAt": "2026-12-02T08:36:30.773Z",
+      "agent": "developer",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],

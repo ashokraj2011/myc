@@ -4,9 +4,9 @@
 
 - **Story:** raghu-fast
 - **Phase:** implementation
-- **Baseline:** `2bdd5e29960d2192a5877248a2b57351a0ad566f`
-- **Explanation digest:** `sha256:b73380855ba8288f232363bf032f4d8bd150805e2ff9c2f4ecb1e3ee69a85865`
-- **Change units:** 8 total (0 explained, 8 unexplained; 34 SFlow internal files hidden)
+- **Baseline:** `4b9b62d8d72edca47352b3767486eca4e188aeec`
+- **Explanation digest:** `sha256:4716e0cef8b8e41a8522e243164ec672ee6e63b0226b53ad36857ea5cb9fa2a2`
+- **Change units:** 7 total (0 explained, 7 unexplained; 34 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,26 +20,23 @@
 
 ## Changed Units
 
-### `O-001` — `.nvmrc` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-001` — `src/App.jsx` (modified, L112–138)
+### `H-001` — `src/App.jsx` (modified, L16–22)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.jsx` (modified, L282–288)
+### `H-002` — `src/App.jsx` (modified, L114–133)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/App.jsx` (modified, L309–315)
+### `H-003` — `src/App.jsx` (modified, L264–270)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-004` — `src/App.test.jsx` (modified, L20–31)
+### `H-004` — `src/App.jsx` (modified, L292–298)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-005` — `src/App.test.jsx` (modified, L34–65)
+### `H-005` — `src/App.test.jsx` (modified, L51–78)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-006` — `src/components/StandardKeypad.jsx` (modified, L11–17)
+### `H-006` — `src/components/Display.jsx` (modified, L5–11)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-007` — `src/components/StandardKeypad.jsx` (modified, L52–64)
+### `H-007` — `src/components/Display.jsx` (modified, L93–103)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

@@ -51,13 +51,28 @@ describe('App functional regression (all modes/features unchanged)', () => {
   });
 
   // @clause:RAGHU-FAST:AC-002 rationale
-  it('preserves unsupported negative and non-integer displays', async () => {
+  it('preserves unsupported negative, non-integer, and empty displays', async () => {
     const { container } = render(<App />);
+
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+    expect(screen.getByRole('alert')).toHaveTextContent('Invalid binary input');
+
+    await clickButton(container, 'AC');
     await clickButton(container, '2');
     await clickButton(container, '±');
     await clickButton(container, 'BIN');
     expect(getResultText(container)).toBe('0');
-    expect(getExpressionText(container)).toBe('Invalid binary input');
+    expect(getExpressionText(container)).toContain('-');
+    expect(screen.getByRole('alert')).toHaveTextContent('Invalid binary input');
+
+    await clickButton(container, 'AC');
+    await clickButton(container, '1');
+    await clickButton(container, '.');
+    await clickButton(container, '5');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+    expect(screen.getByRole('alert')).toHaveTextContent('Invalid binary input');
   });
 
   it('performs digit entry and arithmetic in Standard mode', async () => {
