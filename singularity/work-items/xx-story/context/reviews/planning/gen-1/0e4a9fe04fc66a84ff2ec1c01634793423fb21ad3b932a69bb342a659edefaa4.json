@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "0e4a9fe04fc66a84ff2ec1c01634793423fb21ad3b932a69bb342a659edefaa4",
+  "lifecycleEventId": "82f83546-b451-443f-b24a-6597553b385a",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "xx-story",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/xx-story/USER-STORY.md",
+          "textSha256": "033b216cf3d468ccb243b9aef906aebeb74350f44c90c05db191ba34cbc649bb",
+          "originalSha256": "d0c92bc86a6c3bd35dd2c53b0b098734ec337b22a3581a5dc98565eca9fca738"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/xx-story/context/clarifications-specification-gen1.json",
+          "sha256": "fb0e04be01f339286a4576d047baafe96fb5109c507a1e484c7213cd1ebd4b28"
+        },
+        {
+          "id": "clarification:current-phase",
+          "phase": "planning",
+          "generation": 1,
+          "path": "singularity/work-items/xx-story/context/clarifications-planning-gen1.json",
+          "sha256": "d531d030dee808e71d077191dd1efad69870308f6c8a833f1311f530c1648dd3"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/xx-story/artifacts/planning/plan.md",
+        "sha256": "4b0668b13518b95c017eb9636ac4048705542e2736b13c35b69589f67d47b597"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/xx-story/artifacts/specification/spec.md",
+        "sha256": "17722e7c6d2eda2b25a1927fbf4fc1cd47a6f65c389e735a0323b6041f8ec957"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:current-phase",
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "Pressing the Standard keypad's conversion button presents the binary representation of the last displayed result without replacing its decimal calculation state.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "expectedPaths": [
+          "singularity/work-items/xx-story/evidence/binary-conversion-2.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "`npm test` passes and the screenshot shows the displayed result 2 converted to 10.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T16:29:11.731Z",
+  "recordSha256": "5ac626f7531f37d77dd2264ed43d5c1af7ae70c7287aa221fe620f5bf5c45c94"
+}
