@@ -12,12 +12,13 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 4 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T12:25:11.442Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-02T12:05:58.126Z — **witness_recorded** (convergence) by ashokraj2011: WIT-001: visual of singularity/work-items/r-story/evidence/binary-value-2.png for R-STORY:AC-001 slot binary-display satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-02T12:05:05.071Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-02T12:04:40.609Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence
@@ -32,4 +33,3 @@
 - 2026-12-02T11:57:43.138Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-12-02T11:56:47.305Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (review-corrections) settled for the person (STL-003; only the reviewer had seen version 2)
 - 2026-12-02T11:56:47.305Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-003 (review-corrections) settled by SFlow: Started version 3 of implementation to fix the review's findings on version 2
-- 2026-12-02T11:56:48.100Z — **work_interval_started** (implementation) by system: baseline 5d63fa1c4cba at 1dce2a61c65b

@@ -55,3 +55,7 @@ SFlow ran them on the delivered code (Implementation version 4): 34 passed.
 Visual evidence:
 
 - [binary-value-2.png](singularity/work-items/r-story/evidence/binary-value-2.png) _(captured before latest code publication — re-verify)_
+
+## Flags to review
+
+- Implementation version 4: Pinned sources, human clarifications, approved upstream specification, artifact, phase, or generation changed after review.
