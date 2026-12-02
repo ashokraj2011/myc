@@ -100,7 +100,13 @@
       {
         "clauseId": "XX-STORY:AC-001",
         "testSource": "src/App.test.jsx",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -441,12 +447,20 @@
     "bindingsSha256": "sha256:d6bcdd7dd4ed5cb2fa77cdcab8e9c664055f20a76198e407e0e5a8c690fd68e6"
   },
   "advisoryMode": true,
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-node-tests",
+      "attemptId": "TA-81a67594e7f4069b0937",
+      "receiptPath": "singularity/work-items/xx-story/context/code-delivery/tests/attempts/implementation/TA-81a67594e7f4069b0937.json",
+      "receiptSha256": "0a17cd40a23949e34de49c4fbfc769c5e59caac50ccd182ee5af55444ac3909c",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:5bdb1d6e4378b5b351c304e6e07f51a2889bb2cf1b8ad6632103a96331ad0fc7",
     "codeTreeSha256": "sha256:5b1f954fc6abb4e7b9b1296e9b41ef44f5835282cdd18a738cbfe09e61b9f75c",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "f4411e8a843fd62b2d06c861c150fe8ca90498ee",
+    "generationTree": "cd6720549f54a84bc525b4f716d3a080c1c6cfac"
   },
   "model": {
     "task": "code",
@@ -465,6 +479,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-02T16:34:12.275Z"
+  "status": "ready",
+  "capturedAt": "2026-12-02T16:34:12.275Z",
+  "validatedAt": "2026-12-02T16:36:19.830Z"
 }
