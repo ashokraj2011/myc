@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "phase": "verification",
+  "generation": 1,
+  "reportSha256": "5ec35e5f8ab8f4213b2fbb031e095eb82e14104ef0314042748bcdf648b5c11c",
+  "lifecycleEventId": "789c1013-4eca-46fd-903f-bde586e2f2ae",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "r-story",
+      "phase": "verification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "input:implementation",
+          "path": "singularity/work-items/r-story/artifacts/implementation/implementation-summary.md",
+          "textSha256": "4555a5d95ac5cfba5984d09219fecdcf324afa32c225233936154e2592906ed5"
+        },
+        {
+          "id": "input:planning",
+          "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+          "textSha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+        },
+        {
+          "id": "input:specification",
+          "path": "singularity/work-items/r-story/artifacts/specification/spec.md",
+          "textSha256": "11a6f85af9c24a12cf69c87527eeff9be0ab9e4c0237a0004e81851fe9046a5d"
+        },
+        {
+          "id": "story",
+          "path": "singularity/work-items/r-story/USER-STORY.md",
+          "textSha256": "4661c50aa8448e4d4317ecb59ff3f683845a5fd08be70260f8bf6f27d62a721d",
+          "originalSha256": "4d8b5959e7d146161660496b9407b16c3faf90503440db3a75ba55ce2956dbdf"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "WIT-001",
+          "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+          "originalSha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/verification/test-evidence.md",
+        "sha256": "d8a378a2dffa9f388f8a26d36305d9633655deb5d8a72f0c2891a0e8769906d4"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story",
+      "input:specification",
+      "input:planning",
+      "input:implementation",
+      "WIT-001"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "WIT-001",
+        "method": "image-tool",
+        "locator": "Full image; calculator display and keypad",
+        "observations": "The screenshot is intact and shows the calculator's BIN control and display value 10, consistent with the recorded binary-display witness."
+      }
+    ],
+    "rows": [
+      {
+        "id": "story-ac",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "- npm tests and screenshot of binary value for 2 as 10",
+        "outcome": "consistent"
+      },
+      {
+        "id": "specification",
+        "sourceId": "input:specification",
+        "line": 5,
+        "quote": "The calculator shall provide an additional keyboard control that converts the currently displayed non-negative base-10 integer to its binary representation when pressed.",
+        "outcome": "consistent",
+        "note": "The evidence reports the full npm suite and the 2-to-10 test plus the recorded visual witness; the unsupported-value test is also reported."
+      },
+      {
+        "id": "planning",
+        "sourceId": "input:planning",
+        "line": 5,
+        "quote": "Add a standard-mode binary conversion control that calls a new app-level handler.",
+        "outcome": "consistent",
+        "note": "The evidence identifies test execution and retained screenshot proof for the planned verification."
+      },
+      {
+        "id": "implementation",
+        "sourceId": "input:implementation",
+        "line": 5,
+        "quote": "Implemented an additional Standard-mode `BIN` control that converts a currently displayed non-negative base-10 integer to binary and leaves unsupported displays unchanged.",
+        "outcome": "consistent",
+        "note": "The verification evidence reports passed focused and full-suite runs, 2-to-10 coverage, unsupported-display preservation, and the bound screenshot. The different focused-run counts describe separate implementation and verification diagnostics."
+      },
+      {
+        "id": "visual-witness",
+        "sourceId": "WIT-001",
+        "attestation": "Full screenshot, calculator display and keypad: the display reads 10 and the BIN control is visible.",
+        "outcome": "consistent"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "qa",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T12:29:30.940Z",
+  "recordSha256": "a04b7843efde38ee4b1db0e57df8ffc766eab4e4076dd51dbc38516d17d9a091"
+}
