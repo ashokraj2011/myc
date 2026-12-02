@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 2,
+  "reportSha256": "4b279c7a2b167b9737ae94d5d302a3f40c93165def6317ae9dfee427aa8fa78c",
+  "lifecycleEventId": "9414b745-faed-4345-869c-6dd6b6f6d8dd",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "raghu-fast",
+      "phase": "implementation",
+      "generation": 2,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "7b41cc505810278068c262b04fe7cde111e12ec9934fc1ac9204397cf173a298"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "95308f8370c38a09553f5392e8322ae971b9fe7903e3132d366972ce0b12037f"
+        },
+        {
+          "id": "code:src:components:Display.jsx",
+          "path": "src/components/Display.jsx",
+          "textSha256": "e9af0b234180081c86a747d7e4f4f03fa69699719992afdcc4b10843f3f9fcc6"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "21dabdab3198174fc8124bbb6aa9def7eb3f619e34c573b3c8a8c04256127a7e"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+          "path": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png",
+          "originalSha256": "e4032a6c08c760925a5430c24786a46c320be0276b10015fc860ed055d90de21",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/raghu-fast/artifacts/implementation/implementation-summary.md",
+        "sha256": "bfb90ccfa0219a2aecd9787edee75f7694cf2ddd10bd640b22a1fcc9dd8a79e1"
+      },
+      "plan": {
+        "path": "singularity/work-items/raghu-fast/artifacts/planning/plan.md",
+        "sha256": "3566d882c8a627b7e51e45b5be8116d1bba1260dc2c31bcb8f78c5d62da6aeb4"
+      },
+      "evidenceSha256": "f8d51ada7b15ea58ee7cb012a040af4bc83078451dd1c985c49f7ba50a0c974d"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:Display.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+        "method": "image-tool",
+        "locator": "calculator display and keypad",
+        "observations": "The screenshot shows expression 2 above result 10 and the BIN key in the calculator."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "setResult(BigInt(value).toString(2));"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 41,
+            "quote": "await clickButton(container, 'BIN');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 118,
+            "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 54,
+            "quote": "it('preserves unsupported negative, non-integer, and empty displays', async () => {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-003",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+            "attestation": "Calculator display: expression 2 above result 10, with BIN visible."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 118,
+            "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 40,
+            "quote": "await clickButton(container, '2');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 118,
+            "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 54,
+            "quote": "it('preserves unsupported negative, non-integer, and empty displays', async () => {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "setResult(BigInt(value).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 48,
+            "quote": "await clickButton(container, '0');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+            "attestation": "Calculator display: expression 2 above result 10, with BIN visible."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:src:components:Display.jsx",
+        "assessment": "supporting",
+        "note": "Renders the validation message separately, preserving the existing result and expression."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "F1",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "sourceId": "code:src:App.jsx",
+        "line": 118,
+        "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();",
+        "message": "After 1+1= shows 2, pressing + leaves 2 displayed but clears lastEvaluated; BIN then rejects the expression '1 + 1 + ' instead of converting the displayed 2 to 10. The plan expressly requires the displayed result, consistent with specification generation 1 Q-001 and Q-002."
+      },
+      {
+        "id": "F2",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "sourceId": "code:src:App.jsx",
+        "line": 118,
+        "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();",
+        "message": "Evaluate 1.5, clear, restore that history entry, then backspace twice: the result still displays 1.5 while the expression is 1 and lastEvaluated is false. BIN converts 1 and overwrites the unsupported displayed 1.5 instead of preserving it and reporting validation, contrary to specification generation 1 Q-003 and AC-002."
+      },
+      {
+        "id": "F3",
+        "severity": "blocking",
+        "check": "tests",
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 40,
+        "quote": "await clickButton(container, '2');",
+        "message": "The passing test converts a freshly entered expression and never verifies conversion of an evaluated result or the differing expression/result states that the plan identifies as the principal risk."
+      },
+      {
+        "id": "F4",
+        "severity": "blocking",
+        "check": "tests",
+        "clauseId": "RAGHU-FAST:AC-002",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 54,
+        "quote": "it('preserves unsupported negative, non-integer, and empty displays', async () => {",
+        "message": "The negative and fractional cases are unevaluated expressions while the result remains 0; they do not prove an actually displayed negative or non-integer result is preserved. The same test does not prove REQ-002."
+      },
+      {
+        "id": "F5",
+        "severity": "blocking",
+        "check": "use",
+        "use": "breaks-use",
+        "sourceId": "code:src:App.jsx",
+        "line": 127,
+        "quote": "setResult(BigInt(value).toString(2));",
+        "message": "BIN changes only the result and leaves the old expression. Entering 2, BIN, +, 1, equals evaluates 2+1 and shows 3 even though the user continued from the displayed 10; the converted result is silently ignored by subsequent arithmetic."
+      },
+      {
+        "id": "F6",
+        "severity": "advisory",
+        "check": "use",
+        "use": "improvement",
+        "sourceId": "code:src:App.jsx",
+        "line": 122,
+        "quote": "setBinaryMessage('Invalid binary input');",
+        "message": "The validation alert persists after AC, editing, or a successful ordinary calculation, so the display can keep reporting an invalid input after the user has cleared or corrected it."
+      },
+      {
+        "id": "F7",
+        "severity": "advisory",
+        "check": "use",
+        "use": "improvement",
+        "sourceId": "code:src:components:StandardKeypad.jsx",
+        "line": 56,
+        "quote": "onClick={() => handleBtn('operator', onBinary)}",
+        "message": "Adding BIN as a fifth first-row item shifts all subsequent keys in the four-column grid: the screenshot shows divide beside 7/8/9 and equals alone at the bottom instead of the previous aligned rows."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T08:39:31.216Z",
+  "recordSha256": "20b88f0040bf26fd7b6e03a14f26782e2c51ddcc90c326be56f393300311ffdb"
+}
