@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "9c10464252cde1f226b7771f2d00e774f9710230979138112f334b2407d3ab7c",
+  "lifecycleEventId": "60154e02-d0dc-4fab-9f2a-f43a2cbce4de",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "xx-story",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "2116fb3e6d5c5f2d4c45f9b3c68b627f3428856fc69bc8ee703e072e29fcb356"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "b34ea686bc37ab12355f0c7f408e77410d98bd6de1cde1e3dafc8d1e5f993841"
+        },
+        {
+          "id": "code:src:components:Display.jsx",
+          "path": "src/components/Display.jsx",
+          "textSha256": "8c3bea639dce0c92cce947734e410c0059a32d4c726ed743f7c4ef27e79cb952"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "1da3997899eb607f2c60e9f5e43f1058261b6627842fa5301b2a94cf8257820d"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:xx-story:evidence:binary-conversion-2.png",
+          "path": "singularity/work-items/xx-story/evidence/binary-conversion-2.png",
+          "originalSha256": "2a9c7f5bc8000ea0ee613fbce2d2077ccb8bd82d3404874c6de1b23146462832",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/xx-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "ed9a03aac678bd018bbf2c2d4a57d5ea78e7f3de92a98c28d734dd207be778bf"
+      },
+      "plan": {
+        "path": "singularity/work-items/xx-story/artifacts/planning/plan.md",
+        "sha256": "4b0668b13518b95c017eb9636ac4048705542e2736b13c35b69589f67d47b597"
+      },
+      "evidenceSha256": "55b424bff441487b3e2e7c7b65ca93eda1dd87c05682f756452e87c304474e60"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:Display.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:singularity:work-items:xx-story:evidence:binary-conversion-2.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:xx-story:evidence:binary-conversion-2.png",
+        "method": "image-tool",
+        "locator": "Full image",
+        "observations": "The Standard calculator screenshot shows expression 2 and displayed result 10, with the BIN control visible."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 18,
+            "quote": "it('converts the last displayed decimal result to binary', async () => {"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:xx-story:evidence:binary-conversion-2.png",
+            "attestation": "Full image: Standard calculator display shows expression 2 and result 10, with BIN visible."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 112,
+            "quote": "const currentValue = Number(result.replaceAll(',', ''));"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 114,
+            "quote": "setBinaryResult(currentValue.toString(2));"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 42,
+            "quote": "aria-label=\"Convert to binary\""
+          },
+          {
+            "sourceId": "code:src:components:Display.jsx",
+            "line": 80,
+            "quote": "{(displayResult ?? result) || '0'}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 31,
+            "quote": "it('preserves the decimal result for subsequent arithmetic', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 20,
+            "quote": "it('does not evaluate pending input before converting the last result', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:.nvmrc",
+        "assessment": "supporting",
+        "note": "Node-version setup used to run the existing test suite; it does not add application behavior or conflict with planned surfaces."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T16:36:02.453Z",
+  "recordSha256": "8eabdaf2bde915133ed676735a4acbd35b3920e54a47528d0316185950d0c90d"
+}

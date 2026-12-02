@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-02T16:36:02.453Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 9c10464252cde1f226b7771f2d00e774f9710230979138112f334b2407d3ab7c
 - 2026-12-02T16:34:12.397Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-02T16:29:39.908Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-12-02T16:29:35.514Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
