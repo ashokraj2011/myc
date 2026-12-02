@@ -61,3 +61,4 @@ Visual evidence:
 
 - Specification version 1: Review row 3 asks a material source question. Reviewer, before retaining: if a pinned clarification already answers it and the published artifact follows that answer, change this row to covered. Author, once the review is retained: get the question answered in this step's clarification, then publish a corrected successor; if the review itself is wrong, ask for a fresh review of the same generation
 - Specification version 1: Reviewer finding 'missing-potential-supporting-inputs': The Story says, “Supporting documents were not copied. Attach needed documents and images to this new Story.” (story, line 23), but the specification states “No supporting documents were provided.” With no identified documents or contents, the specification may omit obligations they carry, and a conforming implementation could satisfy the sin
+- Verification version 1: No independent source-grounded review report exists.
