@@ -2196,7 +2196,7 @@
     "policySha256": "sha256:01b28bfe6d3a2a9079f67125dc3cac6ce1e27e3088e8b52d53b74fd0e6ff4bf7"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2211,7 +2211,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2263,7 +2263,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-02T08:12:48.099Z",
       "submittedAt": "2026-12-02T08:18:00.825Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-02T08:18:06.596Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2381,12 +2381,14 @@
         {
           "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 9553,
-          "sha256": "b241567994ccff9fe0be18fc961b88a40da60ab46543486dda961a4306d01c95",
+          "size": 9544,
+          "sha256": "584370004c348ff9182b53cedc947e77aa40cd49fc938e09e5c54dacb28bafbb",
           "registeredAt": "2026-12-02T08:16:07.411Z",
-          "updatedAt": "2026-12-02T08:18:00.826Z"
+          "updatedAt": "2026-12-02T08:18:06.599Z",
+          "approvedAt": "2026-12-02T08:18:06.596Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2522,8 +2524,8 @@
         "generation": 1,
         "path": "singularity/work-items/raghu-fast/context/spec-indexes/specification-gen1.json",
         "clauses": 7,
-        "indexSha256": "1369f5c670e1c730fe49c04f79ef52af09c081b00096c79b01d3d63ed972b717",
-        "sourceSha256": "976eefc79878edb76388319ac2186060427fc9a03b2d660b50b2f0ba7d355941"
+        "indexSha256": "ee1954ad7dc8032deed488412c7ad2a486ff9e5cd4003210c2b2357c85e0d42b",
+        "sourceSha256": "584370004c348ff9182b53cedc947e77aa40cd49fc938e09e5c54dacb28bafbb"
       },
       "dependencyRecords": [
         {
@@ -2534,14 +2536,44 @@
       ],
       "generationCommit": "1e17fe820d1ae9d16e13897ba80b97d3e4affbea",
       "publicationCommit": "1e17fe820d1ae9d16e13897ba80b97d3e4affbea",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": "9b4eec15afea30fa6ff0daba5b27c0d9e74ea8fb5b2ca03a86bae7c070e21b81",
+          "reportPath": "singularity/work-items/raghu-fast/context/reviews/specification/gen-1/9b4eec15afea30fa6ff0daba5b27c0d9e74ea8fb5b2ca03a86bae7c070e21b81.json"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:1615b390a1879a7fb99cd58f977f57690d61c4993a31d1d986f5ee7bede6fd13",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-02T08:18:06.596Z",
+        "reviewPacketSha256": "7606af431f6c036303de26f3569d0d7a354dd11103fcfb5ee737fd05d00496cb",
+        "evidenceCommit": "a9b880861132a9ea2cf60f74e5e0ab2c17626c5c"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2613,7 +2645,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-02T08:18:06.596Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3204,6 +3236,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-02T08:18:06.596Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "7606af431f6c036303de26f3569d0d7a354dd11103fcfb5ee737fd05d00496cb",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -3837,6 +3889,140 @@
         },
         "createdAt": "2026-12-02T08:18:00.094Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "29a33272-6163-4e5c-a55d-8dd9e5dc721a",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "7606af431f6c036303de26f3569d0d7a354dd11103fcfb5ee737fd05d00496cb",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T08:18:05.711Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "29a33272-6163-4e5c-a55d-8dd9e5dc721a",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T08:18:06.596Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "29a33272-6163-4e5c-a55d-8dd9e5dc721a",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "7606af431f6c036303de26f3569d0d7a354dd11103fcfb5ee737fd05d00496cb",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "29a33272-6163-4e5c-a55d-8dd9e5dc721a",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "7606af431f6c036303de26f3569d0d7a354dd11103fcfb5ee737fd05d00496cb",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T08:18:05.711Z"
+          }
+        },
+        "createdAt": "2026-12-02T08:18:05.715Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3845,5 +4031,103 @@
     "current": null,
     "history": [],
     "escalations": []
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "RAGHU-FAST:AC-001",
+          "bodySha256": "dc35040f3ec67bf28ec61bcd259a68aeb2948a9bd69f9577f38b4f915a66b221",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:AC-002",
+          "bodySha256": "bdcd61bc68c0275f59d3c12424f8762ada726cd2e365160b35857e5b3f8df24e",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:AC-003",
+          "bodySha256": "013a73fc860a1c85be876a80de10198d8127754430fe49ba5051035580468261",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:REQ-001",
+          "bodySha256": "f0a811dd52a22b8003de10cf88e886b323f4beac6f04278601c84531cba836b4",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:REQ-002",
+          "bodySha256": "86d4118a03ae2f9295f8b418b994c6b65cd68189280cde0c1fdc984e91d94108",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:REQ-003",
+          "bodySha256": "496faafe7a38b1670f261a37a15cc11cbe579eea61e60f8c9c5ef3dde4f15416",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "RAGHU-FAST:REQ-004",
+          "bodySha256": "271f53297d5ae407e35869031840a6051eaaec42a5a91618b61609945283f3d1",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:0971bd1a9b82d6c3b119079c07e8dd470672f9de5a3c974d7e0e3755d585c7c7",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-02T08:18:06.596Z",
+      "stale": [
+        {
+          "clause": "RAGHU-FAST:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "RAGHU-FAST:REQ-004",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:f20bda2e315e21b3d0913b2388a53ced1911613e621fdbb434af9ff8a4aabf4e"
+    }
+  ]
 }
