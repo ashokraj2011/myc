@@ -2894,7 +2894,7 @@
     "policySha256": "sha256:01b28bfe6d3a2a9079f67125dc3cac6ce1e27e3088e8b52d53b74fd0e6ff4bf7"
   },
   "status": "in_progress",
-  "currentPhase": "convergence",
+  "currentPhase": "verification",
   "phaseOrder": [
     "specification",
     "planning",
@@ -5697,7 +5697,7 @@
       "label": "Convergence",
       "order": 3,
       "defaultAgent": "architect",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "convergence-report",
         "path": "artifacts/convergence/convergence.md",
@@ -5801,8 +5801,8 @@
       "qualityCommands": [],
       "startedAt": "2026-12-02T08:50:09.473Z",
       "submittedAt": "2026-12-02T08:52:02.509Z",
-      "approvedAt": null,
-      "approvedBy": null,
+      "approvedAt": "2026-12-02T08:52:22.755Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
@@ -5860,7 +5860,96 @@
           "providerCost": null
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "phase": "convergence",
+          "at": "2026-12-02T08:52:22.755Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": null,
+          "authorityGroup": "architecture-reviewers",
+          "identityAssurance": "configured-local",
+          "channel": "copilot-selection-receipt",
+          "confirmedBy": "approval-page",
+          "generation": 1,
+          "artifactSha256": [
+            {
+              "path": "singularity/work-items/raghu-fast/artifacts/convergence/convergence.md",
+              "sha256": "1ae5957b2e3aaeae20bc3ad6581ee8ce3f8918a147f6178197365f49ba06e3a1"
+            }
+          ],
+          "reviewPacketSha256": "6b7e289c095439fbb9d9370cd98d4189fd278115e7613d174d11493c27f968e2",
+          "evidenceCommit": "5ca0cf79c3d1a0362631298f9798b43575f20fd9",
+          "artifactSetSha256": "216871f4ef8497293831453023f612fdc68a278a31651bdd09dd70ec88d88894",
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "actionContext": {
+            "phase": "convergence",
+            "label": "Convergence",
+            "generation": 1,
+            "submittedAt": "2026-12-02T08:52:02.509Z",
+            "artifacts": [
+              {
+                "path": "singularity/work-items/raghu-fast/artifacts/convergence/convergence.md",
+                "sha256": "1ae5957b2e3aaeae20bc3ad6581ee8ce3f8918a147f6178197365f49ba06e3a1"
+              }
+            ],
+            "agentBriefs": [],
+            "reviewPacketSha256": "6b7e289c095439fbb9d9370cd98d4189fd278115e7613d174d11493c27f968e2",
+            "submittedSourceCommit": "245908a5a8be9fa2cd457f8282336f04d9c6131a",
+            "planId": "eed50eb2447b14e06a9820f7"
+          },
+          "upstream": {
+            "sha256": "sha256:5a8fe86445662a4fad15d76bf0d977f642ab7b7a86e283470d29b64395cb8daa",
+            "refs": [
+              {
+                "kind": "input",
+                "ref": "implementation",
+                "sha256": "sha256:52b4cfcc1ebd724141ac6d76a6dc5060b493b321913bc0f4776900474f82a7c0",
+                "authoredSha256": "sha256:d742833124fc5ac7c3d3bae6b4e63b642647cc36f995036a863c58303e34f4af"
+              },
+              {
+                "kind": "input",
+                "ref": "planning",
+                "sha256": "sha256:cb35925fac155d4417803a39c3a02c86d5d2c9cfe060b8bfceda8855f791fd01",
+                "authoredSha256": "sha256:60f32451982534f00d87d37ffdf1d4880aeb18fdae23b00b5e1aecf4751adf8e"
+              },
+              {
+                "kind": "input",
+                "ref": "specification",
+                "sha256": "sha256:3b8dd6f58452de48d9fee41a27c5794e1b14045131b16b2d52fa43d9dc8c589a",
+                "authoredSha256": "sha256:60d8a2bda4f701d98081a83a9fdf2d5629d8784f913e8c06e5ddddebcc1d9e3b"
+              },
+              {
+                "kind": "candidate",
+                "ref": "HEAD",
+                "sha256": "sha256:fafb89d15037f988cf2817f03921baad065568a17588dd8ba75c7f5b94715ee3"
+              },
+              {
+                "kind": "specification",
+                "ref": "records",
+                "sha256": "sha256:6ff6b83db0cd11486733914d7542a2a14e7bb2bdb537d4d78789b10fd8ee49a0"
+              },
+              {
+                "kind": "documents",
+                "ref": "convergence",
+                "sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+              },
+              {
+                "kind": "decisions",
+                "ref": "story",
+                "sha256": "sha256:3bfedf906eb7b091496e2f4620053ef706d7041e7ffb4544b23bc39903bf9dd5"
+              }
+            ]
+          },
+          "selfApproval": true
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -5883,12 +5972,14 @@
         {
           "path": "singularity/work-items/raghu-fast/artifacts/convergence/convergence.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 18261,
-          "sha256": "1ae5957b2e3aaeae20bc3ad6581ee8ce3f8918a147f6178197365f49ba06e3a1",
+          "size": 21790,
+          "sha256": "2c4c9b792b406dc9aaaa5c54f3901fa6f971eca01bee80280755cd678d65dbbc",
           "registeredAt": "2026-12-02T08:51:45.542Z",
-          "updatedAt": "2026-12-02T08:52:02.510Z"
+          "updatedAt": "2026-12-02T08:52:22.758Z",
+          "approvedAt": "2026-12-02T08:52:22.755Z",
+          "approvedBy": "ashokraj2011"
         }
       ],
       "checks": [],
@@ -5924,7 +6015,7 @@
       "label": "Verification",
       "order": 4,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "test-evidence",
         "path": "artifacts/verification/test-evidence.md",
@@ -6028,7 +6119,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-02T08:52:22.755Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -6545,6 +6636,14 @@
       "event": "phase_submitted",
       "phase": "convergence",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-02T08:52:22.755Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "phase_self_approved",
+      "phase": "convergence",
+      "detail": "threshold reached; advanced to verification"
     }
   ],
   "measurement": {
@@ -10792,6 +10891,143 @@
           }
         },
         "createdAt": "2026-12-02T08:52:01.293Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "68e66627-6f5b-4af3-b2e9-16fb17288fc5",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "convergence",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "6b7e289c095439fbb9d9370cd98d4189fd278115e7613d174d11493c27f968e2",
+          "evidenceCommit": "5ca0cf79c3d1a0362631298f9798b43575f20fd9",
+          "artifactSetSha256": "216871f4ef8497293831453023f612fdc68a278a31651bdd09dd70ec88d88894",
+          "witnessMappingsSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T08:52:22.473Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "68e66627-6f5b-4af3-b2e9-16fb17288fc5",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "convergence",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T08:52:22.755Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "68e66627-6f5b-4af3-b2e9-16fb17288fc5",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "6b7e289c095439fbb9d9370cd98d4189fd278115e7613d174d11493c27f968e2",
+            "evidenceCommit": "5ca0cf79c3d1a0362631298f9798b43575f20fd9",
+            "artifactSetSha256": "216871f4ef8497293831453023f612fdc68a278a31651bdd09dd70ec88d88894",
+            "witnessMappingsSha256": null
+          },
+          "templateSha256": "922df3ebcd5e081ca202606f29f640f1b0439d9b9c17a94a2ff2478aad2a4d5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "68e66627-6f5b-4af3-b2e9-16fb17288fc5",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "convergence",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "6b7e289c095439fbb9d9370cd98d4189fd278115e7613d174d11493c27f968e2",
+              "evidenceCommit": "5ca0cf79c3d1a0362631298f9798b43575f20fd9",
+              "artifactSetSha256": "216871f4ef8497293831453023f612fdc68a278a31651bdd09dd70ec88d88894",
+              "witnessMappingsSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T08:52:22.473Z"
+          }
+        },
+        "createdAt": "2026-12-02T08:52:22.473Z"
       }
     }
   ],
