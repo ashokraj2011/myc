@@ -3,10 +3,10 @@
 > Deterministic code explanation stored by Singularity Flow. Observe-only evidence — does not replace human review or approval authority.
 
 - **Story:** r-story
-- **Phase:** implementation
-- **Baseline:** `89e244f480c3718242ad5537e14885aa04755e70`
-- **Explanation digest:** `sha256:e210686f7ec8132d718207128b1ea7cda34911cac42b744b6f529e598e95f132`
-- **Change units:** 3 total (0 explained, 3 unexplained; 41 SFlow internal files hidden)
+- **Phase:** convergence
+- **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
+- **Explanation digest:** `sha256:4c4d30ab073a7532aed8b1a30951281706990308f15326999f9697a5b336b556`
+- **Change units:** 7 total (0 explained, 7 unexplained; 223 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,11 +20,23 @@
 
 ## Changed Units
 
-### `H-001` — `src/App.jsx` (modified, L112–120)
+### `H-001` — `.nvmrc` (added, L1)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.test.jsx` (modified, L62–68)
+### `H-002` — `src/App.jsx` (modified, L112–132)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/components/StandardKeypad.jsx` (modified, L52–58)
+### `H-003` — `src/App.jsx` (modified, L275–281)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-004` — `src/App.test.jsx` (modified, L20–31)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-005` — `src/App.test.jsx` (modified, L34–70)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-006` — `src/components/StandardKeypad.jsx` (modified, L10–16)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-007` — `src/components/StandardKeypad.jsx` (modified, L52–65)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
