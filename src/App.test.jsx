@@ -53,6 +53,17 @@ describe('App functional regression (all modes/features unchanged)', () => {
     expect(screen.queryByText(/error/i)).not.toBeInTheDocument();
   });
 
+  // @clause:R-STORY:REQ-001 @clause:R-STORY:REQ-002
+  // @clause:R-STORY:REQ-003 @clause:R-STORY:REQ-004
+  it('preserves existing calculator behavior after binary conversion', async () => {
+    const { container } = render(<App />);
+
+    await convertButtonSequence(container, ['2', 'BIN']);
+    await clickButton(container, '3');
+
+    expect(getResultText(container)).toBe('3');
+  });
+
   it('performs digit entry and arithmetic in Standard mode', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

@@ -3,8 +3,8 @@
   "kind": "sflow-code-explanation-artifact",
   "workId": "r-story",
   "phase": "implementation",
-  "baseline": "d4f1cebefe40f5ae22364add1f4d73bd9729d8cb",
-  "explanationSetSha256": "sha256:bca39be51f99f5e0084df366fd97f7150dcb6b7b7e3b5a15ea1f969abf209e63",
+  "baseline": "de18466b2c627be81a7ccd8e665b0c47d6e9bbd1",
+  "explanationSetSha256": "sha256:c8e05b4f5706f3c839bda1f8c770a32cebccbdeb43a43be9a37e9c60ddb15b1e",
   "explanation": {
     "schemaVersion": 1,
     "kind": "comprehension-code-explanation",
@@ -16,18 +16,18 @@
     "reason": null,
     "candidate": {
       "binding": "repository-change-set-compatibility",
-      "sha256": "sha256:22f782ac14b0457851fc454f11ab85dd4f70423cbdc3a542e4f86b1a77c05bf6",
+      "sha256": "sha256:7922c02ad79f8b1e45dea9a915373a3f90c5cf9ad48a815d75bc75240ea7566e",
       "truth": "working-tree",
       "context": {
         "workId": "r-story",
         "phase": "implementation",
-        "base": "d4f1cebefe40f5ae22364add1f4d73bd9729d8cb",
+        "base": "de18466b2c627be81a7ccd8e665b0c47d6e9bbd1",
         "source": "generation-intent"
       }
     },
     "scope": {
       "policy": "application-code",
-      "hiddenEntries": 32,
+      "hiddenEntries": 31,
       "hiddenGroups": [
         {
           "group": ".sflow/results",
@@ -35,7 +35,7 @@
         },
         {
           "group": "singularity/work-items",
-          "entries": 31
+          "entries": 30
         }
       ]
     },
@@ -46,20 +46,20 @@
       "reason": null
     },
     "sources": {
-      "manifestSha256": "sha256:52f6d5917fca445b0fc8629a7b62466bf65495520570bbac613062493e683593",
-      "diffPreviewSha256": "sha256:2ca94534f81490001f090972e653e1f2ca24830e491c403143401c8197186ced",
+      "manifestSha256": "sha256:2ac7dcde778979c0fed57c3b14390e10841d5f24e0822c0208d2b6a6579a1379",
+      "diffPreviewSha256": "sha256:7ac90aa1121d434330dd0c4b51f889181efe00f22dd572a3ecf8e30272b11d27",
       "cachedStructureSha256": "sha256:3964b90407c76b90bcc7a54acdda22f79674ea59e9aab887a6e015620a967ec0",
-      "evidenceProjectionSha256": "sha256:6de8d40f7d061a15aa87af6c931fbcc25e585313f2ac4679fca655a6867243bc",
-      "graphSha256": "sha256:eedbaed7f2a3ba70b7a17b7b91a02999d5308100b6391562334492ad4eb9a579"
+      "evidenceProjectionSha256": "sha256:fa1521033b65c206abc93d52f19c9adc7785fc6ef8e0018b756dce6b4f38768d",
+      "graphSha256": "sha256:f7d421452db067c1786b1c2b362fa790635c9e13710a2f36f841e0ef754d6c1b"
     },
     "whyEachChange": [
       {
         "unitId": "H-001",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-696081FFB4786D7DED73",
-        "regionSha256": "sha256:696081ffb4786d7ded7367b47fd29c92e6dd3a832665400ef9880ce9624e0871",
-        "sourceChangeId": "sha256:a6b65c3be7450299ba5f9e2d79c926672944cd11f02705ad5b342ec67231cb89",
+        "regionId": "REG-C3397B5F0C9E3252909D",
+        "regionSha256": "sha256:c3397b5f0c9e3252909d5f011a97a476a08c8f585c1f36f922ad7355c2b8500e",
+        "sourceChangeId": "sha256:31d58c789336141363b794abc92e307fbff3baf8a480a5a6b986541e8d419f86",
         "operation": "modified",
         "location": {
           "pathBefore": "src/App.test.jsx",
@@ -67,56 +67,16 @@
         },
         "hunk": {
           "hunkId": "H-001",
-          "header": "@@ -20,6 +20,12 @@ const getResultText = (container) => {",
+          "header": "@@ -53,6 +53,17 @@ describe('App functional regression (all modes/features unchanged)', () => {",
           "before": {
-            "start": 20,
+            "start": 53,
             "lines": 6,
-            "end": 25
-          },
-          "after": {
-            "start": 20,
-            "lines": 12,
-            "end": 31
-          }
-        },
-        "opacity": null,
-        "declarations": [],
-        "structure": {
-          "status": "unavailable",
-          "reason": "cache-miss"
-        },
-        "cause": {
-          "status": "unavailable",
-          "reason": "hunk-cause-authority-unavailable",
-          "clauseIds": [],
-          "references": []
-        },
-        "explanationUnitSha256": "sha256:0e9ddfc2cca3558cc4cacfaaba0f9eb046eb27d307f2aa649ffa97bdcf5ee392"
-      },
-      {
-        "unitId": "H-002",
-        "unitKind": "diff-hunk",
-        "explanationStatus": "unexplained",
-        "regionId": "REG-696081FFB4786D7DED73",
-        "regionSha256": "sha256:696081ffb4786d7ded7367b47fd29c92e6dd3a832665400ef9880ce9624e0871",
-        "sourceChangeId": "sha256:a6b65c3be7450299ba5f9e2d79c926672944cd11f02705ad5b342ec67231cb89",
-        "operation": "modified",
-        "location": {
-          "pathBefore": "src/App.test.jsx",
-          "pathAfter": "src/App.test.jsx"
-        },
-        "hunk": {
-          "hunkId": "H-002",
-          "header": "@@ -32,12 +38,21 @@ describe('App functional regression (all modes/features unchanged)', () => {",
-          "before": {
-            "start": 32,
-            "lines": 12,
-            "end": 43
-          },
-          "after": {
-            "start": 38,
-            "lines": 21,
             "end": 58
+          },
+          "after": {
+            "start": 53,
+            "lines": 17,
+            "end": 69
           }
         },
         "opacity": null,
@@ -131,7 +91,7 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:6cac9b1018c54c45b59e1468664b26a95eefcb9ed138844b9be3768a8bf57d82"
+        "explanationUnitSha256": "sha256:b038e6cde122d894f8a2caacb4224c4fed72a168a2902542b20fba06fffb7c66"
       }
     ],
     "impact": {
@@ -160,14 +120,14 @@
       "trackedFiles": 1,
       "untrackedRegions": 0,
       "unclassifiedRegions": 0,
-      "diffHunks": 2,
+      "diffHunks": 1,
       "opaqueUnits": 0,
-      "explanationUnits": 2,
+      "explanationUnits": 1,
       "declarationLinks": 0,
       "causeBoundHunks": 0,
-      "unexplainedHunks": 2,
-      "returnedUnits": 2,
-      "returnedHunks": 2,
+      "unexplainedHunks": 1,
+      "returnedUnits": 1,
+      "returnedHunks": 1,
       "returnedOpaqueUnits": 0
     },
     "availability": {
@@ -197,12 +157,11 @@
     "unexplained": {
       "reason": "durable-hunk-cause-authority-unavailable",
       "hunkIds": [
-        "H-001",
-        "H-002"
+        "H-001"
       ],
       "opaqueUnitIds": []
     },
-    "explanationSetSha256": "sha256:bca39be51f99f5e0084df366fd97f7150dcb6b7b7e3b5a15ea1f969abf209e63",
-    "explanationSha256": "sha256:029fe3c1f49910d5f48c9c52d0eff717d9450eeb3fcde0cd4d08d3aea90d575a"
+    "explanationSetSha256": "sha256:c8e05b4f5706f3c839bda1f8c770a32cebccbdeb43a43be9a37e9c60ddb15b1e",
+    "explanationSha256": "sha256:6de23960b35d746ce6a8a150781d83e6cc3fd4a54310590caf68f8b98c826ee8"
   }
 }

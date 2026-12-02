@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "r-story",
+  "phase": "implementation",
+  "generation": 3,
+  "generationIntentId": "0e4a74c6-6002-4447-b406-02e1a14faed4",
+  "changeSet": {
+    "path": "singularity/work-items/r-story/context/code-delivery/implementation-gen3-changes.json",
+    "digest": "sha256:bc9357b20d5f63ef1eac89655108b0550ed58fb9f27f4c8ef3789d27beaaf3c9",
+    "sourcePaths": [],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:31d58c789336141363b794abc92e307fbff3baf8a480a5a6b986541e8d419f86",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "R-STORY:AC-001"
+    ],
+    "bound": [
+      "R-STORY:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "converts the displayed value 2 to binary 10"
+        },
+        "logicalTestId": "sha256:13f645aee7d24e2742ce94f80a726ea842aef8936e5b4ed48ba87275e06d4ff8",
+        "declarationSha256": "sha256:9ae399664eee7da641ba3ea75b1cb237140f110821b460e313042731e5a01bb5",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "convertButtonSequence",
+            "getResultText",
+            "render"
+          ]
+        },
+        "line": 38,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "expectedPaths": [
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": []
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+            "state": "present",
+            "sha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "explanation": null,
+        "regions": []
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "explanation": null,
+        "regions": []
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "explanation": null,
+        "regions": []
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "explanation": null,
+        "regions": []
+      }
+    ],
+    "bindingsSha256": "sha256:679db8e79a636d0054da00acd7da5742f37b3d45563aa6221d9475f33a8f159b"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.product-source-missing",
+      "message": "no product source path changed; a summary, configuration or test-only edit is not an implementation"
+    },
+    {
+      "code": "code.delivery.source-clause-tag-undelivered",
+      "message": "required clause comments are only in planned source this generation does not deliver: @clause:R-STORY:REQ-001 at src/components/StandardKeypad.jsx:55; @clause:R-STORY:REQ-002 at src/App.jsx:115; @clause:R-STORY:REQ-003 at src/App.jsx:115; @clause:R-STORY:REQ-004 at src/App.jsx:115. A clause comment counts in planned source the generation changes, or in the previous generation's unchanged source when a reviewer's return or the review asked only for tests"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: R-STORY:REQ-001 (source paths: src/components/StandardKeypad.jsx); R-STORY:REQ-002 (source paths: src/App.jsx); R-STORY:REQ-003 (source paths: src/App.jsx); R-STORY:REQ-004 (source paths: src/App.jsx). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:d43defd28802815846e66811e0614d6ee24811e7fcb8ea6ec217da0e920f1521",
+    "codeTreeSha256": "sha256:312e72a304bd0102bf1c74c600a896dba92187ea577567b757df570dca995438",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-02T11:57:43.033Z"
+}
