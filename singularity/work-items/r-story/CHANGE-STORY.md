@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 3 tests; SFlow's run: 34 passed.","steps":["implementation@3"]} -->
+<!-- singularity-flow:change-story {"summary":"3 files and 2 functions changed, 3 tests; SFlow's run: 34 passed.","steps":["implementation@4"]} -->
 # What this change does: r-story, "rstor"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -50,14 +50,8 @@ Removed: nothing.
 - New test "leaves unsupported display values unchanged"
 - New test "preserves existing calculator behavior after binary conversion", covers `R-STORY:REQ-001`, `R-STORY:REQ-002`, `R-STORY:REQ-003`, `R-STORY:REQ-004`
 
-SFlow ran them on the delivered code (Implementation version 3): 34 passed.
+SFlow ran them on the delivered code (Implementation version 4): 34 passed.
 
 Visual evidence:
 
 - [binary-value-2.png](singularity/work-items/r-story/evidence/binary-value-2.png) _(captured before latest code publication — re-verify)_
-
-## Flags to review
-
-- Implementation version 3: no product source path changed; a summary, configuration or test-only edit is not an implementation
-- Implementation version 3: required clause comments are only in planned source this generation does not deliver: @clause:R-STORY:REQ-001 at src/components/StandardKeypad.jsx:55; @clause:R-STORY:REQ-002 at src/App.jsx:115; @clause:R-STORY:REQ-003 at src/App.jsx:115; @clause:R-STORY:REQ-004 at src/App.jsx:115. A clause comment counts in planned source the generation changes, or in the previous generation's unchanged source wh
-- Implementation version 3: Planned delivery is incomplete: R-STORY:REQ-001 (source paths: src/components/StandardKeypad.jsx); R-STORY:REQ-002 (source paths: src/App.jsx); R-STORY:REQ-003 (source paths: src/App.jsx); R-STORY:REQ-004 (source paths: src/App.jsx). Flagged for review (Story gate mode: Flag & continue).

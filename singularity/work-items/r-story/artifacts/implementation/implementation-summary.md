@@ -4,7 +4,7 @@
   "workId": "r-story",
   "workType": "spec-driven-standard",
   "phase": "implementation",
-  "generation": 3,
+  "generation": 4,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "implementation-summary.md",
       "mediaType": "text/markdown",
-      "sha256": "c752837cd56b4ee90face5078da0369db03bcc9a077d23c35b2ccb3a7a346297",
-      "bytes": 1493
+      "sha256": "4555a5d95ac5cfba5984d09219fecdcf324afa32c225233936154e2592906ed5",
+      "bytes": 2147
     },
-    "generation": 3,
-    "publishedAt": "2026-12-02T11:57:43.033Z"
+    "generation": 4,
+    "publishedAt": "2026-12-02T12:02:01.403Z"
   },
-  "sourceCommit": "72cd3e2b5978a0c44cf8a438d83bd562c3319fd7",
+  "sourceCommit": "c9b1102ce819beb4ee185572f9d292fd70430382",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/common/implementation.md"
   },
   "inputs": {
-    "generation": 3,
-    "path": "singularity/work-items/r-story/context/inputs-implementation-gen3.json",
-    "sha256": "256d10f3edc494d8a3dfd9675a40191e0dc43a723e3f05ad197f1d94d7a7aa51",
+    "generation": 4,
+    "path": "singularity/work-items/r-story/context/inputs-implementation-gen4.json",
+    "sha256": "82bfe5e354df52c57981beec3a50bf8b00308f4ec2ba6f1dc73185a22338dd04",
     "renderedSha256": "1a0f514d8a5713d346829a4a2cfa5a8c92c3a4453820f74271f8fc672679d349",
     "mode": "enforce"
   },
@@ -117,6 +117,26 @@
       "generation": 3,
       "path": "singularity/work-items/r-story/telemetry/implementation-gen3.json",
       "sha256": "41349d536852195acca642fcc76fba83a30444c899dbc6a1fba89f44006f36f7",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 34072,
+        "estimatedTokens": 8518,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 34072,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 4,
+      "path": "singularity/work-items/r-story/telemetry/implementation-gen4.json",
+      "sha256": "1009f17deb0e66cb555399f12d041e05728f3a8f779e3b928061f42bdd0d6d83",
       "status": "pending",
       "models": [],
       "providerCost": null,
@@ -198,6 +218,27 @@
       "completedAt": "2026-12-02T11:57:43.033Z",
       "agent": "developer",
       "generation": 3
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T12:02:01.403Z",
+      "completedAt": "2026-12-02T12:02:01.403Z",
+      "agent": "developer",
+      "generation": 4
     }
   ],
   "sequenceOverrides": [],
@@ -219,6 +260,14 @@ Implemented an additional Standard-mode `BIN` control that converts a currently 
 - `src/App.jsx` — added app-level binary conversion for `R-STORY:REQ-002`, `R-STORY:REQ-003`, and `R-STORY:REQ-004`.
 - `src/App.test.jsx` — added the 2 to 10 regression for `R-STORY:AC-001` and unsupported-display preservation coverage for `R-STORY:REQ-003`.
 - No change was made to `src/components/Display.jsx`; it already renders the existing `result` state.
+
+### Published implementation citations
+
+- `R-STORY:REQ-001`: `src/components/StandardKeypad.jsx:54-61` renders the `BIN` control and wires it to `onBinary`.
+- `R-STORY:REQ-002`: `src/App.jsx:116-126` implements conversion of the displayed non-negative base-10 integer to binary.
+- `R-STORY:REQ-003`: `src/App.jsx:117-122` preserves the existing display through unsupported-value guards and the early return.
+- `R-STORY:REQ-004`: `src/App.jsx:115-126` changes only the binary handler and display state; existing handlers remain separate.
+- `R-STORY:AC-001`: `src/App.test.jsx:38-44` verifies that pressing `BIN` after entering `2` produces visible `10`.
 
 ## Tests and operational notes
 

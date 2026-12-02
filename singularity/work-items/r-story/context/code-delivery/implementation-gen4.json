@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "r-story",
+  "phase": "implementation",
+  "generation": 4,
+  "generationIntentId": "3fe4deea-3ec7-445f-81b0-d6995fd55a5d",
+  "changeSet": {
+    "path": "singularity/work-items/r-story/context/code-delivery/implementation-gen4-changes.json",
+    "digest": "sha256:5f6b3e8dead58d5b4a166787a8138d67d312d1428604eacff714efccb098472b",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:aea4726c69ac5d7e7d8c72ff5afe64c4a85dd8633f28f2fbb59a4712834b0397",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:c12cbe658a9413270a48eaf1246e0da416953189eece45ec4c47540318061c37",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:9789fe1cf9f887b232a206ff83b52e78e77eec1b56ffdf9bfd332db55756b2ba",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "R-STORY:AC-001"
+    ],
+    "bound": [
+      "R-STORY:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "converts the displayed value 2 to binary 10"
+        },
+        "logicalTestId": "sha256:13f645aee7d24e2742ce94f80a726ea842aef8936e5b4ed48ba87275e06d4ff8",
+        "declarationSha256": "sha256:9ae399664eee7da641ba3ea75b1cb237140f110821b460e313042731e5a01bb5",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "convertButtonSequence",
+            "getResultText",
+            "render"
+          ]
+        },
+        "line": 38,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "expectedPaths": [
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 55,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 115,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "sourcePath": "src/App.jsx",
+        "line": 116,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "sourcePath": "src/App.jsx",
+        "line": 117,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+            "state": "present",
+            "sha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "explanation": {
+          "text": "Adds the visible binary conversion control to the standard calculator keyboard.",
+          "path": "src/components/StandardKeypad.jsx",
+          "line": 55
+        },
+        "regions": [
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 55,
+                "beforeLines": 1,
+                "afterStart": 55,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "explanation": {
+          "text": "Converts a supported displayed integer to base 2.",
+          "path": "src/App.jsx",
+          "line": 115
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 115,
+                "beforeLines": 1,
+                "afterStart": 115,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "explanation": {
+          "text": "Unsupported values return without changing display state.",
+          "path": "src/App.jsx",
+          "line": 116
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 115,
+                "beforeLines": 1,
+                "afterStart": 115,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "explanation": {
+          "text": "The conversion updates only the display result and leaves existing operations unchanged.",
+          "path": "src/App.jsx",
+          "line": 117
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 115,
+                "beforeLines": 1,
+                "afterStart": 115,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:a58d3de5d4cb41539e043f977adcd398cc8e1fd7de4d7a397a9cd96ad1b0de6e"
+  },
+  "advisoryMode": true,
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:33e617c8e78a9a14fcd600a6f557cfd30ad333e78f768e2bab724a10637bca48",
+    "codeTreeSha256": "sha256:7cf68054326e16d16514dd41ff1d37e6a5abee50e5de712769937658bcb5b04f",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-02T12:02:01.403Z"
+}

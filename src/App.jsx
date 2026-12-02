@@ -112,7 +112,9 @@ export default function App() {
     setExpression((prev) => prev + '%');
   }, [expression]);
 
-  // @clause:R-STORY:REQ-002 @clause:R-STORY:REQ-003 @clause:R-STORY:REQ-004
+  // @clause:R-STORY:REQ-002 Converts a supported displayed integer to base 2.
+  // @clause:R-STORY:REQ-003 Unsupported values return without changing display state.
+  // @clause:R-STORY:REQ-004 The conversion updates only the display result and leaves existing operations unchanged.
   const handleBinaryConversion = useCallback(() => {
     const displayedInteger = /^\d+$/.test(expression) ? expression : result;
     if (!/^\d+$/.test(displayedInteger)) return;

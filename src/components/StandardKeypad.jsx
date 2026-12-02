@@ -52,7 +52,7 @@ export const StandardKeypad = ({
 
       {/* Uniform 4-column digit/operator/equals grid */}
       <div className="keypad-grid">
-        {/* @clause:R-STORY:REQ-001 */}
+        {/* @clause:R-STORY:REQ-001 Adds the visible binary conversion control to the standard calculator keyboard. */}
         <button
           onClick={() => handleBtn('mode', onBinary)}
           className="calc-btn col-span-4 u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"

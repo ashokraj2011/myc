@@ -62,6 +62,7 @@ describe('App functional regression (all modes/features unchanged)', () => {
     await clickButton(container, '3');
 
     expect(getResultText(container)).toBe('3');
+    expect(screen.getByText('BIN')).toBeInTheDocument();
   });
 
   it('performs digit entry and arithmetic in Standard mode', async () => {

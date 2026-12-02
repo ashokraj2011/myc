@@ -4,9 +4,9 @@
 
 - **Story:** r-story
 - **Phase:** implementation
-- **Baseline:** `de18466b2c627be81a7ccd8e665b0c47d6e9bbd1`
-- **Explanation digest:** `sha256:c8e05b4f5706f3c839bda1f8c770a32cebccbdeb43a43be9a37e9c60ddb15b1e`
-- **Change units:** 1 total (0 explained, 1 unexplained; 31 SFlow internal files hidden)
+- **Baseline:** `89e244f480c3718242ad5537e14885aa04755e70`
+- **Explanation digest:** `sha256:d11ac1e0e6b39316cf3da96f962fe302de307b981a6a2f39fce6f4902c05e10c`
+- **Change units:** 3 total (0 explained, 3 unexplained; 31 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,5 +20,11 @@
 
 ## Changed Units
 
-### `H-001` — `src/App.test.jsx` (modified, L53–69)
+### `H-001` — `src/App.jsx` (modified, L112–120)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-002` — `src/App.test.jsx` (modified, L62–68)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-003` — `src/components/StandardKeypad.jsx` (modified, L52–58)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
