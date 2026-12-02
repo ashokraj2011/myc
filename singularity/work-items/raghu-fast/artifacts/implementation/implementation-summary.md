@@ -139,7 +139,7 @@ The calculator now exposes a shared BIN action in the standard keypad and scient
 
 ## Tests and operational notes
 
-The focused app suite passed 20 of 20 tests with Node 22.14.0 and `--environment jsdom`. The first diagnostic run used Node 26 and failed before app rendering because jsdom/localStorage was unavailable; rerunning the app suite explicitly under jsdom resolved the environment and passed. A visual screenshot remains pending production publication evidence and must be captured at `singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png` without substituting test-only success for visual approval.
+The focused app suite passed 20 of 20 tests with Node 22.14.0 and `--environment jsdom`. The retained visual screenshot `singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png` shows the calculator display changing from decimal 2 to binary 10 after activating BIN. The first diagnostic run used Node 26 and failed before app rendering because jsdom/localStorage was unavailable; rerunning the app suite explicitly under jsdom resolved the environment and passed.
 
 <!-- singularity-flow:inputs:start -->
 
