@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-02T14:53:16.660Z",
+  "claims": {
+    "LOVE-GEM:AC-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx",
+        "src/index.css",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "With decimal `2` shown in the calculator display, clicking `BIN` changes the displayed value to `10`."
+    },
+    "LOVE-GEM:AC-002": {
+      "expectedPaths": [
+        "singularity/work-items/love-gem/evidence/bin-conversion-2-to-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Passing `npm test` results and the retained screenshot at `singularity/work-items/love-gem/evidence/bin-conversion-2-to-10.png` show binary `10` for decimal `2`."
+    },
+    "LOVE-GEM:AC-003": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "With `0` shown in the calculator display, clicking `BIN` keeps the displayed value at `0`."
+    },
+    "LOVE-GEM:AC-004": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Activating `BIN` replaces the currently displayed integer in the calculator display with its binary result."
+    },
+    "LOVE-GEM:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx",
+        "src/index.css",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Calculator keyboard displays a `BIN` button that converts the current integer display value to binary."
+    },
+    "LOVE-GEM:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Activating `BIN` when the current integer is `0` leaves the displayed value as `0`."
+    },
+    "LOVE-GEM:REQ-003": {
+      "expectedPaths": [
+        "singularity/work-items/love-gem/evidence/bin-conversion-2-to-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "`npm test` suites and the retained screenshot verify and display binary value `10` for decimal `2`."
+    },
+    "LOVE-GEM:REQ-004": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`BIN` converts the currently displayed integer immediately rather than awaiting a later or separately entered operand."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "LOVE-GEM:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "binary-conversion-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Calculator keyboard with BIN button and display showing 10 for decimal 2"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "conversion-unit-test",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "keypad-ui-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "LOVE-GEM:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "acceptance-npm-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "binary-evidence-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Calculator keyboard with BIN button and display showing 10 for decimal 2"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "LOVE-GEM:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "zero-boundary-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "zero-unit-test",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "LOVE-GEM:AC-004",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "display-replacement-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "love-gem",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/love-gem/artifacts/planning/plan.md",
+    "sha256": "233a1ab8f78e9ac7bba29a4c237f6b0d74ddd647bcb198b6ae42d36a24681c1d",
+    "bytes": 25006
+  }
+}
