@@ -1,0 +1,160 @@
+{
+  "clauses": [
+    {
+      "anchor": "[STATE-STORY:REQ-001]",
+      "body": "The calculator keyboard provides a control labeled BIN that converts the currently displayed whole, non-negative integer to its binary representation when pressed. *(S1)* [scope:SRI-0e661187eaf1]",
+      "bodySha256": "ad05afefa0a9720e8e95b8eefb3c7391a9e554668f338bb1c64db82e3c01ac06",
+      "dependsOn": [],
+      "id": "STATE-STORY:REQ-001",
+      "namespace": "STATE-STORY",
+      "number": 1,
+      "source": {
+        "line": 76,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:REQ-002]",
+      "body": "When the displayed value is decimal, negative, or absent, pressing BIN visibly indicates that conversion is unsupported and leaves the displayed value unchanged. *(S2)*",
+      "bodySha256": "8e4af1cbfac1657d4f3635ea489294e1695bf976f64a3e5a3d4ed3787feb9419",
+      "dependsOn": [],
+      "id": "STATE-STORY:REQ-002",
+      "namespace": "STATE-STORY",
+      "number": 2,
+      "source": {
+        "line": 77,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-003",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:REQ-003]",
+      "body": "Adding the BIN control must not alter the behavior or layout of existing calculator operations; the existing layout may change only as needed to accommodate the added control. *(S3)*",
+      "bodySha256": "186e126e20192151622fa83bf837239906c9331f32affa2ebc79d9dba4969921",
+      "dependsOn": [],
+      "id": "STATE-STORY:REQ-003",
+      "namespace": "STATE-STORY",
+      "number": 3,
+      "source": {
+        "line": 78,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-004",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:AC-001]",
+      "body": "A conversion test demonstrates that the BIN action converts 2 to 10. The npm test suite passes this assertion. *(S1)* [scope:SRI-0e661187eaf1]",
+      "bodySha256": "b13f8c915856c9a0a5307ca32342a9744e8ce5e3f1b8e0c9018e1471a4053b7d",
+      "dependsOn": [],
+      "id": "STATE-STORY:AC-001",
+      "namespace": "STATE-STORY",
+      "number": 1,
+      "source": {
+        "line": 80,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:AC-002]",
+      "body": "A calculator screenshot shows 2 converting to the displayed binary value 10. *(S1)* [scope:SRI-0e661187eaf1]",
+      "bodySha256": "b1f3f352dbfb5ac10f8cff52371685546798f176c745f100bfc27deb2da8d4db",
+      "dependsOn": [],
+      "id": "STATE-STORY:AC-002",
+      "namespace": "STATE-STORY",
+      "number": 2,
+      "source": {
+        "line": 81,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-002",
+        "methods": [
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:AC-003]",
+      "body": "Pressing BIN for a decimal or negative display visibly indicates unsupported conversion and leaves the display unchanged. *(S2)*",
+      "bodySha256": "f2449e3395624cc275f917395b8b8b15e5e71cd8dcde6f39db771bd853affc2f",
+      "dependsOn": [],
+      "id": "STATE-STORY:AC-003",
+      "namespace": "STATE-STORY",
+      "number": 3,
+      "source": {
+        "line": 82,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-003",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[STATE-STORY:AC-004]",
+      "body": "Existing calculator operations and layout retain their prior behavior and appearance apart from the added BIN control. *(S3)*",
+      "bodySha256": "ebe913b480799078ac9bee6f28d68c38f4af833ac6de58054d64acfbd88af344",
+      "dependsOn": [],
+      "id": "STATE-STORY:AC-004",
+      "namespace": "STATE-STORY",
+      "number": 4,
+      "source": {
+        "line": 83,
+        "path": "docs/stories/state-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "STATE-STORY:AC-004",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "d07fa3ea430919f6a43dac81dd3f5dfb5c2a1a3141d0c888578c49dc3b49b704",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5963,
+    "path": "docs/stories/state-story/specification/spec.md",
+    "sha256": "8b61f847993448d6effb5a4de290888ccf774c394905b89b58e5f8e4832a21ee"
+  },
+  "workId": "state-story"
+}
