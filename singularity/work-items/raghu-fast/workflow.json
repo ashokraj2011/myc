@@ -7667,6 +7667,14 @@
       "event": "upstream_issue_decided",
       "phase": "release",
       "detail": "UPI-001: accept-risk. 2027-01-01 ok til that date am fine"
+    },
+    {
+      "at": "2026-12-02T09:07:15.612Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "risk_decided",
+      "phase": "release",
+      "detail": "RISK-001 accepts the external-dependency risk of OBL:raghu-fast:implement:RAGHU-FAST:AC-002 until 2027-02-01 for terminal. i am ok wih th it go ehad"
     }
   ],
   "measurement": {
@@ -13049,6 +13057,140 @@
         },
         "createdAt": "2026-12-02T09:07:10.812Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "9b9bb1dd-0d43-40e9-b26b-82321b5018af",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "decision": "risk",
+          "reviewPacketSha256": null,
+          "record": "RISK-001",
+          "revoked": false
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T09:07:15.656Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "9b9bb1dd-0d43-40e9-b26b-82321b5018af",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "awaiting_approval",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T09:07:15.612Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "9b9bb1dd-0d43-40e9-b26b-82321b5018af",
+          "lifecyclePayload": {
+            "decision": "risk",
+            "reviewPacketSha256": null,
+            "record": "RISK-001",
+            "revoked": false
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "9b9bb1dd-0d43-40e9-b26b-82321b5018af",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "decision": "risk",
+              "reviewPacketSha256": null,
+              "record": "RISK-001",
+              "revoked": false
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T09:07:15.656Z"
+          }
+        },
+        "createdAt": "2026-12-02T09:07:15.661Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -13513,6 +13655,45 @@
       "reason": "typed",
       "surface": "card",
       "at": "2026-12-02T09:07:11.522Z"
+    },
+    {
+      "id": "ADV-002",
+      "kind": "evidence-obligation",
+      "subject": "sign-off:RAGHU-FAST:AC-002",
+      "phase": "release",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "accept-obligation-risk-external-dependency-1",
+        "outcome": "accept-risk"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "RISK-001",
+      "at": "2026-12-02T09:07:16.440Z"
+    }
+  ],
+  "riskDecisions": [
+    {
+      "id": "RISK-001",
+      "obligationId": "OBL:raghu-fast:implement:RAGHU-FAST:AC-002",
+      "category": "external-dependency",
+      "transitions": [
+        "terminal"
+      ],
+      "expiresAt": "2027-02-01T23:59:59.999Z",
+      "observation": {
+        "status": "partial",
+        "sha256": "sha256:0bcdcfb74a21f3275bfb3687cfb35ca359933029b1d6b84fc8878b710067f24c"
+      },
+      "reason": "i am ok wih th it go ehad",
+      "actor": "ashokraj2011",
+      "authorityGroup": "engineering-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-12-02T09:07:15.612Z"
     }
   ]
 }
