@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-02T12:34:12.722Z — **asked_for_recorded** (release) by ashokraj2011 · agent qa: What the person asked for in release generation 1: instruction 1.
 - 2026-12-02T12:30:01.955Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-02T12:29:55.602Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-02T12:29:30.940Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 5ec35e5f8ab8f4213b2fbb031e095eb82e14104ef0314042748bcdf648b5c11c
@@ -32,4 +33,3 @@
 - 2026-12-02T12:04:34.691Z — **work_interval_reconciled** (implementation) by system: aligned; 3 changed path(s)
 - 2026-12-02T12:04:05.629Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 92baa062ba652d702b91fceb386a6ba9cb2754f2d2c54ca14f98fc82d388856d
 - 2026-12-02T12:02:01.530Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 4
-- 2026-12-02T12:00:27.305Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 4 opened (review-corrections) on the person's yes (question-tool)
