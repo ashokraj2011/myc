@@ -4,27 +4,51 @@
   "workId": "love-gem",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "438d2be7d8a0a8e762fab1133ba6d6060999a75f3e0cc6a9d90550a09d0cc2b5",
+      "bytes": 10863
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-02T14:36:12.532Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "ebe7333fbfb9c8520734d879469b88e0d45027a8",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/love-gem/context/clarifications-specification-gen1.json",
+    "sha256": "9178f3ef09d6647d5b0f885b2c14372cd16c2581e0659337a15e4b9e5f9a2a14",
+    "promptSha256": "3bb7e76def31081dcd54119c19ef3ed1e0983fbe0df1c2a0e4942d6ff17b7eba",
+    "responses": 4,
+    "markers": [],
+    "recordedAt": "2026-12-02T13:57:25.818Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/love-gem/telemetry/specification-gen1.json",
+      "sha256": "4c270b7f73573aed62e6a150ce756a766067df5eb158bfcb76548392733731a0",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 28194,
+        "estimatedTokens": 7049,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 28194,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T14:36:12.532Z",
+      "completedAt": "2026-12-02T14:36:12.532Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,121 @@
 
 # Specification — love-gem
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+The calculator keyboard currently lacks a direct binary conversion control; this Story adds a user-facing keyboard control labeled `BIN`. A calculator user may activate it while an integer is shown in the display; the control converts the current integer value to its binary representation and displays that result. The accepted integer boundary includes zero, while fractional or nonnumeric display states, other number bases, separate input modes, and signed-number formatting are out of scope. The Story requires npm tests and screenshot evidence showing that decimal 2 displays as 10.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+The calculator user can view the display and activate controls in the calculator keyboard. No separate role or authority is specified.
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Convert a displayed integer to binary
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Calculator user
+**Context:** The calculator display contains an integer.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the calculator display shows 2
+  **When** the user activates the BIN control
+  **Then** the displayed value is 10
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+- **Given** the calculator display shows 0
+  **When** the user activates the BIN control
+  **Then** the displayed value remains 0 in binary
 
-### S2 — <the next situation>
+### S2 — Verify the keyboard control and conversion evidence
 
 **Priority:** P2
+**Actor:** Calculator user
+**Context:** The calculator keyboard is visible.
 
-- **Given** … **When** … **Then** …
+- **Given** the keyboard is displayed
+  **When** the user inspects its controls
+  **Then** a control labeled BIN is present for binary conversion
+
+- **Given** a test suite run and a visual capture of the 2-to-10 conversion
+  **When** the accepted npm test and screenshot evidence are reviewed
+  **Then** the evidence shows the binary value 10 for decimal 2 [scope:SRI-0e661187eaf1]
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** When no integer is available in the display, no conversion result is established.
+- **Failure:** No dependency or runtime failure behavior is specified; the interaction depends on the calculator display and keyboard being available.
+- **Partial:** Partial conversion behavior is not specified.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `LOVE-GEM:REQ-001` | S1 | TODO |
-| `LOVE-GEM:REQ-002` | S2 | TODO |
-| `LOVE-GEM:AC-001` | S1 | TODO |
+| `LOVE-GEM:REQ-001` | S1 | success |
+| `LOVE-GEM:REQ-001` | S2 | success |
+| `LOVE-GEM:REQ-002` | S1 | boundary |
+| `LOVE-GEM:REQ-003` | S2 | success |
+| `LOVE-GEM:REQ-004` | S1 | success |
+| `LOVE-GEM:AC-001` | S1 | success |
+| `LOVE-GEM:AC-002` | S2 | success |
+| `LOVE-GEM:AC-003` | S1 | boundary |
+| `LOVE-GEM:AC-004` | S1 | success |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+Not applicable: the calculator keyboard is available to the user without a separate permission or authority model.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+- The conversion applies only to an integer currently in the calculator display.
+- Zero is an accepted integer and converts to 0.
+- Decimal 2 converts to 10.
+- Fractional, nonnumeric, and display states outside the integer boundary are not specified by this Story.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- The calculator keyboard shall provide a control labeled `BIN` that converts the current integer display value to binary. *(S1, S2)* [LOVE-GEM:REQ-001]
+- When the current integer is 0, activation of the BIN control shall leave the displayed binary value as 0. *(S1)* [LOVE-GEM:REQ-002]
+- Verification of the binary conversion control shall include npm tests and a screenshot showing binary value 10 for decimal 2 [scope:SRI-0e661187eaf1]. *(S2)* [LOVE-GEM:REQ-003]
+- Conversion shall apply to the currently displayed integer rather than an unspecified later or separately entered value. *(S1)* [LOVE-GEM:REQ-004]
 
-- <requirement>. *(S1)* [LOVE-GEM:REQ-001]
-- <requirement>. *(S1, S2)* [LOVE-GEM:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [LOVE-GEM:AC-001]
+- With decimal 2 in the display, activating BIN shall change the display to 10 [scope:SRI-0e661187eaf1]. *(S1)* [LOVE-GEM:AC-001]
+- npm tests and a screenshot shall verify and show the binary value 10 for decimal 2 [scope:SRI-0e661187eaf1]. *(S2)* [LOVE-GEM:AC-002]
+- With 0 in the display, activating BIN shall keep the display at 0. *(S1)* [LOVE-GEM:AC-003]
+- The conversion operation shall replace the currently displayed integer with its binary result. *(S1)* [LOVE-GEM:AC-004]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `LOVE-GEM:REQ-001` | TODO | - |
-| `LOVE-GEM:REQ-002` | TODO | - |
-| `LOVE-GEM:AC-001` | TODO | `LOVE-GEM:AC-001` |
+| `LOVE-GEM:REQ-001` | test, visual | `LOVE-GEM:AC-001` |
+| `LOVE-GEM:REQ-002` | test | `LOVE-GEM:AC-003` |
+| `LOVE-GEM:REQ-003` | test, visual | `LOVE-GEM:AC-002` |
+| `LOVE-GEM:REQ-004` | test | `LOVE-GEM:AC-004` |
+| `LOVE-GEM:AC-001` | test, visual | `LOVE-GEM:AC-001` |
+| `LOVE-GEM:AC-002` | test, visual | `LOVE-GEM:AC-002` |
+| `LOVE-GEM:AC-003` | test | `LOVE-GEM:AC-003` |
+| `LOVE-GEM:AC-004` | test | `LOVE-GEM:AC-004` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[LOVE-GEM:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+None: the pinned request specifies behavior and evidence obligations only.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+- None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+- The calculator display contains a usable integer value before BIN is activated.
+- `BIN` is the human-facing label for the binary conversion control.
+- The binary conversion result replaces the current integer shown in the display.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+- Binary conversion is not extended to fractional or nonnumeric display states.
+- This phase does not define other number bases, input modes, or signed-number formatting.
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+- Pinned Story source: `singularity/work-items/love-gem/source.json`
+- Scope evidence: `- npm tests and screenshot of binary value for 2 as 10` [scope:SRI-0e661187eaf1]
+- Supporting documents: None supplied.
