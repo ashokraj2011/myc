@@ -4,7 +4,7 @@
   "workId": "raghu-fast",
   "workType": "spec-driven-standard",
   "phase": "planning",
-  "generation": 1,
+  "generation": 2,
   "status": "in_progress",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -42,13 +42,13 @@
       "kind": "in-place",
       "filename": "plan.md",
       "mediaType": "text/markdown",
-      "sha256": "13e23ef02ff1ce4c3d749ff7b6648bdbf98de658b8a6791d8174e05d2a37c0d5",
-      "bytes": 11205
+      "sha256": "3566d882c8a627b7e51e45b5be8116d1bba1260dc2c31bcb8f78c5d62da6aeb4",
+      "bytes": 7668
     },
-    "generation": 1,
-    "publishedAt": "2026-12-02T08:20:00.278Z"
+    "generation": 2,
+    "publishedAt": "2026-12-02T08:23:12.750Z"
   },
-  "sourceCommit": "5d0da119ba858d53de5134faaf36c59829666b22",
+  "sourceCommit": "5e49e40a76bf77194a3c107c9e9e7a101e0d1dad",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -60,9 +60,9 @@
     "sourcePath": "singularity/templates/spec-driven/plan.md"
   },
   "inputs": {
-    "generation": 1,
-    "path": "singularity/work-items/raghu-fast/context/inputs-planning-gen1.json",
-    "sha256": "babfa4fff3e5d59a8cb59f084e8a8b0df2da825dc355393fe3cd7ef78ac5fa7a",
+    "generation": 2,
+    "path": "singularity/work-items/raghu-fast/context/inputs-planning-gen2.json",
+    "sha256": "8c5236b3883c071079b65d198f55ec1679495713172a783cf6bbede5c7304908",
     "renderedSha256": "bd1dc23fc7f44b9426fcf65872fdf7938cdc70b8d8d0ba7474031b057cb6ce8f",
     "mode": "enforce"
   },
@@ -92,6 +92,26 @@
         "omittedSections": 0
       },
       "captureGap": "no-metered-session"
+    },
+    {
+      "generation": 2,
+      "path": "singularity/work-items/raghu-fast/telemetry/planning-gen2.json",
+      "sha256": "bac001737e2d196f7ba7d0632250787435f339ee0450f2a79458a782fcb96a22",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 32906,
+        "estimatedTokens": 8227,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 32906,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
     }
   ],
   "remoteOutputs": [],
@@ -116,6 +136,27 @@
       "completedAt": "2026-12-02T08:20:00.278Z",
       "agent": "architect",
       "generation": 1
+    },
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T08:23:12.750Z",
+      "completedAt": "2026-12-02T08:23:12.750Z",
+      "agent": "architect",
+      "generation": 2
     }
   ],
   "sequenceOverrides": [],
@@ -143,7 +184,7 @@ Identify the modules, contracts, data, and interfaces this touches. Expected pat
 |---|---|---|
 | `src/App.jsx` | Add the binary-conversion handler and display validation/result update, shared by calculator modes. | `RAGHU-FAST:REQ-001`, `RAGHU-FAST:REQ-002`, `RAGHU-FAST:REQ-003`, `RAGHU-FAST:AC-001`, `RAGHU-FAST:AC-002` |
 | `src/components/StandardKeypad.jsx` | Add the binary-conversion control to the shared keypad and pass its callback. | `RAGHU-FAST:REQ-001`, `RAGHU-FAST:REQ-004`, `RAGHU-FAST:AC-001`, `RAGHU-FAST:AC-003` |
-| `src/App.test.jsx` | Extend app-level interaction tests for valid, boundary, invalid, and visual behavior. | `RAGHU-FAST:REQ-001`, `RAGHU-FAST:REQ-002`, `RAGHU-FAST:REQ-003`, `RAGHU-FAST:REQ-004`, `RAGHU-FAST:AC-001`, `RAGHU-FAST:AC-002`, `RAGHU-FAST:AC-003` |
+| `src/App.test.jsx` | Extend app-level interaction tests for valid, boundary, empty, invalid, and visual behavior. | `RAGHU-FAST:REQ-001`, `RAGHU-FAST:REQ-002`, `RAGHU-FAST:REQ-003`, `RAGHU-FAST:REQ-004`, `RAGHU-FAST:AC-001`, `RAGHU-FAST:AC-002`, `RAGHU-FAST:AC-003` |
 
 ## Sequencing
 
@@ -159,7 +200,7 @@ Explain how each authoritative clause will be proved. Add exactly one row per cl
 | Clause | Expected paths | Planned tests | Fulfillment | Observable result |
 |---|---|---|---|---|
 | `RAGHU-FAST:AC-001` | `src/App.jsx` `src/components/StandardKeypad.jsx` | `src/App.test.jsx` | modified | The display changes from 2 to 10 after the binary action is activated. |
-| `RAGHU-FAST:AC-002` | `src/App.jsx` | `src/App.test.jsx` | modified | Negative or non-integer input leaves the display unchanged and shows a clear validation message. |
+| `RAGHU-FAST:AC-002` | `src/App.jsx` | `src/App.test.jsx` | modified | Negative, non-integer, and empty input leave the display unchanged and show a clear validation message. |
 | `RAGHU-FAST:AC-003` | `singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png` | `src/App.test.jsx` | evidence | The screenshot visually shows 2 converted to 10, with the npm test independently establishing the behavior. |
 | `RAGHU-FAST:REQ-001` | `src/App.jsx` `src/components/StandardKeypad.jsx` | `src/App.test.jsx` | modified | Valid non-negative whole-number displays become their binary representation. |
 | `RAGHU-FAST:REQ-002` | `src/App.jsx` | `src/App.test.jsx` | modified | Unsupported displays remain unchanged and produce a clear validation message. |
