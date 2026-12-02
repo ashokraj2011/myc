@@ -15,6 +15,7 @@ export default function App() {
   const [activeMode, setActiveMode] = useState('standard');
   const [expression, setExpression] = useState('');
   const [result, setResult] = useState('0');
+  const [binaryResult, setBinaryResult] = useState(null);
   const [lastEvaluated, setLastEvaluated] = useState(false);
   const [angleUnit, setAngleUnit] = useState('DEG');
   const [memoryValue, setMemoryValue] = useState(0);
@@ -55,6 +56,7 @@ export default function App() {
   // Handlers for digit, operator, clear, backspace, equals
   const handleDigit = useCallback(
     (digit) => {
+      setBinaryResult(null);
       if (lastEvaluated) {
         setExpression(digit);
         setResult(digit);
@@ -69,6 +71,7 @@ export default function App() {
 
   const handleOperator = useCallback(
     (op) => {
+      setBinaryResult(null);
       setLastEvaluated(false);
       if (!expression && result && result !== '0' && result !== 'Error') {
         setExpression(result + ' ' + op + ' ');
@@ -80,12 +83,14 @@ export default function App() {
   );
 
   const handleClear = useCallback(() => {
+    setBinaryResult(null);
     setExpression('');
     setResult('0');
     setLastEvaluated(false);
   }, []);
 
   const handleBackspace = useCallback(() => {
+    setBinaryResult(null);
     if (lastEvaluated) {
       handleClear();
       return;
@@ -99,6 +104,7 @@ export default function App() {
   }, [lastEvaluated, handleClear]);
 
   const handleNegate = useCallback(() => {
+    setBinaryResult(null);
     if (!expression) return;
     if (expression.startsWith('-(') && expression.endsWith(')')) {
       setExpression(expression.slice(2, -1));
@@ -108,11 +114,13 @@ export default function App() {
   }, [expression]);
 
   const handlePercent = useCallback(() => {
+    setBinaryResult(null);
     if (!expression) return;
     setExpression((prev) => prev + '%');
   }, [expression]);
 
   const handleEquals = useCallback(() => {
+    setBinaryResult(null);
     if (!expression || expression.trim() === '') return;
 
     const evalRes = evaluateExpression(expression, angleUnit);
@@ -129,8 +137,16 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:XX-STORY:REQ-001 Convert only the last displayed decimal result.
+  const handleConvertToBinary = useCallback(() => {
+    const currentValue = Number(result.replaceAll(',', ''));
+    if (!Number.isFinite(currentValue)) return;
+    setBinaryResult(currentValue.toString(2));
+  }, [result]);
+
   const handleMemory = useCallback(
     (type) => {
+      setBinaryResult(null);
       const currentNum = parseFloat(result) || 0;
       switch (type) {
         case 'MC':
@@ -245,6 +261,7 @@ export default function App() {
             <Display
               expression={expression}
               result={result}
+              displayResult={binaryResult}
               angleUnit={angleUnit}
               setAngleUnit={setAngleUnit}
               memoryValue={memoryValue}
@@ -261,6 +278,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onConvertToBinary={handleConvertToBinary}
               soundEnabled={soundEnabled}
             />
           </div>

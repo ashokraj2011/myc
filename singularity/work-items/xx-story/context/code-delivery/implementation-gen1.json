@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "xx-story",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "2dda9c9b-10c1-4fee-a5eb-0c3124e0eae1",
+  "changeSet": {
+    "path": "singularity/work-items/xx-story/context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:b90d301013c4476a59337b76c02a58f809a6cf2fb3c1687e64dda4ba62581a34",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/Display.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 3,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:66bb6f0b680b4359c182c04ead6e1ef312fa26f24d0a8890de79630b750d4dc9",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:eee38c0bc1254cccb11fdda70b77528e2da5d7487752f3f0209974f03e0842bf",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:c9edeed55ce65deb55f3e1dfd5f86d3ae01c4b919516f9350441e554e481afa1",
+        "status": "modified",
+        "oldPath": "src/components/Display.jsx",
+        "newPath": "src/components/Display.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:3d4baafeaf7fc5aaae700a848f3d5d09e5e02dfb020152099b085647e4173b78",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "XX-STORY:AC-001"
+    ],
+    "bound": [
+      "XX-STORY:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "converts the last displayed decimal result to binary"
+        },
+        "logicalTestId": "sha256:9d9a77f436384d0a1e58820981d95f5b169fa72f35603414426cc12129bc6a55",
+        "declarationSha256": "sha256:7fd9b8603e8f280ac6e638cea1bf5ba4c2fbdc7e38aceef4356fe1ff3ac94d80",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 29,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "does not evaluate pending input before converting the last result"
+        },
+        "logicalTestId": "sha256:c11ff068b834056a9f06ad502684d7ffe6bc411209cbcf322b0e18223f9285bf",
+        "declarationSha256": "sha256:f37b183c1c8a4c4893a8df3f38612c71bde2db5353a7db0034c22ba7fd9ce8db",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 41,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "binary conversion"
+          ],
+          "name": "preserves the decimal result for subsequent arithmetic"
+        },
+        "logicalTestId": "sha256:04eadaecd3dfadeb2a56d453cf68e813e3a11736b41f05614464d90d0c6dd88c",
+        "declarationSha256": "sha256:9a57a740a0080eea168c1f4cec2e91cc5a578c5d86ed001a8fff6bc5b7192ab3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 54,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/Display.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 140,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "sourcePath": "src/components/Display.jsx",
+        "line": 27,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 52,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "XX-STORY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/xx-story/evidence/binary-conversion-2.png",
+            "state": "present",
+            "sha256": "2a9c7f5bc8000ea0ee613fbce2d2077ccb8bd82d3404874c6de1b23146462832"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "XX-STORY:REQ-001",
+        "explanation": {
+          "text": "Convert only the last displayed decimal result.",
+          "path": "src/App.jsx",
+          "line": 140
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 17,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 59,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 71,
+                "beforeLines": 0,
+                "afterStart": 74,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 82,
+                "beforeLines": 0,
+                "afterStart": 86,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 88,
+                "beforeLines": 0,
+                "afterStart": 93,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 101,
+                "beforeLines": 0,
+                "afterStart": 107,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 110,
+                "beforeLines": 0,
+                "afterStart": 117,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 123,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 131,
+                "beforeLines": 0,
+                "afterStart": 140,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 133,
+                "beforeLines": 0,
+                "afterStart": 149,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 247,
+                "beforeLines": 0,
+                "afterStart": 264,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 281,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/Display.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 25,
+                "beforeLines": 0,
+                "afterStart": 27,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 93,
+                "beforeLines": 1,
+                "afterStart": 95,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "Display",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 49,
+                "beforeLines": 0,
+                "afterStart": 51,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:d6bcdd7dd4ed5cb2fa77cdcab8e9c664055f20a76198e407e0e5a8c690fd68e6"
+  },
+  "advisoryMode": true,
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:5bdb1d6e4378b5b351c304e6e07f51a2889bb2cf1b8ad6632103a96331ad0fc7",
+    "codeTreeSha256": "sha256:5b1f954fc6abb4e7b9b1296e9b41ef44f5835282cdd18a738cbfe09e61b9f75c",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-02T16:34:12.275Z"
+}

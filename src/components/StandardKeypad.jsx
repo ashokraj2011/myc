@@ -11,6 +11,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onConvertToBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -47,6 +48,17 @@ export const StandardKeypad = ({
         >
           M-
         </button>
+        {onConvertToBinary && (
+          // @clause:XX-STORY:REQ-001 Add a keypad action for binary conversion.
+          <button
+            onClick={() => handleBtn('operator', onConvertToBinary)}
+            aria-label="Convert to binary"
+            title="Convert to binary"
+            className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+          >
+            BIN
+          </button>
+        )}
       </div>
 
       {/* Uniform 4-column digit/operator/equals grid */}

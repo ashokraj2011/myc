@@ -20,6 +20,50 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+describe('binary conversion', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:XX-STORY:AC-001
+  it('converts the last displayed decimal result to binary', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+
+    expect(getResultText(container)).toBe('10');
+  });
+
+  // @ac:XX-STORY:AC-001
+  it('does not evaluate pending input before converting the last result', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+    expect(getResultText(container)).toBe('0');
+
+    await user.keyboard('{enter}');
+    expect(getResultText(container)).toBe('2');
+  });
+
+  // @ac:XX-STORY:AC-001
+  it('preserves the decimal result for subsequent arithmetic', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+    await user.keyboard('+1{enter}');
+
+    expect(getResultText(container)).toBe('3');
+  });
+});
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003

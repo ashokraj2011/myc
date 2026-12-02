@@ -5,6 +5,7 @@ import { playSound } from '../utils/audio';
 export const Display = ({
   expression,
   result,
+  displayResult,
   angleUnit,
   setAngleUnit,
   memoryValue,
@@ -23,6 +24,7 @@ export const Display = ({
     setTimeout(() => setCopied(false), 2000);
   };
 
+  // @clause:XX-STORY:REQ-001 Render conversion output without replacing the decimal result.
   return (
     <div className="calculator-display w-full flex flex-col justify-between mb-4 transition-all relative overflow-hidden">
       {/* Top Status Bar */}
@@ -90,7 +92,7 @@ export const Display = ({
 
       {/* Main Result Output */}
       <div className="w-full text-right font-mono text-3xl sm:text-4xl font-bold u-text-text-main overflow-x-auto whitespace-nowrap scrollbar-none tracking-tight mt-1 transition-all">
-        {result || '0'}
+        {(displayResult ?? result) || '0'}
       </div>
     </div>
   );
