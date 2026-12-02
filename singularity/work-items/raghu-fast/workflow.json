@@ -3116,7 +3116,7 @@
     "policySha256": "sha256:01b28bfe6d3a2a9079f67125dc3cac6ce1e27e3088e8b52d53b74fd0e6ff4bf7"
   },
   "status": "in_progress",
-  "currentPhase": "verification",
+  "currentPhase": "release",
   "phaseOrder": [
     "specification",
     "planning",
@@ -6237,7 +6237,7 @@
       "label": "Verification",
       "order": 4,
       "defaultAgent": "qa",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "test-evidence",
         "path": "artifacts/verification/test-evidence.md",
@@ -6343,8 +6343,8 @@
       "qualityCommands": [],
       "startedAt": "2026-12-02T08:52:22.755Z",
       "submittedAt": "2026-12-02T08:54:59.663Z",
-      "approvedAt": null,
-      "approvedBy": null,
+      "approvedAt": "2026-12-02T08:58:42.229Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
@@ -6438,7 +6438,108 @@
           "captureGap": "no-metered-session"
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "phase": "verification",
+          "at": "2026-12-02T08:58:42.229Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": "qa",
+          "authorityGroup": "quality-reviewers",
+          "identityAssurance": "configured-local",
+          "channel": "copilot-selection-receipt",
+          "confirmedBy": "approval-page",
+          "generation": 1,
+          "artifactSha256": [
+            {
+              "path": "singularity/work-items/raghu-fast/artifacts/verification/test-evidence.md",
+              "sha256": "95341369a43b921a6f4e4dcae0e35aa77c3ce125065d9d17645e8c738a6070d5"
+            }
+          ],
+          "reviewPacketSha256": "671e375526769a1df5a24e77cd7e88166e436f963e587790c35cb0909b9d8d0d",
+          "evidenceCommit": "fcc34b1feae62ddf3b0a79c080faa2aa0cec00a9",
+          "artifactSetSha256": "1abc90b55502a7387f00844d3822690c2f8ba208e35e47926129176bc39e82e7",
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "actionContext": {
+            "phase": "verification",
+            "label": "Verification",
+            "generation": 1,
+            "submittedAt": "2026-12-02T08:54:59.663Z",
+            "artifacts": [
+              {
+                "path": "singularity/work-items/raghu-fast/artifacts/verification/test-evidence.md",
+                "sha256": "95341369a43b921a6f4e4dcae0e35aa77c3ce125065d9d17645e8c738a6070d5"
+              }
+            ],
+            "agentBriefs": [
+              {
+                "consumerPhase": "release",
+                "status": "ready",
+                "path": "singularity/work-items/raghu-fast/context/briefs/verification-gen1-for-release.json",
+                "renderedPath": "singularity/work-items/raghu-fast/context/briefs/verification-gen1-for-release.md",
+                "renderedSha256": "ea9f47887e1b6b97e0cd419e1c088d1aa4c28a9db5dc86c7f84885fef39c9d66",
+                "integritySha256": "8afb445687db6988b010b5c4c5b7b5fcd628784868728d59c48255500ab32685",
+                "documentId": "agent-brief-verification-gen1-release",
+                "documentPath": "singularity/work-items/raghu-fast/context/briefs/verification-gen1-for-release.md",
+                "documentSha256": "ea9f47887e1b6b97e0cd419e1c088d1aa4c28a9db5dc86c7f84885fef39c9d66"
+              }
+            ],
+            "reviewPacketSha256": "671e375526769a1df5a24e77cd7e88166e436f963e587790c35cb0909b9d8d0d",
+            "submittedSourceCommit": "4eb1ff923c6359b782a0e57be311e57ebdf9519f",
+            "planId": "7cf51595c25a05f88b70c867"
+          },
+          "upstream": {
+            "sha256": "sha256:6e61a165f527ccff75ee79f4460a9c1d4f88c46e39dd2ae6243a504a7ed019b0",
+            "refs": [
+              {
+                "kind": "input",
+                "ref": "implementation",
+                "sha256": "sha256:52b4cfcc1ebd724141ac6d76a6dc5060b493b321913bc0f4776900474f82a7c0",
+                "authoredSha256": "sha256:d742833124fc5ac7c3d3bae6b4e63b642647cc36f995036a863c58303e34f4af"
+              },
+              {
+                "kind": "input",
+                "ref": "planning",
+                "sha256": "sha256:cb35925fac155d4417803a39c3a02c86d5d2c9cfe060b8bfceda8855f791fd01",
+                "authoredSha256": "sha256:60f32451982534f00d87d37ffdf1d4880aeb18fdae23b00b5e1aecf4751adf8e"
+              },
+              {
+                "kind": "input",
+                "ref": "specification",
+                "sha256": "sha256:3b8dd6f58452de48d9fee41a27c5794e1b14045131b16b2d52fa43d9dc8c589a",
+                "authoredSha256": "sha256:60d8a2bda4f701d98081a83a9fdf2d5629d8784f913e8c06e5ddddebcc1d9e3b"
+              },
+              {
+                "kind": "candidate",
+                "ref": "HEAD",
+                "sha256": "sha256:fafb89d15037f988cf2817f03921baad065568a17588dd8ba75c7f5b94715ee3"
+              },
+              {
+                "kind": "specification",
+                "ref": "records",
+                "sha256": "sha256:6ff6b83db0cd11486733914d7542a2a14e7bb2bdb537d4d78789b10fd8ee49a0"
+              },
+              {
+                "kind": "documents",
+                "ref": "verification",
+                "sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+              },
+              {
+                "kind": "decisions",
+                "ref": "story",
+                "sha256": "sha256:3bfedf906eb7b091496e2f4620053ef706d7041e7ffb4544b23bc39903bf9dd5"
+              }
+            ]
+          },
+          "selfApproval": true
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -6461,12 +6562,14 @@
         {
           "path": "singularity/work-items/raghu-fast/artifacts/verification/test-evidence.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 20924,
-          "sha256": "95341369a43b921a6f4e4dcae0e35aa77c3ce125065d9d17645e8c738a6070d5",
+          "size": 25256,
+          "sha256": "679dc487f4da31a776ffedcacebb28ad142a7264d9a2df1e5d414e0bef30c871",
           "registeredAt": "2026-12-02T08:54:41.979Z",
-          "updatedAt": "2026-12-02T08:54:59.663Z"
+          "updatedAt": "2026-12-02T08:58:42.232Z",
+          "approvedAt": "2026-12-02T08:58:42.229Z",
+          "approvedBy": "ashokraj2011"
         }
       ],
       "checks": [
@@ -6619,7 +6722,7 @@
       "label": "Release",
       "order": 5,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -6701,7 +6804,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-02T08:58:42.229Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -7145,6 +7248,14 @@
       "event": "phase_submitted",
       "phase": "verification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-02T08:58:42.229Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "phase_self_approved",
+      "phase": "verification",
+      "detail": "threshold reached; advanced to release"
     }
   ],
   "measurement": {
@@ -11828,6 +11939,143 @@
           }
         },
         "createdAt": "2026-12-02T08:54:58.869Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "b6e0220f-1a35-4f5b-a493-495e113f31ad",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "verification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "671e375526769a1df5a24e77cd7e88166e436f963e587790c35cb0909b9d8d0d",
+          "evidenceCommit": "fcc34b1feae62ddf3b0a79c080faa2aa0cec00a9",
+          "artifactSetSha256": "1abc90b55502a7387f00844d3822690c2f8ba208e35e47926129176bc39e82e7",
+          "witnessMappingsSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T08:58:41.987Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "b6e0220f-1a35-4f5b-a493-495e113f31ad",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "verification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T08:58:42.229Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "b6e0220f-1a35-4f5b-a493-495e113f31ad",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "671e375526769a1df5a24e77cd7e88166e436f963e587790c35cb0909b9d8d0d",
+            "evidenceCommit": "fcc34b1feae62ddf3b0a79c080faa2aa0cec00a9",
+            "artifactSetSha256": "1abc90b55502a7387f00844d3822690c2f8ba208e35e47926129176bc39e82e7",
+            "witnessMappingsSha256": null
+          },
+          "templateSha256": "4f559684330b34b509cd27e959615ef48fdbda1bf0c44e05456bf70cb7754532",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "b6e0220f-1a35-4f5b-a493-495e113f31ad",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "verification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": "quality-reviewers",
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "671e375526769a1df5a24e77cd7e88166e436f963e587790c35cb0909b9d8d0d",
+              "evidenceCommit": "fcc34b1feae62ddf3b0a79c080faa2aa0cec00a9",
+              "artifactSetSha256": "1abc90b55502a7387f00844d3822690c2f8ba208e35e47926129176bc39e82e7",
+              "witnessMappingsSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T08:58:41.987Z"
+          }
+        },
+        "createdAt": "2026-12-02T08:58:41.987Z"
       }
     }
   ],
