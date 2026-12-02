@@ -22,6 +22,7 @@
 
 ## Recent history
 
+- 2026-12-02T09:13:13.605Z — **upstream_issue_raised** (release) by ashokraj2011 · agent qa: UPI-002 against specification (RAGHU-FAST:AC-002): The Release report marks RAGHU-FAST:AC-002 deviated: AC-002: accepted at convergence. Raised from the decision list.
 - 2026-12-02T09:07:15.612Z — **risk_decided** (release) by ashokraj2011 · agent qa: RISK-001 accepts the external-dependency risk of OBL:raghu-fast:implement:RAGHU-FAST:AC-002 until 2027-02-01 for terminal. i am ok wih th it go ehad
 - 2026-12-02T09:07:11.522Z — **upstream_issue_decided** (release) by ashokraj2011 · agent qa: UPI-001: accept-risk. 2027-01-01 ok til that date am fine
 - 2026-12-02T09:07:05.978Z — **upstream_issue_raised** (release) by ashokraj2011 · agent qa: UPI-001 against implementation (RAGHU-FAST:AC-003): The Release report marks RAGHU-FAST:AC-003 missing, and Implementation's approvers decide the gap. Raised from the decision list.
@@ -36,4 +37,3 @@
 - 2026-12-02T08:50:09.473Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
 - 2026-12-02T08:50:09.473Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G3-003 closed after phase approval
 - 2026-12-02T08:50:09.274Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: visual of singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png for RAGHU-FAST:AC-003 slot screen, given with the approval of implementation. Signed off with the approval of Implementation v3: singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png shows AC-003.
-- 2026-12-02T08:50:09.274Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: a sign-off with no screenshot for RAGHU-FAST:AC-001 slot screen, given with the approval of implementation. Accepted without a screenshot with the approval of Implementation v3: the plan names no screenshot for it, and none of this version was taken here.
