@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "specification",
+  "generation": 1,
+  "reportSha256": "f83e0659d100c7d32605143c717acd9c2920a7b144461a652c8fd39a8d0e436e",
+  "lifecycleEventId": "4e6cd98a-d763-4852-92ab-b08390249b4a",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "specification",
+    "binding": {
+      "workId": "xx-story",
+      "phase": "specification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/xx-story/USER-STORY.md",
+          "textSha256": "033b216cf3d468ccb243b9aef906aebeb74350f44c90c05db191ba34cbc649bb",
+          "originalSha256": "d0c92bc86a6c3bd35dd2c53b0b098734ec337b22a3581a5dc98565eca9fca738"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:current-phase",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/xx-story/context/clarifications-specification-gen1.json",
+          "sha256": "fb0e04be01f339286a4576d047baafe96fb5109c507a1e484c7213cd1ebd4b28"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/xx-story/artifacts/specification/spec.md",
+        "sha256": "17722e7c6d2eda2b25a1927fbf4fc1cd47a6f65c389e735a0323b6041f8ec957"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:current-phase"
+    ],
+    "rows": [
+      {
+        "sourceId": "story",
+        "id": "story-request-current-value",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "XX-STORY:REQ-001"
+        ],
+        "line": 8,
+        "quote": "Create binary conversion button in the calculator keyboard",
+        "attestation": "The specification's Agent brief and REQ-001 cover this source request and align with the specification-generation 1 clarification Q-001: pressing the button converts the current decimal value without changing the existing calculation flow."
+      },
+      {
+        "sourceId": "story",
+        "id": "story-acceptance-tests-screenshot",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "XX-STORY:AC-001"
+        ],
+        "line": 17,
+        "quote": "npm tests and screenshot of binary value for 2 as 10",
+        "attestation": "AC-001 specifies the npm test suite and screenshot demonstrating 2 as 10; these are verification obligations, not claims that execution or capture has already happened."
+      },
+      {
+        "id": "story-supporting-documents-request",
+        "sourceId": "story",
+        "line": 23,
+        "quote": "Supporting documents were not copied. Attach needed documents and images to this new Story.",
+        "outcome": "question",
+        "question": "Which supporting documents or images are needed, and do they contain requirements that must be included in this specification?"
+      }
+    ],
+    "findings": [
+      {
+        "id": "missing-potential-supporting-inputs",
+        "severity": "blocking",
+        "message": "The Story says, “Supporting documents were not copied. Attach needed documents and images to this new Story.” (story, line 23), but the specification states “No supporting documents were provided.” With no identified documents or contents, the specification may omit obligations they carry, and a conforming implementation could satisfy the single binary-conversion example while violating those omitted obligations. Resolve which supporting documents are needed and include their applicable requirements, or confirm that none are needed."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "product-owner",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T16:24:58.372Z",
+  "recordSha256": "0392581a7e8f48b7abe590dc09be2d35a7b1245585d9a583e156a4c691968eb5"
+}
