@@ -57,7 +57,7 @@ Removed: nothing.
 - New test "converts zero to zero", covers `RAGHU-FAST:REQ-003`
 - New test "preserves unsupported negative, non-integer, and empty displays", covers `RAGHU-FAST:AC-002`
 
-SFlow ran them on the delivered code (Implementation version 3): 35 passed.
+SFlow ran them on the delivered code (Verification version 1): 35 passed.
 
 Visual evidence:
 
