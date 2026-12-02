@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 3,
+  "reportSha256": "89f39d343adfca021053ec42a7c3a71ccdccb8c20acdcdbaabfe72582c3ff3f2",
+  "lifecycleEventId": "8f9da35e-904b-4448-bc9f-c912a129e127",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "raghu-fast",
+      "phase": "implementation",
+      "generation": 3,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "3862e407d2e53d72fcc0431fbc16c8457c5cd6c561afbda0a7e0081c8dc30a9c"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "04bd00fe3692c2bde9d7250ad86087e33b042a02ddbf439d29cf51ca98542993"
+        },
+        {
+          "id": "code:src:components:Display.jsx",
+          "path": "src/components/Display.jsx",
+          "textSha256": "e9af0b234180081c86a747d7e4f4f03fa69699719992afdcc4b10843f3f9fcc6"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "21dabdab3198174fc8124bbb6aa9def7eb3f619e34c573b3c8a8c04256127a7e"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+          "path": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png",
+          "originalSha256": "e4032a6c08c760925a5430c24786a46c320be0276b10015fc860ed055d90de21",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/raghu-fast/artifacts/implementation/implementation-summary.md",
+        "sha256": "bfb90ccfa0219a2aecd9787edee75f7694cf2ddd10bd640b22a1fcc9dd8a79e1"
+      },
+      "plan": {
+        "path": "singularity/work-items/raghu-fast/artifacts/planning/plan.md",
+        "sha256": "3566d882c8a627b7e51e45b5be8116d1bba1260dc2c31bcb8f78c5d62da6aeb4"
+      },
+      "evidenceSha256": "f8d51ada7b15ea58ee7cb012a040af4bc83078451dd1c985c49f7ba50a0c974d"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:Display.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+        "method": "image-tool",
+        "locator": "Full image",
+        "observations": "Calculator screenshot shows expression 2, result 10, and the BIN action in the keypad."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 118,
+            "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "const binary = BigInt(value).toString(2);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed decimal value 2 to binary 10', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 120,
+            "quote": "if (!/^\\d+$/.test(value)) {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 122,
+            "quote": "setBinaryMessage('Invalid binary input');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 64,
+            "quote": "it('preserves unsupported negative, non-integer, and empty displays', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-003",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+            "attestation": "Full screenshot: the calculator expression line shows 2 and the main result shows 10 after BIN is visible on the keypad."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 118,
+            "quote": "const value = (lastEvaluated ? result : expression.trim()).trim();"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "const binary = BigInt(value).toString(2);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed decimal value 2 to binary 10', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 120,
+            "quote": "if (!/^\\d+$/.test(value)) {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 122,
+            "quote": "setBinaryMessage('Invalid binary input');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 64,
+            "quote": "it('preserves unsupported negative, non-integer, and empty displays', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 127,
+            "quote": "const binary = BigInt(value).toString(2);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 56,
+            "quote": "it('converts zero to zero', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:raghu-fast:evidence:binary-conversion-2-to-10.png",
+            "attestation": "Full screenshot: the calculator expression line shows 2 and the main result shows 10 after BIN is visible on the keypad."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:src:components:Display.jsx",
+        "assessment": "supporting",
+        "note": "The added binaryMessage prop is rendered as an alert so the planned unsupported-input behavior in App.jsx is visible to users."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T08:43:31.366Z",
+  "recordSha256": "9840e377f45ed5193dd2065ab3f43370481d7450df8a0fab69aa9d130fce7ff8"
+}
