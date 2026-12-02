@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "04eb8b7b46be0e62f4c25438bfdf16f21e9d6ea832130cee2f63049c1840f1bb",
+  "lifecycleEventId": "769c30a6-da27-4dce-928f-086fa78b0761",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "raghu-fast",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "3d748c9485e88373dd4e902ce0d4b876c2a2e03796950c2e69233a9373ed4cef"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "4005fb89fb6e5bf4cc4f5bdd4db7849ab46e0a40c46314d98acf5a7e195441aa"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "21dabdab3198174fc8124bbb6aa9def7eb3f619e34c573b3c8a8c04256127a7e"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/raghu-fast/artifacts/implementation/implementation-summary.md",
+        "sha256": "b8bc37e048596711c61f70e578f10240eb3062482fd027ed4d152e91d7f57db5"
+      },
+      "plan": {
+        "path": "singularity/work-items/raghu-fast/artifacts/planning/plan.md",
+        "sha256": "3566d882c8a627b7e51e45b5be8116d1bba1260dc2c31bcb8f78c5d62da6aeb4"
+      },
+      "evidenceSha256": "c1a14956adc4c31c07d797f1bf5340ef4114d8e7b3f7b77ec815e2fd99406acf"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx"
+    ],
+    "rows": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(value).toString(2));"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 120,
+            "quote": "if (!/^\\d+$/.test(value)) {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 121,
+            "quote": "setExpression('Invalid binary input');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 58,
+            "quote": "await clickButton(container, 'BIN');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 60,
+            "quote": "expect(getExpressionText(container)).toBe('Invalid binary input');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(value).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(value).toString(2));"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 56,
+            "quote": "onClick={() => handleBtn('operator', onBinary)}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 120,
+            "quote": "if (!/^\\d+$/.test(value)) {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 121,
+            "quote": "setExpression('Invalid binary input');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 58,
+            "quote": "await clickButton(container, 'BIN');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 60,
+            "quote": "expect(getExpressionText(container)).toBe('Invalid binary input');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(value).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 50,
+            "quote": "expect(getResultText(container)).toBe('0');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(value).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 42,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:.nvmrc",
+        "assessment": "supporting",
+        "note": "Pins Node 22, matching the runtime used for the passing test run."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "F-001",
+        "severity": "blocking",
+        "check": "use",
+        "use": "breaks-use",
+        "clauseId": "RAGHU-FAST:AC-002",
+        "message": "On unsupported input, this assigns the validation message to the same expression state holding the user's entered value. That removes the entered negative/non-integer display rather than leaving it unchanged as required; keep the value visible while showing the message separately.",
+        "sourceId": "code:src:App.jsx",
+        "line": 121,
+        "quote": "setExpression('Invalid binary input');"
+      },
+      {
+        "id": "F-002",
+        "severity": "blocking",
+        "check": "tests",
+        "clauseId": "RAGHU-FAST:AC-002",
+        "message": "The planned test must cover negative, non-integer, and empty input and verify the display is preserved. This case only enters a negative value, then checks the result and validation message; it never tests a non-integer or empty input or verifies that the entered value remains visible.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 57,
+        "quote": "await clickButton(container, '±');"
+      },
+      {
+        "id": "F-003",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "RAGHU-FAST:AC-003",
+        "message": "The approved plan requires a retained visual screenshot at singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png. Generation 1's implementation summary says the screenshot remains pending, and this test only asserts text output; no screenshot evidence is among the published changed paths. Capture and include the required image before this clause can be supported.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 42,
+        "quote": "expect(getResultText(container)).toBe('10');"
+      },
+      {
+        "id": "F-004",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "message": "The planned visual evidence file singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png is absent from generation 1's changed paths; the implementation summary identifies it as pending. The app assertion proves only the value in the test DOM, not the required screenshot.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 42,
+        "quote": "expect(getResultText(container)).toBe('10');"
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T08:33:55.503Z",
+  "recordSha256": "f31da5299427c308bbc848693b4ed1b0eed02a800b1b02aaf4d9426c9d0eac95"
+}
