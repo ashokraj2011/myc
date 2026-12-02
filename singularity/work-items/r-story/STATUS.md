@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **verification**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -13,11 +13,12 @@
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 4 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T12:30:01.955Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-02T12:29:55.602Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-02T12:29:30.940Z — **source_review_submitted** (verification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 5ec35e5f8ab8f4213b2fbb031e095eb82e14104ef0314042748bcdf648b5c11c
 - 2026-12-02T12:27:57.895Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
@@ -32,4 +33,3 @@
 - 2026-12-02T12:04:05.629Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 92baa062ba652d702b91fceb386a6ba9cb2754f2d2c54ca14f98fc82d388856d
 - 2026-12-02T12:02:01.530Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 4
 - 2026-12-02T12:00:27.305Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 4 opened (review-corrections) on the person's yes (question-tool)
-- 2026-12-02T12:00:28.398Z — **work_interval_started** (implementation) by system: baseline f534701d9c45 at 07655cedaf80
