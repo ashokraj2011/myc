@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "b25fbfc10e5fb9607df705a801164378239a9ff51ea1d19bb1af8c5b211c0a88",
+  "lifecycleEventId": "64bb7f89-2970-4833-bb6c-4b4edf1a9771",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "r-story",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/r-story/USER-STORY.md",
+          "textSha256": "4661c50aa8448e4d4317ecb59ff3f683845a5fd08be70260f8bf6f27d62a721d",
+          "originalSha256": "4d8b5959e7d146161660496b9407b16c3faf90503440db3a75ba55ce2956dbdf"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/r-story/context/clarifications-specification-gen1.json",
+          "sha256": "e87a48e98de3a2a3d685eb152e8976a1d023e55362d0e97c23fd4f6f6b60237b"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+        "sha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/r-story/artifacts/specification/spec.md",
+        "sha256": "11a6f85af9c24a12cf69c87527eeff9be0ab9e4c0237a0004e81851fe9046a5d"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "expectedPaths": [
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "The Standard mode keyboard visibly contains the binary conversion control.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Pressing the control changes a supported non-negative base-10 display to its binary string.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Pressing the control for an unsupported display leaves it unchanged and adds no error text.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Existing arithmetic, memory, mode, and other keypad behavior remain unchanged outside conversion.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "R-STORY:AC-001",
+        "expectedPaths": [
+          "singularity/work-items/r-story/evidence/binary-value-2.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "The screenshot and test jointly show decimal 2 converted to visible binary 10.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T11:22:46.070Z",
+  "recordSha256": "8d29b013246bdbd5d1c4b7170c81c76e464dcc5d369bb04b7bcc1bb660b45210"
+}
