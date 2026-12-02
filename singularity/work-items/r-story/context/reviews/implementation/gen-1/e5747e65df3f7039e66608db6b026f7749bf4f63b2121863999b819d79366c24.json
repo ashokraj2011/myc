@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "e5747e65df3f7039e66608db6b026f7749bf4f63b2121863999b819d79366c24",
+  "lifecycleEventId": "98cc92d3-5b95-4427-b86e-58ce10ac9137",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "r-story",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "eedac1d1a374d30fa36fb7fa1c76dda42b329b03c22ebfad71fa297dac593675"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "2d09ea056cc5769122f82d195f2b12210bc8dd6ec7ac506007e1411fda153d77"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "119b55afe7a1d6474253670a00a7cca2a742d67e2e21e2af8e5fca357bb5611b"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "3e23fb79e4c1754e9ce06f5948ed9bca5dcfe1296e115cf1792358ef9fd957b1"
+      },
+      "plan": {
+        "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+        "sha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+      },
+      "evidenceSha256": "ddbb7751b2059b6fcfb87ab7808802365f64ef68a9a32072f27d3d5b849d2254"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx"
+    ],
+    "rows": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 121,
+            "quote": "setResult(value.toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 55,
+            "quote": "<button"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 60,
+            "quote": "BIN"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 36,
+            "quote": "await clickButton(container, 'BIN');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 116,
+            "quote": "const handleBinaryConversion = useCallback(() => {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 121,
+            "quote": "setResult(value.toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 119,
+            "quote": "if (!/^\\d+$/.test(displayedInteger)) return;"
+          }
+        ],
+        "tests": [],
+        "assessment": "implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 116,
+            "quote": "const handleBinaryConversion = useCallback(() => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 24,
+            "quote": "// history, and keyboard shortcuts."
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "AC-001-SCREENSHOT-MISSING",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "R-STORY:AC-001",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 38,
+        "quote": "expect(getResultText(container)).toBe('10');",
+        "message": "The executable test proves 2 becomes 10, but the approved visual evidence at singularity/work-items/r-story/evidence/binary-value-2.png is missing, so the plan's joint screenshot-and-test proof is not complete."
+      },
+      {
+        "id": "REQ-003-NO-UNSUPPORTED-PRESERVATION-TEST",
+        "severity": "blocking",
+        "check": "tests",
+        "clauseId": "R-STORY:REQ-003",
+        "sourceId": "code:src:App.jsx",
+        "line": 119,
+        "quote": "if (!/^\\d+$/.test(displayedInteger)) return;",
+        "message": "The implementation conservatively returns for unsupported displays, but no planned or executed test proves that unsupported values leave the display unchanged and add no error text."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T11:50:05.049Z",
+  "recordSha256": "1aae7f8c17d9831f5e11f2fecabe6544665f3d72f32e3bb89f60c1e3368e0f55"
+}
