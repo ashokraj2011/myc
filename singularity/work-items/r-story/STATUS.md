@@ -18,6 +18,8 @@
 
 ## Recent history
 
+- 2026-12-02T12:00:27.305Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 4 opened (review-corrections) on the person's yes (question-tool)
+- 2026-12-02T12:00:28.398Z — **work_interval_started** (implementation) by system: baseline f534701d9c45 at 07655cedaf80
 - 2026-12-02T11:59:33.113Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: aa40b4faab83b9c4e248cb4bf79adb5ac74e92f20b4a155e7aab3d7744e29a74
 - 2026-12-02T11:57:43.138Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
 - 2026-12-02T11:56:47.305Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 3 opened (review-corrections) settled for the person (STL-003; only the reviewer had seen version 2)
@@ -31,5 +33,3 @@
 - 2026-12-02T11:50:05.049Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: e5747e65df3f7039e66608db6b026f7749bf4f63b2121863999b819d79366c24
 - 2026-12-02T11:47:03.486Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-02T11:44:06.444Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
-- 2026-12-02T11:44:01.273Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
-- 2026-12-02T11:40:04.500Z — **work_interval_started** (implementation) by system: baseline b9fd0d0e9ac6 at 3f38a2041cdb
