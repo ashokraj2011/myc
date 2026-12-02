@@ -20,12 +20,44 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+const getExpressionText = (container) => {
+  const display = container.querySelector('.calculator-display');
+  const lines = display.querySelectorAll('div.font-mono');
+  return lines[lines.length - 2].textContent;
+};
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003
 describe('App functional regression (all modes/features unchanged)', () => {
   beforeEach(() => {
     localStorage.clear();
+  });
+
+  // @clause:RAGHU-FAST:AC-001 rationale
+  it('converts the displayed decimal value 2 to binary 10', async () => {
+    const { container } = render(<App />);
+    await clickButton(container, '2');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('10');
+  });
+
+  // @clause:RAGHU-FAST:REQ-003 rationale
+  it('converts zero to zero', async () => {
+    const { container } = render(<App />);
+    await clickButton(container, '0');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @clause:RAGHU-FAST:AC-002 rationale
+  it('preserves unsupported negative and non-integer displays', async () => {
+    const { container } = render(<App />);
+    await clickButton(container, '2');
+    await clickButton(container, '±');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+    expect(getExpressionText(container)).toBe('Invalid binary input');
   });
 
   it('performs digit entry and arithmetic in Standard mode', async () => {

@@ -112,6 +112,27 @@ export default function App() {
     setExpression((prev) => prev + '%');
   }, [expression]);
 
+  const handleBinary = useCallback(() => {
+    const value = (lastEvaluated
+      ? result
+      : expression.trim() || result
+    ).trim();
+    if (!/^\d+$/.test(value)) {
+      setExpression('Invalid binary input');
+      setLastEvaluated(true);
+      return;
+    }
+
+    try {
+      setExpression('');
+      setResult(BigInt(value).toString(2));
+      setLastEvaluated(true);
+    } catch {
+      setExpression('Invalid binary input');
+      setLastEvaluated(true);
+    }
+  }, [result, expression, lastEvaluated]);
+
   const handleEquals = useCallback(() => {
     if (!expression || expression.trim() === '') return;
 
@@ -261,6 +282,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +309,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>

@@ -11,6 +11,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -51,6 +52,13 @@ export const StandardKeypad = ({
 
       {/* Uniform 4-column digit/operator/equals grid */}
       <div className="keypad-grid">
+        <button
+          onClick={() => handleBtn('operator', onBinary)}
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-bold"
+          title="Convert to binary"
+        >
+          BIN
+        </button>
         {/* Row 1: AC, Delete, %, Divide */}
         <button
           onClick={() => handleBtn('clear', onClear)}
