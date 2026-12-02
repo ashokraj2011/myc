@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 3,
+  "reportSha256": "aa40b4faab83b9c4e248cb4bf79adb5ac74e92f20b4a155e7aab3d7744e29a74",
+  "lifecycleEventId": "6c8b7b31-2ca4-4744-9c3d-6eea375576f1",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "r-story",
+      "phase": "implementation",
+      "generation": 3,
+      "sources": [
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "9a2f295c1e0227b58ec1c9482aea76b3ef6e383abd45f537c9272f29a421a02a"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+          "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+          "originalSha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "c752837cd56b4ee90face5078da0369db03bcc9a077d23c35b2ccb3a7a346297"
+      },
+      "plan": {
+        "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+        "sha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+      },
+      "evidenceSha256": "4e979f7e51c79ab47796cfd531029c54fa42c514cdc4b27557b29c6ae540692a"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.test.jsx",
+      "code:singularity:work-items:r-story:evidence:binary-value-2.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+        "method": "image-tool",
+        "locator": "full image, calculator display and BIN control",
+        "observations": "The calculator display shows 10 and the Standard keypad visibly includes a BIN control."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 31,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+            "attestation": "Native image inspection: the calculator display in the full screenshot shows 10 after the decimal 2 conversion flow."
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 28,
+            "quote": "await convertButtonSequence(container, ['2', 'BIN']);"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 31,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 41,
+            "quote": "expect(getResultText(container)).toBe('0');"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 50,
+            "quote": "expect(getResultText(container)).toBe('3');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "R-STORY-REQ-001-PLAN-CITE",
+        "severity": "blocking",
+        "message": "check: plan — R-STORY:REQ-001 is not implemented with a cited line in the published changed files. The published source only contains the test-side button flow at src/App.test.jsx:28 ('await convertButtonSequence(container, ['2', 'BIN']);'), while no source ID for src/components/StandardKeypad.jsx was published."
+      },
+      {
+        "id": "R-STORY-REQ-002-PLAN-CITE",
+        "severity": "blocking",
+        "message": "check: plan — R-STORY:REQ-002 is not implemented with a cited line in the published changed files. The test at src/App.test.jsx:31 ('expect(getResultText(container)).toBe('10');') proves the observed result but does not establish the app-level handler implementation where the plan assigned it."
+      },
+      {
+        "id": "R-STORY-REQ-003-PLAN-CITE",
+        "severity": "blocking",
+        "message": "check: plan — R-STORY:REQ-003 is not implemented with a cited line in the published changed files. The unsupported-display test at src/App.test.jsx:41 ('expect(getResultText(container)).toBe('0');') observes no change, but no published implementation source cites the early-return and display-preservation logic."
+      },
+      {
+        "id": "R-STORY-REQ-004-PLAN-CITE",
+        "severity": "blocking",
+        "message": "check: plan — R-STORY:REQ-004 is not implemented with a cited line in the published changed files. The adjacency test at src/App.test.jsx:50 ('expect(getResultText(container)).toBe('3');') observes behavior after conversion, but no published implementation source establishes that existing behavior is preserved in src/App.jsx."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T11:59:33.113Z",
+  "recordSha256": "a0ec918378845c5120424101d6273717131f2c07bbcf641b788f44868f7c333f"
+}
