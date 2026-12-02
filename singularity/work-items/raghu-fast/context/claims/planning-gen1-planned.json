@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-02T08:20:00.318Z",
+  "claims": {
+    "RAGHU-FAST:AC-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The display changes from 2 to 10 after the binary action is activated."
+    },
+    "RAGHU-FAST:AC-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Negative or non-integer input leaves the display unchanged and shows a clear validation message."
+    },
+    "RAGHU-FAST:AC-003": {
+      "expectedPaths": [
+        "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The screenshot visually shows 2 converted to 10, with the npm test independently establishing the behavior."
+    },
+    "RAGHU-FAST:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Valid non-negative whole-number displays become their binary representation."
+    },
+    "RAGHU-FAST:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Unsupported displays remain unchanged and produce a clear validation message."
+    },
+    "RAGHU-FAST:REQ-003": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Displaying 0 and activating conversion retains 0."
+    },
+    "RAGHU-FAST:REQ-004": {
+      "expectedPaths": [
+        "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "npm tests pass and the screenshot visibly proves decimal 2 appears as 10."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "RAGHU-FAST:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "RAGHU-FAST:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "RAGHU-FAST:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "raghu-fast",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/raghu-fast/artifacts/planning/plan.md",
+    "sha256": "8d3bc65eebc716ed6f2d8d03d30ee6da4e813ef44a198a79c20fc40dd61d8092",
+    "bytes": 17115
+  }
+}
