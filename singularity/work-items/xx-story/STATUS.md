@@ -4,8 +4,8 @@
 - Work type: **spec-driven-standard**
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
-- Overall status: **in_progress**
-- Current phase: **release**
+- Overall status: **closed**
+- Current phase: **none — every step is decided**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -15,10 +15,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **approved** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T16:43:47.524Z — **phase-approved-automatically** (release) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; closed
 - 2026-12-02T16:43:36.420Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-02T16:43:22.463Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-02T16:42:21.593Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
@@ -33,4 +34,3 @@
 - 2026-12-02T16:36:19.930Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 6 artifacts
 - 2026-12-02T16:36:19.929Z — **work_interval_reconciled** (implementation) by system: review; 5 changed path(s)
 - 2026-12-02T16:36:02.453Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 9c10464252cde1f226b7771f2d00e774f9710230979138112f334b2407d3ab7c
-- 2026-12-02T16:34:12.397Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
