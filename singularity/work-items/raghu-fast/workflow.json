@@ -2881,7 +2881,29 @@
           "path": "singularity/work-items/raghu-fast/context/dependencies/planning-gen1.json",
           "recordSha256": "sha256:7e0cb7c3a5829504e4d149faa52c2b605cf2010ff50c925bdbc0ff2bee06bba5"
         }
-      ]
+      ],
+      "reworkRevalidation": {
+        "generation": 1,
+        "invalidatedAt": "2026-12-02T08:22:45.502Z"
+      },
+      "versionOpening": {
+        "operationId": "vo-e7d65b210b52ac38edd4bc4fb598a98c",
+        "version": 2,
+        "highWatermark": 2,
+        "reason": "review-corrections",
+        "path": "singularity/work-items/raghu-fast/context/version-openings/planning-v2.json",
+        "sha256": "sha256:7ac3f7a159c96028c2757441f2c58ac58d24fe06c1d8003b20bedcf0536731e9",
+        "consent": {
+          "settled": "STL-001",
+          "surface": "settled"
+        },
+        "writer": {
+          "fence": 1,
+          "writerId": "vw-1e4ff8c068a6b05a6bcd3394ce0026c7",
+          "operationId": "vo-e7d65b210b52ac38edd4bc4fb598a98c"
+        },
+        "openedAt": "2026-12-02T08:22:44.656Z"
+      }
     },
     "implementation": {
       "id": "implementation",
@@ -3500,6 +3522,22 @@
       "event": "source_review_submitted",
       "phase": "planning",
       "detail": "26d2efe2f30aece79bf04af81931e17ca68e40858f06b297caa46ad6e4145443"
+    },
+    {
+      "at": "2026-12-02T08:22:44.656Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "decision_settled",
+      "phase": "planning",
+      "detail": "STL-001 (review-corrections) settled by SFlow: Started version 2 of planning to fix the review's findings on version 1"
+    },
+    {
+      "at": "2026-12-02T08:22:44.656Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "architect",
+      "event": "version_opened",
+      "phase": "planning",
+      "detail": "version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)"
     }
   ],
   "measurement": {
@@ -3667,7 +3705,7 @@
       "storyIdentity": "9bf15d6b868db003b7c305fd4f6b72498400f6f51e2f5050a72130e6ae36a436",
       "id": "WT-13989b0a9eec556df7179ea83640f6f3a299672b730b2f9e217f39f803f3efba",
       "inputSha256": "a2a4f28d34e33446b37e29f83acabc255ab140035809923963d612b9645750bf",
-      "revision": 4,
+      "revision": 5,
       "state": "complete",
       "continuations": 0,
       "maximumContinuations": 2,
@@ -3687,11 +3725,11 @@
         {
           "kind": "retained-review",
           "inputSha256": "a2a4f28d34e33446b37e29f83acabc255ab140035809923963d612b9645750bf",
-          "fingerprint": "f2b22dc89a94717ce6f016e6145f86ca4b71b4fde49775386120322a2456c3c1"
+          "fingerprint": "26d2efe2f30aece79bf04af81931e17ca68e40858f06b297caa46ad6e4145443"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "61d133c7350be17a5a4b96c2b0914c8232c0bcafac377b68ff98a8dc2f884ca5"
+      "recordSha256": "82d7fb76bea0180e904ccd213a409aab6f26d182605227d77328bbcd820e30c8"
     }
   },
   "publicationProjections": [
@@ -4614,6 +4652,155 @@
         },
         "createdAt": "2026-12-02T08:21:57.943Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "ffc13b50-b34b-4880-98e4-ba0656e1a218",
+        "type": "version-opened",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "planning",
+        "generation": 2,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "operationId": "vo-e7d65b210b52ac38edd4bc4fb598a98c",
+          "version": 2,
+          "from": 1,
+          "reason": "review-corrections",
+          "proposalDigest": "sha256:a909be4543c49caed664cae59ae628989a076eaadc54f1673fdb8c7e26da2a5b",
+          "consentReceiptId": null,
+          "writerFence": 1,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T08:22:44.691Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "ffc13b50-b34b-4880-98e4-ba0656e1a218",
+        "eventType": "version-opened",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 2,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T08:22:44.656Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "ffc13b50-b34b-4880-98e4-ba0656e1a218",
+          "lifecyclePayload": {
+            "consentReceiptId": null,
+            "decision": null,
+            "from": 1,
+            "operationId": "vo-e7d65b210b52ac38edd4bc4fb598a98c",
+            "proposalDigest": "sha256:a909be4543c49caed664cae59ae628989a076eaadc54f1673fdb8c7e26da2a5b",
+            "reason": "review-corrections",
+            "reviewPacketSha256": null,
+            "version": 2,
+            "writerFence": 1
+          },
+          "templateSha256": "8ac870c047c0155d5ca4ca7391a11acb7310b52aae746d66f40e1d77ecdb14ec",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "ffc13b50-b34b-4880-98e4-ba0656e1a218",
+            "type": "version-opened",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "planning",
+            "generation": 2,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "operationId": "vo-e7d65b210b52ac38edd4bc4fb598a98c",
+              "version": 2,
+              "from": 1,
+              "reason": "review-corrections",
+              "proposalDigest": "sha256:a909be4543c49caed664cae59ae628989a076eaadc54f1673fdb8c7e26da2a5b",
+              "consentReceiptId": null,
+              "writerFence": 1,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T08:22:44.691Z"
+          }
+        },
+        "createdAt": "2026-12-02T08:22:44.694Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4719,6 +4906,34 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:f20bda2e315e21b3d0913b2388a53ced1911613e621fdbb434af9ff8a4aabf4e"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "review-corrections",
+      "subject": "planning version 1: the review's findings",
+      "phase": "planning",
+      "answer": "Started version 2 of planning to fix the review's findings on version 1",
+      "evidence": [
+        {
+          "what": "the review of version 1 asks for 2 corrections",
+          "where": "planning review of version 1"
+        },
+        {
+          "what": "nobody answered that review, approved, returned or asked to change version 1",
+          "where": "planning review, approval and request records"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "generation": 1,
+        "toGeneration": 2,
+        "findings": []
+      },
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "at": "2026-12-02T08:22:44.656Z"
     }
   ]
 }

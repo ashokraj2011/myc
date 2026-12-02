@@ -18,6 +18,8 @@
 
 ## Recent history
 
+- 2026-12-02T08:22:44.656Z — **version_opened** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent architect: version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)
+- 2026-12-02T08:22:44.656Z — **decision_settled** (planning) by ashokraj2011 · agent architect: STL-001 (review-corrections) settled by SFlow: Started version 2 of planning to fix the review's findings on version 1
 - 2026-12-02T08:21:58.662Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 26d2efe2f30aece79bf04af81931e17ca68e40858f06b297caa46ad6e4145443
 - 2026-12-02T08:20:00.371Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-02T08:18:06.596Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
