@@ -18,10 +18,11 @@
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via quality-reviewers; agent qa | **warning** |  |  |  |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T09:01:31.459Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-02T09:01:05.384Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-02T08:58:42.229Z — **phase_self_approved** (verification) by ashokraj2011 · agent qa: threshold reached; advanced to release
 - 2026-12-02T08:54:59.663Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
@@ -36,4 +37,3 @@
 - 2026-12-02T08:43:57.204Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 6 artifacts
 - 2026-12-02T08:43:57.203Z — **work_interval_reconciled** (implementation) by system: aligned; 2 changed path(s)
 - 2026-12-02T08:43:31.366Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 89f39d343adfca021053ec42a7c3a71ccdccb8c20acdcdbaabfe72582c3ff3f2
-- 2026-12-02T08:40:46.411Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 3
