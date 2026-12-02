@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 2,
+  "reportSha256": "c1205ca4e6d10f4ef877187d28a9916732a297f1fc35423a8cd5a7630fbbe5c8",
+  "lifecycleEventId": "28e0aad0-20f4-44fa-aad4-75b4d44f2a52",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "r-story",
+      "phase": "implementation",
+      "generation": 2,
+      "sources": [
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "1c4e450c3988a3994e63bee4f9240ce5ef035891848b794dd237194c4b94b617"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+          "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+          "originalSha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "c752837cd56b4ee90face5078da0369db03bcc9a077d23c35b2ccb3a7a346297"
+      },
+      "plan": {
+        "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+        "sha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+      },
+      "evidenceSha256": "4e979f7e51c79ab47796cfd531029c54fa42c514cdc4b27557b29c6ae540692a"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.test.jsx",
+      "code:singularity:work-items:r-story:evidence:binary-value-2.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+        "method": "image-tool",
+        "locator": "calculator display, lower center of the screenshot",
+        "observations": "The Standard-mode calculator display shows DEG and then 10, consistent with decimal 2 converted to binary."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 43,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+            "attestation": "Calculator display region: the result line shows 10 after the 2-to-BIN conversion."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 43,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 43,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 48,
+            "quote": "it('leaves unsupported display values unchanged', async () => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 48,
+            "quote": "it('leaves unsupported display values unchanged', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 53,
+            "quote": "expect(getResultText(container)).toBe('0');"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 54,
+            "quote": "expect(screen.queryByText(/error/i)).not.toBeInTheDocument();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 57,
+            "quote": "it('performs digit entry and arithmetic in Standard mode', async () => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 57,
+            "quote": "it('performs digit entry and arithmetic in Standard mode', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 69,
+            "quote": "it('supports memory recall (MC/MR/M+/M-) without changing calculation results', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 121,
+            "quote": "it('switches between all calculator modes', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "r-story-plan-req-001",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "R-STORY:REQ-001",
+        "message": "REQ-001 is implemented or evidenced by src/App.test.jsx, while the plan names src/components/StandardKeypad.jsx as the implementation path.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 38,
+        "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+      },
+      {
+        "id": "r-story-plan-req-002",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "R-STORY:REQ-002",
+        "message": "REQ-002 is implemented or evidenced by src/App.test.jsx, while the plan names src/App.jsx as the implementation path.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 43,
+        "quote": "expect(getResultText(container)).toBe('10');"
+      },
+      {
+        "id": "r-story-plan-req-003",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "R-STORY:REQ-003",
+        "message": "REQ-003 is implemented or evidenced by src/App.test.jsx, while the plan names src/App.jsx as the implementation path.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 48,
+        "quote": "it('leaves unsupported display values unchanged', async () => {"
+      },
+      {
+        "id": "r-story-plan-req-004",
+        "severity": "blocking",
+        "check": "plan",
+        "clauseId": "R-STORY:REQ-004",
+        "message": "REQ-004 is implemented or evidenced by src/App.test.jsx, while the plan names src/App.jsx as the implementation path.",
+        "sourceId": "code:src:App.test.jsx",
+        "line": 57,
+        "quote": "it('performs digit entry and arithmetic in Standard mode', async () => {"
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T11:56:22.668Z",
+  "recordSha256": "783bc69cecb3f2d721ea1c72218810b9ddaef9e15462607f313ffdfc0b5cf295"
+}
