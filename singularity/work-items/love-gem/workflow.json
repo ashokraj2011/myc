@@ -2197,7 +2197,7 @@
     "policySha256": "sha256:1198cc942e6446d0fd51cd3b10c17bae9562de84bd9f76f295fba94caf7ba06d"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2212,7 +2212,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2264,7 +2264,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-02T13:55:08.885Z",
       "submittedAt": "2026-12-02T14:43:17.810Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-02T14:43:23.163Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2382,12 +2382,14 @@
         {
           "path": "singularity/work-items/love-gem/artifacts/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
-          "size": 9511,
-          "sha256": "33d6310f25ab1ea5bcb40646e3abbc6877d65196c0781be1c3ddd30e407b5e0d",
+          "size": 9502,
+          "sha256": "0ff5cebb9bbdd409108839d5ffc795338ed0b1bf00e48d462fd6c9b171ff2a34",
           "registeredAt": "2026-12-02T14:36:11.719Z",
-          "updatedAt": "2026-12-02T14:43:17.810Z"
+          "updatedAt": "2026-12-02T14:43:23.167Z",
+          "approvedAt": "2026-12-02T14:43:23.163Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2523,8 +2525,8 @@
         "generation": 1,
         "path": "singularity/work-items/love-gem/context/spec-indexes/specification-gen1.json",
         "clauses": 8,
-        "indexSha256": "6d0132334f305ef93fb879477576b51da27bc8772dfad62fd11bbcb51b1cda01",
-        "sourceSha256": "d9a60228fbcb244f63147c27571a02a57a647606362f152e8164ec7b881f19c7"
+        "indexSha256": "441ad7ac2f23d6e902e967188a7490c045f9682539949810cbaebe82c4bd3ceb",
+        "sourceSha256": "0ff5cebb9bbdd409108839d5ffc795338ed0b1bf00e48d462fd6c9b171ff2a34"
       },
       "dependencyRecords": [
         {
@@ -2535,14 +2537,44 @@
       ],
       "generationCommit": "dda347bb6c70e04664c972162bb182de12e4b78a",
       "publicationCommit": "dda347bb6c70e04664c972162bb182de12e4b78a",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": "b9f4d61a15ad811df2cb291819088846420ec45843be067ea761bf2a039ce8a2",
+          "reportPath": "singularity/work-items/love-gem/context/reviews/specification/gen-1/b9f4d61a15ad811df2cb291819088846420ec45843be067ea761bf2a039ce8a2.json"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:ecf062cb2bd9c99debd14aea283923eb2f646082767dbc909b0a04ba5bbd05b4",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-02T14:43:23.163Z",
+        "reviewPacketSha256": "acb7f698e8e19317910455b299f1f537fdf4d672d96df123c04aaf893b4df2ab",
+        "evidenceCommit": "6146b6d313f03ce4d77b343214ea96bd30c3082c"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2614,7 +2646,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-02T14:43:23.163Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3205,6 +3237,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-02T14:43:23.163Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "acb7f698e8e19317910455b299f1f537fdf4d672d96df123c04aaf893b4df2ab",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -3845,6 +3897,140 @@
         },
         "createdAt": "2026-12-02T14:43:17.482Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "b0e9c404-cf9e-4d70-a360-754a43ccae7d",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "love-gem",
+          "branch": "love-gem"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "acb7f698e8e19317910455b299f1f537fdf4d672d96df123c04aaf893b4df2ab",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T14:43:22.171Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "b0e9c404-cf9e-4d70-a360-754a43ccae7d",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "love-gem"
+          ],
+          "branch": "love-gem",
+          "canonicalBranch": "love-gem",
+          "createdAt": "2026-12-02T13:55:08.885Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "rstor (copy)",
+          "updatedAt": "2026-12-02T14:43:23.163Z",
+          "workId": "love-gem",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "b0e9c404-cf9e-4d70-a360-754a43ccae7d",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "acb7f698e8e19317910455b299f1f537fdf4d672d96df123c04aaf893b4df2ab",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "b0e9c404-cf9e-4d70-a360-754a43ccae7d",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "love-gem",
+              "branch": "love-gem"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "acb7f698e8e19317910455b299f1f537fdf4d672d96df123c04aaf893b4df2ab",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T14:43:22.171Z"
+          }
+        },
+        "createdAt": "2026-12-02T14:43:22.176Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3853,5 +4039,113 @@
     "current": null,
     "history": [],
     "escalations": []
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "LOVE-GEM:AC-001",
+          "bodySha256": "2926613348ff8c1309d9d06ec4f251f7b10aa7cd93438341de45cfe0e7bbbedc",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:AC-002",
+          "bodySha256": "3ac4ee6b8a0693159d05315bc578ec8143e62528f106568c07b77b5de4fe5b7b",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:AC-003",
+          "bodySha256": "fc5fb97c1fc318f79ba2f03bca8df6ca4baa06abe48c3bdd6c1177dce31410f8",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:AC-004",
+          "bodySha256": "865044e9292c408bb1bf454b4ce65fec50c24f8e9ff756410972e23a3e810571",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:REQ-001",
+          "bodySha256": "f08d966386bed588ba92ec5b781016ff3dd326797882048e2e43b1a9b666726d",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:REQ-002",
+          "bodySha256": "e5742e8ef1a7e062fc90aa53d522ea3806fec9b6679285b3df71ed18910f6fc5",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:REQ-003",
+          "bodySha256": "bfeeaa44d4e451874b43e86913d546d57a3f48586ba4cd73c5c114144b9c7bd6",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "LOVE-GEM:REQ-004",
+          "bodySha256": "6c1512636ac5e8253b506abc2f08f0a186970e3194dd57fda0bb6d2f740760f3",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:ab9ad01f57dc3ae77ba20dd357978a6dcf579f63b2e7339522bd441b6028ea16",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-02T14:43:23.163Z",
+      "stale": [
+        {
+          "clause": "LOVE-GEM:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:AC-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "LOVE-GEM:REQ-004",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:0edcd8acdfa30cdb897c8d8e00686bce12f6ffd3ad5ef51a85a38d819ae0e3f1"
+    }
+  ]
 }
