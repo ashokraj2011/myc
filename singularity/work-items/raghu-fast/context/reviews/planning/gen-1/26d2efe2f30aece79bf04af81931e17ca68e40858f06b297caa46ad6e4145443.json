@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "26d2efe2f30aece79bf04af81931e17ca68e40858f06b297caa46ad6e4145443",
+  "lifecycleEventId": "940f0c1b-4078-4052-a9d8-2f6ad24623ec",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "raghu-fast",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": "singularity/work-items/raghu-fast/USER-STORY.md",
+          "textSha256": "c56586b3abbb3e3f731bb26cd4b0332c0e31d84c30d65e2b76853d1419affbec",
+          "originalSha256": "2d19107a539dbacd9e6454698390a9b6179e383cd970a1d09d06fb68606ea449"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "singularity/work-items/raghu-fast/context/clarifications-specification-gen1.json",
+          "sha256": "7e6490a64006d8cb9682921e47b940dd60e1a42c501275739d77be243e531a22"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/raghu-fast/artifacts/planning/plan.md",
+        "sha256": "2d2b8c872d5eb3adb8439a2bd11687313a3ce9228b100af437de32dbda015a68"
+      },
+      "upstreamSpec": {
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md",
+        "sha256": "18c23f5873b357559c8d94c5fcd68e62993618f591ed6b1cd2f75b52a566df80"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Valid non-negative whole-number displays become their binary representation.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Unsupported displays remain unchanged and produce a clear validation message.",
+        "assessment": "unsupported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Displaying 0 and activating conversion retains 0.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "expectedPaths": [
+          "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "npm tests pass and the screenshot visibly proves decimal 2 appears as 10.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "The display changes from 2 to 10 after the binary action is activated.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Negative or non-integer input leaves the display unchanged and shows a clear validation message.",
+        "assessment": "unsupported"
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-003",
+        "expectedPaths": [
+          "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "The screenshot visually shows 2 converted to 10, with the npm test independently establishing the behavior.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": [
+      {
+        "id": "F-001",
+        "severity": "blocking",
+        "message": "For RAGHU-FAST:REQ-002 and RAGHU-FAST:AC-002, the plan names negative/non-integer cases but does not explicitly plan a test for the approved empty-display case. The plan's AC-002 row is limited to “Negative or non-integer input leaves the display unchanged and shows a clear validation message.” (plan.md:35); the approved specification separately requires “With no displayed numeric value, treat the state as unsupported input: leave the display unchanged and show a clear validation message.” (spec.md:40). The planned tests could cover only negative and non-integer inputs and pass while empty display is mishandled. The specification-generation-1 approved-scope answers Q-002 and Q-003 settle the supported domain and unsupported-input behavior; this is a missing test plan for that settled scope, not a request to revisit it."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T08:21:58.662Z",
+  "recordSha256": "442e7ee84ebc0f58d1e209b0d04364df14ac3edc4b2c1d94f301cba13297a38f"
+}
