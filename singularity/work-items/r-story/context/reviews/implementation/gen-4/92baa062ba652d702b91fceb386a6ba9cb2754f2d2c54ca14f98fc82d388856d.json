@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 4,
+  "reportSha256": "92baa062ba652d702b91fceb386a6ba9cb2754f2d2c54ca14f98fc82d388856d",
+  "lifecycleEventId": "9ae881e0-d9d7-49f0-b094-91690f6fb38e",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "r-story",
+      "phase": "implementation",
+      "generation": 4,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "8aa48123a3cb28946e0ee86b5a8792af27645c06163d3e6e7c933a689a5f9139"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "fe146dae4656db60439c4e8d2305a93bb2b6f8aaedd0b871c604fb50dc560dee"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "27ab7c681acb6969e746f56c2604eadf7e12fcc1a7f25a0b00569d53400e7eaf"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+          "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+          "originalSha256": "3223443efa91cc690ab3c012793f6c1ed47fcc3e5e73b27ea0df51c7f26d7096",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "singularity/work-items/r-story/artifacts/implementation/implementation-summary.md",
+        "sha256": "4555a5d95ac5cfba5984d09219fecdcf324afa32c225233936154e2592906ed5"
+      },
+      "plan": {
+        "path": "singularity/work-items/r-story/artifacts/planning/plan.md",
+        "sha256": "7482ff3ad552adc70fc691a1ecb767ba826fc9634bb1b72eb60f0621d634741f"
+      },
+      "evidenceSha256": "69ccb9b7f7d2b910fa0d0be1a3d0651dd5104991f3b4428f87c28b33bb2d80b5"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:singularity:work-items:r-story:evidence:binary-value-2.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+        "method": "image-tool",
+        "locator": "full calculator screenshot",
+        "observations": "The calculator display shows 10 after the BIN control is used for decimal 2."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "implementation": [],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:singularity:work-items:r-story:evidence:binary-value-2.png",
+            "attestation": "Full calculator screenshot: the visible display reads 10 after conversion of 2."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 54,
+            "quote": "<button"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 35,
+            "quote": "// @clause:R-STORY:REQ-001 @clause:R-STORY:REQ-002"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 116,
+            "quote": "  const handleBinaryConversion = useCallback(() => {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 38,
+            "quote": "it('converts the displayed value 2 to binary 10', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 117,
+            "quote": "    const displayedInteger = /^\\d+$/.test(expression) ? expression : result;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 46,
+            "quote": "it('leaves unsupported display values unchanged', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 115,
+            "quote": "  // @clause:R-STORY:REQ-004 The conversion updates only the display result and leaves existing operations unchanged."
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 54,
+            "quote": "it('preserves existing calculator behavior after binary conversion', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-02T12:04:05.629Z",
+  "recordSha256": "c8d9a42e568ebe5611f9fe5c2708b1d23a90f9f7ef4944c64ac80621ad5ec5da"
+}
