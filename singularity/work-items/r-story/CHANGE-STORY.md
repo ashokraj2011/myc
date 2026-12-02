@@ -50,7 +50,7 @@ Removed: nothing.
 - New test "leaves unsupported display values unchanged"
 - New test "preserves existing calculator behavior after binary conversion", covers `R-STORY:REQ-001`, `R-STORY:REQ-002`, `R-STORY:REQ-003`, `R-STORY:REQ-004`
 
-SFlow ran them on the delivered code (Implementation version 4): 34 passed.
+SFlow ran them on the delivered code (Verification version 1): 34 passed.
 
 Visual evidence:
 
