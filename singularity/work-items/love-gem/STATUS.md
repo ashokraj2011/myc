@@ -9,7 +9,7 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-02T14:43:17.810Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-02T14:42:11.203Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b9f4d61a15ad811df2cb291819088846420ec45843be067ea761bf2a039ce8a2
 - 2026-12-02T14:36:12.616Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-02T13:55:08.885Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch love-gem
