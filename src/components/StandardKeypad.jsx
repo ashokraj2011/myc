@@ -10,6 +10,7 @@ export const StandardKeypad = ({
   onBackspace,
   onNegate,
   onPercent,
+  onBinary,
   onMemory,
   soundEnabled,
 }) => {
@@ -51,6 +52,14 @@ export const StandardKeypad = ({
 
       {/* Uniform 4-column digit/operator/equals grid */}
       <div className="keypad-grid">
+        {/* @clause:R-STORY:REQ-001 */}
+        <button
+          onClick={() => handleBtn('mode', onBinary)}
+          className="calc-btn col-span-4 u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          BIN
+        </button>
+
         {/* Row 1: AC, Delete, %, Divide */}
         <button
           onClick={() => handleBtn('clear', onClear)}

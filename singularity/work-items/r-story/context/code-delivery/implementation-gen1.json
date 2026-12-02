@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "r-story",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "dcf90633-0802-4781-ab71-e251d2c72d87",
+  "changeSet": {
+    "path": "singularity/work-items/r-story/context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:d4c16feb62dc46fd5a6a6c64c6a00ca92e4f937ad8089c1f5c357a9d71561389",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:99634b17cb417179d72de694588a3ca5f7999540b410b5c3c50085e357010427",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a194a6370eea43d5215dde7c26b14b872b738b2ea7ccac99e49b3b939d3e93e2",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:cc7776f155a3190b88e0aef0cf19811b59d893ccdd7a4de3c914db1592289ea4",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "R-STORY:AC-001"
+    ],
+    "bound": [
+      "R-STORY:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "converts the displayed value 2 to binary 10"
+        },
+        "logicalTestId": "sha256:13f645aee7d24e2742ce94f80a726ea842aef8936e5b4ed48ba87275e06d4ff8",
+        "declarationSha256": "sha256:e58c2564be3a8a79624595027af397ca87e5eb50d1f4be62ccdc74bc031fc95e",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "render"
+          ]
+        },
+        "line": 32,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "expectedPaths": [
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 55,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 115,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "sourcePath": "src/App.jsx",
+        "line": 115,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "sourcePath": "src/App.jsx",
+        "line": 115,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "R-STORY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/r-story/evidence/binary-value-2.png",
+            "state": "missing",
+            "sha256": null
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "R-STORY:REQ-001",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 12,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 53,
+                "beforeLines": 0,
+                "afterStart": 55,
+                "afterLines": 8
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-002",
+        "explanation": {
+          "text": "@clause:R-STORY:REQ-003 @clause:R-STORY:REQ-004",
+          "path": "src/App.jsx",
+          "line": 115
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 262,
+                "beforeLines": 0,
+                "afterStart": 276,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-003",
+        "explanation": {
+          "text": "@clause:R-STORY:REQ-004",
+          "path": "src/App.jsx",
+          "line": 115
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 262,
+                "beforeLines": 0,
+                "afterStart": 276,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "R-STORY:REQ-004",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 262,
+                "beforeLines": 0,
+                "afterStart": 276,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:a935436177a86620ccfb4fffd402134bbbacea96d1b4f7d79a2663d7a761c34f"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "R-STORY:REQ-001 needs an explanation of how the change meets it, after its @clause tag in src/components/StandardKeypad.jsx:55 (10 to 300 characters)",
+      "path": "src/components/StandardKeypad.jsx"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "R-STORY:REQ-004 needs an explanation of how the change meets it, after its @clause tag in src/App.jsx:115 (10 to 300 characters)",
+      "path": "src/App.jsx"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: R-STORY:AC-001 (source paths: singularity/work-items/r-story/evidence/binary-value-2.png; test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:4eb09943623bbb5ec1239cd1a584b1d7c44684b113bb55960c9706823459785b",
+    "codeTreeSha256": "sha256:43a77c9168a4446d30a99d215cae9d8fef2bb3a252caff2cbd6760a291679dce",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-02T11:47:03.365Z"
+}

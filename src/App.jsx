@@ -112,6 +112,19 @@ export default function App() {
     setExpression((prev) => prev + '%');
   }, [expression]);
 
+  // @clause:R-STORY:REQ-002 @clause:R-STORY:REQ-003 @clause:R-STORY:REQ-004
+  const handleBinaryConversion = useCallback(() => {
+    const displayedInteger = /^\d+$/.test(expression) ? expression : result;
+    if (!/^\d+$/.test(displayedInteger)) return;
+
+    const value = Number(displayedInteger);
+    if (!Number.isSafeInteger(value) || value < 0) return;
+
+    setExpression('');
+    setResult(value.toString(2));
+    setLastEvaluated(true);
+  }, [expression, result]);
+
   const handleEquals = useCallback(() => {
     if (!expression || expression.trim() === '') return;
 
@@ -260,6 +273,7 @@ export default function App() {
               onBackspace={handleBackspace}
               onNegate={handleNegate}
               onPercent={handlePercent}
+              onBinary={handleBinaryConversion}
               onMemory={handleMemory}
               soundEnabled={soundEnabled}
             />

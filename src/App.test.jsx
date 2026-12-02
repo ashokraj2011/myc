@@ -28,6 +28,16 @@ describe('App functional regression (all modes/features unchanged)', () => {
     localStorage.clear();
   });
 
+  // @ac:R-STORY:AC-001
+  it('converts the displayed value 2 to binary 10', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await clickButton(container, 'BIN');
+
+    expect(getResultText(container)).toBe('10');
+  });
+
   it('performs digit entry and arithmetic in Standard mode', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
