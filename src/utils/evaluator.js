@@ -71,6 +71,28 @@ export const formatNumber = (num) => {
   return parts.join('.');
 };
 
+/**
+ * Converts a non-negative integer calculator display string (including '0' and
+ * comma-grouped integers) to its base-2 string representation. Returns null
+ * when the value is empty, fractional, negative, nonnumeric, or 'Error'.
+ *
+ * @param {string | number | null | undefined} displayValue - Current calculator display text.
+ * @returns {string | null} Base-2 string representation, or null outside the integer boundary.
+ */
+// @clause:LOVE-GEM:REQ-001 converts integer calculator display values to binary
+// @clause:LOVE-GEM:REQ-002 preserves zero as '0' when converted to binary
+// @clause:LOVE-GEM:REQ-004 converts the active displayed integer value directly
+// @clause:LOVE-GEM:AC-001 converts decimal '2' to binary '10'
+// @clause:LOVE-GEM:AC-003 keeps '0' as '0' in binary
+// @clause:LOVE-GEM:AC-004 produces the binary string that replaces the displayed integer
+export const convertDecimalToBinary = (displayValue) => {
+  const normalized = String(displayValue ?? '').replace(/,/g, '').trim();
+  if (!/^\d+$/.test(normalized)) {
+    return null;
+  }
+  return BigInt(normalized).toString(2);
+};
+
 // Unit conversions table and logic
 export const UNIT_TYPES = {
   length: {

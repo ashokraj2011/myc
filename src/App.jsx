@@ -8,9 +8,15 @@ import { FinancialCalculator } from './components/FinancialCalculator';
 import { FunctionGrapher } from './components/FunctionGrapher';
 import { HistoryDrawer } from './components/HistoryDrawer';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
-import { evaluateExpression } from './utils/evaluator';
+import { evaluateExpression, convertDecimalToBinary } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
+/**
+ * Root calculator application shell managing mode selection, display state,
+ * keypad handlers (including binary conversion), history, and themes.
+ *
+ * @returns {React.ReactElement} Rendered calculator application.
+ */
 export default function App() {
   const [activeMode, setActiveMode] = useState('standard');
   const [expression, setExpression] = useState('');
@@ -152,6 +158,21 @@ export default function App() {
     [result, memoryValue]
   );
 
+  // @clause:LOVE-GEM:REQ-001 wires the BIN keyboard control to convert displayed integers to binary
+  // @clause:LOVE-GEM:REQ-002 keeps displayed value as '0' when BIN is activated on zero
+  // @clause:LOVE-GEM:REQ-004 converts the currently displayed integer in place without awaiting another value
+  // @clause:LOVE-GEM:AC-001 updates the display from decimal '2' to binary '10' when BIN is clicked
+  // @clause:LOVE-GEM:AC-003 preserves '0' in the display when BIN is clicked on zero
+  // @clause:LOVE-GEM:AC-004 replaces both result and expression with the converted binary value
+  const handleBinary = useCallback(() => {
+    const candidate = !lastEvaluated && expression.trim() !== '' ? expression.trim() : result;
+    const binary = convertDecimalToBinary(candidate);
+    if (binary === null) return;
+    setResult(binary);
+    setExpression(binary);
+    setLastEvaluated(true);
+  }, [expression, result, lastEvaluated]);
+
   // Global Keyboard listener
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -261,6 +282,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +309,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>

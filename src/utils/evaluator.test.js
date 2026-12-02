@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { evaluateExpression, formatNumber } from '../utils/evaluator';
+import { evaluateExpression, formatNumber, convertDecimalToBinary } from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -71,5 +71,32 @@ describe('formatNumber (display formatting regression)', () => {
 
   it('switches to exponential notation for very large numbers', () => {
     expect(formatNumber(1e13)).toContain('e+');
+  });
+});
+
+describe('convertDecimalToBinary (integer binary conversion)', () => {
+  // @ac:LOVE-GEM:AC-001
+  // @ac:LOVE-GEM:AC-002
+  it('converts decimal 2 to binary 10', () => {
+    expect(convertDecimalToBinary('2')).toBe('10');
+    expect(convertDecimalToBinary(2)).toBe('10');
+  });
+
+  // @ac:LOVE-GEM:AC-003
+  it('converts 0 to binary 0', () => {
+    expect(convertDecimalToBinary('0')).toBe('0');
+    expect(convertDecimalToBinary(0)).toBe('0');
+  });
+
+  // @ac:LOVE-GEM:AC-004
+  it('converts multi-digit and comma-grouped integers and rejects non-integers', () => {
+    expect(convertDecimalToBinary('10')).toBe('1010');
+    expect(convertDecimalToBinary('1,024')).toBe('10000000000');
+    expect(convertDecimalToBinary('')).toBeNull();
+    expect(convertDecimalToBinary('   ')).toBeNull();
+    expect(convertDecimalToBinary('2.5')).toBeNull();
+    expect(convertDecimalToBinary('-2')).toBeNull();
+    expect(convertDecimalToBinary('2 + ')).toBeNull();
+    expect(convertDecimalToBinary('Error')).toBeNull();
   });
 });

@@ -197,3 +197,83 @@ describe('Responsive navigation (desktop rail + mobile dropdown)', () => {
     expect(mobileSelect.value).toBe('financial');
   });
 });
+
+describe('Binary conversion keyboard button (BIN)', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:LOVE-GEM:AC-001
+  // @ac:LOVE-GEM:AC-002
+  it('renders BIN in the calculator keyboard and converts displayed decimal 2 to binary 10', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    // Freshly entered decimal 2 -> BIN -> 10
+    await clickButton(container, '2');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('10');
+
+    // Evaluated expression yielding 2 (1 + 1 = 2) -> BIN -> 10
+    await clickButton(container, 'AC');
+    await clickButton(container, '1');
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('2');
+
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('10');
+  });
+
+  // @ac:LOVE-GEM:AC-003
+  it('keeps the displayed value at 0 when BIN is activated on 0', async () => {
+    const { container } = render(<App />);
+
+    // Initial 0 display
+    expect(getResultText(container)).toBe('0');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+
+    // Explicitly entered 0
+    await clickButton(container, 'AC');
+    await clickButton(container, '0');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:LOVE-GEM:AC-004
+  it('replaces the current integer in place for follow-up operations and leaves non-integer displays unchanged', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    // Convert 2 -> 10, then continue arithmetic (+ 1 =) from the converted binary display value
+    await clickButton(container, '2');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('10');
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('11');
+
+    // Evaluated fractional display (2.5) stays unchanged without error
+    await clickButton(container, 'AC');
+    await clickButton(container, '5');
+    await user.keyboard('/2{enter}');
+    expect(getResultText(container)).toBe('2.5');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('2.5');
+
+    // Evaluated negative display (-2) stays unchanged without error
+    await clickButton(container, 'AC');
+    await clickButton(container, '0');
+    await user.keyboard('-2{enter}');
+    expect(getResultText(container)).toBe('-2');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('-2');
+
+    // Error display stays unchanged
+    await clickButton(container, 'AC');
+    await clickButton(container, '1');
+    await user.keyboard('/0{enter}');
+    expect(getResultText(container)).toBe('Error');
+    await clickButton(container, 'BIN');
+    expect(getResultText(container)).toBe('Error');
+  });
+});

@@ -1,0 +1,39 @@
+{
+  "how": "The calculator keyboard now includes a button labeled BIN in the top utility strip of the keypad. When a user presses BIN, the application checks the integer currently shown in the calculator display, whether it was just typed or produced by an earlier calculation. A conversion helper strips any thousands commas, confirms that the displayed text is a non-negative whole number including zero, and converts it to base two. When conversion succeeds, the calculator replaces both the main result and the active expression with the binary digits so the user immediately sees the binary value and can continue calculating from it. If the display holds a decimal fraction, negative value, incomplete expression, or error state, pressing BIN leaves the display untouched.",
+  "functions": {
+    "src/utils/evaluator.js": {
+      "convertDecimalToBinary": {
+        "does": "Converts a non-negative integer display value into its base two text representation.",
+        "needs": "The current calculator display value as text or a number.",
+        "gives": "A string of binary digits such as zero or ten, or null when the input is not a non-negative integer.",
+        "changed": "Before this change, no binary conversion helper existed; now convertDecimalToBinary validates integer display strings and converts them using exact arbitrary-precision integers."
+      }
+    },
+    "src/App.jsx": {
+      "App": {
+        "does": "Manages calculator state, keyboard actions, display updates, modes, themes, and calculation history.",
+        "needs": "No external inputs.",
+        "gives": "The rendered multi-mode calculator interface.",
+        "changed": "Before this change, App handled digits, arithmetic operators, equals, clear, backspace, negate, percent, and memory; now it also provides handleBinary and passes onBinary to the standard and scientific keypads."
+      },
+      "handleBinary": {
+        "does": "Reads the active displayed calculator value, converts non-negative integers to binary, and updates the display state in place.",
+        "needs": "Current expression, result, and evaluation state from the calculator.",
+        "gives": "Updated expression, result, and evaluated state when an integer is present, or no state change otherwise.",
+        "changed": "Added in this change to wire the BIN button to the calculator display."
+      }
+    },
+    "src/components/StandardKeypad.jsx": {
+      "StandardKeypad": {
+        "does": "Renders the utility strip and the four-column numeric and operator button grid.",
+        "needs": "Button action callbacks including onBinary and the sound preference.",
+        "gives": "The interactive calculator keypad buttons.",
+        "changed": "Before this change, the top strip showed four memory buttons; now it accepts onBinary and renders a fifth button labeled BIN."
+      }
+    }
+  },
+  "reasons": [
+    "Used mode sound feedback on the BIN button to match the neighboring utility strip buttons.",
+    "Updated both the result line and expression state upon conversion so subsequent arithmetic builds on the displayed binary value."
+  ]
+}

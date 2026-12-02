@@ -2,6 +2,15 @@ import React from 'react';
 import { Delete, Divide, X, Minus, Plus, Equal, Percent } from 'lucide-react';
 import { playSound } from '../utils/audio';
 
+/**
+ * Renders the standard calculator keypad, including the top utility/memory
+ * strip (MC, MR, M+, M-, BIN) and the 4-column digit/operator grid.
+ *
+ * @param {object} props - Keypad event callbacks and audio preference.
+ * @returns {React.ReactElement} Standard calculator keypad element.
+ */
+// @clause:LOVE-GEM:REQ-001 exposes the BIN binary conversion control in the calculator keyboard
+// @clause:LOVE-GEM:AC-001 triggers binary conversion from the BIN button when clicked
 export const StandardKeypad = ({
   onDigit,
   onOperator,
@@ -11,6 +20,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -46,6 +56,12 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
         >
           M-
+        </button>
+        <button
+          onClick={() => handleBtn('mode', onBinary)}
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          BIN
         </button>
       </div>
 
