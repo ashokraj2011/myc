@@ -51,7 +51,7 @@ Removed: nothing.
 - New test "does not evaluate pending input before converting the last result", covers `XX-STORY:AC-001`
 - New test "preserves the decimal result for subsequent arithmetic", covers `XX-STORY:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 1): 34 passed.
+SFlow ran them on the delivered code (Verification version 1): 34 passed.
 
 Visual evidence:
 
