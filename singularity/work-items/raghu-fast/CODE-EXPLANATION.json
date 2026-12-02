@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "kind": "sflow-code-explanation-artifact",
   "workId": "raghu-fast",
-  "phase": "implementation",
-  "baseline": "cbd458ea778a482fd7ecb714cb866c9721633924",
-  "explanationSetSha256": "sha256:d8151648ca62e9a51fcb6b31f1eee72e34bddf6147592e8577861cc06130f24d",
+  "phase": "convergence",
+  "baseline": "17e1d25dabf9efff7b894e9d5d5d82a9656ccce4",
+  "explanationSetSha256": "sha256:baa2c02c04e00f8045c0579b5ba0a8758c593627a9c8b119987faae1da1e96b0",
   "explanation": {
     "schemaVersion": 1,
     "kind": "comprehension-code-explanation",
@@ -16,26 +16,74 @@
     "reason": null,
     "candidate": {
       "binding": "repository-change-set-compatibility",
-      "sha256": "sha256:ce3ac756a9748e413eb0c13e2c3c65957ff0e6180305a23c060ac287be3cd013",
+      "sha256": "sha256:a082c39a6e360e28e041d89e0b714128524fe5361b645ed6032b54df530b0a68",
       "truth": "working-tree",
       "context": {
         "workId": "raghu-fast",
-        "phase": "implementation",
-        "base": "cbd458ea778a482fd7ecb714cb866c9721633924",
-        "source": "generation-intent"
+        "phase": "convergence",
+        "base": "17e1d25dabf9efff7b894e9d5d5d82a9656ccce4",
+        "source": "story-base"
       }
     },
     "scope": {
       "policy": "application-code",
-      "hiddenEntries": 42,
+      "hiddenEntries": 231,
       "hiddenGroups": [
         {
           "group": ".sflow/results",
           "entries": 1
         },
         {
+          "group": "singularity/agent-mappings.yml",
+          "entries": 1
+        },
+        {
+          "group": "singularity/agents",
+          "entries": 4
+        },
+        {
+          "group": "singularity/capabilities.yml",
+          "entries": 1
+        },
+        {
+          "group": "singularity/configuration-source.json",
+          "entries": 1
+        },
+        {
+          "group": "singularity/configuration-transactions.json",
+          "entries": 1
+        },
+        {
+          "group": "singularity/impact.yml",
+          "entries": 1
+        },
+        {
+          "group": "singularity/knowledge",
+          "entries": 10
+        },
+        {
+          "group": "singularity/modelTiers.yml",
+          "entries": 1
+        },
+        {
+          "group": "singularity/portfolio.yml",
+          "entries": 1
+        },
+        {
+          "group": "singularity/prompts",
+          "entries": 1
+        },
+        {
+          "group": "singularity/templates",
+          "entries": 6
+        },
+        {
           "group": "singularity/work-items",
-          "entries": 41
+          "entries": 201
+        },
+        {
+          "group": "singularity/workflow.yml",
+          "entries": 1
         }
       ]
     },
@@ -46,37 +94,77 @@
       "reason": null
     },
     "sources": {
-      "manifestSha256": "sha256:b2f457085e6ce2a01286eddc7ad99ef387743121c64a04a56f158ed401da7746",
-      "diffPreviewSha256": "sha256:7a9eebb590b8c60a593c357acf58e68747d110b3d0bc705bce731bf86db7a048",
-      "cachedStructureSha256": "sha256:e206f3d53782953d71b15424bed39e68b6b04a1ca558e87352edf79b9414e343",
-      "evidenceProjectionSha256": "sha256:efc9dd6883888a2d033ec24f46d464652b85b959e9122f9ff9514e3673096c06",
-      "graphSha256": "sha256:b23347a340f7dd31fb07617a16099c062241284d4be341cbd2b572465a1a3a9f"
+      "manifestSha256": "sha256:c34fc2e8db742faad296f076f43567c8886bfa77f8c2308e3f194fede560d67e",
+      "diffPreviewSha256": "sha256:94caee235cfac798f07e3e96a14ab7f027e9433ebe8516e24985421bad809770",
+      "cachedStructureSha256": "sha256:934eb61df21aa3ec62848f6608f585cc0b22149dbdab5cfd283822814074f74d",
+      "evidenceProjectionSha256": "sha256:2e1bf5dbcae389570e1f00afec34ba5f3c759afb72858d94e3915b0c475deacb",
+      "graphSha256": "sha256:d5e6688635bda9866351ed59b36cfe3552889f698c44b789c44e2d089c55bb32"
     },
     "whyEachChange": [
       {
         "unitId": "H-001",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-D767AF3BF4D310F76325",
-        "regionSha256": "sha256:d767af3bf4d310f7632530358cf3e88190187c6a3544741be566899f2f2f4522",
-        "sourceChangeId": "sha256:4651d48bdbcf4c644260f6fbec9e1a760d0837ec7aca2110259b14525eb83992",
+        "regionId": "REG-DA419597DE4D2FCA8B23",
+        "regionSha256": "sha256:da419597de4d2fca8b23218d28503fa51a65cd90c93927c612747910862970f8",
+        "sourceChangeId": "sha256:09d19fc83d2a952de8fd18772272f4098cc8afd71bcf19a5412228316bb3c0a3",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": ".nvmrc"
+        },
+        "hunk": {
+          "hunkId": "H-001",
+          "header": "@@ -0,0 +1 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 1,
+            "end": 1
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:ea38f2709a6099acae91bcec43ddb3f5c7a9ef50afb332a8ac692ca0bb50bad6"
+      },
+      {
+        "unitId": "H-002",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
         "operation": "modified",
         "location": {
           "pathBefore": "src/App.jsx",
           "pathAfter": "src/App.jsx"
         },
         "hunk": {
-          "hunkId": "H-001",
-          "header": "@@ -124,7 +124,9 @@ export default function App() {",
+          "hunkId": "H-002",
+          "header": "@@ -16,6 +16,7 @@ export default function App() {",
           "before": {
-            "start": 124,
-            "lines": 7,
-            "end": 130
+            "start": 16,
+            "lines": 6,
+            "end": 21
           },
           "after": {
-            "start": 124,
-            "lines": 9,
-            "end": 132
+            "start": 16,
+            "lines": 7,
+            "end": 22
           }
         },
         "opacity": null,
@@ -91,32 +179,232 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:ce9845f00f6aa57862384ee9ec4439c21098cd298d09747126223f99cf58422d"
+        "explanationUnitSha256": "sha256:9d5291fd3bb2f63131fe908199c5688a0a76815ec6fd2a06cb114069330991e1"
       },
       {
-        "unitId": "H-002",
+        "unitId": "H-003",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-9EC707BBF988D8A302D1",
-        "regionSha256": "sha256:9ec707bbf988d8a302d1831d60babf53f1cfc8f10d1df7544713b311042e7f9b",
-        "sourceChangeId": "sha256:780fd9c651f085564ad6fdcd6a5dfb119ef24455666629dc16bee8ad34c7d2c2",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.jsx",
+          "pathAfter": "src/App.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-003",
+          "header": "@@ -112,6 +113,26 @@ export default function App() {",
+          "before": {
+            "start": 112,
+            "lines": 6,
+            "end": 117
+          },
+          "after": {
+            "start": 113,
+            "lines": 26,
+            "end": 138
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:91096cf7d1346f773ceb1351b42fd6d4c280c494ef04605cd565ff38b413ddba"
+      },
+      {
+        "unitId": "H-004",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.jsx",
+          "pathAfter": "src/App.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-004",
+          "header": "@@ -245,6 +266,7 @@ export default function App() {",
+          "before": {
+            "start": 245,
+            "lines": 6,
+            "end": 250
+          },
+          "after": {
+            "start": 266,
+            "lines": 7,
+            "end": 272
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:0faec39c4c3b36a7ac0a3aad0435a8fe0c129c5d3a06d131841ccc9709229af7"
+      },
+      {
+        "unitId": "H-005",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.jsx",
+          "pathAfter": "src/App.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-005",
+          "header": "@@ -261,6 +283,7 @@ export default function App() {",
+          "before": {
+            "start": 261,
+            "lines": 6,
+            "end": 266
+          },
+          "after": {
+            "start": 283,
+            "lines": 7,
+            "end": 289
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:56f527d16278ea6d1bb87df261082852f677c7142335d37d290cfc68f0781b30"
+      },
+      {
+        "unitId": "H-006",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.jsx",
+          "pathAfter": "src/App.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-006",
+          "header": "@@ -271,6 +294,7 @@ export default function App() {",
+          "before": {
+            "start": 271,
+            "lines": 6,
+            "end": 276
+          },
+          "after": {
+            "start": 294,
+            "lines": 7,
+            "end": 300
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:701fb22b12f58195329f3b27981f46181fda325c5513da3fab0501ea1b23491f"
+      },
+      {
+        "unitId": "H-007",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-960A31A6A672EA32E7DC",
+        "regionSha256": "sha256:960a31a6a672ea32e7dc3e47148917ccf6f289ca772f09f29de362fe772f47d3",
+        "sourceChangeId": "sha256:5ab1239521ccd960158dcb6f01995bf55a8f2a57dcc49579ab7054d018f5fdd5",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.jsx",
+          "pathAfter": "src/App.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-007",
+          "header": "@@ -287,6 +311,7 @@ export default function App() {",
+          "before": {
+            "start": 287,
+            "lines": 6,
+            "end": 292
+          },
+          "after": {
+            "start": 311,
+            "lines": 7,
+            "end": 317
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:8faaf1f4f4c94a82924148bc9ba8c05fa1c9aa0d5d831d39a41792708bb45cce"
+      },
+      {
+        "unitId": "H-008",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-2DFEB80BA07E82D27AD3",
+        "regionSha256": "sha256:2dfeb80ba07e82d27ad387da1777fd554892d45ea60a014913de7800f1d61d3b",
+        "sourceChangeId": "sha256:51f3531564e2462193f40767cc24421053c38ac00d9693d301d7659500f647f3",
         "operation": "modified",
         "location": {
           "pathBefore": "src/App.test.jsx",
           "pathAfter": "src/App.test.jsx"
         },
         "hunk": {
-          "hunkId": "H-002",
-          "header": "@@ -42,6 +42,16 @@ describe('App functional regression (all modes/features unchanged)', () => {",
+          "hunkId": "H-008",
+          "header": "@@ -20,6 +20,12 @@ const getResultText = (container) => {",
           "before": {
-            "start": 42,
+            "start": 20,
             "lines": 6,
-            "end": 47
+            "end": 25
           },
           "after": {
-            "start": 42,
-            "lines": 16,
-            "end": 57
+            "start": 20,
+            "lines": 12,
+            "end": 31
           }
         },
         "opacity": null,
@@ -131,7 +419,207 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:c469962184ef7415a84275da7390d6f5d85a46a59260b916fea780897959254e"
+        "explanationUnitSha256": "sha256:b2ca4e3756c947aef7254b3d991bd24b255916875a3a78b0587ea30d3de0a1d2"
+      },
+      {
+        "unitId": "H-009",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-2DFEB80BA07E82D27AD3",
+        "regionSha256": "sha256:2dfeb80ba07e82d27ad387da1777fd554892d45ea60a014913de7800f1d61d3b",
+        "sourceChangeId": "sha256:51f3531564e2462193f40767cc24421053c38ac00d9693d301d7659500f647f3",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/App.test.jsx",
+          "pathAfter": "src/App.test.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-009",
+          "header": "@@ -28,6 +34,57 @@ describe('App functional regression (all modes/features unchanged)', () => {",
+          "before": {
+            "start": 28,
+            "lines": 6,
+            "end": 33
+          },
+          "after": {
+            "start": 34,
+            "lines": 57,
+            "end": 90
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:0df20dc841dae4bc31c00c41ece4c33429943d5734b5c93e5cd68a9d525fb909"
+      },
+      {
+        "unitId": "H-010",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-50A310F8A5C4D05EAC9E",
+        "regionSha256": "sha256:50a310f8a5c4d05eac9ec844827f582cdf3cb82081b01f30c834587a07a1e9d2",
+        "sourceChangeId": "sha256:174ffef05d83b7077308408a8bc7912d44f7172c00d62ef71cc44eb9aa45fed1",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/components/Display.jsx",
+          "pathAfter": "src/components/Display.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-010",
+          "header": "@@ -5,6 +5,7 @@ import { playSound } from '../utils/audio';",
+          "before": {
+            "start": 5,
+            "lines": 6,
+            "end": 10
+          },
+          "after": {
+            "start": 5,
+            "lines": 7,
+            "end": 11
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:acb6f50a8a04fdfd792dd19c4e48cea465aec087cb8c28d501ca416e17da3aff"
+      },
+      {
+        "unitId": "H-011",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-50A310F8A5C4D05EAC9E",
+        "regionSha256": "sha256:50a310f8a5c4d05eac9ec844827f582cdf3cb82081b01f30c834587a07a1e9d2",
+        "sourceChangeId": "sha256:174ffef05d83b7077308408a8bc7912d44f7172c00d62ef71cc44eb9aa45fed1",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/components/Display.jsx",
+          "pathAfter": "src/components/Display.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-011",
+          "header": "@@ -92,6 +93,11 @@ export const Display = ({",
+          "before": {
+            "start": 92,
+            "lines": 6,
+            "end": 97
+          },
+          "after": {
+            "start": 93,
+            "lines": 11,
+            "end": 103
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:ac9a90139bdd0282ebce8072833971d68e37f12c6e1b5d030f85f437ecf2b52f"
+      },
+      {
+        "unitId": "H-012",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-6CD55858FB6D201272F7",
+        "regionSha256": "sha256:6cd55858fb6d201272f7eeee8d506d972157357db96da9e30869a816ceb93b48",
+        "sourceChangeId": "sha256:7a9497ba4e24042608deecd58f8833a34db3596b43b17df7978a7cbcef0b57fb",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/components/StandardKeypad.jsx",
+          "pathAfter": "src/components/StandardKeypad.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-012",
+          "header": "@@ -11,6 +11,7 @@ export const StandardKeypad = ({",
+          "before": {
+            "start": 11,
+            "lines": 6,
+            "end": 16
+          },
+          "after": {
+            "start": 11,
+            "lines": 7,
+            "end": 17
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:8489726772d205b73dbfcead2442fcedd98a4e39610ab90c05d99d24b424fe52"
+      },
+      {
+        "unitId": "H-013",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-6CD55858FB6D201272F7",
+        "regionSha256": "sha256:6cd55858fb6d201272f7eeee8d506d972157357db96da9e30869a816ceb93b48",
+        "sourceChangeId": "sha256:7a9497ba4e24042608deecd58f8833a34db3596b43b17df7978a7cbcef0b57fb",
+        "operation": "modified",
+        "location": {
+          "pathBefore": "src/components/StandardKeypad.jsx",
+          "pathAfter": "src/components/StandardKeypad.jsx"
+        },
+        "hunk": {
+          "hunkId": "H-013",
+          "header": "@@ -51,6 +52,13 @@ export const StandardKeypad = ({",
+          "before": {
+            "start": 51,
+            "lines": 6,
+            "end": 56
+          },
+          "after": {
+            "start": 52,
+            "lines": 13,
+            "end": 64
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:ebaacfd25fdf2799ce18f3c5456b0318c6f788de2e6b96e94643e0571c293763"
       }
     ],
     "impact": {
@@ -156,18 +644,18 @@
       "records": []
     },
     "counts": {
-      "regions": 2,
-      "trackedFiles": 2,
+      "regions": 5,
+      "trackedFiles": 5,
       "untrackedRegions": 0,
       "unclassifiedRegions": 0,
-      "diffHunks": 2,
+      "diffHunks": 13,
       "opaqueUnits": 0,
-      "explanationUnits": 2,
+      "explanationUnits": 13,
       "declarationLinks": 0,
       "causeBoundHunks": 0,
-      "unexplainedHunks": 2,
-      "returnedUnits": 2,
-      "returnedHunks": 2,
+      "unexplainedHunks": 13,
+      "returnedUnits": 13,
+      "returnedHunks": 13,
       "returnedOpaqueUnits": 0
     },
     "availability": {
@@ -198,11 +686,22 @@
       "reason": "durable-hunk-cause-authority-unavailable",
       "hunkIds": [
         "H-001",
-        "H-002"
+        "H-002",
+        "H-003",
+        "H-004",
+        "H-005",
+        "H-006",
+        "H-007",
+        "H-008",
+        "H-009",
+        "H-010",
+        "H-011",
+        "H-012",
+        "H-013"
       ],
       "opaqueUnitIds": []
     },
-    "explanationSetSha256": "sha256:d8151648ca62e9a51fcb6b31f1eee72e34bddf6147592e8577861cc06130f24d",
-    "explanationSha256": "sha256:64b0a2bb0b9b839ce7be5f75c24fc7764e4a1be0e41212364daaf2cce4bcc2e9"
+    "explanationSetSha256": "sha256:baa2c02c04e00f8045c0579b5ba0a8758c593627a9c8b119987faae1da1e96b0",
+    "explanationSha256": "sha256:faff21ad8c0b6e906903d693c7199b1215448bcb5673b9f76878a680cf3545fb"
   }
 }
