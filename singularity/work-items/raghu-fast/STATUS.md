@@ -14,12 +14,13 @@
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
 | 3 | Implementation (`implementation`) | developer | **approved** | 3 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
-| 4 | Convergence (`convergence`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T08:52:02.509Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-02T08:51:46.231Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-02T08:50:09.473Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
 - 2026-12-02T08:50:09.473Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G3-003 closed after phase approval
@@ -34,4 +35,3 @@
 - 2026-12-02T08:40:00.091Z — **work_interval_started** (implementation) by system: baseline 62f77f372239 at 967058673568
 - 2026-12-02T08:39:31.216Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 4b279c7a2b167b9737ae94d5d302a3f40c93165def6317ae9dfee427aa8fa78c
 - 2026-12-02T08:36:30.901Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 2
-- 2026-12-02T08:36:21.113Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-004 (plan-accounting) settled by SFlow: Took src/components/Display.jsx up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/components/Display.jsx (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
