@@ -1,0 +1,158 @@
+{
+  "clauses": [
+    {
+      "anchor": "[RAGHU-FAST:REQ-001]",
+      "body": "When the binary conversion action is activated with a valid non-negative whole-number integer displayed, the calculator replaces the display with the integer's binary representation. *(S1)*",
+      "bodySha256": "f0a811dd52a22b8003de10cf88e886b323f4beac6f04278601c84531cba836b4",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:REQ-001",
+      "namespace": "RAGHU-FAST",
+      "number": 1,
+      "source": {
+        "line": 201,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:REQ-002]",
+      "body": "When the binary conversion action is activated with a negative integer or non-integer displayed, the calculator leaves the display unchanged and shows a clear validation message. *(S2)*",
+      "bodySha256": "86d4118a03ae2f9295f8b418b994c6b65cd68189280cde0c1fdc984e91d94108",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:REQ-002",
+      "namespace": "RAGHU-FAST",
+      "number": 2,
+      "source": {
+        "line": 202,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:REQ-003]",
+      "body": "0 is a supported boundary value and converts to 0. *(S1)*",
+      "bodySha256": "496faafe7a38b1670f261a37a15cc11cbe579eea61e60f8c9c5ef3dde4f15416",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:REQ-003",
+      "namespace": "RAGHU-FAST",
+      "number": 3,
+      "source": {
+        "line": 203,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:REQ-004]",
+      "body": "Automated npm tests verify binary conversion behavior and a visual screenshot verifies that decimal 2 is shown as 10. [scope:SRI-0e661187eaf1] *(S1)*",
+      "bodySha256": "271f53297d5ae407e35869031840a6051eaaec42a5a91618b61609945283f3d1",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:REQ-004",
+      "namespace": "RAGHU-FAST",
+      "number": 4,
+      "source": {
+        "line": 204,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-003",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:AC-001]",
+      "body": "Given a display of 2, activating the binary conversion action produces 10. *(S1)*",
+      "bodySha256": "dc35040f3ec67bf28ec61bcd259a68aeb2948a9bd69f9577f38b4f915a66b221",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:AC-001",
+      "namespace": "RAGHU-FAST",
+      "number": 1,
+      "source": {
+        "line": 206,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-001",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:AC-002]",
+      "body": "Given an unsupported negative or non-integer display, activating the binary conversion action leaves the display unchanged and presents a clear validation message. *(S2)*",
+      "bodySha256": "bdcd61bc68c0275f59d3c12424f8762ada726cd2e365160b35857e5b3f8df24e",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:AC-002",
+      "namespace": "RAGHU-FAST",
+      "number": 2,
+      "source": {
+        "line": 207,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[RAGHU-FAST:AC-003]",
+      "body": "Automated npm tests and a visual screenshot establish that 2 converts and appears as 10. [scope:SRI-0e661187eaf1] *(S1)*",
+      "bodySha256": "013a73fc860a1c85be876a80de10198d8127754430fe49ba5051035580468261",
+      "dependsOn": [],
+      "id": "RAGHU-FAST:AC-003",
+      "namespace": "RAGHU-FAST",
+      "number": 3,
+      "source": {
+        "line": 208,
+        "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "RAGHU-FAST:AC-003",
+        "methods": [
+          "test",
+          "visual"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "1369f5c670e1c730fe49c04f79ef52af09c081b00096c79b01d3d63ed972b717",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 9471,
+    "path": "singularity/work-items/raghu-fast/artifacts/specification/spec.md",
+    "sha256": "976eefc79878edb76388319ac2186060427fc9a03b2d660b50b2f0ba7d355941"
+  },
+  "workId": "raghu-fast"
+}

@@ -4,27 +4,51 @@
   "workId": "raghu-fast",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "product-owner",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "product-owner"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "spec.md",
+      "mediaType": "text/markdown",
+      "sha256": "b7d3fb2038b3c2b78af3eba99a760baa920d5538cbf2e71a476081fa7b78ff44",
+      "bytes": 10899
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-02T08:16:07.980Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "60a8ec1dda73d27c70b193f410adc0dafa51aa07",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
@@ -41,10 +65,67 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": null,
-  "telemetry": [],
+  "clarification": {
+    "generation": 1,
+    "path": "singularity/work-items/raghu-fast/context/clarifications-specification-gen1.json",
+    "sha256": "7e6490a64006d8cb9682921e47b940dd60e1a42c501275739d77be243e531a22",
+    "promptSha256": "38ebe3ea24decdb9ad45043faf1efe345437369dfd26eda9a418d54925f35de8",
+    "responses": 3,
+    "markers": [],
+    "recordedAt": "2026-12-02T08:14:51.170Z",
+    "recordedBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    }
+  },
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "singularity/work-items/raghu-fast/telemetry/specification-gen1.json",
+      "sha256": "585209d53f41cbff316e88090a75c0cb96f448b83dfe41d19d2fa4f490c4a8fe",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 28242,
+        "estimatedTokens": 7061,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 28242,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-02T08:16:07.980Z",
+      "completedAt": "2026-12-02T08:16:07.980Z",
+      "agent": "product-owner",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
@@ -54,133 +135,108 @@
 
 # Specification — raghu-fast
 
-<!-- sflow:guidance
-Scenarios come first, and general requirements come after them `[SPK:REQ-068]`. That ordering is the template's opinion: a requirement written before anyone has described the situation it serves tends to describe the system instead of the need, and nobody notices until verification.
-
-Where the current Story evidence leaves something material unknown, say so with a marker rather than guessing. Use this syntax:
-
-    [NEEDS CLARIFICATION: <one question grounded in the current Story evidence>]
-
-Replace the angle-bracketed placeholder; never copy or ask it as written. The question must be one non-empty line and must arise from the pinned sources, approved upstream artifacts, repository world model, or a contradiction among them. Markers are extracted the same way clauses are, so a marker inside fenced or inline code is ignored `[SPK:REQ-063]`. This phase blocks publication while any marker is unresolved, and a marker is only resolved when a later generation removes it *and* records the answer `[SPK:REQ-067]` — deleting the text alone is an integrity failure, not an answer.
--->
-
-<!-- sflow:guidance Keep every section of this template. When one does not fit this change (for example Permissions for a library or command-line tool with no roles), write `Not applicable: <reason>` under it rather than deleting it: later steps carry Actors, Failure and empty states, Permissions, Boundary conditions and the other sections forward, and stop when one is missing. -->
-
 ## Agent brief
 
-<!-- sflow:guidance Summarize the approved intent for downstream agents in a compact, standalone form. Include the problem, intended outcome, principal actors, most important scenarios, hard constraints, and major exclusions. Do not introduce claims that are absent from the sections below. Exact requirements and boundary conditions are preserved separately by the governed projection. -->
-
-TODO: Write the Agent brief here as visible text; text inside the comment above is not read.
+The calculator keyboard gains a binary-conversion action for the user. When a non-negative whole-number integer is displayed, the user activates the action and the display changes to that integer's binary representation. Unsupported displayed values leave the display unchanged and produce a clear validation message. Verification includes npm tests and a visual screenshot showing that decimal 2 is represented as 10.
 
 ## Actors
 
-<!-- sflow:guidance Who uses this, and what authority does each hold? -->
-
-TODO: Name each actor and the authority each one holds.
+- **Calculator user:** may select calculator keyboard actions and trigger binary conversion of the current display.
+- **Calculator application:** validates and transforms the displayed value.
 
 ## User scenarios
 
-<!-- sflow:guidance Prioritized. Each scenario leads with the situation, then its acceptance cases. -->
-
-<!-- sflow:guidance Before drafting, split the pinned request and recorded answers into observable obligations for the actual interfaces (UI, API, event/message, batch/job, CLI, library or mixed). Keep the source -> REQ/AC -> assertion -> verification mapping in the existing sections. Existing ACs count; do not duplicate clauses or invent controls, endpoints, limits, errors or screenshot requirements. Self-check whether an implementation could meet this draft yet omit an explicit request. Repair clear omissions in this editable draft and recheck within the returned repair policy; preserve published inputs and settled answers. These are authoring instructions, not execution evidence. -->
-
-### S1 — <the most important situation, in the user's words>
+### S1 — Convert a valid decimal display to binary
 
 **Priority:** P1
-**Actor:** <role>
-**Context:** <what is true before this begins>
+**Actor:** Calculator user
+**Context:** The calculator display contains a non-negative whole-number integer.
 
-- **Given** <the starting state>
-  **When** <the actor does this>
-  **Then** <the observable outcome>
+- **Given** the displayed value is 2
+  **When** the user activates the binary conversion action
+  **Then** the displayed value changes from 2 to 10
 
-- **Given** <a variation worth stating>
-  **When** <…>
-  **Then** <…>
+- **Given** the displayed value is 0
+  **When** the user activates the binary conversion action
+  **Then** the displayed value changes to 0
 
-### S2 — <the next situation>
+### S2 — Reject an unsupported displayed value
 
 **Priority:** P2
+**Actor:** Calculator user
+**Context:** The calculator display is not a non-negative whole-number integer.
 
-- **Given** … **When** … **Then** …
+- **Given** the displayed value is negative or non-integer
+  **When** the user activates the binary conversion action
+  **Then** the display remains unchanged and a clear validation message is shown
 
 ## Failure and empty states
 
-<!-- sflow:guidance What happens the first time, with nothing there yet, and when each step fails. These are where specifications are usually silent and implementations usually improvise. -->
-
-- **Empty:** <no records yet>
-- **Failure:** <the dependency is unavailable>
-- **Partial:** <some of it worked>
+- **Empty:** With no displayed numeric value, treat the state as unsupported input: leave the display unchanged and show a clear validation message.
+- **Failure:** If binary conversion cannot validate or transform the current display, leave the display unchanged and show a clear validation message.
+- **Partial:** No partial conversion is accepted; the display changes only after the complete displayed integer has been validated and converted.
 
 ## Scenario coverage
 
-<!-- sflow:guidance One row per behavior/acceptance clause; repeat rows for multiple outcomes. Every referenced S-number must have complete Given/When/Then acceptance cases above. Outcome is success, failure, boundary, or empty. Rejection/error requirements need distinct failure cases, not only happy-path prose. Use the pinned request and clarification answers; do not invent error text or new scope. -->
-
 | Clause | Scenario | Outcome |
 |---|---|---|
-| `RAGHU-FAST:REQ-001` | S1 | TODO |
-| `RAGHU-FAST:REQ-002` | S2 | TODO |
-| `RAGHU-FAST:AC-001` | S1 | TODO |
+| `RAGHU-FAST:REQ-001` | S1 | success |
+| `RAGHU-FAST:REQ-002` | S2 | failure |
+| `RAGHU-FAST:REQ-003` | S1 | boundary |
+| `RAGHU-FAST:REQ-004` | S1 | success |
+| `RAGHU-FAST:AC-001` | S1 | success |
+| `RAGHU-FAST:AC-002` | S2 | failure |
+| `RAGHU-FAST:AC-003` | S1 | success |
 
 ## Permissions
 
-<!-- sflow:guidance Who may do each thing, and what a reader without that authority sees instead. -->
-
-TODO: Say who may do each thing, and what someone without that authority sees instead.
+Every calculator user may activate the binary conversion action. No role-restricted UI or authorization behavior is specified; the action is available in the calculator keyboard to each user of the application.
 
 ## Boundary conditions
 
-<!-- sflow:guidance Limits, sizes, counts, timeouts, and what happens exactly at and beyond each one. -->
-
-TODO: State each limit, size, count or timeout, and what happens at and beyond it.
+The supported input domain is non-negative whole-number integers. 0 is valid and converts to 0. Negative integers and non-integer values are unsupported and leave the display unchanged; no numeric precision, upper bound, or timeout was specified by the pinned source.
 
 ## Requirements
 
-<!-- sflow:guidance Numbered, testable, one obligation each. Cite the scenario each serves. -->
+- When the binary conversion action is activated with a valid non-negative whole-number integer displayed, the calculator replaces the display with the integer's binary representation. *(S1)* [RAGHU-FAST:REQ-001]
+- When the binary conversion action is activated with a negative integer or non-integer displayed, the calculator leaves the display unchanged and shows a clear validation message. *(S2)* [RAGHU-FAST:REQ-002]
+- 0 is a supported boundary value and converts to 0. *(S1)* [RAGHU-FAST:REQ-003]
+- Automated npm tests verify binary conversion behavior and a visual screenshot verifies that decimal 2 is shown as 10. [scope:SRI-0e661187eaf1] *(S1)* [RAGHU-FAST:REQ-004]
 
-- <requirement>. *(S1)* [RAGHU-FAST:REQ-001]
-- <requirement>. *(S1, S2)* [RAGHU-FAST:REQ-002]
-
-<!-- sflow:guidance Acceptance criteria use the same stable, namespaced form: -->
-
-- <observable acceptance outcome>. *(S1)* [RAGHU-FAST:AC-001]
+- Given a display of 2, activating the binary conversion action produces 10. *(S1)* [RAGHU-FAST:AC-001]
+- Given an unsupported negative or non-integer display, activating the binary conversion action leaves the display unchanged and presents a clear validation message. *(S2)* [RAGHU-FAST:AC-002]
+- Automated npm tests and a visual screenshot establish that 2 converts and appears as 10. [scope:SRI-0e661187eaf1] *(S1)* [RAGHU-FAST:AC-003]
 
 ## Verification intent
 
-<!-- sflow:guidance One row per declared clause, including non-functional requirements. Methods: test, visual, inspection, or a comma-separated combination (all required). AC Criterion is its own ID. A visual/inspection requirement names the AC proving it; a test-only requirement may use -. An AC a requirement names lists every method that requirement lists: a `test, visual` requirement needs a `test, visual` AC. Choose from the pinned source, not from available tools. A screenshot is visual proof, not a test exemption. Planning must inherit these methods and cannot change them without an approved scope amendment. -->
-
 | Clause | Methods | Criterion |
 |---|---|---|
-| `RAGHU-FAST:REQ-001` | TODO | - |
-| `RAGHU-FAST:REQ-002` | TODO | - |
-| `RAGHU-FAST:AC-001` | TODO | `RAGHU-FAST:AC-001` |
+| `RAGHU-FAST:REQ-001` | test, visual | `RAGHU-FAST:AC-001` |
+| `RAGHU-FAST:REQ-002` | test | `RAGHU-FAST:AC-002` |
+| `RAGHU-FAST:REQ-003` | test | `RAGHU-FAST:AC-001` |
+| `RAGHU-FAST:REQ-004` | test, visual | `RAGHU-FAST:AC-003` |
+| `RAGHU-FAST:AC-001` | test, visual | `RAGHU-FAST:AC-001` |
+| `RAGHU-FAST:AC-002` | test | `RAGHU-FAST:AC-002` |
+| `RAGHU-FAST:AC-003` | test, visual | `RAGHU-FAST:AC-003` |
 
 ## Non-functional requirements
 
-<!-- sflow:guidance Latency, throughput, availability, accessibility, privacy, retention. State the number and how it will be measured; "fast" is not a requirement. -->
-
-<!-- sflow:guidance Use governed requirement anchors here too (for example `[RAGHU-FAST:REQ-003]`); `NFR-001` by itself is only a display label and is not a stable clause identity. -->
-
-TODO: State each non-functional requirement with its number and how it is measured, or write None for this change.
+None for this change. No latency, throughput, availability, accessibility, privacy, or retention requirement is established by the pinned source.
 
 ## Constitution articles
 
-<!-- sflow:guidance Cite the article IDs this specification is bound by `[SPK:REQ-100]`. The kernel validates that each cited ID exists at the pinned revision before publication `[SPK:REQ-101]`. -->
-
-- <ART-…>
+None: this Story pinned no constitution.
 
 ## Assumptions
 
-<!-- sflow:guidance What this specification takes as true without proving. An assumption that turns out false is a change request, not a defect — which is only true if it was written down. -->
-
-TODO: List what this specification takes as true without proving, or write None.
+- The action is presented in the existing calculator keyboard UI.
+- "Decimal" means the currently displayed numeric value is parsed for base-10 conversion.
+- The recorded npm test and screenshot are the required evidence forms for the binary conversion behavior.
 
 ## Out of scope
 
-<!-- sflow:guidance Named explicitly, so the boundary is reviewable rather than inferred. -->
-
-TODO: Name what this change does not do.
+The Story does not add binary input, other numeric bases, persistent conversion history, or conversion of values outside the clarified non-negative whole-number domain.
 
 ## Sources
 
-<!-- sflow:guidance Each supporting document this specification relies on, cited as `DOC-nnn — <name>`, and each one offered to this phase that could not be read or was not available here, named as a gap. Without supporting documents, say so. -->
+No supporting documents were supplied. Evidence is the pinned Story source `singularity/work-items/raghu-fast/source.json` and the recorded clarification responses for specification generation 1.
