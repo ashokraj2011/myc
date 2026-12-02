@@ -7651,6 +7651,14 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-02T09:07:05.978Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "upstream_issue_raised",
+      "phase": "release",
+      "detail": "UPI-001 against implementation (RAGHU-FAST:AC-003): The Release report marks RAGHU-FAST:AC-003 missing, and Implementation's approvers decide the gap. Raised from the decision list."
     }
   ],
   "measurement": {
@@ -12771,6 +12779,137 @@
         },
         "createdAt": "2026-12-02T09:01:25.716Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "304d1c42-79d1-4e60-ac43-6ee345d719c8",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "raghu-fast",
+          "branch": "raghu-fast"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-02T09:07:05.244Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "304d1c42-79d1-4e60-ac43-6ee345d719c8",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "raghu-fast"
+          ],
+          "branch": "raghu-fast",
+          "canonicalBranch": "raghu-fast",
+          "createdAt": "2026-12-02T08:12:48.099Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "awaiting_approval",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ashok-dec (copy)",
+          "updatedAt": "2026-12-02T09:07:05.978Z",
+          "workId": "raghu-fast",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "304d1c42-79d1-4e60-ac43-6ee345d719c8",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-001"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "304d1c42-79d1-4e60-ac43-6ee345d719c8",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "raghu-fast",
+              "branch": "raghu-fast"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-02T09:07:05.244Z"
+          }
+        },
+        "createdAt": "2026-12-02T09:07:05.248Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -13154,6 +13293,54 @@
       "authorityGroup": "engineering-reviewers",
       "identityAssurance": "configured-local",
       "at": "2026-12-02T08:50:09.274Z"
+    }
+  ],
+  "upstreamIssues": [
+    {
+      "id": "UPI-001",
+      "phase": "implementation",
+      "raisedIn": {
+        "phase": "release",
+        "status": "awaiting_approval",
+        "generation": 1
+      },
+      "about": "RAGHU-FAST:AC-003",
+      "problem": "The Release report marks RAGHU-FAST:AC-003 missing, and Implementation's approvers decide the gap. Raised from the decision list.",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 3,
+      "producerArtifacts": [
+        {
+          "path": ".nvmrc",
+          "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+        },
+        {
+          "path": "singularity/work-items/raghu-fast/artifacts/implementation/implementation-summary.md",
+          "sha256": "e8f9be43fc67a199cda3caed74e56ee3c9ac40755ac3bfeb37fc95f84825b6c0"
+        },
+        {
+          "path": "src/App.jsx",
+          "sha256": "3862e407d2e53d72fcc0431fbc16c8457c5cd6c561afbda0a7e0081c8dc30a9c"
+        },
+        {
+          "path": "src/App.test.jsx",
+          "sha256": "04bd00fe3692c2bde9d7250ad86087e33b042a02ddbf439d29cf51ca98542993"
+        },
+        {
+          "path": "src/components/Display.jsx",
+          "sha256": "e9af0b234180081c86a747d7e4f4f03fa69699719992afdcc4b10843f3f9fcc6"
+        },
+        {
+          "path": "src/components/StandardKeypad.jsx",
+          "sha256": "21dabdab3198174fc8124bbb6aa9def7eb3f619e34c573b3c8a8c04256127a7e"
+        }
+      ],
+      "source": null,
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "qa",
+      "at": "2026-12-02T09:07:05.978Z"
     }
   ]
 }

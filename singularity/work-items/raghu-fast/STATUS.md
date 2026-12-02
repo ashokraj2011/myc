@@ -22,6 +22,7 @@
 
 ## Recent history
 
+- 2026-12-02T09:07:05.978Z — **upstream_issue_raised** (release) by ashokraj2011 · agent qa: UPI-001 against implementation (RAGHU-FAST:AC-003): The Release report marks RAGHU-FAST:AC-003 missing, and Implementation's approvers decide the gap. Raised from the decision list.
 - 2026-12-02T09:01:31.459Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-02T09:01:05.384Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-02T08:58:42.229Z — **phase_self_approved** (verification) by ashokraj2011 · agent qa: threshold reached; advanced to release
@@ -36,4 +37,3 @@
 - 2026-12-02T08:50:09.274Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: a sign-off with no screenshot for RAGHU-FAST:AC-001 slot screen, given with the approval of implementation. Accepted without a screenshot with the approval of Implementation v3: the plan names no screenshot for it, and none of this version was taken here.
 - 2026-12-02T08:43:57.204Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 6 artifacts
 - 2026-12-02T08:43:57.203Z — **work_interval_reconciled** (implementation) by system: aligned; 2 changed path(s)
-- 2026-12-02T08:43:31.366Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 89f39d343adfca021053ec42a7c3a71ccdccb8c20acdcdbaabfe72582c3ff3f2
