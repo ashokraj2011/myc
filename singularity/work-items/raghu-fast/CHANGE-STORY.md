@@ -1,4 +1,4 @@
-<!-- singularity-flow:change-story {"summary":"4 files and 3 functions changed, 3 tests; SFlow's run: 34 passed.","steps":["implementation@2"]} -->
+<!-- singularity-flow:change-story {"summary":"4 files and 3 functions changed, 4 tests; SFlow's run: 35 passed.","steps":["implementation@3"]} -->
 # What this change does: raghu-fast, "ashok-dec (copy)"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
@@ -53,10 +53,11 @@ Removed: nothing.
 **Edited** `src/App.test.jsx` (covers `RAGHU-FAST:AC-001`, `RAGHU-FAST:AC-002`, `RAGHU-FAST:REQ-003`)
 
 - New test "converts the displayed decimal value 2 to binary 10", covers `RAGHU-FAST:AC-001`
+- New test "uses 10 as the expression base after binary conversion", covers `RAGHU-FAST:AC-001`
 - New test "converts zero to zero", covers `RAGHU-FAST:REQ-003`
 - New test "preserves unsupported negative, non-integer, and empty displays", covers `RAGHU-FAST:AC-002`
 
-SFlow ran them on the delivered code (Implementation version 2): 34 passed.
+SFlow ran them on the delivered code (Implementation version 3): 35 passed.
 
 Visual evidence:
 
@@ -68,11 +69,11 @@ Visual evidence:
 
 ## Flags to review
 
-- Implementation version 2: changed tests do not contain required traceability tags: @ac:RAGHU-FAST:AC-001, @ac:RAGHU-FAST:AC-002, @ac:RAGHU-FAST:AC-003
-- Implementation version 2: RAGHU-FAST:AC-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 2: RAGHU-FAST:AC-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 2: RAGHU-FAST:REQ-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
-- Implementation version 2: planned product source does not contain required clause comments: @clause:RAGHU-FAST:AC-001 in src/App.jsx or src/components/StandardKeypad.jsx; @clause:RAGHU-FAST:AC-002 in src/App.jsx; @clause:RAGHU-FAST:REQ-003 in src/App.jsx
-- Implementation version 2: Planned delivery is incomplete: RAGHU-FAST:AC-001 (test paths/bindings: src/App.test.jsx); RAGHU-FAST:AC-002 (test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue).
+- Implementation version 3: changed tests do not contain required traceability tags: @ac:RAGHU-FAST:AC-002, @ac:RAGHU-FAST:AC-003
+- Implementation version 3: RAGHU-FAST:AC-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
+- Implementation version 3: RAGHU-FAST:AC-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
+- Implementation version 3: RAGHU-FAST:REQ-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)
+- Implementation version 3: planned product source does not contain required clause comments: @clause:RAGHU-FAST:AC-001 in src/App.jsx or src/components/StandardKeypad.jsx; @clause:RAGHU-FAST:AC-002 in src/App.jsx; @clause:RAGHU-FAST:REQ-003 in src/App.jsx
+- Implementation version 3: Planned delivery is incomplete: RAGHU-FAST:AC-002 (test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue).
 - Specification version 1: Review row 5 asks a material source question. Reviewer, before retaining: if a pinned clarification already answers it and the published artifact follows that answer, change this row to covered. Author, once the review is retained: get the question answered in this step's clarification, then publish a corrected successor; if the review itself is wrong, ask for a fresh review of the same generation
 - Specification version 1: Reviewer finding 'missing-pinned-supporting-materials': The Story at story:23 says, "Supporting documents were not copied. Attach needed documents and images to this new Story." The pinned packet supplies no such materials, and the specification's Sources section confirms none were supplied. Without them, the specification could satisfy its current binary-conversion clauses while omitting requirem

@@ -124,7 +124,9 @@ export default function App() {
     }
 
     try {
-      setResult(BigInt(value).toString(2));
+      const binary = BigInt(value).toString(2);
+      setExpression(binary);
+      setResult(binary);
       setLastEvaluated(true);
     } catch {
       setBinaryMessage('Invalid binary input');

@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "raghu-fast",
+  "phase": "implementation",
+  "generation": 3,
+  "generationIntentId": "51a435d9-f962-4b01-bd42-e9b4751a4147",
+  "changeSet": {
+    "path": "singularity/work-items/raghu-fast/context/code-delivery/implementation-gen3-changes.json",
+    "digest": "sha256:b0b3664f9a3f5c10fe6b56c10483fbd5441183414f28f87dd24e544fc15be14e",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/Display.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:ad48ab751c3f34889d7869994a1985f0f635b43640266d9e50bc9c10beadfe48",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:99d828ca769ed32641112acad930e740a6edcca05478c7ee190edb9830ae2ec4",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "RAGHU-FAST:AC-001",
+      "RAGHU-FAST:AC-002",
+      "RAGHU-FAST:AC-003"
+    ],
+    "bound": [
+      "RAGHU-FAST:AC-001"
+    ],
+    "missing": [
+      "RAGHU-FAST:AC-002",
+      "RAGHU-FAST:AC-003"
+    ],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "uses 10 as the expression base after binary conversion"
+        },
+        "logicalTestId": "sha256:b343c8efd9ca83cb4f9f49561b675a98c067b4815957b053e0cb1d9b3b26f956",
+        "declarationSha256": "sha256:62c179c7258ab5f29d233f8adc496976343bc1b024f115279f6f7507b38623f5",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 46,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 117,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 121,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "RAGHU-FAST:AC-003",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png",
+            "state": "present",
+            "sha256": "e4032a6c08c760925a5430c24786a46c320be0276b10015fc860ed055d90de21"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-004",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "singularity/work-items/raghu-fast/evidence/binary-conversion-2-to-10.png",
+            "state": "present",
+            "sha256": "e4032a6c08c760925a5430c24786a46c320be0276b10015fc860ed055d90de21"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "RAGHU-FAST:AC-001",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 127,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:AC-002",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 127,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-001",
+        "explanation": {
+          "text": "rationale: use the evaluated display or direct entered integer.",
+          "path": "src/App.jsx",
+          "line": 117
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 127,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-002",
+        "explanation": {
+          "text": "rationale: preserve unsupported display and report separately.",
+          "path": "src/App.jsx",
+          "line": 121
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 127,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAGHU-FAST:REQ-003",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 127,
+                "beforeLines": 1,
+                "afterStart": 127,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:beebdf0f806711f27b07fd75c748779d0a6bedb2e7cba541b65cc8522cde9272"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-missing",
+      "message": "changed tests do not contain required traceability tags: @ac:RAGHU-FAST:AC-002, @ac:RAGHU-FAST:AC-003"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAGHU-FAST:AC-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAGHU-FAST:AC-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAGHU-FAST:REQ-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.source-clause-tag-missing",
+      "message": "planned product source does not contain required clause comments: @clause:RAGHU-FAST:AC-001 in src/App.jsx or src/components/StandardKeypad.jsx; @clause:RAGHU-FAST:AC-002 in src/App.jsx; @clause:RAGHU-FAST:REQ-003 in src/App.jsx"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: RAGHU-FAST:AC-002 (test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:6334ef1e6b7ef96acdb4ee47c6ea8a7781238d86a0e5413f2ae6c2d40e6f3142",
+    "codeTreeSha256": "sha256:058281795e07463a1c2c3a7d0a6434b3d32ec2dce53e1d9d9fbaba1f51b0e9ce",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-02T08:40:46.297Z"
+}

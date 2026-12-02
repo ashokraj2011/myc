@@ -4,9 +4,9 @@
 
 - **Story:** raghu-fast
 - **Phase:** implementation
-- **Baseline:** `4b9b62d8d72edca47352b3767486eca4e188aeec`
-- **Explanation digest:** `sha256:4716e0cef8b8e41a8522e243164ec672ee6e63b0226b53ad36857ea5cb9fa2a2`
-- **Change units:** 7 total (0 explained, 7 unexplained; 34 SFlow internal files hidden)
+- **Baseline:** `cbd458ea778a482fd7ecb714cb866c9721633924`
+- **Explanation digest:** `sha256:2d7b4b7f73ff49f4bf6e6797f55b5f3c08356b69c386a22cd8a18ab4bcc851a3`
+- **Change units:** 2 total (0 explained, 2 unexplained; 32 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,23 +20,8 @@
 
 ## Changed Units
 
-### `H-001` — `src/App.jsx` (modified, L16–22)
+### `H-001` — `src/App.jsx` (modified, L124–132)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.jsx` (modified, L114–133)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-003` — `src/App.jsx` (modified, L264–270)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-004` — `src/App.jsx` (modified, L292–298)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-005` — `src/App.test.jsx` (modified, L51–78)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-006` — `src/components/Display.jsx` (modified, L5–11)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-007` — `src/components/Display.jsx` (modified, L93–103)
+### `H-002` — `src/App.test.jsx` (modified, L42–57)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

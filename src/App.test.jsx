@@ -42,6 +42,16 @@ describe('App functional regression (all modes/features unchanged)', () => {
     expect(getResultText(container)).toBe('10');
   });
 
+  // @ac:RAGHU-FAST:AC-001
+  it('uses 10 as the expression base after binary conversion', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await clickButton(container, '2');
+    await clickButton(container, 'BIN');
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('11');
+  });
+
   // @clause:RAGHU-FAST:REQ-003 rationale
   it('converts zero to zero', async () => {
     const { container } = render(<App />);
