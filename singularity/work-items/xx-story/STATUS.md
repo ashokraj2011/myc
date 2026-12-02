@@ -12,12 +12,13 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-02T16:37:56.546Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-02T16:37:32.295Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-02T16:36:25.650Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence
 - 2026-12-02T16:36:25.650Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
@@ -32,4 +33,3 @@
 - 2026-12-02T16:29:22.137Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-02T16:29:11.731Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 0e4a9fe04fc66a84ff2ec1c01634793423fb21ad3b932a69bb342a659edefaa4
 - 2026-12-02T16:28:32.536Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-02T16:25:18.158Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
