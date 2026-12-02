@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-02T16:28:32.477Z",
+  "claims": {
+    "XX-STORY:AC-001": {
+      "expectedPaths": [
+        "singularity/work-items/xx-story/evidence/binary-conversion-2.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "`npm test` passes and the screenshot shows the displayed result 2 converted to 10."
+    },
+    "XX-STORY:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx",
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Pressing the Standard keypad's conversion button presents the binary representation of the last displayed result without replacing its decimal calculation state."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "XX-STORY:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "binary-result-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Standard calculator display showing 10 after converting 2"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "conversion-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "xx-story",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "singularity/work-items/xx-story/artifacts/planning/plan.md",
+    "sha256": "03b50256accc7c53849af7a0560a733184f6a35ed4575b80c65c88d41b67e3b1",
+    "bytes": 13166
+  }
+}
