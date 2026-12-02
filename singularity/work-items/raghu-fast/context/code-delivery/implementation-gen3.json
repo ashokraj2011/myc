@@ -72,7 +72,13 @@
       {
         "clauseId": "RAGHU-FAST:AC-001",
         "testSource": "src/App.test.jsx",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -370,12 +376,20 @@
       "message": "Planned delivery is incomplete: RAGHU-FAST:AC-002 (test paths/bindings: src/App.test.jsx). Flagged for review (Story gate mode: Flag & continue)."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-node-tests",
+      "attemptId": "TA-b7983a7f6a82eeacb907",
+      "receiptPath": "singularity/work-items/raghu-fast/context/code-delivery/tests/attempts/implementation/TA-b7983a7f6a82eeacb907.json",
+      "receiptSha256": "eb08ef6b26376ee3e3e3e59b0317537e06f41cae193806ed89a24e46f3208ae1",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:6334ef1e6b7ef96acdb4ee47c6ea8a7781238d86a0e5413f2ae6c2d40e6f3142",
     "codeTreeSha256": "sha256:058281795e07463a1c2c3a7d0a6434b3d32ec2dce53e1d9d9fbaba1f51b0e9ce",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "e5a4262af01f3db463709e8e49af62a74cb4751b",
+    "generationTree": "c8fe6fa0ea96641b8cce1c77e1f95ad775a73d27"
   },
   "model": {
     "task": "code",
@@ -394,6 +408,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-02T08:40:46.297Z"
+  "status": "ready",
+  "capturedAt": "2026-12-02T08:40:46.297Z",
+  "validatedAt": "2026-12-02T08:43:57.110Z"
 }
