@@ -20,6 +20,7 @@
 
 ## Recent history
 
+- 2026-12-03T12:39:37.919Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: visual of docs/stories/rajappan/evidence/binary-2-result.png for RAJAPPAN:AC-002 slot bin-result-evidence satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-03T12:39:20.006Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of docs/stories/rajappan/evidence/visual-sign-offs/RAJAPPAN-AC-001-bin-result-screen-a34544d5eb3b0327.png for RAJAPPAN:AC-001 slot bin-result-screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-03T11:52:23.259Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-03T11:46:04.343Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
