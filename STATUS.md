@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **verification**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -17,11 +17,13 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
-| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via quality-reviewers; agent qa | **warning** |  |  |  |
+| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-03T15:15:50.392Z — **phase_self_approved** (verification) by ashokraj2011 · agent qa: threshold reached; advanced to release
 - 2026-12-03T15:08:26.696Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-03T15:08:18.815Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
 - 2026-12-03T15:05:31.381Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
@@ -36,4 +38,3 @@
 - 2026-12-03T15:02:45.829Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f32c6c50bd5a947034c8ddf3bf56d371022784efa997099cad91300e33c47ede
 - 2026-12-03T15:00:48.558Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 2
 - 2026-12-03T15:00:07.064Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 2: instructions 2, 3, 4.
-- 2026-12-03T12:52:15.404Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 2: instruction 1.
