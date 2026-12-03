@@ -56,7 +56,7 @@ Removed: nothing.
 - New test "shows a clear validation state for empty or unsupported binary conversion", covers `RAJAPPAN:AC-002`
 - New test "shows a clear validation state for a non-empty unsupported value", covers `RAJAPPAN:AC-002`
 
-SFlow ran them on the delivered code (Implementation version 2): 36 passed.
+SFlow ran them on the delivered code (Verification version 1): 36 passed.
 
 Visual evidence:
 
