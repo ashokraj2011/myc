@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-03T00:31:51.125Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (requested-change) on the person's yes (decisions-card)
 - 2026-12-02T23:40:50.769Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-02T23:17:24.169Z — **decision_settled** (specification) by ashokraj2011: STL-001 (story-selection) settled by SFlow: Opened state-story: the only Story whose branch, feature/state-story, is checked out where this session runs. Evidence: feature/state-story is state-story's own branch, recorded in its Story record (.sflow-state/workflow.json on feature/state-story); no other Story records a branch checked out where this session runs (the session's checkout)
 - 2026-12-02T23:01:04.815Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch feature/state-story
