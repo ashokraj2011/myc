@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 2,
+  "reportSha256": "f32c6c50bd5a947034c8ddf3bf56d371022784efa997099cad91300e33c47ede",
+  "lifecycleEventId": "fd0489f0-8ebb-498f-b590-5386caeb07c0",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "rajappan",
+      "phase": "implementation",
+      "generation": 2,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "acd4ff6dfb2a40a7ab546c36549375bf8c46c72498c6db071b77fa4451896501"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "a33ac1008ee6e93e0833fd7aa742579f4de41434fe299adeb8e9a533e29cf2cc"
+        },
+        {
+          "id": "code:src:components:ScientificKeypad.jsx",
+          "path": "src/components/ScientificKeypad.jsx",
+          "textSha256": "56faedf7e5a63ada3e2e4edd3dee1a015cf9b0ab46631570610b677a337795cc"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "9c7f9467794c374c172cbe08d81a28ee6c075affe34cd64b4df9cf05ae13f06b"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:docs:stories:rajappan:evidence:binary-2-result.png",
+          "path": "docs/stories/rajappan/evidence/binary-2-result.png",
+          "originalSha256": "2a9c7f5bc8000ea0ee613fbce2d2077ccb8bd82d3404874c6de1b23146462832",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/rajappan/implementation/implementation-summary.md",
+        "sha256": "8d5b61bf11d6d46f29d81bb54d6d59f5e8993d77ab34a0026c4c3d579d33369d"
+      },
+      "plan": {
+        "path": "docs/stories/rajappan/planning/plan.md",
+        "sha256": "bc2365996752532c12504b31dff30b5f72f62d5bea3df1f11eb5e9e356b73e0f"
+      },
+      "evidenceSha256": "8a0caaa5be8a0c39a9346f4c9d90647a50932281ee3769699765677627aea7d6"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:ScientificKeypad.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:docs:stories:rajappan:evidence:binary-2-result.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:docs:stories:rajappan:evidence:binary-2-result.png",
+        "method": "image-tool",
+        "locator": "Full image",
+        "observations": "Calculator screenshot shows source expression 2, displayed result 10, and the BIN control."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 99,
+            "quote": "const binaryValue = decimalValue.toString(2);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 50,
+            "quote": "          BIN"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 31,
+            "quote": "  it('converts the current value 2 to binary 10', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAJAPPAN:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 88,
+            "quote": "      setResult('Invalid for binary');"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 62,
+            "quote": "  it('shows a clear validation state for empty or unsupported binary conversion', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 71,
+            "quote": "  it('shows a clear validation state for a non-empty unsupported value', async () => {"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:docs:stories:rajappan:evidence:binary-2-result.png",
+            "attestation": "Viewed the full screenshot; it shows expression 2, result 10 and the visible BIN control."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 50,
+            "quote": "          BIN"
+          },
+          {
+            "sourceId": "code:src:components:ScientificKeypad.jsx",
+            "line": 8,
+            "quote": "  const { onDigit, onOperator, onBinary, soundEnabled } = props;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 55,
+            "quote": "  it('shows BIN in scientific mode', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 76,
+            "quote": "  const handleBinary = useCallback(() => {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 101,
+            "quote": "    setResult(binaryValue);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 31,
+            "quote": "  it('converts the current value 2 to binary 10', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 44,
+            "quote": "  it('converts an evaluated zero to binary zero', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 83,
+            "quote": "    if (displayedValue === null) {"
+          },
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 91,
+            "quote": "    if (!Number.isInteger(decimalValue) || decimalValue < 0) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 62,
+            "quote": "  it('shows a clear validation state for empty or unsupported binary conversion', async () => {"
+          },
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 71,
+            "quote": "  it('shows a clear validation state for a non-empty unsupported value', async () => {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "sourceId": "code:.nvmrc",
+        "assessment": "supporting",
+        "note": "The implementation summary identifies this as lifecycle-created Node-version pinning for the test run, not product behavior."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-03T15:02:45.829Z",
+  "recordSha256": "678af0045cbdf2503c7a0d8ebbc035cd68d6df39ad555a87807c8e42d8c174fa"
+}
