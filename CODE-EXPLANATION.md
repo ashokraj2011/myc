@@ -4,9 +4,9 @@
 
 - **Story:** rajappan
 - **Phase:** implementation
-- **Baseline:** `947fb3dc75c37c8c09a28fcfd3621d810dcba50f`
-- **Explanation digest:** `sha256:c03a5fe323276d5b6431c86741a915d8799f538d67ab42827fa4cdfb526336b5`
-- **Change units:** 7 total (0 explained, 7 unexplained; 3 SFlow internal files hidden)
+- **Baseline:** `5aeb572981c52afee8bfe6db860d837edf33f60c`
+- **Explanation digest:** `sha256:9be1a52f04a75d7180febc1c1c3429e6512a875f04dac5694561149d8bfc48a3`
+- **Change units:** 10 total (0 explained, 10 unexplained; 4 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,23 +20,32 @@
 
 ## Changed Units
 
-### `O-001` — `.nvmrc` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-001` — `src/App.jsx` (modified, L112–147)
+### `H-001` — `src/App.jsx` (modified, L69–88)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.jsx` (modified, L291–297)
+### `H-002` — `src/App.jsx` (modified, L118–127)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/App.jsx` (modified, L318–324)
+### `H-003` — `src/App.jsx` (modified, L129–135)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-004` — `src/App.test.jsx` (modified, L28–54)
+### `H-004` — `src/App.jsx` (modified, L144–149)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-005` — `src/components/StandardKeypad.jsx` (modified, L11–17)
+### `H-005` — `src/App.test.jsx` (modified, L20–31)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-006` — `src/components/StandardKeypad.jsx` (modified, L48–59)
+### `H-006` — `src/App.test.jsx` (modified, L44–73)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-007` — `src/App.test.jsx` (modified, L79–96)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-008` — `src/components/ScientificKeypad.jsx` (modified, L4–11)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-009` — `src/components/ScientificKeypad.jsx` (modified, L123–129)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-010` — `src/components/StandardKeypad.jsx` (modified, L19–25)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
