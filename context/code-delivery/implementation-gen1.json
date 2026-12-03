@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "rajappan",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "32235b1b-a50a-4455-931f-2eac25f10081",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:2fa399a78de4abd9ea93d88547b049a700e8661812c06feb58cd2ed10dd9c18e",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:ab3f3441655f5ed6495814251ed5a8395468bdaea2b06f8651c638d9d598e892",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:150d318ef39f5525a915b9689baf607aaeb3aa56ef742cd2028cbd179202ce20",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:20f705839587335894dd84bef2090c6fc0ea7545fa3446654f2f655d9d194125",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "RAJAPPAN:AC-001",
+      "RAJAPPAN:AC-002"
+    ],
+    "bound": [
+      "RAJAPPAN:AC-001",
+      "RAJAPPAN:AC-002"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "RAJAPPAN:AC-002",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "converts the current value 2 to binary 10"
+        },
+        "logicalTestId": "sha256:95bc5da3922916567e99bde7a3041b4f133c95cfd38e27f4c37b3f305bff12c7",
+        "declarationSha256": "sha256:0b3949a78e3dc4f71c62be83592d1ea220565e9d108ee3da0344c677a4c036aa",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 32,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "RAJAPPAN:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "App functional regression (all modes/features unchanged)"
+          ],
+          "name": "shows a clear validation state for empty or unsupported binary conversion"
+        },
+        "logicalTestId": "sha256:01c6257678405961a21a2b1530cd54e91945366394251ae517b83f702f3abcc9",
+        "declarationSha256": "sha256:036aa9e2c38633d432853277040047059777558f40310f083d41f8a95b450b23",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getResultText",
+            "render"
+          ]
+        },
+        "line": 44,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-001",
+        "expectedPaths": [
+          "src/components/ScientificKeypad.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "RAJAPPAN:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 115,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "RAJAPPAN:AC-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/rajappan/evidence/binary-2-result.png",
+            "state": "present",
+            "sha256": "70db19416247129d079298cf9ad2c61f5c40fe4155b5ea40390e3b5b46aa2656"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 30
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 294,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 321,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 49,
+                "beforeLines": 0,
+                "afterStart": 51,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-001",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 49,
+                "beforeLines": 0,
+                "afterStart": 51,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-002",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 30
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 294,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 321,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 49,
+                "beforeLines": 0,
+                "afterStart": 51,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-003",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 114,
+                "beforeLines": 0,
+                "afterStart": 115,
+                "afterLines": 30
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 294,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 321,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 49,
+                "beforeLines": 0,
+                "afterStart": 51,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:74d4f977d6afafa69a648e5fdb4d8804d2fc499b859dd62f9e1a45157f95629f"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAJAPPAN:AC-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAJAPPAN:REQ-001 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAJAPPAN:REQ-002 needs an explanation of how the change meets it, after its @clause tag in src/App.jsx:115 (10 to 300 characters)",
+      "path": "src/App.jsx"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "RAJAPPAN:REQ-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.source-clause-tag-missing",
+      "message": "planned product source does not contain required clause comments: @clause:RAJAPPAN:AC-001 in src/App.jsx or src/components/StandardKeypad.jsx; @clause:RAJAPPAN:REQ-001 in src/components/ScientificKeypad.jsx or src/components/StandardKeypad.jsx; @clause:RAJAPPAN:REQ-003 in src/App.jsx or src/components/StandardKeypad.jsx"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: RAJAPPAN:REQ-001 (source paths: src/components/ScientificKeypad.jsx). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:3442bf0de8db944fce326cc2afe7acbdced38e4116851937dc02f23bd1701c7b",
+    "codeTreeSha256": "sha256:4b5f4787d07f35bf963fa7b1260499d0ace5ff8e322f44366b6c591c127dcaa9",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-03T11:52:23.117Z"
+}
