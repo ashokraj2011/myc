@@ -2881,7 +2881,20 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/planning/plan.md",
+        "fingerprint": "sha256:a3bd782083717b123e358273b4265c3cfd8f69ed32b251464f4b5fb5d8b1f87c",
+        "bytes": 6334
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-planning-gen1.json",
+        "sha256": "37943d4479a7e322369802cc364cba70d4f902550628e93a8156b07789162642",
+        "renderedSha256": "48d3efc15a84618a2aa20be57c7de913e1fbddc86ebab277635d001a71342ecb",
+        "mode": "enforce"
+      }
     },
     "implementation": {
       "id": "implementation",
@@ -3512,6 +3525,14 @@
         "noSignatureRequired": true
       },
       "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
+    },
+    {
+      "at": "2026-12-03T02:21:32.040Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "blocker_risk_decided",
+      "phase": null,
+      "detail": "BLK-RISK-001 (BLK-901ad8360648): INTENT_AMENDMENT_DRAFT_EMPTY accepted as risk until 2027-01-01 (not passed). am ok eith it go ahead k"
     }
   ],
   "measurement": {
@@ -4918,6 +4939,150 @@
         },
         "createdAt": "2026-12-03T01:58:58.254Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "4dfcf227-27e6-47a3-82db-0e0e02e94fd3",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "state-story",
+          "branch": "feature/state-story"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "blocker-risk",
+          "reviewPacketSha256": null,
+          "record": "BLK-RISK-001",
+          "blockerId": "BLK-901ad8360648",
+          "code": "INTENT_AMENDMENT_DRAFT_EMPTY",
+          "revoked": false
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-03T02:21:31.197Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "4dfcf227-27e6-47a3-82db-0e0e02e94fd3",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "state-story"
+          ],
+          "branch": "feature/state-story",
+          "canonicalBranch": "feature/state-story",
+          "createdAt": "2026-12-02T23:01:04.815Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "state-story",
+          "updatedAt": "2026-12-03T02:21:32.040Z",
+          "workId": "state-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "4dfcf227-27e6-47a3-82db-0e0e02e94fd3",
+          "lifecyclePayload": {
+            "decision": "blocker-risk",
+            "reviewPacketSha256": null,
+            "record": "BLK-RISK-001",
+            "blockerId": "BLK-901ad8360648",
+            "code": "INTENT_AMENDMENT_DRAFT_EMPTY",
+            "revoked": false
+          },
+          "templateSha256": "8ac870c047c0155d5ca4ca7391a11acb7310b52aae746d66f40e1d77ecdb14ec",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "4dfcf227-27e6-47a3-82db-0e0e02e94fd3",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "state-story",
+              "branch": "feature/state-story"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "blocker-risk",
+              "reviewPacketSha256": null,
+              "record": "BLK-RISK-001",
+              "blockerId": "BLK-901ad8360648",
+              "code": "INTENT_AMENDMENT_DRAFT_EMPTY",
+              "revoked": false
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-03T02:21:31.197Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/state-story",
+            "parent": "81631b8127832152eebb8c393e31bb89d2957398"
+          }
+        },
+        "createdAt": "2026-12-03T02:21:31.202Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5080,6 +5245,50 @@
       ],
       "blockedCode": null,
       "recordSha256": "aae59c306e695414c966812f7ebcfaec7ced25be28e363e0a8b98bc128408b92"
+    },
+    "WT-66d3403fc5059aaf9c930324654bb1308381af77641c953d680ba023f8f6ef39": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "state-story",
+      "phaseId": "planning",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "796384e953cb5c4f19c581b8055101517faa200ac5d49c622e0e0d640ba4618f",
+      "id": "WT-66d3403fc5059aaf9c930324654bb1308381af77641c953d680ba023f8f6ef39",
+      "inputSha256": "d166b12ee57545b442ac9c68852b943ac934e4d0a4bcfc23c3354cd693caccef",
+      "revision": 24,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [
+        "d22e3282a6b6c2ffadc74036ed92c596a978d15f334ee11da077e44a72c5f70c",
+        "d24aa33859bf4766be2522be71e2055f621c5d443983f1cfcd807d1c893db694",
+        "68c8f18fa3e7e66d818926a39e81eb0c172f5fea3c7080e2fd3cd5cbed5043f1",
+        "02a375999b9d304c7e5233595b9d9d956b0f47a504e0787ef17ee5982f5032f2",
+        "8fc0c59044659696ec80a976aa0dc23aedc3d26029c622e562ca0ef2a876e6f1"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "d166b12ee57545b442ac9c68852b943ac934e4d0a4bcfc23c3354cd693caccef",
+          "fingerprint": "48d3efc15a84618a2aa20be57c7de913e1fbddc86ebab277635d001a71342ecb"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "d166b12ee57545b442ac9c68852b943ac934e4d0a4bcfc23c3354cd693caccef",
+          "fingerprint": "45b9fab9474243af0165130f1b3ae4ba5fc1cad48011957d8375273aa6bc61d3"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "d166b12ee57545b442ac9c68852b943ac934e4d0a4bcfc23c3354cd693caccef",
+          "fingerprint": "d166b12ee57545b442ac9c68852b943ac934e4d0a4bcfc23c3354cd693caccef"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "27077801abc5891bef3281183bea8af4c3c8060eb8113e85ad62bbdc256c7d18"
     }
   },
   "scopeDispositions": [
@@ -5115,6 +5324,24 @@
       "reason": "typed",
       "surface": "card",
       "at": "2026-12-03T00:31:56.730Z"
+    },
+    {
+      "id": "ADV-002",
+      "kind": "active-blocker",
+      "subject": null,
+      "phase": "planning",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "accept-blocker-risk",
+        "outcome": "accept"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "at": "2026-12-03T02:21:32.041Z"
     }
   ],
   "askedFor": [
@@ -5175,6 +5402,23 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:ef6352013346a8e30737bf7028e5a71f679ba95c63dafa770305ce5cd8335ce4"
+    }
+  ],
+  "blockerRiskDecisions": [
+    {
+      "id": "BLK-RISK-001",
+      "blockerId": "BLK-901ad8360648",
+      "phase": "-",
+      "generation": null,
+      "code": "INTENT_AMENDMENT_DRAFT_EMPTY",
+      "message": "Nothing to draft: no convergence finding was dispositioned update-intent, no closed Story's clause was adopted into state-story (--adopt CLAUSE-ID, or spec drift decide --adopt --story state-story), and no --clause was named.",
+      "reason": "am ok eith it go ahead k",
+      "expires": "2027-01-01",
+      "actor": "ashokraj2011",
+      "authorityGroup": null,
+      "identityAssurance": "configured-local",
+      "status": "accepted-risk",
+      "at": "2026-12-03T02:21:32.040Z"
     }
   ]
 }
