@@ -10,7 +10,7 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-03T03:06:53.068Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-03T03:06:03.247Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b565b92c2b46fbf56ac07b157a72feaea3b1a6aafa30cd41170a55eea5391142
 - 2026-12-03T03:03:35.678Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-03T03:02:56.447Z — **asked_for_recorded** (planning) by ashokraj2011 · agent architect: What the person asked for in planning generation 1: instruction 1.
