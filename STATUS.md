@@ -5,19 +5,21 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **planning**
+- Current phase: **implementation**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
-| 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **in_progress** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-03T03:06:58.597Z — **work_interval_started** (implementation) by system: baseline a6dc9b740cc3 at 180062dbbe4a
+- 2026-12-03T03:06:58.567Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
 - 2026-12-03T03:06:53.068Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-03T03:06:03.247Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b565b92c2b46fbf56ac07b157a72feaea3b1a6aafa30cd41170a55eea5391142
 - 2026-12-03T03:03:35.678Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
@@ -31,5 +33,3 @@
 - 2026-12-03T00:31:56.730Z — **scope_decided** (specification) by ashokraj2011 · agent product-owner: SRI-0e661187eaf1 is included (STATE-STORY:REQ-001). Reason: Covered by the linked specification clause(s) for this Story.
 - 2026-12-03T00:31:51.125Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (requested-change) on the person's yes (decisions-card)
 - 2026-12-02T23:40:50.769Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-02T23:17:24.169Z — **decision_settled** (specification) by ashokraj2011: STL-001 (story-selection) settled by SFlow: Opened state-story: the only Story whose branch, feature/state-story, is checked out where this session runs. Evidence: feature/state-story is state-story's own branch, recorded in its Story record (.sflow-state/workflow.json on feature/state-story); no other Story records a branch checked out where this session runs (the session's checkout)
-- 2026-12-02T23:01:04.815Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch feature/state-story
