@@ -5,7 +5,7 @@
 - **Story:** rajappan
 - **Phase:** implementation
 - **Baseline:** `5aeb572981c52afee8bfe6db860d837edf33f60c`
-- **Explanation digest:** `sha256:9be1a52f04a75d7180febc1c1c3429e6512a875f04dac5694561149d8bfc48a3`
+- **Explanation digest:** `sha256:1c9c9b06f1501fb4f49e294a3a507889aa553091f58cd6150f7671334ff8a88e`
 - **Change units:** 10 total (0 explained, 10 unexplained; 4 SFlow internal files hidden)
 
 ## Evidence Availability
@@ -13,7 +13,7 @@
 | Dimension | Status | Detail |
 | --- | --- | --- |
 | Diff | available | — |
-| Structure | unavailable | cache-miss |
+| Structure | partial | some-hunks-have-no-declaration-line-overlap |
 | Cause | unavailable | hunk-cause-authority-unavailable |
 | Impact | unavailable | repository-impact-not-projected |
 | Proof | unavailable | candidate-bound-hunk-proof-not-projected |
@@ -34,6 +34,7 @@
 
 ### `H-005` — `src/App.test.jsx` (modified, L20–31)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+- **Declarations:** `getExpressionText:23`
 
 ### `H-006` — `src/App.test.jsx` (modified, L44–73)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
@@ -43,6 +44,7 @@
 
 ### `H-008` — `src/components/ScientificKeypad.jsx` (modified, L4–11)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+- **Declarations:** `ScientificKeypad:5`, `ScientificKeypad.handleFunc:10`
 
 ### `H-009` — `src/components/ScientificKeypad.jsx` (modified, L123–129)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
