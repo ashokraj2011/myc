@@ -2,15 +2,15 @@
 
 ## Agent brief
 
-The implementation adds a shared `BIN` keypad control and an App-level conversion handler that replaces the displayed current value with binary, or reports a clear validation state for empty or unsupported input. The implementation preserves existing arithmetic and mode behavior while adding focused Vitest coverage for the success and failure cases.
+Version 2 corrects the review findings while preserving the approved `BIN` behavior: converting the current displayed decimal value replaces the result with binary, including zero, while empty or unsupported input shows a validation message. The source expression remains visible as conversion context, and subsequent operators continue from the converted result.
 
 ## Changed components and decisions
 
-- `src/App.jsx` — Added `handleBinary` for current-display conversion and synchronized expression/result state after conversion. Tagged with `@clause:RAJAPPAN:REQ-002`.
-- `src/components/StandardKeypad.jsx` — Added the `BIN` button to the shared standard keypad. Tagged behavior is traced through `src/App.jsx` and `src/App.test.jsx`.
-- `src/components/ScientificKeypad.jsx` — Uses `StandardKeypad` unchanged, so the shared control is available without duplicating implementation.
-- `src/App.test.jsx` — Added success coverage for 2-to-10 and failure coverage for empty conversion. Tests are tagged `@ac:RAJAPPAN:AC-001` and `@ac:RAJAPPAN:AC-002`.
-- Evidence: `docs/stories/rajappan/evidence/binary-2-result.png` shows the running calculator display after converting `2` to `10`.
+- `src/App.jsx` — Handles conversion of the current value, including evaluated zero, keeps the source expression visible, and uses the converted result for subsequent operations. Tagged for `RAJAPPAN:REQ-002` and `RAJAPPAN:REQ-003`.
+- `src/components/StandardKeypad.jsx` — Provides the shared `BIN` button for standard and scientific modes. Tagged with `RAJAPPAN:REQ-001`.
+- `src/components/ScientificKeypad.jsx` — Explicitly forwards `onBinary` to `StandardKeypad` so the shared control is available in scientific mode.
+- `src/App.test.jsx` — Covers 2-to-10, scientific-mode button availability, evaluated zero, continued arithmetic from the converted result, and empty and non-empty unsupported input. Tests are tagged `@ac:RAJAPPAN:AC-001` and `@ac:RAJAPPAN:AC-002`.
+- Evidence: `docs/stories/rajappan/evidence/binary-2-result.png` shows the source expression `2`, resulting value `10`, and visible `BIN` button.
 
 ### Changes outside the plan
 
@@ -18,10 +18,10 @@ The implementation adds a shared `BIN` keypad control and an App-level conversio
 
 ## Tests and operational notes
 
-- `src/App.test.jsx` now includes `@ac:RAJAPPAN:AC-001` and `@ac:RAJAPPAN:AC-002` cases.
+- `src/App.test.jsx` includes `@ac:RAJAPPAN:AC-001` and `@ac:RAJAPPAN:AC-002` cases.
 - The retained npm test command is `npm test -- --reporter=json --outputFile=.sflow/results/node-tests.json`.
-- Node 22 Vitest run passed 33 tests across 9 suites, with 0 failures.
-- The loopback app run displayed `10` after entering `2` and pressing `BIN`; the full-page screenshot is retained at `docs/stories/rajappan/evidence/binary-2-result.png`.
+- `npm test -- src/App.test.jsx` passed all 22 tests when rerun with Node 26's `--localstorage-file` option; the first attempt failed before assertions because the host Node runtime did not expose `localStorage` by default.
+- A loopback app run entered `2`, evaluated it, pressed `BIN`, and captured the updated evidence image. The governed publication run still needs to provide this generation's required test result.
 
 <!-- singularity-flow:inputs:start -->
 

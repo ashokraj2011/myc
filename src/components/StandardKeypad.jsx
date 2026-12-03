@@ -19,6 +19,7 @@ export const StandardKeypad = ({
     fn(val);
   };
 
+  // @clause:RAJAPPAN:REQ-001 The shared keypad exposes the BIN control.
   return (
     <div className="w-full flex flex-col gap-2.5 sm:gap-3">
       {/* Memory Strip: slim row docked above the main keypad, mirroring

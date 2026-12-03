@@ -4,7 +4,8 @@ import { StandardKeypad } from './StandardKeypad';
 
 export const ScientificKeypad = (props) => {
   const [isSecond, setIsSecond] = useState(false);
-  const { onDigit, onOperator, soundEnabled } = props;
+  // @clause:RAJAPPAN:REQ-001 Forward BIN to the shared keypad in scientific mode.
+  const { onDigit, onOperator, onBinary, soundEnabled } = props;
 
   const handleFunc = (fnString) => {
     playSound('operator', soundEnabled);
@@ -122,7 +123,7 @@ export const ScientificKeypad = (props) => {
       </div>
 
       {/* Main Standard Keypad beneath */}
-      <StandardKeypad {...props} />
+      <StandardKeypad {...props} onBinary={onBinary} />
     </div>
   );
 };

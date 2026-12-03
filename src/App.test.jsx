@@ -20,6 +20,12 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+const getExpressionText = (container) => {
+  const display = container.querySelector('.calculator-display');
+  const lines = display.querySelectorAll('div.font-mono');
+  return lines[lines.length - 2].textContent;
+};
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003
@@ -38,12 +44,48 @@ describe('App functional regression (all modes/features unchanged)', () => {
     await clickButton(container, 'BIN');
 
     expect(getResultText(container)).toBe('10');
+    expect(getExpressionText(container)).toBe('2');
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('11');
+  });
+
+  // @ac:RAJAPPAN:AC-001
+  it('converts an evaluated zero to binary zero', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.keyboard('1-1{enter}');
+    await clickButton(container, 'BIN');
+
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:RAJAPPAN:AC-001
+  it('shows BIN in scientific mode', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'scientific');
+
+    expect(screen.getByRole('button', { name: 'BIN' })).toBeInTheDocument();
   });
 
   // @ac:RAJAPPAN:AC-002
   it('shows a clear validation state for empty or unsupported binary conversion', async () => {
     const { container } = render(<App />);
 
+    await clickButton(container, 'BIN');
+
+    expect(getResultText(container)).toBe('Invalid for binary');
+  });
+
+  // @ac:RAJAPPAN:AC-002
+  it('shows a clear validation state for a non-empty unsupported value', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '1');
+    await clickButton(container, '.');
+    await clickButton(container, '5');
     await clickButton(container, 'BIN');
 
     expect(getResultText(container)).toBe('Invalid for binary');

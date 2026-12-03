@@ -69,14 +69,20 @@ export default function App() {
 
   const handleOperator = useCallback(
     (op) => {
+      const currentValue =
+        lastEvaluated && result !== 'Error' && result !== 'Invalid for binary'
+          ? result
+          : expression;
       setLastEvaluated(false);
-      if (!expression && result && result !== '0' && result !== 'Error') {
+      if (currentValue) {
+        setExpression(currentValue + ' ' + op + ' ');
+      } else if (!expression && result && result !== '0' && result !== 'Error') {
         setExpression(result + ' ' + op + ' ');
       } else {
         setExpression((prev) => prev + ' ' + op + ' ');
       }
     },
-    [expression, result]
+    [expression, lastEvaluated, result]
   );
 
   const handleClear = useCallback(() => {
@@ -112,10 +118,10 @@ export default function App() {
     setExpression((prev) => prev + '%');
   }, [expression]);
 
-  // @clause:rajappan:REQ-002
+  // @clause:RAJAPPAN:REQ-002
   const handleBinary = useCallback(() => {
     const displayedValue =
-      lastEvaluated && result && result !== '0'
+      lastEvaluated && result
         ? result
         : /^\s*\d+\s*$/.test(expression)
           ? expression.trim()
@@ -123,6 +129,7 @@ export default function App() {
             ? result
             : null;
 
+    // @clause:RAJAPPAN:REQ-003 Unsupported or empty input must not yield a binary result.
     if (displayedValue === null) {
       setResult('Invalid for binary');
       setLastEvaluated(true);
@@ -137,7 +144,6 @@ export default function App() {
     }
 
     const binaryValue = decimalValue.toString(2);
-    setExpression(binaryValue);
     setResult(binaryValue);
     setLastEvaluated(true);
   }, [expression, lastEvaluated, result]);
