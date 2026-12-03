@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "phase": "specification",
+  "generation": 1,
+  "reportSha256": "fab21465dcad343e24dd2a483120c119982e8dc96337dd75174040d731e24d37",
+  "lifecycleEventId": "82480a85-98bf-4351-b6a3-517d32b9194b",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "specification",
+    "binding": {
+      "workId": "rajappan",
+      "phase": "specification",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": ".sflow-state/USER-STORY.md",
+          "textSha256": "073b5cd340f086530ed2909da32ac1589ea4442c688f91950fca4e00bda5e475",
+          "originalSha256": "0b9b61e18f720db1df125bd3bbf05cd5aabbd7d947c5f1456b57899b8cb636a3"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:current-phase",
+          "phase": "specification",
+          "generation": 1,
+          "path": "context/clarifications-specification-gen1.json",
+          "sha256": "c7fb83b6e29eb4919632fc88ba34ef1a94f2ed4fc4efd6d6dd28f2052346868c"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/rajappan/specification/spec.md",
+        "sha256": "3af5f4dcefeb956fb770d5bd36f03235183d3125f381c7691dcf6f127c283f80"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:current-phase"
+    ],
+    "rows": [
+      {
+        "id": "story-line-8-bin",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create binary conversion button in the calculator keyboard",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "RAJAPPAN:REQ-001"
+        ]
+      },
+      {
+        "id": "story-line-17-acceptance",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "npm tests and screenshot of binary value for 2 as 10",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "RAJAPPAN:AC-001",
+          "RAJAPPAN:AC-002"
+        ]
+      },
+      {
+        "id": "clarification-q002",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create binary conversion button in the calculator keyboard",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "RAJAPPAN:REQ-001"
+        ]
+      },
+      {
+        "id": "clarification-q001",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create binary conversion button in the calculator keyboard",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "RAJAPPAN:REQ-002"
+        ]
+      },
+      {
+        "id": "clarification-q003",
+        "sourceId": "story",
+        "line": 8,
+        "quote": "Create binary conversion button in the calculator keyboard",
+        "outcome": "covered",
+        "scenarioId": "S2",
+        "clauseIds": [
+          "RAJAPPAN:REQ-003"
+        ]
+      },
+      {
+        "id": "clarification-q004",
+        "sourceId": "story",
+        "line": 17,
+        "quote": "npm tests and screenshot of binary value for 2 as 10",
+        "outcome": "covered",
+        "scenarioId": "S1",
+        "clauseIds": [
+          "RAJAPPAN:AC-002"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "id": "F-001",
+        "severity": "blocking",
+        "message": "The artifact includes the empty/unsupported behavior established by specification clarification generation 1, Q-003, but its verification mapping does not clearly prove that behavior. REQ-003's test and visual methods both point to AC-002; AC-002 calls for npm tests of BIN conversion and a screenshot of the successful 2-to-10 result. A test suite that only covers successful conversion and a screenshot of 10 could satisfy AC-002 while never exercising S2, and the specified screenshot cannot demonstrate the validation message. Make the failure behavior's verification criterion explicit (including an appropriate test and visual evidence if both methods remain claimed), or adjust the verification intent so the criterion actually proves REQ-003."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "product-owner",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-03T11:34:28.782Z",
+  "recordSha256": "923e2d25f08388051851c22166e1e7f8e9503ce22fef18caafada5e4214d5767"
+}
