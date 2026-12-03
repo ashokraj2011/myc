@@ -9,7 +9,7 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **in_progress** | 2 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-03T00:33:52.096Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 2
 - 2026-12-03T00:33:46.204Z — **asked_for_recorded** (specification) by ashokraj2011 · agent product-owner: What the person asked for in specification generation 2: instruction 1.
 - 2026-12-03T00:31:56.730Z — **scope_decided** (specification) by ashokraj2011 · agent product-owner: SRI-0e661187eaf1 is included (STATE-STORY:REQ-001). Reason: Covered by the linked specification clause(s) for this Story.
 - 2026-12-03T00:31:51.125Z — **version_opened** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent product-owner: version 2 opened (requested-change) on the person's yes (decisions-card)
