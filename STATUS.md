@@ -20,6 +20,9 @@
 
 ## Recent history
 
+- 2026-12-03T12:48:00.427Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (review-corrections) settled for the person (STL-002; only the reviewer had seen version 1)
+- 2026-12-03T12:48:00.427Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (review-corrections) settled by SFlow: Started version 2 of implementation to fix the review's findings on version 1
+- 2026-12-03T12:48:01.491Z — **work_interval_started** (implementation) by system: baseline 1beba13fb2b1 at 5aeb572981c5
 - 2026-12-03T12:41:58.315Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: b2783f1ba3dc995f52d8c84f435ee4e00a1c49e9b04dd0ede31c0e6391b78447
 - 2026-12-03T12:39:37.919Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: visual of docs/stories/rajappan/evidence/binary-2-result.png for RAJAPPAN:AC-002 slot bin-result-evidence satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-03T12:39:20.006Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of docs/stories/rajappan/evidence/visual-sign-offs/RAJAPPAN-AC-001-bin-result-screen-a34544d5eb3b0327.png for RAJAPPAN:AC-001 slot bin-result-screen satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
@@ -32,6 +35,3 @@
 - 2026-12-03T11:42:06.068Z — **source_review_submitted** (planning) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: f1f3e8de62adcd532c9a1927ab562e81337ac214996be232392b8783b81fd73e
 - 2026-12-03T11:40:52.852Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-03T11:38:44.719Z — **phase_self_approved** (specification) by ashokraj2011 · agent product-owner: threshold reached; advanced to planning
-- 2026-12-03T11:35:20.561Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
-- 2026-12-03T11:34:28.782Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: fab21465dcad343e24dd2a483120c119982e8dc96337dd75174040d731e24d37
-- 2026-12-03T11:32:13.659Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
