@@ -28,6 +28,27 @@ describe('App functional regression (all modes/features unchanged)', () => {
     localStorage.clear();
   });
 
+  // @ac:RAJAPPAN:AC-001
+  it('converts the current value 2 to binary 10', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    await clickButton(container, 'BIN');
+
+    expect(getResultText(container)).toBe('10');
+  });
+
+  // @ac:RAJAPPAN:AC-002
+  it('shows a clear validation state for empty or unsupported binary conversion', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, 'BIN');
+
+    expect(getResultText(container)).toBe('Invalid for binary');
+  });
+
   it('performs digit entry and arithmetic in Standard mode', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

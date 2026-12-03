@@ -112,6 +112,36 @@ export default function App() {
     setExpression((prev) => prev + '%');
   }, [expression]);
 
+  // @clause:rajappan:REQ-002
+  const handleBinary = useCallback(() => {
+    const displayedValue =
+      lastEvaluated && result && result !== '0'
+        ? result
+        : /^\s*\d+\s*$/.test(expression)
+          ? expression.trim()
+          : result && result !== '0'
+            ? result
+            : null;
+
+    if (displayedValue === null) {
+      setResult('Invalid for binary');
+      setLastEvaluated(true);
+      return;
+    }
+
+    const decimalValue = Number(displayedValue);
+    if (!Number.isInteger(decimalValue) || decimalValue < 0) {
+      setResult('Invalid for binary');
+      setLastEvaluated(true);
+      return;
+    }
+
+    const binaryValue = decimalValue.toString(2);
+    setExpression(binaryValue);
+    setResult(binaryValue);
+    setLastEvaluated(true);
+  }, [expression, lastEvaluated, result]);
+
   const handleEquals = useCallback(() => {
     if (!expression || expression.trim() === '') return;
 
@@ -261,6 +291,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +318,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinary={handleBinary}
               soundEnabled={soundEnabled}
             />
           </div>

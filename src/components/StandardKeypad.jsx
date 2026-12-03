@@ -11,6 +11,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -46,6 +47,12 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
         >
           M-
+        </button>
+        <button
+          onClick={() => handleBtn('operator', onBinary)}
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          BIN
         </button>
       </div>
 
