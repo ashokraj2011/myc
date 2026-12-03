@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "f1f3e8de62adcd532c9a1927ab562e81337ac214996be232392b8783b81fd73e",
+  "lifecycleEventId": "640a81c4-a0dd-4789-8a4a-a0b7f3774a21",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "rajappan",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": ".sflow-state/USER-STORY.md",
+          "textSha256": "073b5cd340f086530ed2909da32ac1589ea4442c688f91950fca4e00bda5e475",
+          "originalSha256": "0b9b61e18f720db1df125bd3bbf05cd5aabbd7d947c5f1456b57899b8cb636a3"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "context/clarifications-specification-gen1.json",
+          "sha256": "c7fb83b6e29eb4919632fc88ba34ef1a94f2ed4fc4efd6d6dd28f2052346868c"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/rajappan/planning/plan.md",
+        "sha256": "bc2365996752532c12504b31dff30b5f72f62d5bea3df1f11eb5e9e356b73e0f"
+      },
+      "upstreamSpec": {
+        "path": "docs/stories/rajappan/specification/spec.md",
+        "sha256": "3af5f4dcefeb956fb770d5bd36f03235183d3125f381c7691dcf6f127c283f80"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "RAJAPPAN:REQ-001",
+        "expectedPaths": [
+          "src/components/ScientificKeypad.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Both shared-keypad modes render a button labeled `BIN`.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Pressing `BIN` replaces the displayed supported decimal value with its binary representation.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAJAPPAN:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "Empty or unsupported input produces a clear validation message and no binary result is displayed.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAJAPPAN:AC-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "modified",
+        "observableResult": "With the display set to `2`, pressing `BIN` shows `10` and a screenshot records that result.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "RAJAPPAN:AC-002",
+        "expectedPaths": [
+          "docs/stories/rajappan/evidence/binary-2-result.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "npm tests execute the binary conversion; the retained screenshot shows `10` for input `2`.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-03T11:42:06.068Z",
+  "recordSha256": "52d5812013f653ee1d2e98fd8b527c7629508000e9001fca0965457106e41636"
+}
