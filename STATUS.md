@@ -10,7 +10,7 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 2 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-03T03:03:35.678Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-03T03:02:56.447Z — **asked_for_recorded** (planning) by ashokraj2011 · agent architect: What the person asked for in planning generation 1: instruction 1.
 - 2026-12-03T02:21:32.040Z — **blocker_risk_decided** by ashokraj2011 · agent architect: BLK-RISK-001 (BLK-901ad8360648): INTENT_AMENDMENT_DRAFT_EMPTY accepted as risk until 2027-01-01 (not passed). am ok eith it go ahead k
 - 2026-12-03T01:58:59.227Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
