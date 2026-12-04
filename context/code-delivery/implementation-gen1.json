@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "achan",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "cc8b4c8d-b4b9-4142-bc17-c653cb4b8bbe",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:bbfb3f2184b554c6a185336c69c6d63fc478bd13fbd89ade7d924a7489889ded",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:324088fc87bb848b328cc9f4918f77fbd30f4f09065ada6709d109b8ae06b06f",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:88375e428a7264de0e68fe14d58a6fa478a3f653872f6e6f22d16be5df65e09c",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f1b100ca5bf0e18ff5589d2b9b3de15a39649fcc1d8b9bab504867a2677391ac",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "ACHAN:AC-001"
+    ],
+    "bound": [
+      "ACHAN:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "ACHAN:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "ACHAN:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Binary conversion"
+          ],
+          "name": "converts the current editable entry to binary before evaluation"
+        },
+        "logicalTestId": "sha256:63d63b07e745843a517da2809e4ee75bb85b50ff4c3b09e248dc0692816fce4a",
+        "declarationSha256": "sha256:a3ec260a8deb9968703600feb8b8303e34efa0f74a4ed5334dbbbfc57b22fcc3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 41,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "ACHAN:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 132,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 185,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ACHAN:REQ-002",
+        "sourcePath": "src/App.jsx",
+        "line": 136,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "sourcePath": "src/App.jsx",
+        "line": 133,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 186,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "ACHAN:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/achan/evidence/binary-conversion-2.png",
+            "state": "present",
+            "sha256": "4665ce0598fba9d3ddb59b96283d5ac4a41cf405b4e8a2bb637d5de438441310"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "explanation": {
+          "text": "The control is enabled for a whole-number entry.",
+          "path": "src/App.jsx",
+          "line": 132
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 131,
+                "beforeLines": 0,
+                "afterStart": 132,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 277,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 305,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 182,
+                "beforeLines": 0,
+                "afterStart": 185,
+                "afterLines": 12
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ACHAN:REQ-002",
+        "explanation": {
+          "text": "Convert the current editable entry to base 2.",
+          "path": "src/App.jsx",
+          "line": 136
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 131,
+                "beforeLines": 0,
+                "afterStart": 132,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 277,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 305,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 182,
+                "beforeLines": 0,
+                "afterStart": 185,
+                "afterLines": 12
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "explanation": {
+          "text": "It is disabled for negative and fractional entries.",
+          "path": "src/App.jsx",
+          "line": 133
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 131,
+                "beforeLines": 0,
+                "afterStart": 132,
+                "afterLines": 13
+              },
+              {
+                "beforeStart": 263,
+                "beforeLines": 0,
+                "afterStart": 277,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 289,
+                "beforeLines": 0,
+                "afterStart": 305,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 182,
+                "beforeLines": 0,
+                "afterStart": 185,
+                "afterLines": 12
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:5f4252b0ec265987eab9618cd69260252497b5c470234bd2eba0ba1874bb797c"
+  },
+  "advisoryMode": true,
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:ea988d72d08ed26baa92571aa1cb484edb5f14ad0c00e4643e0c68a61b910fe9",
+    "codeTreeSha256": "sha256:d437b7caa1b9e5d639bf44d0c47bb236d6ff6bb94a992eea3b64b952054ea405",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-04T07:06:00.991Z"
+}
