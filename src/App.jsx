@@ -129,6 +129,19 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:ACHAN:REQ-001 The control is enabled for a whole-number entry.
+  // @clause:ACHAN:REQ-003 It is disabled for negative and fractional entries.
+  const canConvertBinary = /^\d+$/.test(expression);
+
+  // @clause:ACHAN:REQ-002 Convert the current editable entry to base 2.
+  const handleConvertBinary = useCallback(() => {
+    if (!/^\d+$/.test(expression)) return;
+
+    setExpression('');
+    setResult(BigInt(expression).toString(2));
+    setLastEvaluated(true);
+  }, [expression]);
+
   const handleMemory = useCallback(
     (type) => {
       const currentNum = parseFloat(result) || 0;
@@ -261,6 +274,8 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onConvertBinary={handleConvertBinary}
+              canConvertBinary={canConvertBinary}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +302,8 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onConvertBinary={handleConvertBinary}
+              canConvertBinary={canConvertBinary}
               soundEnabled={soundEnabled}
             />
           </div>

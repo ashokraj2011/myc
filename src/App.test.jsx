@@ -20,6 +20,52 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+describe('Binary conversion', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it('enables conversion for whole-number entries in Standard and Scientific modes', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    expect(screen.getByRole('button', { name: 'Convert to binary' })).toBeEnabled();
+
+    const modeSelect = screen.getAllByRole('combobox')[0];
+    await user.selectOptions(modeSelect, 'scientific');
+    expect(screen.getByRole('button', { name: 'Convert to binary' })).toBeEnabled();
+  });
+
+  // @ac:ACHAN:AC-001
+  it('converts the current editable entry to binary before evaluation', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+    expect(getResultText(container)).toBe('10');
+
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('11');
+  });
+
+  it('disables conversion for negative and fractional entries', async () => {
+    const { container } = render(<App />);
+    const binaryButton = screen.getByRole('button', { name: 'Convert to binary' });
+
+    await clickButton(container, '2');
+    await clickButton(container, '±');
+    expect(binaryButton).toBeDisabled();
+
+    await clickButton(container, 'AC');
+    await clickButton(container, '0');
+    await clickButton(container, '.');
+    await clickButton(container, '5');
+    expect(binaryButton).toBeDisabled();
+  });
+});
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003

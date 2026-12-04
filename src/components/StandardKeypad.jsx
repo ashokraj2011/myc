@@ -11,6 +11,8 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onConvertBinary,
+  canConvertBinary,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -179,6 +181,18 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-eq-bg u-text-btn-eq-text u-hbg-btn-eq-hover font-bold shadow-lg"
         >
           <Equal className="w-5 h-5" />
+        </button>
+        {/* @clause:ACHAN:REQ-001 Render the binary control for supported entries. */}
+        {/* @clause:ACHAN:REQ-003 Disable it for negative and fractional entries. */}
+        <button
+          type="button"
+          aria-label="Convert to binary"
+          onClick={() => handleBtn('operator', onConvertBinary)}
+          disabled={!canConvertBinary}
+          style={{ gridColumn: '1 / -1' }}
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          BIN
         </button>
       </div>
     </div>
