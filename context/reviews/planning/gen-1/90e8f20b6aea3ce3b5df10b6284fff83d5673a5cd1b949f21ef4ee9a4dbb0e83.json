@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "90e8f20b6aea3ce3b5df10b6284fff83d5673a5cd1b949f21ef4ee9a4dbb0e83",
+  "lifecycleEventId": "a1ded06b-d5ed-49e9-9c3e-cf763e40b579",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "achan",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": ".sflow-state/USER-STORY.md",
+          "textSha256": "362ddb8ac3d27c030a389e65e52d04654680ecbe849988a963b5c37ed7082b8f",
+          "originalSha256": "8a66ea74c9b770008a3937ce93e4b66c9ce8c59c6e10f50a92caff647d85b2f7"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "context/clarifications-specification-gen1.json",
+          "sha256": "a78f4db5f58a1341eb858ff295a9787ff13edb6904ed45b8c325018e9fb8be63"
+        },
+        {
+          "id": "clarification:current-phase",
+          "phase": "planning",
+          "generation": 1,
+          "path": "context/clarifications-planning-gen1.json",
+          "sha256": "b7e9b2b08b3c3cc6fb6c487bf6b0a5d00ba347b837bb058a22b7797963ee3455"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/achan/planning/plan.md",
+        "sha256": "a96476ad2e15fabe57a73271944e2a1b30d2e96a48b25b58396b7c060b2d2a13"
+      },
+      "upstreamSpec": {
+        "path": "docs/stories/achan/specification/spec.md",
+        "sha256": "902a91abe13d1a84199619151722cff0d1de78f7c04e21a118b2ccdd48641fd4"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:current-phase",
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "The binary control is enabled for a non-negative whole-number entry in Standard and Scientific modes.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ACHAN:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "Converting the editable entry 2 immediately displays 10 without pressing equals.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "The control is disabled for negative and fractional entries.",
+        "assessment": "supported"
+      },
+      {
+        "clauseId": "ACHAN:AC-001",
+        "expectedPaths": [
+          "docs/stories/achan/evidence/binary-conversion-2.png"
+        ],
+        "plannedTests": [
+          "src/App.test.jsx"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "evidence",
+        "observableResult": "The `npm test` suite passes, and the retained screenshot shows the result 10 after converting the current entry 2.",
+        "assessment": "supported"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-04T06:12:33.699Z",
+  "recordSha256": "5327bb1cbdbd99b9b48a571fb1b349b9b2f73226fed1d45bcaa134367b8faf46"
+}
