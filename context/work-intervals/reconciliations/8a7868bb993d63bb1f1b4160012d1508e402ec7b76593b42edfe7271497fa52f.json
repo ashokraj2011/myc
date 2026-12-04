@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "achan",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "8bd7bf4eae24160233c0c9c0dbaf36dbe332506ee8d538e9a7548f5d7e4d2683",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "8bd7bf4eae24160233c0c9c0dbaf36dbe332506ee8d538e9a7548f5d7e4d2683",
+    "verified": true,
+    "sourceBaseCommit": "d1e906e8ab31464a84f8bd95c0da479be0d710a5"
+  },
+  "sourceBaseCommit": "d1e906e8ab31464a84f8bd95c0da479be0d710a5",
+  "target": {
+    "branch": "achan",
+    "head": "347bab0181307dea3e766767de2f4ca6bec7e450",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "656b878972d30889461b3b90345a857a55a27c00a7e509826aa184854fe1a5e2",
+      "bytes": 11188,
+      "verdict": "planned",
+      "clauseIds": [
+        "ACHAN:REQ-001",
+        "ACHAN:REQ-002",
+        "ACHAN:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "c66e9c038b7966b5f1dd38fb09e2b51deaee38b4264c45f407a47680b0dab0cd",
+      "bytes": 8921,
+      "verdict": "planned",
+      "clauseIds": [
+        "ACHAN:AC-001",
+        "ACHAN:REQ-001",
+        "ACHAN:REQ-002",
+        "ACHAN:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/StandardKeypad.jsx",
+      "status": "present",
+      "sha256": "eed75dab14f92842c3b6c1b3360ca9654b9a95a5962a2ffbf451bd520d16647a",
+      "bytes": 7016,
+      "verdict": "planned",
+      "clauseIds": [
+        "ACHAN:REQ-001",
+        "ACHAN:REQ-002",
+        "ACHAN:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 4,
+    "planned": 3,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "8a7868bb993d63bb1f1b4160012d1508e402ec7b76593b42edfe7271497fa52f",
+  "reconciledAt": "2026-12-04T07:08:17.845Z",
+  "final": true,
+  "recordedAt": "2026-12-04T07:08:17.845Z",
+  "path": "context/work-intervals/reconciliations/8a7868bb993d63bb1f1b4160012d1508e402ec7b76593b42edfe7271497fa52f.json"
+}
