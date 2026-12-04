@@ -9,7 +9,7 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-04T06:07:41.508Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-04T06:07:22.624Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 05cc3ef856d61093d1de7b97150e22ce0ee8d6f5fe50c822211dc46be9da637f
 - 2026-12-04T06:06:01.890Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-04T06:03:02.533Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch achan
