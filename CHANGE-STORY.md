@@ -49,7 +49,7 @@ Removed: nothing.
 - New test "converts the current editable entry to binary before evaluation", covers `ACHAN:AC-001`
 - New test "disables conversion for negative and fractional entries"
 
-SFlow ran them on the delivered code (Implementation version 1): 34 passed.
+SFlow ran them on the delivered code (Verification version 1): 34 passed.
 
 Visual evidence:
 
