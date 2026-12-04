@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "9330c95d2546704416e2a4530f827c1e1df14bd79289018299823c330ffbf359",
+  "lifecycleEventId": "bb7568ef-c0dd-4cc8-88bd-78578acb2e6e",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "achan",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:App.jsx",
+          "path": "src/App.jsx",
+          "textSha256": "656b878972d30889461b3b90345a857a55a27c00a7e509826aa184854fe1a5e2"
+        },
+        {
+          "id": "code:src:App.test.jsx",
+          "path": "src/App.test.jsx",
+          "textSha256": "c66e9c038b7966b5f1dd38fb09e2b51deaee38b4264c45f407a47680b0dab0cd"
+        },
+        {
+          "id": "code:src:components:StandardKeypad.jsx",
+          "path": "src/components/StandardKeypad.jsx",
+          "textSha256": "eed75dab14f92842c3b6c1b3360ca9654b9a95a5962a2ffbf451bd520d16647a"
+        }
+      ],
+      "visualSources": [
+        {
+          "id": "code:docs:stories:achan:evidence:binary-conversion-2.png",
+          "path": "docs/stories/achan/evidence/binary-conversion-2.png",
+          "originalSha256": "4665ce0598fba9d3ddb59b96283d5ac4a41cf405b4e8a2bb637d5de438441310",
+          "mimeType": "image/png"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/achan/implementation/implementation-summary.md",
+        "sha256": "e4d42e996eb8e0c2b6b3e9305982cb198af2f4d0443598efaac748e237eafb2f"
+      },
+      "plan": {
+        "path": "docs/stories/achan/planning/plan.md",
+        "sha256": "a96476ad2e15fabe57a73271944e2a1b30d2e96a48b25b58396b7c060b2d2a13"
+      },
+      "evidenceSha256": "3bc1b348bc56e5f40e6ae5578d1a2541814401bb764d834b67c38dfb0399754c"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:App.jsx",
+      "code:src:App.test.jsx",
+      "code:src:components:StandardKeypad.jsx",
+      "code:docs:stories:achan:evidence:binary-conversion-2.png"
+    ],
+    "visualSourcesReviewed": [
+      {
+        "sourceId": "code:docs:stories:achan:evidence:binary-conversion-2.png",
+        "method": "image-tool",
+        "locator": "full screenshot",
+        "observations": "The calculator display shows 10 after the binary conversion; the visible keypad includes the BIN control."
+      }
+    ],
+    "rows": [
+      {
+        "clauseId": "ACHAN:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(expression).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 37,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "evidence": [
+          {
+            "sourceId": "code:docs:stories:achan:evidence:binary-conversion-2.png",
+            "attestation": "Full screenshot: the calculator display reads 10 and the BIN control is present."
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ACHAN:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 124,
+            "quote": "const canConvertBinary = /^\\d+$/.test(expression);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 188,
+            "quote": "disabled={!canConvertBinary}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 29,
+            "quote": "expect(screen.getByRole('button', { name: 'Convert to binary' })).toBeEnabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ACHAN:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 128,
+            "quote": "setResult(BigInt(expression).toString(2));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 37,
+            "quote": "expect(getResultText(container)).toBe('10');"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "ACHAN:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:App.jsx",
+            "line": 124,
+            "quote": "const canConvertBinary = /^\\d+$/.test(expression);"
+          },
+          {
+            "sourceId": "code:src:components:StandardKeypad.jsx",
+            "line": 188,
+            "quote": "disabled={!canConvertBinary}"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:App.test.jsx",
+            "line": 48,
+            "quote": "expect(binaryButton).toBeDisabled();"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "e2cbe66a6c4caa483198b33a4dd25b75cb0e7e58bd9c8390010b61888bf0ceb5",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": null,
+      "githubLookup": "not-checked"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-04T07:07:47.079Z",
+  "recordSha256": "af46f666815b3849fa24be7ac99f547021c33795c2f31351399ec6d17a0d141f"
+}
