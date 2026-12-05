@@ -23,10 +23,13 @@ export const evaluateExpression = (expr, angleUnit = 'DEG') => {
     // Angle unit adjustments for sin, cos, tan
     if (angleUnit === 'DEG') {
       // Replace sin(x) with sin(x deg), cos(x) with cos(x deg), tan(x) with tan(x deg)
-      // Care for asin, acos, atan which return angles
+      // Convert inverse-trig results from radians to degrees.
       sanitized = sanitized.replace(/\bsin\(([^)]+)\)/g, 'sin(($1) deg)');
       sanitized = sanitized.replace(/\bcos\(([^)]+)\)/g, 'cos(($1) deg)');
       sanitized = sanitized.replace(/\btan\(([^)]+)\)/g, 'tan(($1) deg)');
+      sanitized = sanitized.replace(/\basin\(([^)]+)\)/g, 'asin(($1)) / deg');
+      sanitized = sanitized.replace(/\bacos\(([^)]+)\)/g, 'acos(($1)) / deg');
+      sanitized = sanitized.replace(/\batan\(([^)]+)\)/g, 'atan(($1)) / deg');
     }
 
     const val = math.evaluate(sanitized);
@@ -202,7 +205,14 @@ export const calculateTip = (billAmount, tipPercent, peopleCount) => {
   const tipPct = parseFloat(tipPercent);
   const people = parseInt(peopleCount, 10);
 
-  if (isNaN(bill) || bill <= 0 || isNaN(people) || people <= 0) {
+  if (
+    isNaN(bill) ||
+    bill <= 0 ||
+    isNaN(tipPct) ||
+    tipPct < 0 ||
+    isNaN(people) ||
+    people <= 0
+  ) {
     return { tipTotal: 0, grandTotal: 0, perPerson: 0 };
   }
 

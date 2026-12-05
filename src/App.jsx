@@ -20,10 +20,20 @@ export default function App() {
   const [memoryValue, setMemoryValue] = useState(0);
 
   // Customization & UI state
-  const [theme, setTheme] = useState(() => localStorage.getItem('apex_theme') || 'classic');
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem('apex_theme') || 'classic';
+    } catch {
+      return 'classic';
+    }
+  });
   const [soundEnabled, setSoundEnabled] = useState(() => {
-    const saved = localStorage.getItem('apex_sound');
-    return saved !== null ? JSON.parse(saved) : true;
+    try {
+      const saved = localStorage.getItem('apex_sound');
+      return saved !== null ? JSON.parse(saved) : true;
+    } catch {
+      return true;
+    }
   });
   const [history, setHistory] = useState(() => {
     try {
@@ -39,17 +49,29 @@ export default function App() {
   // Sync theme to document body data-theme attribute
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('apex_theme', theme);
+    try {
+      localStorage.setItem('apex_theme', theme);
+    } catch {
+      // Storage may be unavailable in private or restricted browser contexts.
+    }
   }, [theme]);
 
   // Sync sound settings
   useEffect(() => {
-    localStorage.setItem('apex_sound', JSON.stringify(soundEnabled));
+    try {
+      localStorage.setItem('apex_sound', JSON.stringify(soundEnabled));
+    } catch {
+      // Storage may be unavailable in private or restricted browser contexts.
+    }
   }, [soundEnabled]);
 
   // Sync history to localStorage
   useEffect(() => {
-    localStorage.setItem('apex_history', JSON.stringify(history));
+    try {
+      localStorage.setItem('apex_history', JSON.stringify(history));
+    } catch {
+      // Storage may be unavailable in private or restricted browser contexts.
+    }
   }, [history]);
 
   // Handlers for digit, operator, clear, backspace, equals
@@ -71,7 +93,7 @@ export default function App() {
     (op) => {
       setLastEvaluated(false);
       if (!expression && result && result !== '0' && result !== 'Error') {
-        setExpression(result + ' ' + op + ' ');
+        setExpression(result.replace(/,/g, '') + ' ' + op + ' ');
       } else {
         setExpression((prev) => prev + ' ' + op + ' ');
       }

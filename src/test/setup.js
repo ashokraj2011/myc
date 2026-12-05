@@ -1,5 +1,20 @@
 import '@testing-library/jest-dom/vitest';
 
+const storage = new Map();
+Object.defineProperty(window, 'localStorage', {
+  configurable: true,
+  value: {
+    getItem: (key) => (storage.has(key) ? storage.get(key) : null),
+    setItem: (key, value) => storage.set(key, String(value)),
+    removeItem: (key) => storage.delete(key),
+    clear: () => storage.clear(),
+    key: (index) => [...storage.keys()][index] ?? null,
+    get length() {
+      return storage.size;
+    },
+  },
+});
+
 // jsdom does not implement matchMedia; components/tests that read
 // responsive breakpoints via CSS need a stub so render() doesn't throw.
 if (!window.matchMedia) {

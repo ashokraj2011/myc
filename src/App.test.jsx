@@ -41,6 +41,18 @@ describe('App functional regression (all modes/features unchanged)', () => {
     expect(getResultText(container)).toBe('75');
   });
 
+  it('reuses large results without passing display separators to the evaluator', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    for (const digit of ['1', '2', '3', '4']) {
+      await clickButton(container, digit);
+    }
+    await user.keyboard('{enter}+1{enter}');
+
+    expect(getResultText(container)).toBe('1,235');
+  });
+
   it('supports memory recall (MC/MR/M+/M-) without changing calculation results', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

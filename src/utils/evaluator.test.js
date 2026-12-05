@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { evaluateExpression, formatNumber } from '../utils/evaluator';
+import { calculateTip, evaluateExpression, formatNumber } from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -34,6 +34,12 @@ describe('evaluateExpression (calculation behavior regression)', () => {
     expect(res.rawResult).toBeCloseTo(1);
   });
 
+  it('converts inverse trigonometric results to degrees', () => {
+    expect(evaluateExpression('asin(1)', 'DEG').rawResult).toBeCloseTo(90);
+    expect(evaluateExpression('acos(0)', 'DEG').rawResult).toBeCloseTo(90);
+    expect(evaluateExpression('atan(1)', 'DEG').rawResult).toBeCloseTo(45);
+  });
+
   it('applies radian-mode trig conversion (no deg wrapping)', () => {
     const res = evaluateExpression('sin(0)', 'RAD');
     expect(res.rawResult).toBeCloseTo(0);
@@ -53,6 +59,14 @@ describe('evaluateExpression (calculation behavior regression)', () => {
   it('reports a math error for divide-by-zero style overflow', () => {
     const res = evaluateExpression('1 / 0');
     expect(res.result).toBe('Error');
+  });
+
+  it('rejects negative tip percentages', () => {
+    expect(calculateTip('100', '-10', '2')).toEqual({
+      tipTotal: 0,
+      grandTotal: 0,
+      perPerson: 0,
+    });
   });
 });
 
