@@ -10,6 +10,7 @@ export const StandardKeypad = ({
   onBackspace,
   onNegate,
   onPercent,
+  onBinaryConversion,
   onMemory,
   soundEnabled,
 }) => {
@@ -46,6 +47,15 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
         >
           M-
+        </button>
+        {/* @clause:amma-storu:REQ-001 Expose binary conversion in the calculator keypad. */}
+        <button
+          onClick={() => handleBtn('mode', onBinaryConversion)}
+          aria-label="Convert to binary"
+          title="Convert to binary"
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          BIN
         </button>
       </div>
 

@@ -41,6 +41,44 @@ describe('App functional regression (all modes/features unchanged)', () => {
     expect(getResultText(container)).toBe('75');
   });
 
+  // @ac:amma-storu:AC-001
+  it('converts a displayed 2 to binary and continues from the converted value', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    expect(getResultText(container)).toBe('2');
+
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+    expect(getResultText(container)).toBe('10');
+
+    await user.keyboard('+1{enter}');
+    expect(getResultText(container)).toBe('11');
+  });
+
+  it('converts a displayed negative integer to binary', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await clickButton(container, '±');
+    await user.keyboard('{enter}');
+    expect(getResultText(container)).toBe('-2');
+
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+    expect(getResultText(container)).toBe('-10');
+  });
+
+  it('provides the binary-conversion button in Scientific mode', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'scientific');
+
+    expect(screen.getByRole('button', { name: 'Convert to binary' })).toBeInTheDocument();
+  });
+
   it('supports memory recall (MC/MR/M+/M-) without changing calculation results', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

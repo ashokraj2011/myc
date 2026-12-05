@@ -129,6 +129,20 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:amma-storu:REQ-001 Convert the displayed integer, including negatives, to binary.
+  // @clause:amma-storu:REQ-002 Display 2 as 10 when converted.
+  const handleBinaryConversion = useCallback(() => {
+    const normalizedResult = result.replace(/,/g, '').trim();
+    if (!normalizedResult) return;
+
+    const currentValue = Number(normalizedResult);
+    if (!Number.isInteger(currentValue)) return;
+
+    setExpression('');
+    setResult(currentValue.toString(2));
+    setLastEvaluated(true);
+  }, [result]);
+
   const handleMemory = useCallback(
     (type) => {
       const currentNum = parseFloat(result) || 0;
@@ -260,6 +274,7 @@ export default function App() {
               onBackspace={handleBackspace}
               onNegate={handleNegate}
               onPercent={handlePercent}
+              onBinaryConversion={handleBinaryConversion}
               onMemory={handleMemory}
               soundEnabled={soundEnabled}
             />
@@ -286,6 +301,7 @@ export default function App() {
               onBackspace={handleBackspace}
               onNegate={handleNegate}
               onPercent={handlePercent}
+              onBinaryConversion={handleBinaryConversion}
               onMemory={handleMemory}
               soundEnabled={soundEnabled}
             />
