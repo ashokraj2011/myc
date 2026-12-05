@@ -5,7 +5,7 @@
 - **Story:** cfa-branch
 - **Phase:** verification
 - **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
-- **Explanation digest:** `sha256:3efb49eb696c679bb6f633dc64e7fd2967a631a4bb390426ca8cf21d4dea8998`
+- **Explanation digest:** `sha256:642733beffbe623dadef431b509032573d12fad6b5200a2fcc9c361a57486901`
 - **Change units:** 5 total (0 explained, 5 unexplained; 6 SFlow internal files hidden)
 
 ## Evidence Availability
