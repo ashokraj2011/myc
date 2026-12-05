@@ -1,0 +1,30 @@
+# Where imported configuration came from. Written by Singularity Flow imports; review it with the
+# files it describes. `singularity-flow imports check` compares each source with what was imported.
+version: 1
+imports:
+  library-skill:arch-discover:
+    kind: library-skill
+    target:
+      id: arch-discover
+      path: singularity/skill-library/arch-discover/SKILL.md
+    source:
+      kind: marketplace-skill
+      marketplace: new
+      repository: https://github.com/ashokraj2011/sdlc-marketplace/
+      commit: 1d658417bd1982d6b76e517712d99734e9377434
+      entry: arch-discover
+      version: 1.0.0-pdlc
+      path: skills/arch-discover/SKILL.md
+      tasks:
+        - architecture-discovery
+      tags:
+        - architecture
+        - discovery
+        - ga
+      lifecycleState: approved
+      owner:
+        team: null
+        name: maintainers@example.com
+    sha256: 7cc38d36d94ad0e13cef9912a346804fed8e6826effe3f01588c34d697e17426
+    bytes: 2777
+    fetchedAt: 2026-12-05T12:38:15.514Z
