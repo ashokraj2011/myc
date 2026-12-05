@@ -15,10 +15,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-05T11:48:30.382Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-05T11:48:19.046Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-05T11:48:02.027Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
 - 2026-12-05T11:47:51.101Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
@@ -33,4 +34,3 @@
 - 2026-12-05T11:45:26.569Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-05T11:43:48.423Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-12-05T11:43:41.024Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
-- 2026-12-05T11:43:28.627Z — **work_interval_started** (implementation) by system: baseline 9b1b76d31da3 at 8d71806bd228
