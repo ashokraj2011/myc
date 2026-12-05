@@ -5,7 +5,7 @@
 - **Story:** amma-storu
 - **Phase:** verification
 - **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
-- **Explanation digest:** `sha256:fa37e67cdaba62c7013dcd2df57a15a7f6a8abf0e2a6a68d6c2f31713579a146`
+- **Explanation digest:** `sha256:4785a7a1f08d8dec64c716288e8a389501e964077ac64bf7b3ef46ad10db3c5c`
 - **Change units:** 8 total (0 explained, 8 unexplained; 7 SFlow internal files hidden)
 
 ## Evidence Availability
