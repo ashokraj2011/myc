@@ -14,11 +14,12 @@
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
-| 5 | Verification (`verification`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **in_progress** | 1 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-05T11:47:41.028Z — **phase_generated** (verification) by ashokraj2011: generation 1
 - 2026-12-05T11:47:28.921Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
 - 2026-12-05T11:46:51.760Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-05T11:46:32.756Z — **phase_generated** (convergence) by ashokraj2011: generation 1
@@ -33,4 +34,3 @@
 - 2026-12-05T11:43:28.599Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
 - 2026-12-05T11:43:17.574Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-05T11:43:05.470Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-05T11:42:46.754Z — **asked_for_recorded** (planning) by ashokraj2011 · agent architect: What the person asked for in planning generation 1: instruction 1.

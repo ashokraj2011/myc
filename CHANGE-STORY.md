@@ -50,7 +50,7 @@ Removed: nothing.
 
 - New test "returns inverse-trigonometric results in the selected angle unit", covers `CFA-BRANCH:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 1): 42 passed.
+SFlow ran them on the delivered code (Verification version 1): 42 passed.
 
 ## Flags to review
 
