@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-05T11:42:46.754Z — **asked_for_recorded** (planning) by ashokraj2011 · agent architect: What the person asked for in planning generation 1: instruction 1.
 - 2026-12-05T11:38:45.729Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-05T11:38:40.862Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-05T11:38:34.117Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
