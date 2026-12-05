@@ -100,7 +100,13 @@
       {
         "clauseId": "ACHAN-2:AC-001",
         "testSource": "src/App.test.jsx",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -285,12 +291,20 @@
     "bindingsSha256": "sha256:80cf934eac4b51e44d12f2cded968f5557b6b4284f5530587df46c3ee1e03b72"
   },
   "advisoryMode": true,
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-node-tests",
+      "attemptId": "TA-4dbf8f8846b854ba690e",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-4dbf8f8846b854ba690e.json",
+      "receiptSha256": "18dac21709aecd0759f8bce1992f7c8395ba2312f3c97053d4bc4e3d8558e6f4",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:5a4c2c1f255467741d1c9c5045d2933ec484e334e4efe4a9a54105debdc2661e",
     "codeTreeSha256": "sha256:f537d50328c3b4f6d7910b550ce2cade5eaaa7027d2e72d137e74b8c3d6b2122",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "8e7f3c7ef54be1ae379c5222ff5afe9807122748",
+    "generationTree": "6ec94d86dc2798cef7f393a34f84301f10a8a2b5"
   },
   "model": {
     "task": "code",
@@ -309,6 +323,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-05T01:54:37.724Z"
+  "status": "ready",
+  "capturedAt": "2026-12-05T01:54:37.724Z",
+  "validatedAt": "2026-12-05T01:55:03.536Z"
 }
