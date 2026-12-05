@@ -50,7 +50,7 @@ Removed: nothing.
 
 - New test "converts displayed 2 to 10 and clears the previous expression", covers `ACHAN-2:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 1): 34 passed.
+SFlow ran them on the delivered code (Verification version 1): 34 passed.
 
 Visual evidence:
 
