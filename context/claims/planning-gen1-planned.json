@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-05T01:48:49.695Z",
+  "claims": {
+    "ACHAN-2:AC-001": {
+      "expectedPaths": [
+        "docs/stories/achan-2/evidence/binary-conversion-2.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Test verifies 2 converts to 10; screenshot shows 10 after conversion."
+    },
+    "ACHAN-2:REQ-001": {
+      "expectedPaths": [
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The binary-conversion button is available in the shared calculator keypad."
+    },
+    "ACHAN-2:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Activating the button displays the current calculator value in binary, including values other than 2."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "ACHAN-2:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "conversion-result",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "Standard calculator display after converting 2"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "conversion-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "achan-2",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/achan-2/planning/plan.md",
+    "sha256": "de2b0a8ef8769dd2152f0476ffb3761f2e0459058cb29d004dbd97e9d007258f",
+    "bytes": 8362
+  }
+}
