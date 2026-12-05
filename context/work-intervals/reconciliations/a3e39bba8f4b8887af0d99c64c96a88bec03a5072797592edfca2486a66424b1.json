@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "cfa-branch",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "9b1b76d31da3cfc1ee60a383097954a1ab27f446ea9c569743dd1b192a2fbff5",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "9b1b76d31da3cfc1ee60a383097954a1ab27f446ea9c569743dd1b192a2fbff5",
+    "verified": true,
+    "sourceBaseCommit": "8d71806bd228bc664ad673ca8ce4cb7e241bc858"
+  },
+  "sourceBaseCommit": "8d71806bd228bc664ad673ca8ce4cb7e241bc858",
+  "target": {
+    "branch": "cfa-branch",
+    "head": "7b6c24c3563f8f5ba59b661a1c7d725ea188addd",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "d04864bf46cf629eb0f3e5379184603965ad84ca0334fe1ce4f26bcb1c0c3e3c",
+      "bytes": 8819,
+      "verdict": "planned",
+      "clauseIds": [
+        "CFA-BRANCH:AC-001",
+        "CFA-BRANCH:REQ-002",
+        "CFA-BRANCH:REQ-004",
+        "CFA-BRANCH:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.js",
+      "status": "present",
+      "sha256": "36a2316184febf6e961c86e5bce5b8fd9bb02f2dbb4cd0ea278c70bad15ed61a",
+      "bytes": 7439,
+      "verdict": "planned",
+      "clauseIds": [
+        "CFA-BRANCH:AC-001",
+        "CFA-BRANCH:REQ-001",
+        "CFA-BRANCH:REQ-003",
+        "CFA-BRANCH:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.test.js",
+      "status": "present",
+      "sha256": "520056aa4bbba2bf29fa530b8c037765b6f35d78b5365f7b426269e0d06ae929",
+      "bytes": 3578,
+      "verdict": "planned",
+      "clauseIds": [
+        "CFA-BRANCH:AC-001",
+        "CFA-BRANCH:REQ-001",
+        "CFA-BRANCH:REQ-003",
+        "CFA-BRANCH:REQ-004",
+        "CFA-BRANCH:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 4,
+    "planned": 3,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "a3e39bba8f4b8887af0d99c64c96a88bec03a5072797592edfca2486a66424b1",
+  "reconciledAt": "2026-12-05T11:45:36.913Z",
+  "final": true,
+  "recordedAt": "2026-12-05T11:45:36.913Z",
+  "path": "context/work-intervals/reconciliations/a3e39bba8f4b8887af0d99c64c96a88bec03a5072797592edfca2486a66424b1.json"
+}

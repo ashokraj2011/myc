@@ -5,7 +5,7 @@
 - **Story:** cfa-branch
 - **Phase:** implementation
 - **Baseline:** `8d71806bd228bc664ad673ca8ce4cb7e241bc858`
-- **Explanation digest:** `sha256:ce346f443a00d3c29f42bb7113a8ede1878a10622d23c73a435a9aacfd3b9d5e`
+- **Explanation digest:** `sha256:e6214b8c490c82aee24e65508b1b5e6f24d734ca914b4c3207a0ebb8b97964a3`
 - **Change units:** 5 total (0 explained, 5 unexplained; 2 SFlow internal files hidden)
 
 ## Evidence Availability
@@ -20,17 +20,17 @@
 
 ## Changed Units
 
-### `O-001` — `.nvmrc` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-001` — `src/App.test.jsx` (modified, L20–31)
+### `H-001` — `.nvmrc` (added, L1)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.test.jsx` (modified, L131–171)
+### `H-002` — `src/App.test.jsx` (modified, L20–31)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/utils/evaluator.js` (modified, L23–35)
+### `H-003` — `src/App.test.jsx` (modified, L131–171)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-004` — `src/utils/evaluator.test.js` (modified, L39–66)
+### `H-004` — `src/utils/evaluator.js` (modified, L23–35)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-005` — `src/utils/evaluator.test.js` (modified, L39–66)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
