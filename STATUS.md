@@ -4,8 +4,8 @@
 - Work type: **spec-driven-standard**
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
-- Overall status: **in_progress**
-- Current phase: **release**
+- Overall status: **closed**
+- Current phase: **none — every step is decided**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -17,10 +17,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **approved** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-05T02:06:44.340Z — **phase-approved-automatically** (release) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; closed
 - 2026-12-05T02:06:18.881Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-05T02:05:43.135Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-05T02:03:11.271Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
@@ -35,4 +36,3 @@
 - 2026-12-05T01:55:03.736Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 7 artifacts
 - 2026-12-05T01:55:03.735Z — **work_interval_reconciled** (implementation) by system: review; 5 changed path(s)
 - 2026-12-05T01:54:37.978Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
-- 2026-12-05T01:54:11.632Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (plan-accounting) settled by SFlow: Took src/index.css up with Implementation: changed outside the plan by Copilot: no reason written. Evidence: no row of the approved plan names src/index.css (the approved plan); SFlow's hook recorded Copilot writing it as it is now (SFlow's hook records)

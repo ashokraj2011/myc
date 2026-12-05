@@ -3247,8 +3247,8 @@
     },
     "policySha256": "sha256:c5f10b4369b60836df9d50b971644bcf9c82738a34445e05c759e86c96bf6d25"
   },
-  "status": "in_progress",
-  "currentPhase": "release",
+  "status": "closed",
+  "currentPhase": null,
   "phaseOrder": [
     "specification",
     "planning",
@@ -6165,7 +6165,7 @@
       "label": "Release",
       "order": 5,
       "defaultAgent": "qa",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -6249,7 +6249,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-05T02:03:11.271Z",
       "submittedAt": "2026-12-05T02:06:18.881Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-05T02:06:44.340Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -6367,12 +6367,14 @@
         {
           "path": "docs/stories/achan-2/release/conformance.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 8860,
           "sha256": "cd3906e0dbe9497cb791aac252c526a2695a8793c0118aa27e66460ca47935ed",
           "registeredAt": "2026-12-05T02:05:16.900Z",
-          "updatedAt": "2026-12-05T02:06:18.882Z"
+          "updatedAt": "2026-12-05T02:06:18.882Z",
+          "approvedAt": "2026-12-05T02:06:44.340Z",
+          "approvedBy": null
         },
         {
           "path": "docs/stories/achan-2/release/verification/evidence-index.md",
@@ -6465,7 +6467,37 @@
       ],
       "generationCommit": "90a1104a52e293aa1f0fe324f94eca31ec07ee82",
       "publicationCommit": "90a1104a52e293aa1f0fe324f94eca31ec07ee82",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "recordDocumentVerified": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "written by SFlow from its verified records without manual edits",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "recordDocument": {
+          "path": "docs/stories/achan-2/release/conformance.md",
+          "sha256": "sha256:cd3906e0dbe9497cb791aac252c526a2695a8793c0118aa27e66460ca47935ed",
+          "seal": "sha256:8c971e0f271789c5160ab277510f313a58782b176a8f568cc0bfab90a2de098e"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:5841b2ddc928e15162d3730ed9e13d3cf9b5e8381be08aafe7e36000df8f5e0c",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-05T02:06:44.340Z",
+        "reviewPacketSha256": "27ae2862ebce56fb3426c1e4c89f9f8c136dbc842837e75e1cd94cdc952f4a87",
+        "evidenceCommit": "a17731f58a1a23a42f6d72e71a7665ac89b6e7d1"
+      }
     }
   },
   "usage": {
@@ -6787,6 +6819,26 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-05T02:06:44.340Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "release",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "27ae2862ebce56fb3426c1e4c89f9f8c136dbc842837e75e1cd94cdc952f4a87",
+      "predicates": {
+        "recordDocumentVerified": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; closed"
     }
   ],
   "measurement": {
@@ -9681,6 +9733,144 @@
         },
         "createdAt": "2026-12-05T02:05:57.470Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "3d293823-170f-4c96-b868-4fb2585db3d2",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "achan-2",
+          "branch": "achan-2"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "27ae2862ebce56fb3426c1e4c89f9f8c136dbc842837e75e1cd94cdc952f4a87",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-05T02:06:43.044Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "3d293823-170f-4c96-b868-4fb2585db3d2",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "achan-2"
+          ],
+          "branch": "achan-2",
+          "canonicalBranch": "achan-2",
+          "createdAt": "2026-12-05T01:44:41.341Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": null,
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 6,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 0,
+              "approved": 6,
+              "cancelled": 0
+            },
+            "current": {
+              "id": null,
+              "status": null,
+              "generation": null
+            },
+            "reason": null
+          },
+          "status": "closed",
+          "title": "achan (copy)",
+          "updatedAt": "2026-12-05T02:06:44.340Z",
+          "workId": "achan-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "3d293823-170f-4c96-b868-4fb2585db3d2",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "27ae2862ebce56fb3426c1e4c89f9f8c136dbc842837e75e1cd94cdc952f4a87",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "3d293823-170f-4c96-b868-4fb2585db3d2",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "achan-2",
+              "branch": "achan-2"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "27ae2862ebce56fb3426c1e4c89f9f8c136dbc842837e75e1cd94cdc952f4a87",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-05T02:06:43.044Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/achan-2",
+            "parent": "a17731f58a1a23a42f6d72e71a7665ac89b6e7d1"
+          }
+        },
+        "createdAt": "2026-12-05T02:06:43.050Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -10163,5 +10353,20 @@
       "identityAssurance": "configured-local",
       "at": "2026-12-05T01:56:11.422Z"
     }
-  ]
+  ],
+  "completion": {
+    "label": "Complete with accepted exceptions",
+    "kind": "complete-with-exceptions",
+    "mode": "decision",
+    "boundary": "terminal",
+    "decision": {
+      "gate": "allow-with-risk"
+    },
+    "inputSha256": "sha256:37db926195e77c6eca340a93dd14c92d7170699b0da33e4bac92541bb018cdab",
+    "assuranceFloor": "source-bound",
+    "advisoryFlags": [
+      "workflow.yml differs from the immutable work-item configuration snapshot"
+    ],
+    "evaluatedAt": "2026-12-05T02:06:53.599Z"
+  }
 }
