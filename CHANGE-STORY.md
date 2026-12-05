@@ -52,7 +52,7 @@ Removed: nothing.
 - New test "converts a displayed negative integer to binary"
 - New test "provides the binary-conversion button in Scientific mode"
 
-SFlow ran them on the delivered code (Implementation version 1): 34 passed.
+SFlow ran them on the delivered code (Verification version 1): 34 passed.
 
 Visual evidence:
 
