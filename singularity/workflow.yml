@@ -1988,6 +1988,12 @@ workTypes:
         reason: A test run changes no code; a failure it finds is fixed in a Story of
           its own.
         authority: quality-reviewers
+  product:
+    description: "Product elaboration agent that asks clarifying questions first, then writes numbered requirements, INVEST user stories and Given/When/Then acceptance criteria with full traceability. As-is wrapper from marketplace new: product-agent 1.0.0-pdlc"
+    label: Product
+    phases:
+      - product-run
+    wrapper: true
 phases:
   intake:
     label: Intake
@@ -3742,6 +3748,18 @@ phases:
     qualityCommands: []
     repositoryTests: run
     intent: test
+  product-run:
+    approval:
+      mode: none
+    artifact:
+      kind: document
+      path: artifacts/product-run/product-run.md
+    clarification:
+      mode: off
+    defaultTemplate: product/run.md
+    description: "As-is wrapper for Product Agent: runs the agent and its skills unchanged with no SFlow gates."
+    label: Product
+    writeScope: source-and-artifact
 governance:
   requireAcceptanceCriteriaTags: true
   protectedPaths:
