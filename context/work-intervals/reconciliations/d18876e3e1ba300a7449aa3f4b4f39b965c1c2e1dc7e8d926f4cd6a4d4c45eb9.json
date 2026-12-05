@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "amma-storu",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "8d139fca4ef30c556721cc23070c49f08af73920268c85f08792ae6c2dd3766c",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "8d139fca4ef30c556721cc23070c49f08af73920268c85f08792ae6c2dd3766c",
+    "verified": true,
+    "sourceBaseCommit": "34fa2fdf704ade506a059eacb180800feec28bf1"
+  },
+  "sourceBaseCommit": "34fa2fdf704ade506a059eacb180800feec28bf1",
+  "target": {
+    "branch": "amma-storu",
+    "head": "d666a9114ac40eb906e369b452bb05b5fde486fd",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "bd85d930d31017a419da1aa39c302e7143b5752e8a2be0ab1d59d3548d736601",
+      "bytes": 11125,
+      "verdict": "planned",
+      "clauseIds": [
+        "AMMA-STORU:REQ-001",
+        "AMMA-STORU:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "7d6070a1c4a84245b4d1484fe7053ee27b4309f6517d2b86d05d8eb322d295cc",
+      "bytes": 8649,
+      "verdict": "planned",
+      "clauseIds": [
+        "AMMA-STORU:AC-001",
+        "AMMA-STORU:REQ-001",
+        "AMMA-STORU:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/StandardKeypad.jsx",
+      "status": "present",
+      "sha256": "346d75d104999792601f395f40d13936e12a586b976ca426bd65842e643d615b",
+      "bytes": 6801,
+      "verdict": "planned",
+      "clauseIds": [
+        "AMMA-STORU:REQ-001",
+        "AMMA-STORU:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/index.css",
+      "status": "present",
+      "sha256": "aa6305ab88b898faa8ae6e1be81d5270384a70bbc72598c3f6a08ae7a4d52403",
+      "bytes": 16948,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 5,
+    "planned": 3,
+    "unplanned": 2,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "d18876e3e1ba300a7449aa3f4b4f39b965c1c2e1dc7e8d926f4cd6a4d4c45eb9",
+  "reconciledAt": "2026-12-05T06:30:05.700Z",
+  "final": true,
+  "recordedAt": "2026-12-05T06:30:05.701Z",
+  "path": "context/work-intervals/reconciliations/d18876e3e1ba300a7449aa3f4b4f39b965c1c2e1dc7e8d926f4cd6a4d4c45eb9.json"
+}

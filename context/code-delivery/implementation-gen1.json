@@ -100,7 +100,13 @@
       {
         "clauseId": "AMMA-STORU:AC-001",
         "testSource": "src/App.test.jsx",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -349,12 +355,20 @@
     "bindingsSha256": "sha256:b3201bff6e0a7e053e5c3274e96af31f2161d29c30918108e6500faa715c0447"
   },
   "advisoryMode": true,
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-node-tests",
+      "attemptId": "TA-46c1c04bf0b229011cd0",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-46c1c04bf0b229011cd0.json",
+      "receiptSha256": "86451be085c4c5622726db224302eeb3db1ddb3fee9e1ae35a6a7988eefcc018",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:654f87f5a7d69f3fdfc64d62c104580a8e97dc247ee17d647570603ff8146f40",
     "codeTreeSha256": "sha256:39887d38d4a556f77928a0ccfc9122cb0afdd1f95c74f6c05ef2ca31676cde5a",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "6f73f4585db656877c687a600ceb62bd3a10389a",
+    "generationTree": "f74baca24ec55f6249361c248167d0752b46260e"
   },
   "model": {
     "task": "code",
@@ -373,6 +387,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-05T06:23:33.426Z"
+  "status": "ready",
+  "capturedAt": "2026-12-05T06:23:33.426Z",
+  "validatedAt": "2026-12-05T06:30:05.641Z"
 }
