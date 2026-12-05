@@ -2201,7 +2201,7 @@
     "policySha256": "sha256:78678323079e3fe3ee978ecbc1632cf30c8e7dce133c53d59d83b312c26c007d"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2216,7 +2216,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2268,7 +2268,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-05T11:34:25.911Z",
       "submittedAt": "2026-12-05T11:38:40.862Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-05T11:38:45.729Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2386,12 +2386,14 @@
         {
           "path": "docs/stories/cfa-branch/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 6827,
           "sha256": "558514b78c216d5943c4101dbac623311ea7b4e71fbfc81f2d320239d6edcf78",
           "registeredAt": "2026-12-05T11:38:31.746Z",
-          "updatedAt": "2026-12-05T11:38:40.863Z"
+          "updatedAt": "2026-12-05T11:38:40.863Z",
+          "approvedAt": "2026-12-05T11:38:45.729Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2539,14 +2541,44 @@
       ],
       "generationCommit": "f0014458f5ed50fdb0d848399ec6b69b3ee983cd",
       "publicationCommit": "f0014458f5ed50fdb0d848399ec6b69b3ee983cd",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:05bb8a1b1acfc855e78d89abb689d8be7bb804126c040af4ca51db30322abb7d",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-05T11:38:45.729Z",
+        "reviewPacketSha256": "c44819d3f7c6ac80715e74393567c90b3aa012fb46f9fbf2c342b7b518dd05a5",
+        "evidenceCommit": "8b15225db4dfca76392968bef66761cc9d3f05d9"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2618,7 +2650,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-05T11:38:45.729Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3201,6 +3233,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-05T11:38:45.729Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "c44819d3f7c6ac80715e74393567c90b3aa012fb46f9fbf2c342b7b518dd05a5",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -3626,6 +3678,144 @@
         },
         "createdAt": "2026-12-05T11:38:38.954Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "6adbda0c-f75c-4da3-ba61-b426336c1b19",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "cfa-branch",
+          "branch": "cfa-branch"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "c44819d3f7c6ac80715e74393567c90b3aa012fb46f9fbf2c342b7b518dd05a5",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-05T11:38:44.611Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "6adbda0c-f75c-4da3-ba61-b426336c1b19",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "cfa-branch"
+          ],
+          "branch": "cfa-branch",
+          "canonicalBranch": "cfa-branch",
+          "createdAt": "2026-12-05T11:34:25.911Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "cfa",
+          "updatedAt": "2026-12-05T11:38:45.729Z",
+          "workId": "cfa-branch",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "6adbda0c-f75c-4da3-ba61-b426336c1b19",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "c44819d3f7c6ac80715e74393567c90b3aa012fb46f9fbf2c342b7b518dd05a5",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "6adbda0c-f75c-4da3-ba61-b426336c1b19",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "cfa-branch",
+              "branch": "cfa-branch"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "c44819d3f7c6ac80715e74393567c90b3aa012fb46f9fbf2c342b7b518dd05a5",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-05T11:38:44.611Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/cfa-branch",
+            "parent": "8b15225db4dfca76392968bef66761cc9d3f05d9"
+          }
+        },
+        "createdAt": "2026-12-05T11:38:44.616Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3681,5 +3871,93 @@
       "blockedCode": null,
       "recordSha256": "6719021024299f321d1355c97e0e6064b5cd5659fd3babd88290d429a19391a5"
     }
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "CFA-BRANCH:AC-001",
+          "bodySha256": "873bca766c99ee38237db819e0502d8892325144140345ffd53648ff10c1c7d6",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CFA-BRANCH:REQ-001",
+          "bodySha256": "70803f622b038a61a95e4a43a447e352283df3377d4a8e71f48946ab9556d083",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CFA-BRANCH:REQ-002",
+          "bodySha256": "8d3216f30849525d72583317621c7d5748a309f14c3c573d5973619f0c56202d",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CFA-BRANCH:REQ-003",
+          "bodySha256": "7bd6afd4c43b7573f152ec4c541e8befe08f5ed83dcd812d86022958b176f378",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CFA-BRANCH:REQ-004",
+          "bodySha256": "525d144a8439174c0b5a96935fadabac040959e2506c8337ff2bc77a3381e9ab",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CFA-BRANCH:REQ-005",
+          "bodySha256": "a5ba6cea36aa707c002e1af5a960b71b99c6f69f3be3e30b6216055e27ef4218",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:4e42da80e35ff08bd90f425f41805d28631af1e337430ae36cf57874a1d8632e",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-05T11:38:45.729Z",
+      "stale": [
+        {
+          "clause": "CFA-BRANCH:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CFA-BRANCH:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CFA-BRANCH:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CFA-BRANCH:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CFA-BRANCH:REQ-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CFA-BRANCH:REQ-005",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:396abeff558e028e9583db82d480f4934aa9d7bcfcd32b65e0e5b9629c74b0fb"
+    }
+  ]
 }
