@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **convergence**
+- Current phase: **verification**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -14,12 +14,14 @@
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
-| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
+| 5 | Verification (`verification`) | qa | **in_progress** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-05T01:58:59.642Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
 - 2026-12-05T01:57:58.517Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-05T01:57:27.480Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-05T01:56:11.709Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
@@ -34,4 +36,3 @@
 - 2026-12-05T01:50:27.362Z — **work_interval_started** (implementation) by system: baseline 6b89ba3accc7 at f5780e3a032a
 - 2026-12-05T01:50:27.301Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
 - 2026-12-05T01:49:03.755Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-05T01:48:49.830Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
