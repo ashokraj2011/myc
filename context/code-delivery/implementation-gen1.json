@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "cfa-branch",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "6cf18eb5-ed3e-4b78-87cb-d959d3fcd7ce",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:4df6e2f61a51e9fab7bf935be32d849d7f5e2eba459ab76f8225be990a0e6b80",
+    "sourcePaths": [
+      "src/utils/evaluator.js"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "src/utils/evaluator.test.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 1,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:151526c16dc342ef805c8563f27f55a88ce013827d0e3176ce7af4780c5a09c1",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:208bca2e1bd2120a685fa2f609429c08a8bfa757e79198d639c2c493fed65edf",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.js",
+        "newPath": "src/utils/evaluator.js",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:4f409fbd3924dea71e67527a1fadbfe23bdb03a43a96560dd96741c2a39afcc4",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.test.js",
+        "newPath": "src/utils/evaluator.test.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CFA-BRANCH:AC-001"
+    ],
+    "bound": [
+      "CFA-BRANCH:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "CFA operator mappings"
+          ],
+          "name": "keeps empty equals inert and reports invalid expressions without history"
+        },
+        "logicalTestId": "sha256:5c7c110ee4350496024a852b2e648895b244e9b35be6a110bd09fea8810818a3",
+        "declarationSha256": "sha256:eed6d062a071bc1b1c2bcb178377e2a2c3e2b24acf444e34a670cf392e43682e",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "clickButton",
+            "getItem",
+            "getResultText",
+            "keyboard",
+            "parse",
+            "render",
+            "setup"
+          ]
+        },
+        "line": 155,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (calculation behavior regression)"
+          ],
+          "name": "returns inverse-trigonometric results in the selected angle unit"
+        },
+        "logicalTestId": "sha256:e73a0d3b76ff3e271915ad8b43846126c529db20087476238a7f5183b647d097",
+        "declarationSha256": "sha256:1cfebb2a2cb0e9be0edf1dc018692fe92ada59aa0b8dcb2d1e7fc45fcab9e234",
+        "supportSha256": null,
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 43,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (calculation behavior regression)"
+          ],
+          "name": "evaluates scientific operator %s"
+        },
+        "logicalTestId": "sha256:f143d543c89a2aa5f1b157a9556ed98bf1b08fa4c016d645d715f42e9b1fb6c9",
+        "declarationSha256": "sha256:390d1f7f3bb2ea96b19eebf293e5a7d722d05f4728bf217ed7c82b4eae3e4312",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 51,
+        "parameters": {
+          "kind": "static",
+          "count": 8,
+          "titlePattern": "^evaluates scientific operator .*?$"
+        },
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [
+      {
+        "testSource": "src/App.test.jsx",
+        "line": 135,
+        "clauseIds": [
+          "CFA-BRANCH:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [],
+    "sourceBindings": []
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "CFA-BRANCH:AC-001",
+        "fulfillment": "existing",
+        "paths": [
+          {
+            "path": "src/App.jsx",
+            "state": "present",
+            "sha256": "c6a05de6c0432abb830171e7374b9cfd2be237f3329b5430e9da8bc64380b2be"
+          },
+          {
+            "path": "src/components/ScientificKeypad.jsx",
+            "state": "present",
+            "sha256": "0b815e9330c470b02eda5e77836c6bcdbff6587219f8bfa9b559f28d85aa51a2"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "state": "present",
+            "sha256": "1108f94a0c38cb364830d2ddf00e3f573be683be1b8b28e7808f3c3d93cde408"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "state": "present",
+            "sha256": "36a2316184febf6e961c86e5bce5b8fd9bb02f2dbb4cd0ea278c70bad15ed61a"
+          }
+        ]
+      },
+      {
+        "clauseId": "CFA-BRANCH:REQ-001",
+        "fulfillment": "existing",
+        "paths": [
+          {
+            "path": "src/components/ScientificKeypad.jsx",
+            "state": "present",
+            "sha256": "0b815e9330c470b02eda5e77836c6bcdbff6587219f8bfa9b559f28d85aa51a2"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "state": "present",
+            "sha256": "36a2316184febf6e961c86e5bce5b8fd9bb02f2dbb4cd0ea278c70bad15ed61a"
+          }
+        ]
+      },
+      {
+        "clauseId": "CFA-BRANCH:REQ-002",
+        "fulfillment": "existing",
+        "paths": [
+          {
+            "path": "src/App.jsx",
+            "state": "present",
+            "sha256": "c6a05de6c0432abb830171e7374b9cfd2be237f3329b5430e9da8bc64380b2be"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "state": "present",
+            "sha256": "1108f94a0c38cb364830d2ddf00e3f573be683be1b8b28e7808f3c3d93cde408"
+          }
+        ]
+      },
+      {
+        "clauseId": "CFA-BRANCH:REQ-003",
+        "fulfillment": "existing",
+        "paths": [
+          {
+            "path": "src/App.jsx",
+            "state": "present",
+            "sha256": "c6a05de6c0432abb830171e7374b9cfd2be237f3329b5430e9da8bc64380b2be"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "state": "present",
+            "sha256": "36a2316184febf6e961c86e5bce5b8fd9bb02f2dbb4cd0ea278c70bad15ed61a"
+          }
+        ]
+      },
+      {
+        "clauseId": "CFA-BRANCH:REQ-004",
+        "fulfillment": "existing",
+        "paths": [
+          {
+            "path": "src/App.jsx",
+            "state": "present",
+            "sha256": "c6a05de6c0432abb830171e7374b9cfd2be237f3329b5430e9da8bc64380b2be"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "state": "present",
+            "sha256": "36a2316184febf6e961c86e5bce5b8fd9bb02f2dbb4cd0ea278c70bad15ed61a"
+          }
+        ]
+      }
+    ]
+  },
+  "advisoryMode": true,
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:b7811337d68495e0ae3aa4927c209d27900aa53983e6ad434404a5d33f24b1fe",
+    "codeTreeSha256": "sha256:df02ea22cdd406e9ab8058d0cddc8c42f461cf4eef9b1798af45e04ba2a823e1",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-05T11:45:26.448Z"
+}
