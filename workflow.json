@@ -2717,7 +2717,7 @@
     "policySha256": "sha256:784f4da16d66e51906fc0f34e2a87e66c024e42def16e4e5885bbaae36074156"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "convergence",
   "phaseOrder": [
     "specification",
     "planning",
@@ -3444,7 +3444,7 @@
       "label": "Implementation",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -3533,7 +3533,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-05T06:18:29.325Z",
       "submittedAt": "2026-12-05T06:30:05.701Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-05T06:30:11.500Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -3671,12 +3671,14 @@
         {
           "path": "docs/stories/amma-storu/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 9218,
           "sha256": "6505cf5234e589b8245c274b6644300681b3cde36ec611650abbc2a508799f3a",
           "registeredAt": "2026-12-05T06:23:16.482Z",
-          "updatedAt": "2026-12-05T06:30:05.702Z"
+          "updatedAt": "2026-12-05T06:30:05.702Z",
+          "approvedAt": "2026-12-05T06:30:11.500Z",
+          "approvedBy": null
         },
         {
           "path": "src/App.jsx",
@@ -4691,6 +4693,36 @@
           "verified": true,
           "sourceBaseCommit": "34fa2fdf704ade506a059eacb180800feec28bf1"
         }
+      },
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:56ac9cf6a705f1b225e9774aa2e7d65b6cbf3b4ba43d5bb5cd46b574a1dccbdc",
+        "decisionListSha256": "sha256:e0901403de059215ffd28013378174654aa267a267b61da9a6f4e0a697b76b27",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-05T06:30:11.500Z",
+        "reviewPacketSha256": "1e61dac09402ad16f21f0770fbb28b03c69142384e43a3f029f74ce5f16c5291",
+        "evidenceCommit": "2fc9bd1755c34ad89f057ca211a614eb8284f89c"
       }
     },
     "convergence": {
@@ -4698,7 +4730,7 @@
       "label": "Convergence",
       "order": 3,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "convergence-report",
         "path": "artifacts/convergence/convergence.md",
@@ -4800,7 +4832,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-05T06:30:11.500Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -5284,6 +5316,34 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "7 artifacts"
+    },
+    {
+      "at": "2026-12-05T06:30:11.500Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-12-05T06:30:11.500Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "implementation",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "1e61dac09402ad16f21f0770fbb28b03c69142384e43a3f029f74ce5f16c5291",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence"
     }
   ],
   "measurement": {
@@ -7107,6 +7167,144 @@
         },
         "createdAt": "2026-12-05T06:30:03.739Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "7c43faf5-8bb8-44d3-8586-d315c1eed652",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "amma-storu",
+          "branch": "amma-storu"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "1e61dac09402ad16f21f0770fbb28b03c69142384e43a3f029f74ce5f16c5291",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-05T06:30:10.260Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "7c43faf5-8bb8-44d3-8586-d315c1eed652",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "amma-storu"
+          ],
+          "branch": "amma-storu",
+          "canonicalBranch": "amma-storu",
+          "createdAt": "2026-12-05T06:03:40.189Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "convergence",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "convergence",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "achan (copy) (copy)",
+          "updatedAt": "2026-12-05T06:30:11.500Z",
+          "workId": "amma-storu",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "7c43faf5-8bb8-44d3-8586-d315c1eed652",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "1e61dac09402ad16f21f0770fbb28b03c69142384e43a3f029f74ce5f16c5291",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "12d8c2341664993c704ab15a282884171afc0694f7b2f2ffb772ca27dcd26e5a",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "7c43faf5-8bb8-44d3-8586-d315c1eed652",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "amma-storu",
+              "branch": "amma-storu"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "1e61dac09402ad16f21f0770fbb28b03c69142384e43a3f029f74ce5f16c5291",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-05T06:30:10.260Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/amma-storu",
+            "parent": "2fc9bd1755c34ad89f057ca211a614eb8284f89c"
+          }
+        },
+        "createdAt": "2026-12-05T06:30:10.264Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -7120,13 +7318,14 @@
       "sourceBaseCommit": "34fa2fdf704ade506a059eacb180800feec28bf1",
       "escalationTarget": null,
       "path": "context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "d18876e3e1ba300a7449aa3f4b4f39b965c1c2e1dc7e8d926f4cd6a4d4c45eb9",
         "path": "context/work-intervals/reconciliations/d18876e3e1ba300a7449aa3f4b4f39b965c1c2e1dc7e8d926f4cd6a4d4c45eb9.json",
         "targetHead": "d666a9114ac40eb906e369b452bb05b5fde486fd",
         "recordedAt": "2026-12-05T06:30:05.701Z"
-      }
+      },
+      "closedAt": "2026-12-05T06:30:11.500Z"
     },
     "history": [
       {
