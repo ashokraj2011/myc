@@ -23,10 +23,13 @@ export const evaluateExpression = (expr, angleUnit = 'DEG') => {
     // Angle unit adjustments for sin, cos, tan
     if (angleUnit === 'DEG') {
       // Replace sin(x) with sin(x deg), cos(x) with cos(x deg), tan(x) with tan(x deg)
-      // Care for asin, acos, atan which return angles
       sanitized = sanitized.replace(/\bsin\(([^)]+)\)/g, 'sin(($1) deg)');
       sanitized = sanitized.replace(/\bcos\(([^)]+)\)/g, 'cos(($1) deg)');
       sanitized = sanitized.replace(/\btan\(([^)]+)\)/g, 'tan(($1) deg)');
+      // @clause:cfa-branch:REQ-003 inverse trigonometric results use the selected angle unit
+      sanitized = sanitized.replace(/\basin\(([^)]+)\)/g, '(asin($1) * 180 / pi)');
+      sanitized = sanitized.replace(/\bacos\(([^)]+)\)/g, '(acos($1) * 180 / pi)');
+      sanitized = sanitized.replace(/\batan\(([^)]+)\)/g, '(atan($1) * 180 / pi)');
     }
 
     const val = math.evaluate(sanitized);

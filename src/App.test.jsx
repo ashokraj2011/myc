@@ -20,6 +20,12 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+const getExpressionText = (container) => {
+  const display = container.querySelector('.calculator-display');
+  const lines = display.querySelectorAll('div.font-mono');
+  return lines[lines.length - 2].textContent;
+};
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003
@@ -122,6 +128,41 @@ describe('App functional regression (all modes/features unchanged)', () => {
     const soundToggle = screen.getByTitle(/Mute Sounds|Enable Key Sounds/);
     await user.click(soundToggle);
     expect(localStorage.getItem('apex_sound')).toBeDefined();
+  });
+});
+
+// @ac:cfa-branch:AC-001 scientific and standard operator mappings
+describe('CFA operator mappings', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it('maps scientific buttons and their 2nd functions into the expression', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const modeSelect = screen.getAllByRole('combobox')[0];
+    await user.selectOptions(modeSelect, 'scientific');
+
+    await clickButton(container, 'sin');
+    expect(getExpressionText(container)).toBe('sin(');
+    await clickButton(container, '2nd');
+    expect(
+      [...container.querySelectorAll('button')].some((button) => button.textContent.trim() === 'sin⁻¹')
+    ).toBe(true);
+  });
+
+  // @ac:cfa-branch:AC-001 invalid and empty evaluation behavior
+  it('keeps empty equals inert and reports invalid expressions without history', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.keyboard('{Enter}');
+    expect(getResultText(container)).toBe('0');
+
+    await clickButton(container, '5');
+    await user.keyboard('+{Enter}');
+    expect(getResultText(container)).toBe('Error');
+    expect(JSON.parse(localStorage.getItem('apex_history'))).toHaveLength(0);
   });
 });
 

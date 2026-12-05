@@ -39,6 +39,28 @@ describe('evaluateExpression (calculation behavior regression)', () => {
     expect(res.rawResult).toBeCloseTo(0);
   });
 
+  // @ac:cfa-branch:AC-001 operator mappings and angle semantics
+  it('returns inverse-trigonometric results in the selected angle unit', () => {
+    expect(evaluateExpression('asin(1)', 'DEG').rawResult).toBeCloseTo(90);
+    expect(evaluateExpression('acos(0)', 'DEG').rawResult).toBeCloseTo(90);
+    expect(evaluateExpression('atan(1)', 'DEG').rawResult).toBeCloseTo(45);
+    expect(evaluateExpression('asin(1)', 'RAD').rawResult).toBeCloseTo(Math.PI / 2);
+  });
+
+  // @ac:cfa-branch:AC-001 scientific operator mappings
+  it.each([
+    ['sqrt(9)', 3],
+    ['2^3', 8],
+    ['5!', 120],
+    ['abs(-4)', 4],
+    ['log10(100)', 2],
+    ['log(e)', 1],
+    ['10^2', 100],
+    ['e^0', 1],
+  ])('evaluates scientific operator %s', (expression, expected) => {
+    expect(evaluateExpression(expression).rawResult).toBeCloseTo(expected);
+  });
+
   it('supports constants pi and e', () => {
     expect(evaluateExpression('π').rawResult).toBeCloseTo(Math.PI);
     expect(evaluateExpression('e').rawResult).toBeCloseTo(Math.E);
