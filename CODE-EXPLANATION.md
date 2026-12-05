@@ -5,7 +5,7 @@
 - **Story:** cfa-branch
 - **Phase:** convergence
 - **Baseline:** `17e1d25dabf9efff7b894e9d5d5d82a9656ccce4`
-- **Explanation digest:** `sha256:ed0186204d833c8a708c5ef0a9e63f1228252dc8f5ae78b431da7d0a2a92361c`
+- **Explanation digest:** `sha256:4e80473ee1db67111eccad53b0ed7cfd2daeae39c3363576cabfd3372ee05422`
 - **Change units:** 5 total (0 explained, 5 unexplained; 5 SFlow internal files hidden)
 
 ## Evidence Availability
