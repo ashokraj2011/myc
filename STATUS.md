@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-05T08:05:47.116Z — **witness_recorded** (convergence) by ashokraj2011: WIT-001: visual of docs/stories/amma-storu/evidence/binary-value-2.png for AMMA-STORU:AC-001 slot binary-value-screenshot satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-05T08:04:13.791Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-05T08:03:36.791Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-05T08:03:18.462Z — **asked_for_recorded** (convergence) by ashokraj2011: What the person asked for in convergence generation 1: instruction 1.
@@ -32,4 +33,3 @@
 - 2026-12-05T06:18:29.355Z — **work_interval_started** (implementation) by system: baseline 8d139fca4ef3 at 34fa2fdf704a
 - 2026-12-05T06:18:29.325Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
 - 2026-12-05T06:18:24.829Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-05T06:18:18.771Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
