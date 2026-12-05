@@ -197,3 +197,38 @@ describe('Responsive navigation (desktop rail + mobile dropdown)', () => {
     expect(mobileSelect.value).toBe('financial');
   });
 });
+
+describe('Binary conversion', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:achan-2:AC-001
+  it('converts displayed 2 to 10 and clears the previous expression', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await user.keyboard('{enter}');
+    await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+
+    expect(getResultText(container)).toBe('10');
+    expect(container.querySelector('.calculator-display > div:nth-child(2)').textContent.trim()).toBe('');
+  });
+
+  it.each(['standard', 'scientific'])(
+    'converts a general displayed value in %s mode',
+    async (mode) => {
+      const user = userEvent.setup();
+      const { container } = render(<App />);
+      const modeSelect = screen.getAllByRole('combobox')[0];
+
+      await user.selectOptions(modeSelect, mode);
+      await clickButton(container, '5');
+      await user.keyboard('{enter}');
+      await user.click(screen.getByRole('button', { name: 'Convert to binary' }));
+
+      expect(getResultText(container)).toBe('101');
+    }
+  );
+});

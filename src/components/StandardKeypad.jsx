@@ -11,6 +11,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBinaryConversion,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -46,6 +47,15 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
         >
           M-
+        </button>
+        {/* @clause:achan-2:REQ-001 Shared keypad action appears in both calculator modes. */}
+        <button
+          onClick={() => handleBtn('operator', onBinaryConversion)}
+          aria-label="Convert to binary"
+          title="Convert to binary"
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          BIN
         </button>
       </div>
 

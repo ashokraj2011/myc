@@ -129,6 +129,16 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:achan-2:REQ-002 Convert the displayed result and reset the expression for follow-up input.
+  const handleBinaryConversion = useCallback(() => {
+    const currentValue = Number(result.replaceAll(',', ''));
+    if (!Number.isFinite(currentValue)) return;
+
+    setExpression('');
+    setResult(currentValue.toString(2));
+    setLastEvaluated(true);
+  }, [result]);
+
   const handleMemory = useCallback(
     (type) => {
       const currentNum = parseFloat(result) || 0;
@@ -261,6 +271,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinaryConversion={handleBinaryConversion}
               soundEnabled={soundEnabled}
             />
           </div>
@@ -287,6 +298,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBinaryConversion={handleBinaryConversion}
               soundEnabled={soundEnabled}
             />
           </div>
