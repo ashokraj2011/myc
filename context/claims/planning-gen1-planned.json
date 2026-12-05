@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-05T08:52:58.791Z",
+  "claims": {
+    "ACHAN-100:AC-001": {
+      "expectedPaths": [
+        "docs/stories/achan-100/evidence/binary-conversion-2.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The test displays decimal 2 and observes 10 after pressing `BIN`; the retained screen capture shows 10."
+    },
+    "ACHAN-100:REQ-001": {
+      "expectedPaths": [
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "ACHAN-100:AC-001",
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The standard keypad visibly contains a `BIN` control in its existing grid."
+    },
+    "ACHAN-100:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A whole decimal display becomes its binary text after `BIN` is pressed, with 2 becoming 10."
+    },
+    "ACHAN-100:REQ-003": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Negative and fractional values remain unconverted and follow existing calculator validation behavior."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "ACHAN-100:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "binary-result-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/achan-100/evidence/binary-conversion-2.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "keypad-layout",
+          "method": "visual",
+          "role": "supporting",
+          "witness": {
+            "target": "src/components/StandardKeypad.jsx"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "achan-100",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/achan-100/planning/plan.md",
+    "sha256": "88ecc7101bb390f3478b5a4c150f4d207532ab6cce1ee9ff83f52c142895604d",
+    "bytes": 10225
+  }
+}
