@@ -3200,8 +3200,8 @@
     },
     "policySha256": "sha256:784f4da16d66e51906fc0f34e2a87e66c024e42def16e4e5885bbaae36074156"
   },
-  "status": "in_progress",
-  "currentPhase": "release",
+  "status": "closed",
+  "currentPhase": null,
   "phaseOrder": [
     "specification",
     "planning",
@@ -5927,7 +5927,7 @@
       "label": "Release",
       "order": 5,
       "defaultAgent": "qa",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -6011,8 +6011,8 @@
       "qualityCommands": [],
       "startedAt": "2026-12-05T08:06:56.680Z",
       "submittedAt": "2026-12-05T08:07:55.450Z",
-      "approvedAt": null,
-      "approvedBy": null,
+      "approvedAt": "2026-12-05T08:08:25.909Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
@@ -6070,7 +6070,93 @@
           "providerCost": null
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "phase": "release",
+          "at": "2026-12-05T08:08:25.909Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": null,
+          "authorityGroup": "quality-reviewers",
+          "identityAssurance": "configured-local",
+          "channel": "terminal",
+          "confirmedBy": "terminal-yes-flag",
+          "generation": 1,
+          "artifactSha256": [
+            {
+              "path": "docs/stories/amma-storu/release/conformance.md",
+              "sha256": "cf0dcb88f69a0616dfea5830baf39b7ff120d8597597cef7115616b5ae7a80e8"
+            },
+            {
+              "path": "docs/stories/amma-storu/release/verification/evidence-index.md",
+              "sha256": "01c381abbe5b9df3f7d2eb5304a5b6fad0b127fcfa742dee20e8a9dd0a1fe957"
+            }
+          ],
+          "artifactSet": "spec-driven-verification",
+          "bundleSha256": "0195e5deac9cbd731b975140cb24ae973ccc17f2ae855e5d462dea00c1a3b630",
+          "reviewPacketSha256": "f85711adae7d79ae2b3c1a56f7a7d632cfe3d8d1d8a1bea38594f791204f3218",
+          "evidenceCommit": "0b9e8592e9378e3a30520297c8d502ff8a976e1a",
+          "artifactSetSha256": "1061232e6b7e9141a7153c962b80f0027a203c08c5985fc3b0e67a2e78eba679",
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "upstream": {
+            "sha256": "sha256:0d807c4092e0e04d105aa5cbeef87b81efdab1f88694f7a44203cd4aecc450c0",
+            "refs": [
+              {
+                "kind": "input",
+                "ref": "convergence",
+                "sha256": "sha256:bd4a1580a79a0310ee911d2c6007d676bf3776773749f46845f9d52a09985a16",
+                "authoredSha256": "sha256:ec9532370fb686f173f5c23bc8a2911dbb4360ebc2371545af6ffc0e6f00bc09"
+              },
+              {
+                "kind": "input",
+                "ref": "implementation",
+                "sha256": "sha256:a14e277f9badaffd04d4c32107cbb0332bacc7cd0653e5d8fdfbb512686830c2",
+                "authoredSha256": "sha256:dd0b75e7090fd2203061e2028c0256ac143e997216c897de43d501ac55d6612b"
+              },
+              {
+                "kind": "input",
+                "ref": "verification",
+                "sha256": "sha256:1c49e2b318b23e34763eb15fd7ec74172684d7ded763ef2e47fd78f1e34a3f7d",
+                "authoredSha256": "sha256:41a5fac51ea2c33237efbad75505ac7b49a9518bdd387a7d19bf09dedd6d0b41"
+              },
+              {
+                "kind": "candidate",
+                "ref": "HEAD",
+                "sha256": "sha256:33d0dc33d1073ad9a3697e63edda880a4db38d044f02637185ca68279555de17"
+              },
+              {
+                "kind": "specification",
+                "ref": "records",
+                "sha256": "sha256:6827056dd67ff606da0fd2434f8948e44089d448597e74eb648683df2377f286"
+              },
+              {
+                "kind": "documents",
+                "ref": "release",
+                "sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+              },
+              {
+                "kind": "decisions",
+                "ref": "story",
+                "sha256": "sha256:94e00d011a0ee733afa61d5e6dc87d9b312ea81fa42187aea6318e72b81bf0b0"
+              }
+            ]
+          },
+          "covers": [
+            {
+              "phase": "verification",
+              "generation": 1,
+              "reviewPacketSha256": "88c7b95be87b02dfec72c8062248e9c96670d00c78838a22ca751c0d25b33800"
+            }
+          ],
+          "selfApproval": true
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -6093,12 +6179,14 @@
         {
           "path": "docs/stories/amma-storu/release/conformance.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 9330,
           "sha256": "cf0dcb88f69a0616dfea5830baf39b7ff120d8597597cef7115616b5ae7a80e8",
           "registeredAt": "2026-12-05T08:07:03.690Z",
-          "updatedAt": "2026-12-05T08:07:55.451Z"
+          "updatedAt": "2026-12-05T08:07:55.451Z",
+          "approvedAt": "2026-12-05T08:08:25.909Z",
+          "approvedBy": "ashokraj2011"
         },
         {
           "path": "docs/stories/amma-storu/release/verification/evidence-index.md",
@@ -6535,6 +6623,14 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-05T08:08:25.909Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "phase_self_approved",
+      "phase": "release",
+      "detail": "threshold reached; closed"
     }
   ],
   "measurement": {
@@ -9846,6 +9942,147 @@
         },
         "createdAt": "2026-12-05T08:07:51.058Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "33a79d97-9318-4141-90ff-bd20c7f8433c",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "amma-storu",
+          "branch": "amma-storu"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "f85711adae7d79ae2b3c1a56f7a7d632cfe3d8d1d8a1bea38594f791204f3218",
+          "evidenceCommit": "0b9e8592e9378e3a30520297c8d502ff8a976e1a",
+          "artifactSetSha256": "1061232e6b7e9141a7153c962b80f0027a203c08c5985fc3b0e67a2e78eba679",
+          "witnessMappingsSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-05T08:08:24.492Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "33a79d97-9318-4141-90ff-bd20c7f8433c",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "amma-storu"
+          ],
+          "branch": "amma-storu",
+          "canonicalBranch": "amma-storu",
+          "createdAt": "2026-12-05T06:03:40.189Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": null,
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 6,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 0,
+              "approved": 6,
+              "cancelled": 0
+            },
+            "current": {
+              "id": null,
+              "status": null,
+              "generation": null
+            },
+            "reason": null
+          },
+          "status": "closed",
+          "title": "achan (copy) (copy)",
+          "updatedAt": "2026-12-05T08:08:25.909Z",
+          "workId": "amma-storu",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "225caea811f22f0ad8f56799a69db66d09e0cf85e8d5ddc1b4804f672e98cf60",
+          "lifecycleEventId": "33a79d97-9318-4141-90ff-bd20c7f8433c",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "f85711adae7d79ae2b3c1a56f7a7d632cfe3d8d1d8a1bea38594f791204f3218",
+            "evidenceCommit": "0b9e8592e9378e3a30520297c8d502ff8a976e1a",
+            "artifactSetSha256": "1061232e6b7e9141a7153c962b80f0027a203c08c5985fc3b0e67a2e78eba679",
+            "witnessMappingsSha256": null
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "33a79d97-9318-4141-90ff-bd20c7f8433c",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "amma-storu",
+              "branch": "amma-storu"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": "quality-reviewers",
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "f85711adae7d79ae2b3c1a56f7a7d632cfe3d8d1d8a1bea38594f791204f3218",
+              "evidenceCommit": "0b9e8592e9378e3a30520297c8d502ff8a976e1a",
+              "artifactSetSha256": "1061232e6b7e9141a7153c962b80f0027a203c08c5985fc3b0e67a2e78eba679",
+              "witnessMappingsSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-05T08:08:24.492Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/amma-storu",
+            "parent": "0b9e8592e9378e3a30520297c8d502ff8a976e1a"
+          }
+        },
+        "createdAt": "2026-12-05T08:08:24.496Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -10343,5 +10580,20 @@
       "identityAssurance": "configured-local",
       "at": "2026-12-05T08:05:47.116Z"
     }
-  ]
+  ],
+  "completion": {
+    "label": "Complete with accepted exceptions",
+    "kind": "complete-with-exceptions",
+    "mode": "decision",
+    "boundary": "terminal",
+    "decision": {
+      "gate": "allow-with-risk"
+    },
+    "inputSha256": "sha256:e91c24be9c28aee730bd72522b579413779e01ed486c778082b24dcdf07e585f",
+    "assuranceFloor": "source-bound",
+    "advisoryFlags": [
+      "workflow.yml differs from the immutable work-item configuration snapshot"
+    ],
+    "evaluatedAt": "2026-12-05T08:08:28.561Z"
+  }
 }

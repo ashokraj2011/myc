@@ -4,8 +4,8 @@
 - Work type: **spec-driven-standard**
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
-- Overall status: **in_progress**
-- Current phase: **release**
+- Overall status: **closed**
+- Current phase: **none — every step is decided**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -15,10 +15,12 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via quality-reviewers; agent unavailable | **warning** |  |  |  |
 
 ## Recent history
 
+- 2026-12-05T08:08:25.909Z — **phase_self_approved** (release) by ashokraj2011: threshold reached; closed
 - 2026-12-05T08:07:55.450Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-05T08:07:34.928Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-05T08:06:56.680Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
@@ -33,4 +35,3 @@
 - 2026-12-05T06:30:11.500Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-05T06:30:05.701Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 7 artifacts
 - 2026-12-05T06:30:05.701Z — **work_interval_reconciled** (implementation) by system: review; 5 changed path(s)
-- 2026-12-05T06:23:33.560Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
