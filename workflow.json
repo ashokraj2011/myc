@@ -3892,6 +3892,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-06T14:16:51.028Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
     }
   ],
   "measurement": {
@@ -5031,6 +5039,144 @@
         },
         "createdAt": "2026-12-06T14:16:45.438Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "81fdf2c5-73a0-4663-bb36-79285167881c",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "calc-3",
+          "branch": "feature/ashok-raj1"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-001",
+          "kind": "node-version"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T14:16:51.123Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "81fdf2c5-73a0-4663-bb36-79285167881c",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "calc-3"
+          ],
+          "branch": "feature/ashok-raj1",
+          "canonicalBranch": "feature/ashok-raj1",
+          "createdAt": "2026-12-06T14:05:36.739Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy)",
+          "updatedAt": "2026-12-06T14:16:51.028Z",
+          "workId": "calc-3",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "81fdf2c5-73a0-4663-bb36-79285167881c",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-001",
+            "kind": "node-version"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "81fdf2c5-73a0-4663-bb36-79285167881c",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "calc-3",
+              "branch": "feature/ashok-raj1"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-001",
+              "kind": "node-version"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T14:16:51.123Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/calc-3",
+            "parent": "d00ff3e9fb4f10c2fd894ebb723df6fac59a2f3c"
+          }
+        },
+        "createdAt": "2026-12-06T14:16:51.136Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5271,6 +5417,39 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:176d77cd7d63cce106181b27787bd4fdcdfbc00b84400267abac310a5901e660"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "node-version",
+      "subject": "Node 22 for implementation's tests",
+      "phase": "implementation",
+      "answer": "Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed.",
+      "evidence": [
+        {
+          "what": "Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest",
+          "where": "the repository's Vitest setup and its tests that use localStorage"
+        },
+        {
+          "what": "Node 22.14.0 is installed",
+          "where": "the Nodes installed on this machine"
+        },
+        {
+          "what": "tests would otherwise run on Node 26.12.0",
+          "where": "the Node on PATH"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": ".nvmrc",
+        "version": "22",
+        "node": "22.14.0",
+        "class": "build-configuration"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-06T14:16:51.028Z"
     }
   ]
 }
