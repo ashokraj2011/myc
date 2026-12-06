@@ -5,7 +5,7 @@
 - **Story:** calc-3
 - **Phase:** implementation
 - **Baseline:** `062d5c982ba9b5445b83e4cc3893fd774dc9c3ae`
-- **Explanation digest:** `sha256:aa94049b8be211528dee2e0425de9f80a9383873d8ce2086ef3a0029f6c8db94`
+- **Explanation digest:** `sha256:6730e51f592c9e285a0633e34e3aa79f6fda1725d541b495c710371c2b7568bd`
 - **Change units:** 12 total (0 explained, 12 unexplained; 3 SFlow internal files hidden)
 
 ## Evidence Availability

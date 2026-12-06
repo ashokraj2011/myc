@@ -12,13 +12,15 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
-| 3 | Implementation (`implementation`) | developer | **in_progress** | 1 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T14:28:37.011Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 2 artifacts
+- 2026-12-06T14:28:37.009Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
 - 2026-12-06T14:28:07.320Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-06T14:27:30.733Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 1.
 - 2026-12-06T14:20:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (plan-accounting) settled by SFlow: Took src/components/StandardKeypad.jsx up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/components/StandardKeypad.jsx (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
@@ -32,4 +34,3 @@
 - 2026-12-06T14:10:42.919Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-06T14:10:17.984Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-06T14:05:38.298Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 12 06 at 9.53.21 AM)
-- 2026-12-06T14:05:36.739Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch feature/ashok-raj1

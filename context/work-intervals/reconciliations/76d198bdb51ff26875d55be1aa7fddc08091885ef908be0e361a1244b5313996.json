@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "calc-3",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "a9ed25fc9c4413ce032c3f67425d9d665f612a48f1c0798b0a8115b2d737f13a",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "a9ed25fc9c4413ce032c3f67425d9d665f612a48f1c0798b0a8115b2d737f13a",
+    "verified": true,
+    "sourceBaseCommit": "062d5c982ba9b5445b83e4cc3893fd774dc9c3ae"
+  },
+  "sourceBaseCommit": "062d5c982ba9b5445b83e4cc3893fd774dc9c3ae",
+  "target": {
+    "branch": "feature/ashok-raj1",
+    "head": "45cacd785686a4f2717c4fb4eba2a35bf6978097",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "bf859445e430e5ff1348d9a9e839f958384efed372f134c22d5028b0f5d69c9b",
+      "bytes": 11335,
+      "verdict": "planned",
+      "clauseIds": [
+        "CALC-3:REQ-002",
+        "CALC-3:REQ-004",
+        "CALC-3:REQ-005",
+        "CALC-3:REQ-006"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "e0e1596e7ae8fd7eb1259724506a1258e4d7511efe00d55beea73df0c657ff96",
+      "bytes": 9478,
+      "verdict": "planned",
+      "clauseIds": [
+        "CALC-3:AC-001",
+        "CALC-3:REQ-002",
+        "CALC-3:REQ-003",
+        "CALC-3:REQ-004",
+        "CALC-3:REQ-005",
+        "CALC-3:REQ-006"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/StandardKeypad.jsx",
+      "status": "present",
+      "sha256": "04cbea9a4322c0cce013ded22f1413f48ea4652febe8bb89caea1b75a487b6ea",
+      "bytes": 6485,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.js",
+      "status": "present",
+      "sha256": "4f58418508b318f5f80c9d8c212ca3e7657756e847a7ef4c123614bbea1efaef",
+      "bytes": 8177,
+      "verdict": "planned",
+      "clauseIds": [
+        "CALC-3:REQ-002",
+        "CALC-3:REQ-004",
+        "CALC-3:REQ-006"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.test.js",
+      "status": "present",
+      "sha256": "528635a0084e03c1b550f865290f30814ebf0be8e8c56fbba5d75fabd2fa5132",
+      "bytes": 4420,
+      "verdict": "planned",
+      "clauseIds": [
+        "CALC-3:AC-001",
+        "CALC-3:REQ-002",
+        "CALC-3:REQ-003",
+        "CALC-3:REQ-004",
+        "CALC-3:REQ-006"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 4,
+    "unplanned": 2,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "76d198bdb51ff26875d55be1aa7fddc08091885ef908be0e361a1244b5313996",
+  "reconciledAt": "2026-12-06T14:28:37.004Z",
+  "final": true,
+  "recordedAt": "2026-12-06T14:28:37.009Z",
+  "path": "context/work-intervals/reconciliations/76d198bdb51ff26875d55be1aa7fddc08091885ef908be0e361a1244b5313996.json"
+}
