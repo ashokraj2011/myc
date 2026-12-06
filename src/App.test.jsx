@@ -28,6 +28,54 @@ describe('App functional regression (all modes/features unchanged)', () => {
     localStorage.clear();
   });
 
+  // @ac:CALC-3:AC-001 @ac:CALC-3:REQ-004 @ac:CALC-3:REQ-005 @ac:CALC-3:REQ-006
+  describe('calculator recovery and display boundaries', () => {
+    beforeEach(() => {
+      localStorage.clear();
+    });
+
+    it('recovers from an invalid operation and accepts a later valid entry', async () => {
+      const user = userEvent.setup();
+      const { container } = render(<App />);
+
+      await user.keyboard('1/0{enter}');
+      expect(getResultText(container)).toBe('Error');
+
+      await user.keyboard('7{enter}');
+      expect(getResultText(container)).toBe('7');
+    });
+
+    it('rejects the eleventh digit and RESET clears active state', async () => {
+      const user = userEvent.setup();
+      const { container } = render(<App />);
+
+      await user.keyboard('12345678901');
+      expect(getResultText(container)).toBe('0');
+      expect(container.querySelector('.calculator-display').textContent).toContain(
+        '1234567890'
+      );
+
+      await user.click(screen.getByRole('button', { name: 'RESET' }));
+      expect(getResultText(container)).toBe('0');
+      expect(container.querySelector('.calculator-display').textContent).not.toContain(
+        '1234567890'
+      );
+    });
+
+    it('keeps accepting valid arithmetic across deterministic action sequences', async () => {
+      const user = userEvent.setup();
+      const { container } = render(<App />);
+      const samples = [0, -0, 1, -1, 2, -2, 100, -100, ...Array.from({ length: 60 }, (_, i) => i - 30)];
+
+      for (const sample of samples) {
+        await user.keyboard('1/0{enter}');
+        await user.keyboard('{Escape}');
+        await user.keyboard(`${Math.abs(sample) % 10}+1{enter}`);
+        expect(getResultText(container)).toBe(String(Math.abs(sample) % 10 + 1));
+      }
+    });
+  });
+
   it('performs digit entry and arithmetic in Standard mode', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

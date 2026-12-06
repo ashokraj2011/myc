@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { calculateTip, evaluateExpression, formatNumber } from '../utils/evaluator';
+import {
+  appendDisplayInput,
+  calculateTip,
+  evaluateExpression,
+  formatNumber,
+} from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -73,6 +78,39 @@ describe('evaluateExpression (calculation behavior regression)', () => {
 describe('formatNumber (display formatting regression)', () => {
   it('adds thousands separators', () => {
     expect(formatNumber(1234567)).toBe('1,234,567');
+  });
+
+  // @ac:CALC-3:AC-001 @ac:CALC-3:REQ-003 @ac:CALC-3:REQ-004
+  describe('calculator input invariants', () => {
+    it('rejects invalid calculations without returning numeric answers', () => {
+      const invalidExpressions = [
+        '1 / 0',
+        'sqrt(-1)',
+        '5 +',
+        'sqrt(',
+        '1 +',
+      ];
+
+      for (const expression of invalidExpressions) {
+        const result = evaluateExpression(expression);
+        expect(result.result).toBe('Error');
+        expect(result.rawResult).not.toEqual(expect.any(Number));
+      }
+    });
+
+    it('keeps each operand within the ten-digit display limit', () => {
+      const samples = [0, -0, 1, -1, Number.MAX_SAFE_INTEGER, '', '１２', 'abc'];
+
+      for (let run = 0; run < 200; run += 1) {
+        const sample = samples[run % samples.length];
+        const input = typeof sample === 'number' ? String(sample) : sample;
+        const expression = `${'1'.repeat(10)} + `;
+        expect(appendDisplayInput(expression, input)).toBe(expression + input);
+        expect(appendDisplayInput('1'.repeat(10), String(run % 10))).toBe(
+          '1'.repeat(10)
+        );
+      }
+    });
   });
 
   it('fixes floating point precision artifacts', () => {

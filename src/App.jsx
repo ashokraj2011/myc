@@ -8,7 +8,7 @@ import { FinancialCalculator } from './components/FinancialCalculator';
 import { FunctionGrapher } from './components/FunctionGrapher';
 import { HistoryDrawer } from './components/HistoryDrawer';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
-import { evaluateExpression } from './utils/evaluator';
+import { appendDisplayInput, evaluateExpression } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
 export default function App() {
@@ -77,12 +77,14 @@ export default function App() {
   // Handlers for digit, operator, clear, backspace, equals
   const handleDigit = useCallback(
     (digit) => {
+      // @clause:CALC-3:REQ-003
       if (lastEvaluated) {
         setExpression(digit);
         setResult(digit);
         setLastEvaluated(false);
       } else {
-        const nextExpr = expression === '0' ? digit : expression + digit;
+        const nextExpression = appendDisplayInput(expression, digit);
+        const nextExpr = nextExpression === '0' ? digit : nextExpression;
         setExpression(nextExpr);
       }
     },
@@ -91,6 +93,11 @@ export default function App() {
 
   const handleOperator = useCallback(
     (op) => {
+      if (result === 'Error') {
+        setExpression('');
+        setLastEvaluated(false);
+        return;
+      }
       setLastEvaluated(false);
       if (!expression && result && result !== '0' && result !== 'Error') {
         setExpression(result.replace(/,/g, '') + ' ' + op + ' ');
@@ -102,6 +109,7 @@ export default function App() {
   );
 
   const handleClear = useCallback(() => {
+    // @clause:CALC-3:REQ-005
     setExpression('');
     setResult('0');
     setLastEvaluated(false);
@@ -140,6 +148,11 @@ export default function App() {
     const evalRes = evaluateExpression(expression, angleUnit);
     setResult(evalRes.result);
     setLastEvaluated(true);
+    // @clause:CALC-3:REQ-004
+    if (evalRes.error) {
+      setExpression('');
+      return;
+    }
 
     if (!evalRes.error && evalRes.result !== 'Error') {
       const newEntry = {

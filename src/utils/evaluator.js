@@ -1,5 +1,20 @@
 import * as math from 'mathjs';
 
+export const DISPLAY_DIGIT_LIMIT = 10;
+
+// @clause:CALC-3:REQ-003
+export const appendDisplayInput = (
+  expression,
+  input,
+  limit = DISPLAY_DIGIT_LIMIT
+) => {
+  if (!/^\d$/.test(input)) return expression + input;
+
+  const currentOperand = expression.split(/[+\-×÷*/]/).pop() || '';
+  const digitCount = (currentOperand.match(/\d/g) || []).length;
+  return digitCount >= limit ? expression : expression + input;
+};
+
 // Custom evaluator wrapper around mathjs with degree/radian support and error handling
 export const evaluateExpression = (expr, angleUnit = 'DEG') => {
   if (!expr || expr.trim() === '') return { result: '0', rawResult: 0, error: null };
@@ -36,6 +51,14 @@ export const evaluateExpression = (expr, angleUnit = 'DEG') => {
 
     if (typeof val === 'function') {
       return { result: 'Error', rawResult: null, error: 'Incomplete Expression' };
+    }
+
+    // @clause:CALC-3:REQ-004
+    if (typeof val === 'object' && val !== null && 're' in val && 'im' in val) {
+      if (val.im !== 0) {
+        return { result: 'Error', rawResult: null, error: 'Math Error' };
+      }
+      return { result: formatNumber(val.re), rawResult: val.re, error: null };
     }
 
     if (typeof val === 'object' && val !== null && 'value' in val) {

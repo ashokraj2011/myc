@@ -52,8 +52,11 @@ export const StandardKeypad = ({
       {/* Uniform 4-column digit/operator/equals grid */}
       <div className="keypad-grid">
         {/* Row 1: AC, Delete, %, Divide */}
+        {/* @clause:CALC-3:REQ-005 */}
         <button
           onClick={() => handleBtn('clear', onClear)}
+          aria-label="RESET"
+          title="RESET calculator"
           className="calc-btn bg-rose-500/15 text-rose-400 hover:bg-rose-500/25 border-rose-500/30 font-bold"
         >
           AC
