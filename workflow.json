@@ -5842,7 +5842,14 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-convergence-gen1.json",
+        "sha256": "0864b4642a1dd9c7d875d4f0a1ed78c287d74cc92f39ac8a701e2bd03ae0c805",
+        "renderedSha256": "ad43ca6fd6b153867a8988b3ae41fa128e629855a08ae52c68711a82a174a9f3",
+        "mode": "enforce"
+      }
     },
     "verification": {
       "id": "verification",
@@ -6339,6 +6346,14 @@
       "event": "phase_self_approved",
       "phase": "implementation",
       "detail": "threshold reached; advanced to convergence"
+    },
+    {
+      "at": "2026-12-06T12:02:48.218Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "asked_for_recorded",
+      "phase": "convergence",
+      "detail": "What the person asked for in convergence generation 1: instruction 1."
     }
   ],
   "measurement": {
@@ -8321,6 +8336,150 @@
         },
         "createdAt": "2026-12-06T11:58:50.080Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "aedb17eb-9a42-4c40-9881-84849334dec9",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "after-fial",
+          "branch": "after-fial"
+        },
+        "phaseId": "convergence",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "action": "asked-for",
+          "instructions": [
+            1
+          ],
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T12:02:48.286Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "aedb17eb-9a42-4c40-9881-84849334dec9",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "after-fial"
+          ],
+          "branch": "after-fial",
+          "canonicalBranch": "after-fial",
+          "createdAt": "2026-12-06T11:33:32.174Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "convergence",
+          "generation": 0,
+          "phase": "convergence",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "convergence",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy)",
+          "updatedAt": "2026-12-06T12:02:48.218Z",
+          "workId": "after-fial",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "aedb17eb-9a42-4c40-9881-84849334dec9",
+          "lifecyclePayload": {
+            "action": "asked-for",
+            "decision": null,
+            "instructions": [
+              1
+            ],
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "5f9044e39e6364fd7028c64b311d14df2ac537bc1cf68f5665127c84212d554c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "aedb17eb-9a42-4c40-9881-84849334dec9",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "after-fial",
+              "branch": "after-fial"
+            },
+            "phaseId": "convergence",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "action": "asked-for",
+              "instructions": [
+                1
+              ],
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T12:02:48.286Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/after-fial",
+            "parent": "fc6d940adf166fb6f4eda3e69681dcd74456be57"
+          }
+        },
+        "createdAt": "2026-12-06T12:02:48.287Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -8489,6 +8648,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "030d06b690962342ba3900c0aadd862a233603dd72472db1c960446caa906df9"
+    },
+    "WT-923a47966fbe9b0d8e671b864ed926b12e651b9587c97506bc4bcae011ae25d6": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "after-fial",
+      "phaseId": "convergence",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "77f6f709eb858dc2243aa5f00a6bb84a72c8c54012b6b6452df2043b9bbfe820",
+      "id": "WT-923a47966fbe9b0d8e671b864ed926b12e651b9587c97506bc4bcae011ae25d6",
+      "inputSha256": "03451f3cf3be3c5d8cdb123d8c7e7c9836e690068d0fbfb17ef2b90f9606ae81",
+      "revision": 1,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "03451f3cf3be3c5d8cdb123d8c7e7c9836e690068d0fbfb17ef2b90f9606ae81",
+          "fingerprint": "ad43ca6fd6b153867a8988b3ae41fa128e629855a08ae52c68711a82a174a9f3"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "b3cae83e5fd9f1c574042c78d04876fd19ec9c6950e190f64423b27ba4288939"
     }
   },
   "scopeRevisions": [
@@ -8594,6 +8781,16 @@
       "turn": "a25ad6c8-fa6e-45c5-a941-43a2a6dd0808",
       "typedAt": "2026-12-06T11:49:49.474Z",
       "recordedAt": "2026-12-06T11:52:11.464Z"
+    },
+    {
+      "phase": "convergence",
+      "generation": 1,
+      "instruction": 1,
+      "text": "after-fial Add a focused unit test to catch the uncaught high-risk bug at src/components/FinancialKeypad.jsx:39 (Invert equality check '===' to '!=='). Implication: Inverted decision logic in this code: valid and invalid cases (condition) can behave oppositely without any test noticing. Suggested check: Add a test asserting both the matching and non-matching branch at src/components/FinancialKeypad.jsx:39.. Keep all tests green and re-run prepublish (--publish-if-ready).",
+      "skill": "sf-code",
+      "turn": "6ca49a86-a1ec-4dad-801a-4c952b178c5a",
+      "typedAt": "2026-12-06T12:02:30.696Z",
+      "recordedAt": "2026-12-06T12:02:48.218Z"
     }
   ],
   "testCommandPins": [

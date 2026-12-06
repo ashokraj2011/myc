@@ -1,0 +1,110 @@
+{
+  "allowedNext": [
+    "create-rework"
+  ],
+  "bindings": {
+    "clauseIndexSha256": [
+      "eae921551d7fb62d81b17ad6466b4df460eefb5bcad05dbcc44cf6db7819fd7e"
+    ],
+    "configurationRevision": "8a6b4854b5d29df6ed4559c060930767fdbb9404",
+    "configurationSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+    "constitutionSha256": null,
+    "evidenceSha256": [],
+    "iteration": 1,
+    "observedClaimsSha256": [
+      "a2885cd02934dcab018dfa67aef36ae459192d28f1a20016b6078fe605609fe1"
+    ],
+    "plannedClaimsSha256": [
+      "5da2e5c21fb60d392c4ffc2e7865a30ae0dd66dd41a196c9b54a9fd667611044",
+      "b77466639c48abffbef1586e3b5653507164d666ee397c31966da09df164bad6"
+    ],
+    "planning": {
+      "generation": 1,
+      "sha256": "b3587408d106a3e70d3917a581327c66df9896f56780effea4c3e8d0ab651131"
+    },
+    "reconciliation": {
+      "intervalId": "INT-implementation-G1-001",
+      "path": "context/work-intervals/reconciliations/030b8fbd1561dbfa6d28ef001b75cdb4e93b812478541374158fc23c1d91f96a.json",
+      "sha256": "030b8fbd1561dbfa6d28ef001b75cdb4e93b812478541374158fc23c1d91f96a"
+    },
+    "sourceBaseCommit": "742af1a0f6abd929bfced8a429a7dc14fa55a271",
+    "sourceTargetCommit": "0aed27d41b1d958f79b21be31be5a5f10f9b991c",
+    "specification": {
+      "generation": 1,
+      "sha256": "27afb4081a4c3e23545d93e453e02576eaf3f22fee1133db9ff0c998cace8c39"
+    }
+  },
+  "candidateRecordBindings": [],
+  "candidateRecords": [],
+  "candidateSnapshot": [],
+  "candidates": [],
+  "convergenceSha256": "55b66b82d3b24524c886c0d98c54b54272f697590df543d492a020c04e80c86e",
+  "facts": [
+    {
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001"
+      ],
+      "detail": "the observed claim for AFTER-FIAL:REQ-001 records verdict 'partial', so trace evidence is incomplete",
+      "evidence": [
+        "src/App.css",
+        "src/App.jsx",
+        "src/components/FinancialCalculator.jsx",
+        "src/components/FinancialKeypad.jsx"
+      ],
+      "id": "CF-0ef3bd0cb081",
+      "kind": "absent-observed-claim",
+      "paths": []
+    },
+    {
+      "clauseIds": [],
+      "detail": ".nvmrc changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        ".nvmrc"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "classification": null,
+      "clauseIds": [],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-06T12:01:13.321Z",
+        "reason": "asdasd"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-5ee4d1b64ce8",
+      "itemId": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "source": "deterministic"
+    },
+    {
+      "classification": null,
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001"
+      ],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-06T12:01:13.321Z",
+        "reason": "adsadas"
+      },
+      "disposition": "rework",
+      "id": "GF-99721f8382df",
+      "itemId": "CF-0ef3bd0cb081",
+      "kind": "absent-observed-claim",
+      "source": "deterministic"
+    }
+  ],
+  "iteration": 1,
+  "legacyMigration": null,
+  "resultType": "convergence",
+  "schemaVersion": 6,
+  "settledByPlan": [],
+  "unresolvedBlockers": [
+    "GF-99721f8382df"
+  ],
+  "workId": "after-fial"
+}
