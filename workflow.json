@@ -2216,7 +2216,7 @@
     "policySha256": "sha256:0e0ee836c4d3344e7259d8f8f6f8874db81ba7140f60c447d9f3a38ba31d054c"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2231,7 +2231,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2283,7 +2283,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-06T21:44:05.805Z",
       "submittedAt": "2026-12-06T21:47:17.643Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-06T21:47:22.897Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2401,12 +2401,14 @@
         {
           "path": "docs/stories/xy-story/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 7758,
           "sha256": "87f0f3584ece4def8449ec7b37e4f4da9cb632a08e4211b5b14429f33836e448",
           "registeredAt": "2026-12-06T21:47:07.455Z",
-          "updatedAt": "2026-12-06T21:47:17.646Z"
+          "updatedAt": "2026-12-06T21:47:17.646Z",
+          "approvedAt": "2026-12-06T21:47:22.897Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2554,14 +2556,44 @@
       ],
       "generationCommit": "c48d5f8d4bf72f1c31814f964c1981f98daf05b6",
       "publicationCommit": "c48d5f8d4bf72f1c31814f964c1981f98daf05b6",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:570803f360135ac5209c5700466ea7eaeba4d83d9f373aad7910ee08ac7e5d7d",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-06T21:47:22.897Z",
+        "reviewPacketSha256": "dfb4798adcc902cfc7505519918fbb8599bd7de59629a3cd3a739f79f6ed8ac5",
+        "evidenceCommit": "2f3d97b02614d3f0bf57e536b4c086a357098f22"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2633,7 +2665,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-06T21:47:22.897Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3225,6 +3257,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-06T21:47:22.897Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "dfb4798adcc902cfc7505519918fbb8599bd7de59629a3cd3a739f79f6ed8ac5",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -3668,6 +3720,144 @@
         },
         "createdAt": "2026-12-06T21:47:16.213Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "c7c88528-654e-4a5a-b875-746981aba44e",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "xy-story",
+          "branch": "xy-story"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "dfb4798adcc902cfc7505519918fbb8599bd7de59629a3cd3a739f79f6ed8ac5",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T21:47:21.707Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "c7c88528-654e-4a5a-b875-746981aba44e",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "xy-story"
+          ],
+          "branch": "xy-story",
+          "canonicalBranch": "xy-story",
+          "createdAt": "2026-12-06T21:44:05.805Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy) (copy)",
+          "updatedAt": "2026-12-06T21:47:22.897Z",
+          "workId": "xy-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "c7c88528-654e-4a5a-b875-746981aba44e",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "dfb4798adcc902cfc7505519918fbb8599bd7de59629a3cd3a739f79f6ed8ac5",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "c7c88528-654e-4a5a-b875-746981aba44e",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "xy-story",
+              "branch": "xy-story"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "dfb4798adcc902cfc7505519918fbb8599bd7de59629a3cd3a739f79f6ed8ac5",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T21:47:21.707Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/xy-story",
+            "parent": "2f3d97b02614d3f0bf57e536b4c086a357098f22"
+          }
+        },
+        "createdAt": "2026-12-06T21:47:21.717Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3724,5 +3914,163 @@
       "blockedCode": null,
       "recordSha256": "12115c2b74fd735bcddf1a2d419aa7d6c0b77d14d427d0a32fcea836fe9cc633"
     }
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "XY-STORY:AC-001",
+          "bodySha256": "94f3c02ba5a335c03f63c2c39344023be54b407258c05a82143087841e3f407d",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:AC-002",
+          "bodySha256": "58bdfcc992b9c520072b17a15da5e59161ce95e9653a774dc94231b5d0b53471",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:AC-003",
+          "bodySha256": "d9739120b7ae51d097693727e8ea0767994637c04367f034513b0d2eecb4d6ca",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:AC-004",
+          "bodySha256": "d2353d1f3ae4fa9968783e51a2e893cc706d87a5b59cf003bfd4c966ec335ff1",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:AC-005",
+          "bodySha256": "1d1f2a25c49734110100abd4a194671408e58d7497838d3808c896c8962086e4",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-001",
+          "bodySha256": "6321cdd6c22f6c591fc27e14e1dd064357231227d1da601c2ce1905275d18d88",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-002",
+          "bodySha256": "6fe40faea7d3ff3ed20c149f1f62d6cc1cab0b42fc13c6dcd83efa3c44ef3770",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-003",
+          "bodySha256": "c7badf8603753a5d0bbc53ed5cf756ea0d75134cc261ce59a40d8e863e4efb92",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-004",
+          "bodySha256": "61e8676fd6c0f1e3b443b2d253b3eb2185e866e7b389f8b1525a832346aa5106",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-005",
+          "bodySha256": "3e82a67db296d1712c0c4a5a9df85c1fccb1137c3f888e6e490403bb7d9fbe3d",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-006",
+          "bodySha256": "03f56674fd3492054c1d3d1ad570a2730f06fae598ab06047f90845c025743a4",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-007",
+          "bodySha256": "aebbf7ab1b54b7013c699c078c495002d7fceca2321605f8f7e04022dbcf2715",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "XY-STORY:REQ-008",
+          "bodySha256": "3e9018019599b20591737721f677ab55e41d6481b8252c2a39b45bc5840d6c90",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:523950ad3cbf5ff67d5d4ebffc6769cbed7619c198747311027084e29e6cac6a",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-06T21:47:22.897Z",
+      "stale": [
+        {
+          "clause": "XY-STORY:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:AC-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:AC-005",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-005",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-006",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-007",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "XY-STORY:REQ-008",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:4dd635080846ee2342b44e6a2a501b88b3255975192e11443a206688dc3a79cd"
+    }
+  ]
 }
