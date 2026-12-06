@@ -64,7 +64,7 @@ Removed: nothing.
 - New test "rejects invalid calculations without returning numeric answers", covers `CALC-3:AC-001`
 - New test "keeps each operand within the ten-digit display limit"
 
-SFlow ran them on the delivered code (Implementation version 1): 39 passed.
+SFlow ran them on the delivered code (Verification version 1): 39 passed.
 
 ### Property-based tests
 
