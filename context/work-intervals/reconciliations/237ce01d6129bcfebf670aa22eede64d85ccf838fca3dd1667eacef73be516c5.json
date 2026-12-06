@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "xy-story",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "de7b7254a0d738bfe73d773d650d43a3cf0eb43de55acde59453edab1b30e2b2",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "de7b7254a0d738bfe73d773d650d43a3cf0eb43de55acde59453edab1b30e2b2",
+    "verified": true,
+    "sourceBaseCommit": "0a6f065b7651c6d7117f0d833a8c9648c56223dd"
+  },
+  "sourceBaseCommit": "0a6f065b7651c6d7117f0d833a8c9648c56223dd",
+  "target": {
+    "branch": "xy-story",
+    "head": "659ef18fcf1d0a0b586de75f5f6bed9c0f9c32a3",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "25d2d790263966c74ceeb2c2fc5428ec527e267ec1e05939f33bb62ece87f2b4",
+      "bytes": 19936,
+      "verdict": "planned",
+      "clauseIds": [
+        "XY-STORY:AC-001",
+        "XY-STORY:AC-002",
+        "XY-STORY:AC-004",
+        "XY-STORY:REQ-002",
+        "XY-STORY:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "d76f618c49f58cb66983532130ba370d72f2be8968d5dfcc3c9ea0621192f060",
+      "bytes": 13882,
+      "verdict": "planned",
+      "clauseIds": [
+        "XY-STORY:AC-001",
+        "XY-STORY:AC-002",
+        "XY-STORY:AC-004",
+        "XY-STORY:REQ-001",
+        "XY-STORY:REQ-002",
+        "XY-STORY:REQ-003",
+        "XY-STORY:REQ-006",
+        "XY-STORY:REQ-007",
+        "XY-STORY:REQ-008"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/Display.jsx",
+      "status": "present",
+      "sha256": "6729e5d80999c6e8774d0a750293496109c0a7a192cbd8627db83c5a371c5243",
+      "bytes": 3615,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/components/Header.jsx",
+      "status": "present",
+      "sha256": "713796e1a36ddc45717d64ab12164bf4a4736f02b6c6e8669d0f5483bcb1a5fa",
+      "bytes": 6789,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/components/StandardKeypad.jsx",
+      "status": "present",
+      "sha256": "c47d27fd59b942f1db558a52a168256d4b31f3693f95706644b1f8cd42d2afac",
+      "bytes": 5542,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/index.css",
+      "status": "present",
+      "sha256": "cbba13acf9b4d1b8aa2f05f9518b48cb65cbf2f576ed6f85496ea5bfce6c30d5",
+      "bytes": 21724,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.js",
+      "status": "present",
+      "sha256": "fd57415e18cafa05ecc86cc19a954dd009b26ea39a286d41532c030a38dbf4d5",
+      "bytes": 9331,
+      "verdict": "planned",
+      "clauseIds": [
+        "XY-STORY:AC-003",
+        "XY-STORY:AC-005",
+        "XY-STORY:REQ-004",
+        "XY-STORY:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.test.js",
+      "status": "present",
+      "sha256": "48aefa64c3684a29308b9f7a23e9e59e3b4eb322885f2ace0daf3cf961992e05",
+      "bytes": 8058,
+      "verdict": "planned",
+      "clauseIds": [
+        "XY-STORY:AC-003",
+        "XY-STORY:AC-005",
+        "XY-STORY:REQ-004",
+        "XY-STORY:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 9,
+    "planned": 4,
+    "unplanned": 5,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "237ce01d6129bcfebf670aa22eede64d85ccf838fca3dd1667eacef73be516c5",
+  "reconciledAt": "2026-12-06T22:12:11.859Z",
+  "final": true,
+  "recordedAt": "2026-12-06T22:12:11.860Z",
+  "path": "context/work-intervals/reconciliations/237ce01d6129bcfebf670aa22eede64d85ccf838fca3dd1667eacef73be516c5.json"
+}
