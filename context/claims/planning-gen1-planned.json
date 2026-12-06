@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-06T08:31:42.971Z",
+  "claims": {
+    "BS-CALC:AC-001": {
+      "expectedPaths": [
+        "docs/stories/bs-calc/evidence/ba-ii-plus-default.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "BS-CALC:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Retained image shows the calculator display and keypad arrangement for review against DOC-001."
+    },
+    "BS-CALC:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/components/BAIICalculator.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Vitest verifies representative key calculations and asserts the resulting displayed value or state."
+    },
+    "BS-CALC:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/BAIICalculator.jsx",
+        "src/index.css"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "BS-CALC:AC-001",
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The default calculator view presents the BA II Plus display and visible keypad arrangement."
+    },
+    "BS-CALC:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/BAIICalculator.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/components/BAIICalculator.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Numeric entry, sign/edit/clear actions, arithmetic, and displayed results work."
+    },
+    "BS-CALC:REQ-003": {
+      "expectedPaths": [
+        "src/components/BAIICalculator.jsx",
+        "src/index.css",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/components/BAIICalculator.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Visible scientific controls invoke their corresponding operations and display results."
+    },
+    "BS-CALC:REQ-004": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/BAIICalculator.jsx",
+        "src/components/FinancialCalculator.jsx",
+        "src/index.css",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/components/BAIICalculator.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Visible financial/data controls, including TVM settings and cash-flow NPV/IRR, produce displayed results."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "BS-CALC:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "calculator-face",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "BA II Plus default calculator screen compared with DOC-001"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    },
+    {
+      "clauseId": "BS-CALC:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "calculation-display",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/BAIICalculator.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "calculation-helpers",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "bs-calc",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/bs-calc/planning/plan.md",
+    "sha256": "aec2903798e3f4b01cddcda72a2be1a27866012030cae9e5371d175a374da37a",
+    "bytes": 13993
+  }
+}
