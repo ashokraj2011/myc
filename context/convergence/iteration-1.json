@@ -1,0 +1,120 @@
+{
+  "allowedNext": [
+    "advance-to-verification"
+  ],
+  "bindings": {
+    "clauseIndexSha256": [
+      "c26790896357837565b8551592040a78cff9abd6762ed1d51362a3e0126be63c"
+    ],
+    "configurationRevision": "8a6b4854b5d29df6ed4559c060930767fdbb9404",
+    "configurationSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+    "constitutionSha256": null,
+    "evidenceSha256": [],
+    "iteration": 1,
+    "observedClaimsSha256": [
+      "55fa0abcd368197ae699082e78b37d8a0813debf65ee46c896e20094f9b72c34"
+    ],
+    "plannedClaimsSha256": [
+      "75a07a22b5f88f288598f9e037efb7744ebc93493597a2bf0387b45e9bedb12a",
+      "de5f12714d840fade674b341e53b84c67ae37b92a5b31745e5de673e199cf791"
+    ],
+    "planning": {
+      "generation": 1,
+      "sha256": "d3eb8b690bb5aec33cb516d5dca1b38f0ca1fe6a337ecb724d3fb09609451adc"
+    },
+    "reconciliation": {
+      "intervalId": "INT-implementation-G1-001",
+      "path": "context/work-intervals/reconciliations/76d198bdb51ff26875d55be1aa7fddc08091885ef908be0e361a1244b5313996.json",
+      "sha256": "76d198bdb51ff26875d55be1aa7fddc08091885ef908be0e361a1244b5313996"
+    },
+    "sourceBaseCommit": "062d5c982ba9b5445b83e4cc3893fd774dc9c3ae",
+    "sourceTargetCommit": "45cacd785686a4f2717c4fb4eba2a35bf6978097",
+    "specification": {
+      "generation": 1,
+      "sha256": "cd3a0a879f86ab666618ecd768d524be7bbd17309fff559c3f4b13fcac012978"
+    }
+  },
+  "candidateRecordBindings": [],
+  "candidateRecords": [],
+  "candidateSnapshot": [],
+  "candidates": [],
+  "convergenceSha256": "c87ffa8bdae871fe93abf8e3ef12bad6bb383e669ec3ba1a04cd016750889f4e",
+  "facts": [
+    {
+      "clauseIds": [
+        "CALC-3:REQ-003"
+      ],
+      "detail": "the observed claim for CALC-3:REQ-003 records verdict 'missing', so trace evidence is incomplete",
+      "evidence": [],
+      "id": "CF-017719359af6",
+      "kind": "absent-observed-claim",
+      "paths": []
+    },
+    {
+      "clauseIds": [],
+      "detail": "src/components/StandardKeypad.jsx changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-0c0616ecd958",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "src/components/StandardKeypad.jsx"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "classification": null,
+      "clauseIds": [],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-06T14:32:22.139Z",
+        "reason": "asdasd asd asdas fasf asfaafasf"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-d3a8be038163",
+      "itemId": "CF-0c0616ecd958",
+      "kind": "unclaimed-changed-path",
+      "source": "deterministic"
+    },
+    {
+      "classification": null,
+      "clauseIds": [
+        "CALC-3:REQ-003"
+      ],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-06T14:32:22.139Z",
+        "reason": "werwer ew rewr were ewr ewrew"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-d705b3868964",
+      "itemId": "CF-017719359af6",
+      "kind": "absent-observed-claim",
+      "source": "deterministic"
+    }
+  ],
+  "iteration": 1,
+  "legacyMigration": null,
+  "resultType": "convergence",
+  "schemaVersion": 6,
+  "settledByPlan": [
+    {
+      "clauseIds": [],
+      "detail": ".nvmrc changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        ".nvmrc"
+      ],
+      "settledBy": {
+        "class": "build-configuration",
+        "id": "STL-001",
+        "kind": "settled-decision",
+        "text": "Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed."
+      }
+    }
+  ],
+  "unresolvedBlockers": [],
+  "workId": "calc-3"
+}
