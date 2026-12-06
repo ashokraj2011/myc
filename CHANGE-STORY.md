@@ -139,3 +139,4 @@ Visual evidence:
 - Implementation version 1: Planned property P2 (round-trip) (BS-CALC:REQ-004) is uncovered: Solving FV and then solving PV from that FV with the same settings recovers the original PV within floating-point tolerance.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Implementation version 1: No independent source-grounded review report exists.
