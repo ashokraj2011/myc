@@ -14,11 +14,12 @@
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
-| 5 | Verification (`verification`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T09:29:16.932Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-06T09:29:06.939Z — **phase_generated** (verification) by ashokraj2011: generation 1
 - 2026-12-06T09:28:51.465Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
 - 2026-12-06T09:10:07.376Z — **witness_recorded** (convergence) by ashokraj2011: WIT-001: visual of docs/stories/bs-calc/evidence/ba-ii-plus-default.png for BS-CALC:AC-001 slot calculator-face satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
@@ -33,4 +34,3 @@
 - 2026-12-06T08:58:27.504Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instructions 2, 3.
 - 2026-12-06T08:51:32.690Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 1.
 - 2026-12-06T08:32:26.142Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
-- 2026-12-06T08:32:20.675Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
