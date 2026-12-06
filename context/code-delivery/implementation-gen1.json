@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "calc-3",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "274a38d0-926b-4846-911d-2d09b9017f38",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:0d502deac372007aee8875939b15e5b440995ed38c86d3aa95443918f53aac36",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx",
+      "src/utils/evaluator.js"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "src/utils/evaluator.test.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 3,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:09d19fc83d2a952de8fd18772272f4098cc8afd71bcf19a5412228316bb3c0a3",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:9d1d983b93a2f9b276e9cf3cdd89f5f7db53452e0889f7e3b2cf4e99d918ca17",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:e78c5b43a7b376fbc3a5a056feb9d93fcf68ccc93c881c9d954e833d94c82c26",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:df9db95cb995ac551a69dbc4698ee3455ffdbe11e1a3fad8e86f5dc25881ddd7",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:6e0f09207bf581e822d3dea8e9169fbc975654ed44e075761a615d846328ab99",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.js",
+        "newPath": "src/utils/evaluator.js",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:fb30e9e8496a397979d9962688a0af3c01c23b43460204c0336bce761a8fdb2d",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.test.js",
+        "newPath": "src/utils/evaluator.test.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CALC-3:AC-001"
+    ],
+    "bound": [
+      "CALC-3:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CALC-3:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CALC-3:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [],
+    "unattachedTags": [
+      {
+        "testSource": "src/App.test.jsx",
+        "line": 32,
+        "clauseIds": [
+          "CALC-3:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/utils/evaluator.test.js",
+        "line": 84,
+        "clauseIds": [
+          "CALC-3:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "CALC-3:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/utils/evaluator.js"
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-003",
+        "expectedPaths": [
+          "src/components/Display.jsx"
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-004",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/utils/evaluator.js"
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-005",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-006",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/utils/evaluator.js"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "CALC-3:REQ-004",
+        "sourcePath": "src/App.jsx",
+        "line": 151,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CALC-3:REQ-004",
+        "sourcePath": "src/utils/evaluator.js",
+        "line": 56,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CALC-3:REQ-005",
+        "sourcePath": "src/App.jsx",
+        "line": 112,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "CALC-3:AC-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/calc-3/evidence/calculator-layout.png",
+            "state": "present",
+            "sha256": "f9e86bb2c61f947a5208574d012b61846590c97cf2a5deabd42a4b3d2fb58bb2"
+          }
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/calc-3/evidence/calculator-layout.png",
+            "state": "present",
+            "sha256": "f9e86bb2c61f947a5208574d012b61846590c97cf2a5deabd42a4b3d2fb58bb2"
+          }
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-007",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/calc-3/evidence/calculator-layout.png",
+            "state": "present",
+            "sha256": "f9e86bb2c61f947a5208574d012b61846590c97cf2a5deabd42a4b3d2fb58bb2"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "CALC-3:REQ-002",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 11,
+                "beforeLines": 1,
+                "afterStart": 11,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 79,
+                "beforeLines": 0,
+                "afterStart": 80,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 85,
+                "beforeLines": 1,
+                "afterStart": 86,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 93,
+                "beforeLines": 0,
+                "afterStart": 96,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 104,
+                "beforeLines": 0,
+                "afterStart": 112,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 142,
+                "beforeLines": 0,
+                "afterStart": 151,
+                "afterLines": 5
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 0,
+                "afterStart": 3,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 40,
+                "beforeLines": 0,
+                "afterStart": 56,
+                "afterLines": 8
+              }
+            ],
+            "symbols": [
+              {
+                "name": "appendDisplayInput",
+                "kind": "function",
+                "line": 6
+              },
+              {
+                "name": "evaluateExpression",
+                "kind": "function",
+                "line": 19
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-003",
+        "explanation": null,
+        "regions": []
+      },
+      {
+        "clauseId": "CALC-3:REQ-004",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 11,
+                "beforeLines": 1,
+                "afterStart": 11,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 79,
+                "beforeLines": 0,
+                "afterStart": 80,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 85,
+                "beforeLines": 1,
+                "afterStart": 86,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 93,
+                "beforeLines": 0,
+                "afterStart": 96,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 104,
+                "beforeLines": 0,
+                "afterStart": 112,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 142,
+                "beforeLines": 0,
+                "afterStart": 151,
+                "afterLines": 5
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 0,
+                "afterStart": 3,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 40,
+                "beforeLines": 0,
+                "afterStart": 56,
+                "afterLines": 8
+              }
+            ],
+            "symbols": [
+              {
+                "name": "appendDisplayInput",
+                "kind": "function",
+                "line": 6
+              },
+              {
+                "name": "evaluateExpression",
+                "kind": "function",
+                "line": 19
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-005",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 11,
+                "beforeLines": 1,
+                "afterStart": 11,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 79,
+                "beforeLines": 0,
+                "afterStart": 80,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 85,
+                "beforeLines": 1,
+                "afterStart": 86,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 93,
+                "beforeLines": 0,
+                "afterStart": 96,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 104,
+                "beforeLines": 0,
+                "afterStart": 112,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 142,
+                "beforeLines": 0,
+                "afterStart": 151,
+                "afterLines": 5
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CALC-3:REQ-006",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 11,
+                "beforeLines": 1,
+                "afterStart": 11,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 79,
+                "beforeLines": 0,
+                "afterStart": 80,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 85,
+                "beforeLines": 1,
+                "afterStart": 86,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 93,
+                "beforeLines": 0,
+                "afterStart": 96,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 104,
+                "beforeLines": 0,
+                "afterStart": 112,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 142,
+                "beforeLines": 0,
+                "afterStart": 151,
+                "afterLines": 5
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/evaluator.js",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 0,
+                "afterStart": 3,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 40,
+                "beforeLines": 0,
+                "afterStart": 56,
+                "afterLines": 8
+              }
+            ],
+            "symbols": [
+              {
+                "name": "appendDisplayInput",
+                "kind": "function",
+                "line": 6
+              },
+              {
+                "name": "evaluateExpression",
+                "kind": "function",
+                "line": 19
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:a96b77276551fcfbdfb7771e36ce4ec2b830a3f65bbec7249d8e01adc834931f"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CALC-3:AC-001 is not on a test: src/App.test.jsx:32 (the tag is above a describe block; place it directly above the test that verifies the criterion); src/utils/evaluator.test.js:84 (the tag is above a describe block; place it directly above the test that verifies the criterion). Put the tag in a comment on the line directly above the test that verifies CALC-3:AC-001."
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CALC-3:REQ-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CALC-3:REQ-004 needs an explanation of how the change meets it, after its @clause tag in src/App.jsx:151 (10 to 300 characters)",
+      "path": "src/App.jsx"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CALC-3:REQ-005 needs an explanation of how the change meets it, after its @clause tag in src/App.jsx:112 (10 to 300 characters)",
+      "path": "src/App.jsx"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CALC-3:REQ-006 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.source-clause-tag-missing",
+      "message": "planned product source does not contain required clause comments: @clause:CALC-3:REQ-002 in src/App.jsx or src/utils/evaluator.js; @clause:CALC-3:REQ-003 in src/components/Display.jsx (its comment is at src/App.jsx:80, src/utils/evaluator.js:5, a file the plan does not name for it: the plan's approvers correct the row if it named the wrong file; else the change goes in the planned file); @clause:CALC-3:REQ-006 in src/App.jsx or src/utils/evaluator.js"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: CALC-3:REQ-003 (source paths: src/components/Display.jsx). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:af3c09897da251084970d431659e5f964ae3955dc2f494a05640d63e7216c375",
+    "codeTreeSha256": "sha256:2f3e9194a12c6bda7870e13839e6e2f304d360faa851f7c13ce2bdb4088a7a4d",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-06T14:28:06.937Z"
+}
