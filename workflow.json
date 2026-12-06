@@ -3879,6 +3879,14 @@
       "event": "asked_for_recorded",
       "phase": "implementation",
       "detail": "What the person asked for in implementation generation 1: instructions 2, 3."
+    },
+    {
+      "at": "2026-12-06T09:05:17.390Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "instruction_accounted",
+      "phase": "implementation",
+      "detail": "Instruction 3 of implementation: within the plan: BS-CALC:REQ-002, BS-CALC:REQ-003, BS-CALC:REQ-004."
     }
   ],
   "measurement": {
@@ -5444,6 +5452,144 @@
         },
         "createdAt": "2026-12-06T08:58:27.568Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "570aacc0-3ec3-4783-8f02-ff7908b5e50d",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "bs-calc",
+          "branch": "bs-calc"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "action": "instruction-account",
+          "instruction": 3,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T09:05:17.503Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "570aacc0-3ec3-4783-8f02-ff7908b5e50d",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bs-calc"
+          ],
+          "branch": "bs-calc",
+          "canonicalBranch": "bs-calc",
+          "createdAt": "2026-12-06T08:26:04.381Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc",
+          "updatedAt": "2026-12-06T09:05:17.390Z",
+          "workId": "bs-calc",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "570aacc0-3ec3-4783-8f02-ff7908b5e50d",
+          "lifecyclePayload": {
+            "action": "instruction-account",
+            "decision": null,
+            "instruction": 3,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "570aacc0-3ec3-4783-8f02-ff7908b5e50d",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "bs-calc",
+              "branch": "bs-calc"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "action": "instruction-account",
+              "instruction": 3,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T09:05:17.503Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/bs-calc",
+            "parent": "20492bf203b17d64ff121695dc805edc3afab89b"
+          }
+        },
+        "createdAt": "2026-12-06T09:05:17.520Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5574,8 +5720,8 @@
       "storyIdentity": "335bc66d737f53eb9cb9bebef36cc99562188236191e6addfd457dfb225cb0e8",
       "id": "WT-7aff2a6383995d3c0bd3d8db6817c06a16b5d14d6ede85b1eabdb895f3075acd",
       "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
-      "revision": 11,
-      "state": "validate-draft",
+      "revision": 12,
+      "state": "publish-ready",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
@@ -5594,11 +5740,11 @@
         {
           "kind": "validation",
           "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
-          "fingerprint": "2685ebda85578dc41d1edc9ebdcb71e1f85c247afdf57ed25cb2c476380d5198"
+          "fingerprint": "d58cdfa99318a5a98c8cbc65e0c29f19fe0850929061425effdd37516ee965a2"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "71dd17e75bc7fe40162d62f393d55780ba4dec989471eb5d7e92f7af9a4d068d"
+      "recordSha256": "3f5617540d6bb5d1a16d9a91fad79db8f2992e384b92cb6739fcb2a14ec2f4b2"
     }
   },
   "scopeRevisions": [
@@ -5754,6 +5900,27 @@
       "turn": "9edaa8ea-03de-44b0-b7f4-e59ea1ddee68",
       "typedAt": "2026-12-06T08:54:26.112Z",
       "recordedAt": "2026-12-06T08:58:27.504Z"
+    }
+  ],
+  "instructionAccounts": [
+    {
+      "id": "IAC-001",
+      "phase": "implementation",
+      "instruction": 3,
+      "generation": 1,
+      "as": "within-plan",
+      "clauses": [
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "departure": null,
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "at": "2026-12-06T09:05:17.390Z"
     }
   ]
 }
