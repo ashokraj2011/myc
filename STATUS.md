@@ -5,19 +5,23 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **convergence**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Implementation (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
+| 4 | Convergence (`convergence`) | architect | **in_progress** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T11:58:52.053Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
+- 2026-12-06T11:58:52.053Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G1-001 closed after phase approval
+- 2026-12-06T11:58:51.441Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of docs/stories/after-fial/evidence/financial-calculator.png for AFTER-FIAL:AC-001 slot calculator-screen, given with the approval of implementation. Signed off with the approval of Implementation v1: docs/stories/after-fial/evidence/financial-calculator.png shows AC-001.
 - 2026-12-06T11:56:50.370Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: the person said it was not a request: kept as a note, nothing to change.
 - 2026-12-06T11:52:54.547Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 10 artifacts
 - 2026-12-06T11:52:54.545Z — **work_interval_reconciled** (implementation) by system: review; 8 changed path(s)
@@ -30,6 +34,3 @@
 - 2026-12-06T11:39:37.519Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-06T11:39:26.061Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-06T11:36:30.345Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
-- 2026-12-06T11:36:23.969Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
-- 2026-12-06T11:36:13.292Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-06T11:33:33.874Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 12 06 at 9.53.21 AM)
