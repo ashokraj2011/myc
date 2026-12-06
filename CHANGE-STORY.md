@@ -102,7 +102,7 @@ Removed: nothing.
 - New test "computes NPV and IRR for a conventional investment cash flow"
 - New test "computes amortization, depreciation, statistics, bond price, dates, and break-even"
 
-SFlow ran them on the delivered code (Implementation version 1): 45 passed.
+SFlow ran them on the delivered code (Verification version 1): 45 passed.
 
 ### Property-based tests
 
