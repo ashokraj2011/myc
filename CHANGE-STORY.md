@@ -101,7 +101,7 @@ Removed: `StandardKeypad.handleBtn` from `src/components/StandardKeypad.jsx`.
 - Edited test "switches to exponential notation for very large numbers"
 - New test "rejects invalid financial boundaries before iterating"
 
-SFlow ran them on the delivered code (Implementation version 1): 52 passed.
+SFlow ran them on the delivered code (Verification version 1): 52 passed.
 
 ### Property-based tests
 
