@@ -3300,6 +3300,19 @@
           "operationId": "vo-d9a15bfdbde598c96ab5e8a84e216dee"
         },
         "openedAt": "2026-12-06T08:32:20.675Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:476a31739cdc3c816724d6fa545d093421ac3ac7102396ad0e7502eb7c8d6a8b",
+        "bytes": 1675
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "5135b8bacec21fd2954cd1e2363d96e2ada420f75595e6e7b78fb4bcb5d07765",
+        "renderedSha256": "21b975c6d3897c4f618d7a423d31b93d6532865d6b3bfd757fad05c640a3d00e",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3850,6 +3863,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-06T08:51:32.690Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "asked_for_recorded",
+      "phase": "implementation",
+      "detail": "What the person asked for in implementation generation 1: instruction 1."
     }
   ],
   "measurement": {
@@ -5124,6 +5145,150 @@
         },
         "createdAt": "2026-12-06T08:32:26.247Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "c5e97392-84b1-45ec-8daa-1206935f4a35",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "bs-calc",
+          "branch": "bs-calc"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "action": "asked-for",
+          "instructions": [
+            1
+          ],
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T08:51:32.758Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "c5e97392-84b1-45ec-8daa-1206935f4a35",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bs-calc"
+          ],
+          "branch": "bs-calc",
+          "canonicalBranch": "bs-calc",
+          "createdAt": "2026-12-06T08:26:04.381Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc",
+          "updatedAt": "2026-12-06T08:51:32.690Z",
+          "workId": "bs-calc",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "c5e97392-84b1-45ec-8daa-1206935f4a35",
+          "lifecyclePayload": {
+            "action": "asked-for",
+            "decision": null,
+            "instructions": [
+              1
+            ],
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "c5e97392-84b1-45ec-8daa-1206935f4a35",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "bs-calc",
+              "branch": "bs-calc"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "action": "asked-for",
+              "instructions": [
+                1
+              ],
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T08:51:32.758Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/bs-calc",
+            "parent": "c845a88433dbabe1ae15a7f1342f3b79fdc002a5"
+          }
+        },
+        "createdAt": "2026-12-06T08:51:32.759Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5241,6 +5406,44 @@
       ],
       "blockedCode": null,
       "recordSha256": "f27523fc49c7082d5b0519aabddf9e85876c8a2f3c22ec0e7d8817d8ae162623"
+    },
+    "WT-7aff2a6383995d3c0bd3d8db6817c06a16b5d14d6ede85b1eabdb895f3075acd": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "bs-calc",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "335bc66d737f53eb9cb9bebef36cc99562188236191e6addfd457dfb225cb0e8",
+      "id": "WT-7aff2a6383995d3c0bd3d8db6817c06a16b5d14d6ede85b1eabdb895f3075acd",
+      "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
+      "revision": 5,
+      "state": "publish-ready",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
+          "fingerprint": "21b975c6d3897c4f618d7a423d31b93d6532865d6b3bfd757fad05c640a3d00e"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
+          "fingerprint": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "f27f96d4bcd08c75e7cd17337a0d61b195f7497d3e8277d24fa747eef34267f9",
+          "fingerprint": "2685ebda85578dc41d1edc9ebdcb71e1f85c247afdf57ed25cb2c476380d5198"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "93a295ecc7bac33ae5e02d2305812456c56a8087f426ff3a5804e35bdb20c652"
     }
   },
   "scopeRevisions": [
@@ -5362,6 +5565,19 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-06T08:32:26.142Z"
+    }
+  ],
+  "askedFor": [
+    {
+      "phase": "implementation",
+      "generation": 1,
+      "instruction": 1,
+      "text": "Add a passing test tagged with @ac BS-CALC:AC-001 so this requirement is covered.",
+      "plainChat": true,
+      "skill": null,
+      "turn": "9374af4b-ef66-46b8-b1d8-052917080f89",
+      "typedAt": "2026-12-06T08:50:21.735Z",
+      "recordedAt": "2026-12-06T08:51:32.690Z"
     }
   ]
 }
