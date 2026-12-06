@@ -17,10 +17,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T14:37:25.694Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-06T14:36:52.002Z — **phase_generated** (release) by ashokraj2011 · agent qa: generation 1
 - 2026-12-06T14:35:45.787Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-06T14:35:35.420Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
@@ -35,4 +36,3 @@
 - 2026-12-06T14:30:06.488Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: the person said it was not a request: kept as a note, nothing to change.
 - 2026-12-06T14:28:37.011Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 2 artifacts
 - 2026-12-06T14:28:37.009Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
-- 2026-12-06T14:28:07.320Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
