@@ -5,7 +5,7 @@
 - **Story:** xy-story
 - **Phase:** verification
 - **Baseline:** `af748df85fa1c70428a3be2ebbce48396f0b81ee`
-- **Explanation digest:** `sha256:73c27044c1452d83db30cf863533507ed66fb7492918f0fcb25faaa33b526d5e`
+- **Explanation digest:** `sha256:49c8e1016f9781def1ca42a0f60cbbcbfeb10a47f76d99a3be592c043d179421`
 - **Change units:** 26 total (0 explained, 26 unexplained; 7 SFlow internal files hidden)
 
 ## Evidence Availability
