@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "bs-calc",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "6ee0f5ed281f4d5237e93f6aa4e96cbae100e1a0a7917ad388ce1df16520d001",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "6ee0f5ed281f4d5237e93f6aa4e96cbae100e1a0a7917ad388ce1df16520d001",
+    "verified": true,
+    "sourceBaseCommit": "693c1b457ab16a8505cbe9c710123b119093ffb2"
+  },
+  "sourceBaseCommit": "693c1b457ab16a8505cbe9c710123b119093ffb2",
+  "target": {
+    "branch": "bs-calc",
+    "head": "58f7aa4bfa2cdb6f5c0761acabfad7fb25f4b553",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "74bd1f6e77fec1256e42eb579df5353e1a50bee33355e3bdc04a841c7087d26f",
+      "bytes": 10518,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:REQ-001",
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "58f47fd034125419dbacc79814108d9e6742440f2d24ea0f8827e1ae2b4402cd",
+      "bytes": 7862,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:AC-002",
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/BAIICalculator.jsx",
+      "status": "present",
+      "sha256": "d2b8a3495e3b432c8118edae46f3be486c99611680dbd03dfbc8445674669cfe",
+      "bytes": 13228,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:REQ-001",
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/BAIICalculator.test.jsx",
+      "status": "present",
+      "sha256": "8556d3df753d49a9336de0a3a349eeb8db64c9ff548e5d0e724b70c6c026bd32",
+      "bytes": 4015,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:AC-002",
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/FinancialCalculator.jsx",
+      "status": "present",
+      "sha256": "aa95bfe021ff28dc4a344ccbb312e1b2cc5ee284c5374d67656edc6cb56b3af4",
+      "bytes": 22143,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/index.css",
+      "status": "present",
+      "sha256": "2e862c4fd9e625efc33f5ddcce64a18d2ee7154ba0846ea842be27e42938bd52",
+      "bytes": 21198,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:REQ-001",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.js",
+      "status": "present",
+      "sha256": "ea09a2e9fdf4154c76ba318ce0aefb1707a68acf7e3c6f20b9b64a99246a5e65",
+      "bytes": 18972,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.test.js",
+      "status": "present",
+      "sha256": "cafc7fc71fb2f8883ab589531434e13332f44bb2d73cbd7a2789c2082e9ee221",
+      "bytes": 7432,
+      "verdict": "planned",
+      "clauseIds": [
+        "BS-CALC:AC-002",
+        "BS-CALC:REQ-002",
+        "BS-CALC:REQ-003",
+        "BS-CALC:REQ-004"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 9,
+    "planned": 8,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "6b93209f0aa40ac435b03406827aa9ed6749b1f089f48dd007031c80358d89bd",
+  "reconciledAt": "2026-12-06T09:06:14.125Z",
+  "final": true,
+  "recordedAt": "2026-12-06T09:06:14.126Z",
+  "path": "context/work-intervals/reconciliations/6b93209f0aa40ac435b03406827aa9ed6749b1f089f48dd007031c80358d89bd.json"
+}

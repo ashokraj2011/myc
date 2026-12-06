@@ -11,13 +11,15 @@
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Implementation (`implementation`) | developer | **in_progress** | 1 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T09:06:14.128Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 11 artifacts
+- 2026-12-06T09:06:14.126Z — **work_interval_reconciled** (implementation) by system: review; 9 changed path(s)
 - 2026-12-06T09:05:57.634Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-06T09:05:17.390Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 3 of implementation: within the plan: BS-CALC:REQ-002, BS-CALC:REQ-003, BS-CALC:REQ-004.
 - 2026-12-06T08:58:27.504Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instructions 2, 3.
@@ -31,5 +33,3 @@
 - 2026-12-06T08:28:56.560Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-06T08:28:49.650Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-06T08:28:38.834Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-06T08:26:08.532Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 12 06 at 9.53.21 AM)
-- 2026-12-06T08:26:04.381Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch bs-calc
