@@ -182,3 +182,136 @@
     border-right-color: var(--border);
   }
 }
+
+/* @clause:after-fial:REQ-001 Styles the reference-inspired calculator face and keys. */
+.ba-calculator {
+  width: min(100%, 430px);
+  margin: 0 auto;
+  padding: 1.25rem;
+  border: 1px solid #87847d;
+  border-radius: 2rem;
+  background: linear-gradient(110deg, #1a1a1a, #30302f 48%, #151515);
+  box-shadow: inset 0 0 0 5px #888680, 0 18px 36px rgb(0 0 0 / 30%);
+  color: #f4f1e7;
+}
+
+.ba-calculator-brand {
+  min-height: 5rem;
+  padding: 0.6rem 0.5rem 1rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ba-calculator-brand h2 {
+  font-size: clamp(1.15rem, 5vw, 1.65rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.ba-calculator-brand p {
+  margin-top: 0.35rem;
+  color: #b7b2a7;
+  font-size: 0.65rem;
+  letter-spacing: 0.32em;
+}
+
+.ba-screen {
+  display: flex;
+  min-height: 7rem;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.65rem 0.85rem;
+  border: 0.5rem solid #efeee8;
+  border-radius: 1.2rem;
+  background: linear-gradient(180deg, #b9c3aa, #d0d5c1);
+  box-shadow: inset 0 2px 8px rgb(0 0 0 / 35%);
+  color: #182017;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.ba-screen-status,
+.ba-screen-fields {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.25rem;
+  font-size: 0.58rem;
+  font-weight: 700;
+}
+
+.ba-screen-value {
+  overflow: hidden;
+  font-size: clamp(1.5rem, 8vw, 2.45rem);
+  font-weight: 700;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ba-screen-fields {
+  font-size: 0.48rem;
+}
+
+.ba-screen-fields .selected {
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
+}
+
+.ba-keypad {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.55rem;
+  padding: 1.3rem 0.15rem 0.15rem;
+}
+
+.ba-key {
+  min-height: 2.75rem;
+  border: 1px solid #0a0a0a;
+  border-radius: 0.8rem;
+  background: linear-gradient(180deg, #41413f, #252524);
+  box-shadow: 0 3px 0 #111, inset 0 1px 1px rgb(255 255 255 / 18%);
+  color: #f4f1e7;
+  cursor: pointer;
+  font: 700 0.75rem 'Inter', sans-serif;
+}
+
+.ba-key:hover {
+  filter: brightness(1.2);
+}
+
+.ba-key:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #111;
+}
+
+.ba-key:focus-visible {
+  outline: 2px solid #e5ce85;
+  outline-offset: 2px;
+}
+
+.ba-key-number {
+  background: linear-gradient(180deg, #aaa69f, #827e78);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.ba-key-financial {
+  background: linear-gradient(180deg, #faf9f5, #d4d1c9);
+  color: #20201e;
+}
+
+@media (max-width: 420px) {
+  .ba-calculator {
+    padding: 0.85rem;
+    border-radius: 1.5rem;
+  }
+
+  .ba-keypad {
+    gap: 0.4rem;
+  }
+
+  .ba-key {
+    min-height: 2.45rem;
+    border-radius: 0.65rem;
+    font-size: 0.65rem;
+  }
+}

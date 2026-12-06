@@ -20,6 +20,57 @@ const getResultText = (container) => {
   return lines[lines.length - 1].textContent;
 };
 
+// @ac:after-fial:AC-001
+describe('financial calculator experience', () => {
+  it('evaluates basic arithmetic from the financial keypad', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'financial');
+    await user.click(screen.getByRole('button', { name: '7' }));
+    await user.click(screen.getByRole('button', { name: '+' }));
+    await user.click(screen.getByRole('button', { name: '2' }));
+    await user.click(screen.getByRole('button', { name: 'ENTER' }));
+
+    expect(screen.getByTestId('financial-result')).toHaveTextContent('9');
+  });
+
+  it('marks financial-value keys distinctly from computation and digit keys', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'financial');
+
+    expect(screen.getByRole('button', { name: 'N' })).toHaveClass('ba-key-financial');
+    expect(screen.getByRole('button', { name: 'CPT' })).not.toHaveClass('ba-key-financial');
+    expect(screen.getByRole('button', { name: '7' })).not.toHaveClass('ba-key-financial');
+  });
+
+  it('enters TVM values and computes the future value through the keypad', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    const modeSelect = screen.getAllByRole('combobox')[0];
+    await user.selectOptions(modeSelect, 'financial');
+
+    for (const digit of ['1', '0']) await user.click(screen.getByRole('button', { name: digit }));
+    await user.click(screen.getByRole('button', { name: 'N' }));
+    await user.click(screen.getByRole('button', { name: '5' }));
+    await user.click(screen.getByRole('button', { name: 'I/Y' }));
+    for (const digit of ['1', '0', '0', '0']) {
+      await user.click(screen.getByRole('button', { name: digit }));
+    }
+    await user.click(screen.getByRole('button', { name: '±' }));
+    await user.click(screen.getByRole('button', { name: 'PV' }));
+    await user.click(screen.getByRole('button', { name: '0' }));
+    await user.click(screen.getByRole('button', { name: 'PMT' }));
+    await user.click(screen.getByRole('button', { name: 'CPT' }));
+    await user.click(screen.getByRole('button', { name: 'FV' }));
+
+    expect(Number(screen.getByTestId('financial-result').textContent.replace(/,/g, ''))).toBeCloseTo(
+      1628.8946268,
+      5
+    );
+  });
+});
+
 // Full end-to-end functional regression across modes, themes, memory,
 // history, and keyboard shortcuts.
 // @ac:AC-003

@@ -1,4 +1,5 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback } from 'react';
+import './App.css';
 import { Header } from './components/Header';
 import { Display } from './components/Display';
 import { StandardKeypad } from './components/StandardKeypad';
@@ -11,6 +12,7 @@ import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
 import { evaluateExpression } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
+// @clause:after-fial:REQ-001 Keeps the pictured calculator in the existing browser app.
 export default function App() {
   const [activeMode, setActiveMode] = useState('standard');
   const [expression, setExpression] = useState('');
@@ -38,7 +40,7 @@ export default function App() {
   const [history, setHistory] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem('apex_history')) || [];
-    } catch (e) {
+    } catch {
       return [];
     }
   });
