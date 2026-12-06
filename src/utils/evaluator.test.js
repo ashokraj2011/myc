@@ -1,5 +1,18 @@
 import { describe, it, expect } from 'vitest';
-import { calculateTip, evaluateExpression, formatNumber } from '../utils/evaluator';
+import {
+  calculateAmortization,
+  calculateBondPrice,
+  calculateBreakEven,
+  calculateDateDifference,
+  calculateDepreciation,
+  calculateIRR,
+  calculateNPV,
+  calculateStatistics,
+  calculateTip,
+  evaluateExpression,
+  formatNumber,
+  solveTVM,
+} from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -85,5 +98,115 @@ describe('formatNumber (display formatting regression)', () => {
 
   it('switches to exponential notation for very large numbers', () => {
     expect(formatNumber(1e13)).toContain('e+');
+  });
+});
+
+describe('scientific controls property', () => {
+  // @ac:BS-CALC:REQ-003
+  it('metamorphic property: sqrt(x)^2 round-trips seeded inputs and boundaries', () => {
+    let seed = 0x5eed1234;
+    const next = () => {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      return seed;
+    };
+    const boundaries = [
+      { input: 0, expected: 0 },
+      { input: -0, expected: 0 },
+      { input: 1, expected: 1 },
+      { input: -1, expectedResult: '-1' },
+      { input: Number.MAX_SAFE_INTEGER, expected: Number.MAX_SAFE_INTEGER },
+      { input: '', expression: 'sqrt()^2', expectedError: true },
+      { input: 'π', expected: Math.PI },
+      { input: '測試', expression: 'sqrt(測試)^2', expectedError: true },
+    ];
+    const generated = Array.from({ length: 200 }, () => {
+      const input = next() % 1001;
+      return { input, expected: input };
+    });
+
+    for (const sample of [...boundaries, ...generated]) {
+      const expression = sample.expression ?? `sqrt(${sample.input})^2`;
+      const output = evaluateExpression(expression);
+      expect(output).toHaveProperty('result');
+      if (sample.expectedError) {
+        expect(output.error).toBeTruthy();
+      } else if (sample.expectedResult) {
+        expect(output.error).toBeNull();
+        expect(output.result).toBe(sample.expectedResult);
+      } else {
+        expect(output.error).toBeNull();
+        expect(Math.abs(output.rawResult - sample.expected)).toBeLessThanOrEqual(
+          Math.max(1e-8, Math.abs(sample.expected) * 1e-12),
+        );
+      }
+    }
+  });
+});
+
+describe('TVM round-trip property', () => {
+  // @ac:BS-CALC:REQ-004
+  it('round-trip property: recovers PV for seeded TVM inputs and boundaries', () => {
+    let seed = 0x2badb002;
+    const next = () => {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      return seed;
+    };
+    const boundaries = [0, -0, 1, -1, Number.MAX_SAFE_INTEGER, '', 'π', '測試'];
+    const cases = [
+      ...boundaries.map((principal) => ({ principal, annualRate: 0, periods: 1 })),
+      ...Array.from({ length: 200 }, () => ({
+        principal: 100 + (next() % 99901),
+        annualRate: (next() % 2001) / 100,
+        periods: 1 + (next() % 360),
+      })),
+    ];
+
+    for (const sample of cases) {
+      const futureValue = solveTVM({
+        N: sample.periods,
+        IY: sample.annualRate,
+        PV: sample.principal,
+        PMT: 0,
+        FV: '',
+        PY: 12,
+        timing: 'END',
+      });
+      expect(futureValue).toHaveProperty('error');
+      if (typeof sample.principal !== 'number' || !Number.isFinite(sample.principal)) {
+        expect(futureValue.error).toBeTruthy();
+        continue;
+      }
+      expect(futureValue.error).toBeNull();
+      const presentValue = solveTVM({
+        N: sample.periods,
+        IY: sample.annualRate,
+        PV: '',
+        PMT: 0,
+        FV: futureValue.value,
+        PY: 12,
+        timing: 'END',
+      });
+      expect(presentValue.error).toBeNull();
+      expect(Math.abs(presentValue.value - sample.principal)).toBeLessThanOrEqual(
+        Math.max(1e-8, Math.abs(sample.principal) * 1e-12),
+      );
+    }
+  });
+});
+
+// @ac:BS-CALC:REQ-004
+describe('BA II Plus financial helpers', () => {
+  it('computes NPV and IRR for a conventional investment cash flow', () => {
+    expect(calculateNPV([-1000, 600, 600], 10).value).toBeCloseTo(41.3223, 3);
+    expect(calculateIRR([-1000, 600, 600]).value).toBeCloseTo(13.0662, 3);
+  });
+
+  it('computes amortization, depreciation, statistics, bond price, dates, and break-even', () => {
+    expect(calculateAmortization(1200, 0, 12, 12, 6).balance).toBeCloseTo(600);
+    expect(calculateDepreciation(1000, 100, 3, 1).expense).toBeCloseTo(300);
+    expect(calculateStatistics([1, 2, 3]).mean).toBe(2);
+    expect(calculateBondPrice(1000, 5, 5, 1, 1).value).toBeCloseTo(1000);
+    expect(calculateDateDifference('2026-01-01', '2026-01-02').days).toBe(1);
+    expect(calculateBreakEven(1000, 10, 5).units).toBe(200);
   });
 });

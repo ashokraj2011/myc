@@ -8,13 +8,15 @@ import App from './App';
 // rather than relying on ambiguous global text queries.
 const clickButton = (container, label) => {
   const button = [...container.querySelectorAll('button')].find(
-    (btn) => btn.textContent.trim() === label
+    (btn) => btn.textContent.trim() === label || btn.getAttribute('aria-label') === label
   );
   if (!button) throw new Error(`No button found with label "${label}"`);
   return userEvent.click(button);
 };
 
 const getResultText = (container) => {
+  const baiiResult = container.querySelector('.baii-result');
+  if (baiiResult) return baiiResult.textContent;
   const display = container.querySelector('.calculator-display');
   const lines = display.querySelectorAll('div.font-mono');
   return lines[lines.length - 1].textContent;

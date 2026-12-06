@@ -1,16 +1,19 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Header } from './components/Header';
 import { Display } from './components/Display';
-import { StandardKeypad } from './components/StandardKeypad';
 import { ScientificKeypad } from './components/ScientificKeypad';
 import { UnitConverter } from './components/UnitConverter';
 import { FinancialCalculator } from './components/FinancialCalculator';
+import { BAIICalculator } from './components/BAIICalculator';
 import { FunctionGrapher } from './components/FunctionGrapher';
 import { HistoryDrawer } from './components/HistoryDrawer';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
 import { evaluateExpression } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
+// @clause:BS-CALC:REQ-001 Makes the BA II Plus calculator the default surface.
+// @clause:BS-CALC:REQ-002 Preserves numeric and keyboard entry across modes.
+// @clause:BS-CALC:REQ-004 Routes financial controls to their workflows.
 export default function App() {
   const [activeMode, setActiveMode] = useState('standard');
   const [expression, setExpression] = useState('');
@@ -38,7 +41,7 @@ export default function App() {
   const [history, setHistory] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem('apex_history')) || [];
-    } catch (e) {
+    } catch {
       return [];
     }
   });
@@ -176,6 +179,7 @@ export default function App() {
 
   // Global Keyboard listener
   useEffect(() => {
+    if (activeMode === 'standard') return;
     const handleKeyDown = (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
 
@@ -237,6 +241,7 @@ export default function App() {
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [
+    activeMode,
     soundEnabled,
     handleDigit,
     handleOperator,
@@ -263,29 +268,7 @@ export default function App() {
 
         {/* Dynamic Content based on Active Mode */}
         {activeMode === 'standard' && (
-          <div className="w-full flex flex-col items-center animate-fade-in">
-            <Display
-              expression={expression}
-              result={result}
-              angleUnit={angleUnit}
-              setAngleUnit={setAngleUnit}
-              memoryValue={memoryValue}
-              soundEnabled={soundEnabled}
-              onBackspace={handleBackspace}
-              onClear={handleClear}
-            />
-            <StandardKeypad
-              onDigit={handleDigit}
-              onOperator={handleOperator}
-              onEquals={handleEquals}
-              onClear={handleClear}
-              onBackspace={handleBackspace}
-              onNegate={handleNegate}
-              onPercent={handlePercent}
-              onMemory={handleMemory}
-              soundEnabled={soundEnabled}
-            />
-          </div>
+          <BAIICalculator soundEnabled={soundEnabled} onOpenFinancial={() => setActiveMode('financial')} />
         )}
 
         {activeMode === 'scientific' && (

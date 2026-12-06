@@ -1,5 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
+/* @clause:BS-CALC:REQ-001 Styles the BA II Plus calculator face and display. */
+/* @clause:BS-CALC:REQ-003 Styles the scientific and shifted key layout. */
+/* @clause:BS-CALC:REQ-004 Styles the financial controls and calculator panels. */
 :root {
   /* Default Theme: Classic Desk */
   --bg-primary: #efe7d8;
@@ -639,3 +642,234 @@ body {
 .u-text-text-accent { color: var(--text-accent); }
 .u-text-text-main { color: var(--text-main); }
 .u-text-text-muted { color: var(--text-muted); }
+
+.baii-shell {
+  width: min(100%, 34rem);
+  padding: 1.25rem;
+  border: 0.6rem solid #292929;
+  border-radius: 2rem;
+  background: linear-gradient(145deg, #171717, #3b3b3b 52%, #171717);
+  color: #f3f0e5;
+  box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.42), inset 0 0 0 2px #8f8d85;
+}
+
+.baii-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.65rem 0.35rem 1rem;
+}
+
+.baii-brand-name {
+  color: #d7d4ca;
+  font-size: clamp(1.7rem, 7vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.baii-brand-name i {
+  font-weight: 400;
+}
+
+.baii-brand-maker,
+.baii-model-label {
+  color: #c6c3b9;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+}
+
+.baii-display {
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.55rem 0.8rem;
+  border: 0.35rem solid #eeece4;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, #a4ac90, #c0c6a9);
+  color: #151812;
+  box-shadow: inset 0 0.25rem 0.6rem rgba(0, 0, 0, 0.35);
+}
+
+.baii-status {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  min-height: 1rem;
+  font: 700 0.65rem/1 monospace;
+}
+
+.baii-status button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.baii-expression {
+  min-height: 1.2rem;
+  overflow: hidden;
+  text-align: right;
+  font: 0.8rem/1.2 monospace;
+  white-space: nowrap;
+}
+
+.baii-result {
+  display: block;
+  overflow: hidden;
+  text-align: right;
+  font: 700 clamp(1.8rem, 8vw, 2.8rem)/1.1 monospace;
+  white-space: nowrap;
+}
+
+.baii-model-label {
+  margin-top: 0.65rem;
+  letter-spacing: 0.28em;
+}
+
+.baii-keypad {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.45rem;
+  padding: 0.3rem 0.15rem;
+}
+
+.baii-key {
+  position: relative;
+  display: flex;
+  min-height: 3.1rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #676767;
+  border-radius: 0.7rem;
+  background: linear-gradient(180deg, #454545, #252525);
+  color: #f0eee7;
+  font: 700 clamp(0.72rem, 3.4vw, 1rem)/1 sans-serif;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #111;
+}
+
+.baii-key small {
+  position: absolute;
+  top: 0.25rem;
+  color: #e9df9c;
+  font-size: 0.48rem;
+  letter-spacing: 0.01em;
+}
+
+.baii-key span {
+  margin-top: 0.32rem;
+}
+
+.baii-key:hover {
+  filter: brightness(1.2);
+}
+
+.baii-key:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #111;
+}
+
+.baii-number {
+  background: linear-gradient(180deg, #a9a7a0, #797771);
+  color: #fff;
+}
+
+.baii-equals,
+.baii-active {
+  background: linear-gradient(180deg, #e6d896, #b9a85b);
+  color: #171717;
+}
+
+.baii-finance {
+  grid-column: span 2;
+  background: linear-gradient(180deg, #e5e3d8, #bcb9ae);
+  color: #242424;
+}
+
+.baii-key-hyp {
+  background: #d7ca89;
+  color: #252525;
+}
+
+.baii-finance,
+.baii-key-hyp {
+  min-height: 2.3rem;
+  font-size: 0.72rem;
+}
+
+.baii-finance {
+  grid-column: span 3;
+}
+
+.baii-finance-panel {
+  min-width: 0;
+}
+
+.baii-back {
+  margin-bottom: 0.75rem;
+  border: 1px solid #b8b5aa;
+  border-radius: 0.45rem;
+  padding: 0.35rem 0.6rem;
+  background: #f4f1e7;
+  color: #202020;
+  cursor: pointer;
+}
+
+.financial-tabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  gap: 0.35rem;
+}
+
+.financial-tab {
+  min-height: 2.25rem;
+  padding: 0.35rem 0.45rem;
+  border-radius: 0.55rem;
+  font-size: 0.67rem;
+}
+
+.financial-fields,
+.financial-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.75rem;
+}
+
+.financial-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.financial-field input,
+.financial-field select {
+  width: 100%;
+  min-height: 2.5rem;
+  border: 1px solid var(--card-border);
+  border-radius: 0.55rem;
+  padding: 0.55rem;
+  background: var(--btn-num-bg);
+  color: var(--text-main);
+  font: 500 0.9rem/1.2 monospace;
+}
+
+@media (max-width: 420px) {
+  .baii-shell {
+    padding: 0.75rem;
+    border-width: 0.4rem;
+  }
+
+  .baii-keypad {
+    gap: 0.32rem;
+  }
+
+  .baii-key {
+    min-height: 2.7rem;
+    border-radius: 0.55rem;
+  }
+}
