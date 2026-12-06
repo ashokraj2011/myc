@@ -8029,6 +8029,14 @@
       "event": "evidence_reuse_decided",
       "phase": "convergence",
       "detail": "ERU-001 reused: TA-e46fd65904f50c0f80a2 recorded by implementation; approved for convergence by ashokraj2011 (ERU-001), not a run by convergence. sdsfdss sfdsfdsfs sdfds"
+    },
+    {
+      "at": "2026-12-06T09:35:56.737Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "risk_decided",
+      "phase": "release",
+      "detail": "RISK-001 accepts the known-failure risk of OBL:bs-calc:verify:BS-CALC:AC-002 until 2027-02-06 for terminal. dsfdsfdsfds afesfs sdfvsd"
     }
   ],
   "measurement": {
@@ -11499,6 +11507,144 @@
         },
         "createdAt": "2026-12-06T09:35:51.749Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "acdea7e1-198e-4f4d-9787-32801765a89c",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "bs-calc",
+          "branch": "bs-calc"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "decision": "risk",
+          "reviewPacketSha256": null,
+          "record": "RISK-001",
+          "revoked": false
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T09:35:56.827Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "acdea7e1-198e-4f4d-9787-32801765a89c",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bs-calc"
+          ],
+          "branch": "bs-calc",
+          "canonicalBranch": "bs-calc",
+          "createdAt": "2026-12-06T08:26:04.381Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "awaiting_approval",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc",
+          "updatedAt": "2026-12-06T09:35:56.737Z",
+          "workId": "bs-calc",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": "quality-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "acdea7e1-198e-4f4d-9787-32801765a89c",
+          "lifecyclePayload": {
+            "decision": "risk",
+            "reviewPacketSha256": null,
+            "record": "RISK-001",
+            "revoked": false
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "acdea7e1-198e-4f4d-9787-32801765a89c",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "bs-calc",
+              "branch": "bs-calc"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": "quality-reviewers",
+            "payload": {
+              "decision": "risk",
+              "reviewPacketSha256": null,
+              "record": "RISK-001",
+              "revoked": false
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T09:35:56.827Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/bs-calc",
+            "parent": "e56076941dd17b7237d38ebf9a0af24c93608694"
+          }
+        },
+        "createdAt": "2026-12-06T09:35:56.841Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -12084,6 +12230,45 @@
       "surface": "card",
       "record": "ERU-001",
       "at": "2026-12-06T09:35:53.351Z"
+    },
+    {
+      "id": "ADV-002",
+      "kind": "evidence-obligation",
+      "subject": "sign-off:BS-CALC:AC-002",
+      "phase": "release",
+      "recommended": {
+        "form": "lean",
+        "option": null
+      },
+      "chosen": {
+        "option": "accept-obligation-risk-known-failure",
+        "outcome": "accept-risk"
+      },
+      "matched": null,
+      "reason": "typed",
+      "surface": "card",
+      "record": "RISK-001",
+      "at": "2026-12-06T09:35:58.170Z"
+    }
+  ],
+  "riskDecisions": [
+    {
+      "id": "RISK-001",
+      "obligationId": "OBL:bs-calc:verify:BS-CALC:AC-002",
+      "category": "known-failure",
+      "transitions": [
+        "terminal"
+      ],
+      "expiresAt": "2027-02-06T23:59:59.999Z",
+      "observation": {
+        "status": "missing",
+        "sha256": "sha256:f5e40c21d161f0dff9d0456a84a4b1d09ee050aa41ce93a7c128aec86fc9be41"
+      },
+      "reason": "dsfdsfdsfds afesfs sdfvsd",
+      "actor": "ashokraj2011",
+      "authorityGroup": "quality-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-12-06T09:35:56.737Z"
     }
   ]
 }
