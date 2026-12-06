@@ -1,0 +1,22 @@
+# xy-story — calc (copy) (copy) (copy)
+
+- Branch: `xy-story`
+- Work type: **spec-driven-standard**
+- Capability: **calc** (`raj-calc`)
+- Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
+- Overall status: **in_progress**
+- Current phase: **specification**
+
+| # | Phase | Agent | Status | Generation | Approvals | Tokens |
+|---:|---|---|---|---:|---:|---:|
+| 1 | Specification (`specification`) | product-owner | **in_progress** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+
+## Recent history
+
+- 2026-12-06T21:44:07.033Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 12 06 at 9.53.21 AM)
+- 2026-12-06T21:44:05.805Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch xy-story
