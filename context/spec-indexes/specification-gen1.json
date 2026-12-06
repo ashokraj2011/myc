@@ -1,0 +1,197 @@
+{
+  "clauses": [
+    {
+      "anchor": "[CALC-3:REQ-001]",
+      "body": "The calculator interface shall closely match the supplied screenshot, including the compact TI BA II Plus-style frame, display area, and visible keypad layout. *(S1)*",
+      "bodySha256": "ff8499bf4623feaa05197d84c6dac89f0b725c1fe1da64aac62c4c1fc51f9eb1",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-001",
+      "namespace": "CALC-3",
+      "number": 1,
+      "source": {
+        "line": 92,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-002",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-002]",
+      "body": "The calculator shall support basic arithmetic entry and calculation for the operations represented by the primary keypad. *(S1)*",
+      "bodySha256": "965f1e54502c2a487914991633b44346f57d5481f7f03e0882fde2f9e99fd4a0",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-002",
+      "namespace": "CALC-3",
+      "number": 2,
+      "source": {
+        "line": 93,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-003]",
+      "body": "The numeric display shall show no more than 10 digit positions and shall reject an additional digit once that limit is reached. *(S3)*",
+      "bodySha256": "97e87837843420ccdae22e4e0cb7ddab52831e603bc4f08c14cd7eb19633aee2",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-003",
+      "namespace": "CALC-3",
+      "number": 3,
+      "source": {
+        "line": 94,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-004]",
+      "body": "Invalid calculations shall display a clear error and return the calculator to a usable state rather than retaining a bogus numeric result. *(S2)*",
+      "bodySha256": "32e517668e80434b4a6f02f8044305e41f24b05d252945afb45e024a29a7d4b4",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-004",
+      "namespace": "CALC-3",
+      "number": 4,
+      "source": {
+        "line": 95,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-005]",
+      "body": "The RESET control shall clear the display and active calculation state. *(S1)*",
+      "bodySha256": "d662e11db14afa4d4c9d196777d70cad47417fa20815a01e4fb137258b014509",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-005",
+      "namespace": "CALC-3",
+      "number": 5,
+      "source": {
+        "line": 96,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:AC-001]",
+      "body": "The project's npm test command shall verify the basic calculation, error, display-limit, visual-layout, and reset acceptance behaviors. [scope:SRI-672815fca85c]",
+      "bodySha256": "85ff421c7d05f678102ae885c8b33860fdd49704843b3d150227b06c53f9ce75",
+      "dependsOn": [],
+      "id": "CALC-3:AC-001",
+      "namespace": "CALC-3",
+      "number": 1,
+      "source": {
+        "line": 97,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:AC-002]",
+      "body": "The implementation shall preserve the supplied keypad arrangement as the visual structure of the calculator. *(S1)*",
+      "bodySha256": "167da59c09b0eca6823ab18bd808973c584b5f9cf60dfc0c3c5e6cc87822724d",
+      "dependsOn": [],
+      "id": "CALC-3:AC-002",
+      "namespace": "CALC-3",
+      "number": 2,
+      "source": {
+        "line": 98,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CALC-3:AC-002",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-006]",
+      "body": "The calculator shall remain usable after an invalid operation and shall not require a page reload. *(S2)*",
+      "bodySha256": "f679d24e8b8d4bb8ae98b9741a7fe034c64a397b07cee1f17f7a852dca00118e",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-006",
+      "namespace": "CALC-3",
+      "number": 6,
+      "source": {
+        "line": 116,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CALC-3:REQ-007]",
+      "body": "The displayed interface shall remain legible and maintain the compact keypad structure across the supported viewport sizes. *(S1)*",
+      "bodySha256": "7e01f32f192bf05585ecb3341be655cbdbb636b0b5de910b0e4453eaf04aa9b5",
+      "dependsOn": [],
+      "id": "CALC-3:REQ-007",
+      "namespace": "CALC-3",
+      "number": 7,
+      "source": {
+        "line": 117,
+        "path": "docs/stories/calc-3/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CALC-3:AC-002",
+        "methods": [
+          "inspection",
+          "visual"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "c26790896357837565b8551592040a78cff9abd6762ed1d51362a3e0126be63c",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 7766,
+    "path": "docs/stories/calc-3/specification/spec.md",
+    "sha256": "cd3a0a879f86ab666618ecd768d524be7bbd17309fff559c3f4b13fcac012978"
+  },
+  "workId": "calc-3"
+}
