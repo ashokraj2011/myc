@@ -9,7 +9,7 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-06T14:10:42.919Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-06T14:10:17.984Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-06T14:05:38.298Z — **documents_added** (specification) by ashokraj2011 · agent product-owner: DOC-001 (Screenshot 2026 12 06 at 9.53.21 AM)
 - 2026-12-06T14:05:36.739Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch feature/ashok-raj1
