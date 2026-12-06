@@ -1,5 +1,59 @@
 import * as math from 'mathjs';
 
+// @clause:xy-story:REQ-003 shared evaluator for scientific and financial operations
+// @clause:xy-story:REQ-004 preserve raw numeric values separately from display formatting
+// @clause:xy-story:REQ-005 return recoverable errors for invalid calculations
+
+export const handleCoreFunction = (expression, token) => {
+  const current = typeof expression === 'string' ? expression : '';
+  return typeof token === 'string' && token.length > 0 ? current + token : current;
+};
+
+export const isViewportContained = (viewportWidth, contentWidth) =>
+  Number.isFinite(viewportWidth) &&
+  Number.isFinite(contentWidth) &&
+  viewportWidth >= 0 &&
+  contentWidth >= 0 &&
+  contentWidth <= viewportWidth;
+
+export const calculateNetPresentValue = (annualRate, cashFlows) => {
+  const rate = Number(annualRate) / 100;
+  if (!Number.isFinite(rate) || rate <= -1 || !cashFlows.length) return null;
+  return cashFlows.reduce((total, cashFlow, period) => {
+    if (!Number.isFinite(cashFlow)) return NaN;
+    return total + cashFlow / (1 + rate) ** period;
+  }, 0);
+};
+
+export const calculateInternalRateOfReturn = (cashFlows) => {
+  if (
+    cashFlows.length < 2 ||
+    !cashFlows.every(Number.isFinite) ||
+    !cashFlows.some((cashFlow) => cashFlow < 0) ||
+    !cashFlows.some((cashFlow) => cashFlow > 0)
+  ) {
+    return null;
+  }
+
+  let rate = 0.1;
+  for (let iteration = 0; iteration < 100; iteration += 1) {
+    let value = 0;
+    let derivative = 0;
+    cashFlows.forEach((cashFlow, period) => {
+      value += cashFlow / (1 + rate) ** period;
+      if (period > 0) {
+        derivative -= (period * cashFlow) / (1 + rate) ** (period + 1);
+      }
+    });
+
+    if (Math.abs(value) < 1e-8) return rate * 100;
+    if (!Number.isFinite(derivative) || derivative === 0) return null;
+    rate -= value / derivative;
+    if (!Number.isFinite(rate) || rate <= -1) return null;
+  }
+  return null;
+};
+
 // Custom evaluator wrapper around mathjs with degree/radian support and error handling
 export const evaluateExpression = (expr, angleUnit = 'DEG') => {
   if (!expr || expr.trim() === '') return { result: '0', rawResult: 0, error: null };

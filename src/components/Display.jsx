@@ -5,6 +5,8 @@ import { playSound } from '../utils/audio';
 export const Display = ({
   expression,
   result,
+  status = '',
+  powered = true,
   angleUnit,
   setAngleUnit,
   memoryValue,
@@ -48,6 +50,9 @@ export const Display = ({
         </div>
 
         {/* Display Utility Actions */}
+        <span className="calculator-status" aria-live="polite">
+          {!powered ? 'OFF' : status}
+        </span>
         <div className="flex items-center gap-1.5">
           <button
             onClick={() => {
@@ -85,12 +90,12 @@ export const Display = ({
 
       {/* Math Expression Line */}
       <div className="w-full text-right font-mono text-sm sm:text-base u-text-text-muted min-h-[24px] overflow-x-auto whitespace-nowrap scrollbar-none tracking-wide">
-        {expression || ' '}
+        {powered ? expression || ' ' : ' '}
       </div>
 
       {/* Main Result Output */}
       <div className="w-full text-right font-mono text-3xl sm:text-4xl font-bold u-text-text-main overflow-x-auto whitespace-nowrap scrollbar-none tracking-tight mt-1 transition-all">
-        {result || '0'}
+        {powered ? result || '0' : 'OFF'}
       </div>
     </div>
   );

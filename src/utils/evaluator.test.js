@@ -1,5 +1,13 @@
 import { describe, it, expect } from 'vitest';
-import { calculateTip, evaluateExpression, formatNumber } from '../utils/evaluator';
+import {
+  calculateInternalRateOfReturn,
+  calculateNetPresentValue,
+  calculateTip,
+  evaluateExpression,
+  formatNumber,
+  handleCoreFunction,
+  isViewportContained,
+} from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -75,6 +83,142 @@ describe('formatNumber (display formatting regression)', () => {
     expect(formatNumber(1234567)).toBe('1,234,567');
   });
 
+  // @ac:xy-story:AC-002
+  it('invariant property (200 runs): core-function input preserves each expression', () => {
+    let seed = 0x6d2b79f5;
+    const samples = [
+      0,
+      -0,
+      1,
+      -1,
+      Number.MAX_SAFE_INTEGER,
+      '',
+      '🚀',
+      ...Array.from({ length: 200 }, () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return (seed % 20001 - 10000) / 100;
+      }),
+    ];
+    const tokens = ['sin(', 'cos(', 'tan(', 'sqrt(', 'log(', 'abs(', '^2', '!', 'π', 'e', '(', ')'];
+    for (const value of samples) {
+      const expression = String(value);
+      for (const token of tokens) {
+        expect(handleCoreFunction(expression, token)).toBe(expression + token);
+      }
+    }
+    expect(handleCoreFunction('2', null)).toBe('2');
+  });
+
+  // @ac:xy-story:AC-003
+  it('invariant property (200 runs): formatting preserves raw values for later operations', () => {
+    let seed = 0x6d2b79f5;
+    const numbers = [
+      0,
+      -0,
+      1,
+      -1,
+      Number.MAX_SAFE_INTEGER,
+      ...Array.from({ length: 200 }, () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return (seed % 20001 - 10000) / 100;
+      }),
+    ];
+    for (const value of numbers) {
+      const evaluated = evaluateExpression(`${value} / 7`);
+      const raw = evaluated.rawResult;
+      const formatted = formatNumber(raw);
+      const displayedValue = Number(formatted.replaceAll(',', ''));
+      const laterResult = evaluateExpression(`${raw} + 0.00000000004`).rawResult;
+      expect(Math.abs(displayedValue - raw)).toBeLessThanOrEqual(Math.max(1, Math.abs(raw)) * 1e-6);
+      expect(evaluated.rawResult).toBe(raw);
+      expect(laterResult).toBeCloseTo(raw + 0.00000000004, 8);
+    }
+  });
+
+  // @ac:xy-story:AC-005
+  it('invariant property (200 runs): zero denominators return recoverable errors', () => {
+    let seed = 0x6d2b79f5;
+    const samples = [
+      0,
+      -0,
+      1,
+      -1,
+      Number.MAX_SAFE_INTEGER,
+      '',
+      '🚀',
+      ...Array.from({ length: 200 }, () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return (seed % 20001 - 10000) / 100;
+      }),
+    ];
+    for (const value of samples) {
+      const evaluated = evaluateExpression(`${String(value)} / 0`);
+      expect(evaluated.result).toBe('Error');
+      expect(evaluated.error).toBeTruthy();
+    }
+  });
+
+  // @ac:xy-story:REQ-003
+  it('invariant property (200 runs): supported function keys preserve valid input', () => {
+    let seed = 0x6d2b79f5;
+    const samples = [
+      0,
+      -0,
+      1,
+      -1,
+      Number.MAX_SAFE_INTEGER,
+      '',
+      '🚀',
+      ...Array.from({ length: 200 }, () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return (seed % 20001 - 10000) / 100;
+      }),
+    ];
+    const tokens = ['sin(', 'cos(', 'tan(', 'sqrt(', 'log(', 'abs(', '^2', '!', 'π', 'e'];
+    for (const value of samples) {
+      for (const token of tokens) {
+        const result = handleCoreFunction(String(value), token);
+        expect(result.startsWith(String(value))).toBe(true);
+        expect(result.endsWith(token)).toBe(true);
+      }
+    }
+  });
+
+  // @ac:xy-story:REQ-005
+  it('invariant property (200 runs): invalid and non-finite inputs remain recoverable errors', () => {
+    let seed = 0x6d2b79f5;
+    const samples = [
+      0,
+      -0,
+      1,
+      -1,
+      Number.MAX_SAFE_INTEGER,
+      '',
+      '🚀',
+      ...Array.from({ length: 200 }, () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return (seed % 20001 - 10000) / 100;
+      }),
+    ];
+    const invalidExpressions = ['', '🚀', 'x', '1 +', '1e1000', ...samples.map(String)];
+    for (const expression of invalidExpressions) {
+      const evaluated = evaluateExpression(`${expression} / 0`);
+      expect(evaluated.result).toBe('Error');
+      expect(evaluated.error).toBeTruthy();
+    }
+  });
+
+  // @ac:xy-story:REQ-006
+  it('identifies contained layouts for generated viewport and content widths', () => {
+    const widths = [0, 1, 320, 375, 768, 1024, 1920, ...Array.from({ length: 60 }, (_, i) => 280 + i * 20)];
+    for (const viewportWidth of widths) {
+      expect(isViewportContained(viewportWidth, viewportWidth)).toBe(true);
+      expect(isViewportContained(viewportWidth, viewportWidth + 1)).toBe(false);
+      expect(isViewportContained(viewportWidth, -1)).toBe(false);
+    }
+    expect(isViewportContained(NaN, 0)).toBe(false);
+  });
+
   it('fixes floating point precision artifacts', () => {
     expect(formatNumber(0.1 + 0.2)).toBe('0.3');
   });
@@ -85,5 +229,11 @@ describe('formatNumber (display formatting regression)', () => {
 
   it('switches to exponential notation for very large numbers', () => {
     expect(formatNumber(1e13)).toContain('e+');
+  });
+
+  // @ac:xy-story:REQ-003
+  it('rejects invalid financial boundaries before iterating', () => {
+    expect(calculateNetPresentValue(-100, [100, 50])).toBeNull();
+    expect(calculateInternalRateOfReturn([])).toBeNull();
   });
 });

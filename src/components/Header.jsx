@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { playSound } from '../utils/audio';
 
+// @clause:xy-story:REQ-001 screenshot-referenced BA II Plus branding
 const MODES = [
   { id: 'standard', name: 'Standard', icon: Calculator },
   { id: 'scientific', name: 'Scientific', icon: FlaskConical },
@@ -53,14 +54,14 @@ export const Header = ({
       {/* App Branding */}
       <div className="flex items-center gap-3">
         <div className="w-10 h-10 rounded-[14px] u-bg-btn-op-bg border u-border-card-border flex items-center justify-center u-text-text-accent font-bold text-xl shadow-inner">
-          ∑
+          TI
         </div>
         <div>
           <h1 className="text-xl font-bold tracking-tight u-text-text-main">
-            Apex<span className="u-text-text-accent">Calc</span>
+            BA II <span className="u-text-text-accent">Plus</span>
           </h1>
           <p className="text-xs u-text-text-muted font-medium">
-            Classic Desk Calculator
+            BUSINESS ANALYST
           </p>
         </div>
       </div>

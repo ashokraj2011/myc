@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
+import { Display } from './components/Display';
 
 // Buttons and the live display can show the same digit/text, so scope
 // lookups to buttons (for input) and to the display panel (for output)
@@ -207,5 +208,183 @@ describe('Responsive navigation (desktop rail + mobile dropdown)', () => {
     const mobileSelect = container.querySelector('.nav-mobile select');
     await user.selectOptions(mobileSelect, 'financial');
     expect(mobileSelect.value).toBe('financial');
+  });
+});
+
+describe('xy-story calculator acceptance', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:xy-story:REQ-002
+  it('starts at zero and stores the initial zero rather than a stale value', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    expect(getResultText(container)).toBe('0');
+    await clickButton(container, 'M+');
+    await clickButton(container, 'AC');
+    await clickButton(container, 'MR');
+    await user.keyboard('{enter}');
+
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:xy-story:REQ-008
+  it('defaults the display to powered on and blocks keypad input while off', async () => {
+    const { container: displayContainer } = render(<Display expression="" result="0" />);
+    expect(getResultText(displayContainer)).toBe('0');
+
+    const { container } = render(<App />);
+    await clickButton(container, 'ON/OFF');
+    await clickButton(container, '7');
+    expect(container.querySelector('.calculator-display').textContent).toContain('OFF');
+
+    await clickButton(container, 'ON/OFF');
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:xy-story:AC-001 @ac:xy-story:REQ-002 @ac:xy-story:REQ-007
+  it('updates the display for keypad input and evaluates arithmetic', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await clickButton(container, '7');
+    await clickButton(container, '3');
+    await user.keyboard('+2{enter}');
+
+    expect(getResultText(container)).toBe('75');
+  });
+
+  // @ac:xy-story:AC-002 @ac:xy-story:REQ-003
+  it('runs a visible scientific function from the scientific keypad', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.selectOptions(screen.getAllByRole('combobox')[0], 'scientific');
+
+    await clickButton(container, 'sin');
+    await clickButton(container, '9');
+    await clickButton(container, '0');
+    await clickButton(container, ')');
+    await user.keyboard('{enter}');
+
+    expect(Number(getResultText(container))).toBeCloseTo(1);
+  });
+
+  // @ac:xy-story:AC-003 @ac:xy-story:REQ-004
+  it('retains the unrounded evaluated value in calculator memory', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.keyboard('1/3{enter}');
+    await clickButton(container, 'M+');
+    await clickButton(container, 'AC');
+    await clickButton(container, 'MR');
+    await user.keyboard('+0.00000000004{enter}');
+
+    expect(getResultText(container)).toBe('0.3333333334');
+  });
+
+  // @ac:xy-story:AC-004
+  it('clears entered state and accepts new input afterward', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '4');
+    await clickButton(container, '4');
+    await clickButton(container, 'AC');
+    await clickButton(container, '8');
+
+    expect(getResultText(container)).toBe('0');
+    expect(container.querySelector('.calculator-display').textContent).toContain('8');
+  });
+
+  // @ac:xy-story:AC-005 @ac:xy-story:REQ-005
+  it('shows a recoverable error for division by zero', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.keyboard('1/0{enter}');
+    expect(getResultText(container)).toBe('Error');
+
+    await clickButton(container, 'AC');
+    expect(getResultText(container)).toBe('0');
+  });
+
+  // @ac:xy-story:REQ-003
+  it('stores and recalls a time-value register', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '5');
+    await clickButton(container, 'STO');
+    await clickButton(container, 'N');
+    await clickButton(container, 'AC');
+    await clickButton(container, 'RCL');
+    await clickButton(container, 'N');
+
+    expect(getResultText(container)).toBe('5');
+  });
+
+  // @ac:xy-story:REQ-003
+  it('records cash flows and calculates their internal rate of return', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.keyboard('-100');
+    await clickButton(container, 'CF');
+    await clickButton(container, '1');
+    await clickButton(container, '1');
+    await clickButton(container, '0');
+    await clickButton(container, 'CF');
+    await clickButton(container, 'IRR');
+
+    expect(Number(getResultText(container))).toBeCloseTo(10);
+  });
+
+  // @ac:xy-story:REQ-003
+  it('executes secondary delete and hyperbolic/inverse function keys', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '4');
+    await clickButton(container, '2');
+    await clickButton(container, '2nd');
+    await clickButton(container, '↑');
+    await clickButton(container, 'ENTER');
+    expect(getResultText(container)).toBe('4');
+
+    await clickButton(container, 'AC');
+    await clickButton(container, '2nd');
+    await clickButton(container, '%');
+    await clickButton(container, '2nd');
+    await clickButton(container, '√x');
+    await clickButton(container, '1');
+    await clickButton(container, ')');
+    await clickButton(container, 'ENTER');
+    expect(Number(getResultText(container))).toBeCloseTo(Math.sinh(1), 8);
+
+    await clickButton(container, 'AC');
+    await clickButton(container, 'INV');
+    await clickButton(container, '2nd');
+    await clickButton(container, '√x');
+    await clickButton(container, '1');
+    await clickButton(container, ')');
+    await clickButton(container, 'ENTER');
+    expect(getResultText(container)).toBe('90');
+  });
+
+  // @ac:xy-story:REQ-003
+  it('rounds a value and displays the current date from secondary keys', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '2');
+    await clickButton(container, '.');
+    await clickButton(container, '6');
+    await clickButton(container, '2');
+    await clickButton(container, '2nd');
+    await clickButton(container, 'LN');
+    expect(getResultText(container)).toBe('3');
+
+    await clickButton(container, '2nd');
+    await clickButton(container, 'RCL');
+    expect(getResultText(container)).toBe(new Date().toLocaleDateString());
   });
 });
