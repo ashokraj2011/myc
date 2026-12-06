@@ -12,12 +12,13 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T22:14:06.472Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-06T22:13:41.281Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-06T22:12:20.085Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence
 - 2026-12-06T22:12:20.085Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
@@ -32,4 +33,3 @@
 - 2026-12-06T21:51:18.064Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-06T21:50:24.702Z — **work_interval_started** (implementation) by system: baseline de7b7254a0d7 at 0a6f065b7651
 - 2026-12-06T21:50:24.617Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
-- 2026-12-06T21:50:19.200Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
