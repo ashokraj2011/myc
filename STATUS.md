@@ -5,20 +5,25 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **convergence**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
-| 3 | Implementation (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
+| 3 | Implementation (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
+| 4 | Convergence (`convergence`) | architect | **in_progress** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T14:30:43.905Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to convergence
+- 2026-12-06T14:30:43.905Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G1-001 closed after phase approval
+- 2026-12-06T14:30:43.336Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-002: inspection of src/App.css for CALC-3:AC-002 slot keypad-inspection, given with the approval of implementation. Signed off with the approval of Implementation v1: src/App.css shows AC-002.
+- 2026-12-06T14:30:43.336Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: visual of docs/stories/calc-3/evidence/calculator-layout.png for CALC-3:AC-002 slot calculator-layout, given with the approval of implementation. Signed off with the approval of Implementation v1: docs/stories/calc-3/evidence/calculator-layout.png shows AC-002.
 - 2026-12-06T14:30:06.488Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 1 of implementation: the person said it was not a request: kept as a note, nothing to change.
 - 2026-12-06T14:28:37.011Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 2 artifacts
 - 2026-12-06T14:28:37.009Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
@@ -30,7 +35,3 @@
 - 2026-12-06T14:16:04.791Z — **work_interval_started** (implementation) by system: baseline a9ed25fc9c44 at 062d5c982ba9
 - 2026-12-06T14:16:04.731Z — **phase_self_approved** (planning) by ashokraj2011 · agent architect: threshold reached; advanced to implementation
 - 2026-12-06T14:14:41.428Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-06T14:14:17.985Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-06T14:10:50.168Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
-- 2026-12-06T14:10:42.919Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
-- 2026-12-06T14:10:17.984Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
