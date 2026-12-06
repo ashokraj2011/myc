@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "after-fial",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "7c82eb41-841f-4495-9b1f-bc0befc0a502",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:1e02fd79af4c90e08f6245c338af6a059107ec56c1611d597c86afd8528e7f9d",
+    "sourcePaths": [
+      "src/App.css",
+      "src/App.jsx",
+      "src/components/FinancialCalculator.jsx",
+      "src/components/FinancialKeypad.jsx",
+      "src/utils/financialCalculator.js"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "src/utils/financialCalculator.test.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 5,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:e682011e530784ca9d992266c38bc2102ebc43748228d13cc66dbcfa660edca6",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/components/FinancialKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:3d8038560575bd560616cfc00ad845aeda96d1b42767611b3e047a884cd9090d",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/utils/financialCalculator.js",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:570dff87432d7d41f1e1ccb602bef1a80460748b5ce2a4be859847f0155ca5b8",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/utils/financialCalculator.test.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:720d13abffaca9e048f62a84a17446d099c8e604c213f05eb15bcb6ef068ce0c",
+        "status": "modified",
+        "oldPath": "src/App.css",
+        "newPath": "src/App.css",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:4301c7f321bfe23feb2ab00735add861aeef1fd1d49f8854febf884fc1b03cb9",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:97bd16e844ea00dd376e335985ee3074cbd10f765959f2104fb178d6faf28377",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:3cadade80288c906322c8938bad476957e84930b5b77ce53a40260d2e1420d93",
+        "status": "modified",
+        "oldPath": "src/components/FinancialCalculator.jsx",
+        "newPath": "src/components/FinancialCalculator.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "AFTER-FIAL:AC-001"
+    ],
+    "bound": [
+      "AFTER-FIAL:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "AFTER-FIAL:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "AFTER-FIAL:AC-001",
+        "testSource": "src/utils/financialCalculator.test.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [],
+    "unattachedTags": [
+      {
+        "testSource": "src/App.test.jsx",
+        "line": 24,
+        "clauseIds": [
+          "AFTER-FIAL:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/utils/financialCalculator.test.js",
+        "line": 5,
+        "clauseIds": [
+          "AFTER-FIAL:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/utils/financialCalculator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "expectedPaths": [
+          "src/App.css",
+          "src/App.jsx",
+          "src/components/FinancialCalculator.jsx",
+          "src/components/FinancialKeypad.jsx",
+          "src/components/Header.jsx",
+          "src/index.css"
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-002",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/FinancialCalculator.jsx",
+          "src/components/FinancialKeypad.jsx",
+          "src/utils/financialCalculator.js"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "sourcePath": "src/App.css",
+        "line": 186,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 15,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 20,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "sourcePath": "src/components/FinancialKeypad.jsx",
+        "line": 29,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-002",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 21,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-002",
+        "sourcePath": "src/components/FinancialKeypad.jsx",
+        "line": 30,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-002",
+        "sourcePath": "src/utils/financialCalculator.js",
+        "line": 42,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "AFTER-FIAL:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/after-fial/evidence/financial-calculator.png",
+            "state": "present",
+            "sha256": "1639f98aec033bf77aeded637ce5f8c82bb548c40d18c62e96e2b330e35d6867"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "AFTER-FIAL:REQ-001",
+        "explanation": {
+          "text": "Styles the reference-inspired calculator face and keys.",
+          "path": "src/App.css",
+          "line": 186
+        },
+        "regions": [
+          {
+            "path": "src/App.css",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 184,
+                "beforeLines": 0,
+                "afterStart": 185,
+                "afterLines": 133
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "unsupported-language"
+          },
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 1,
+                "beforeLines": 1,
+                "afterStart": 1,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 15,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 41,
+                "beforeLines": 1,
+                "afterStart": 43,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 16
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 1,
+                "beforeLines": 4,
+                "afterStart": 1,
+                "afterLines": 4
+              },
+              {
+                "beforeStart": 6,
+                "beforeLines": 2,
+                "afterStart": 6,
+                "afterLines": 8
+              },
+              {
+                "beforeStart": 9,
+                "beforeLines": 14,
+                "afterStart": 15,
+                "afterLines": 4
+              },
+              {
+                "beforeStart": 24,
+                "beforeLines": 3,
+                "afterStart": 20,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 28,
+                "beforeLines": 47,
+                "afterStart": 30,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 76,
+                "beforeLines": 33,
+                "afterStart": 40,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 110,
+                "beforeLines": 22,
+                "afterStart": 56,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 133,
+                "beforeLines": 33,
+                "afterStart": 63,
+                "afterLines": 43
+              },
+              {
+                "beforeStart": 167,
+                "beforeLines": 14,
+                "afterStart": 107,
+                "afterLines": 10
+              },
+              {
+                "beforeStart": 182,
+                "beforeLines": 55,
+                "afterStart": 118,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 238,
+                "beforeLines": 2,
+                "afterStart": 128,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 22
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/FinancialKeypad.jsx",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 50
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialKeypad",
+                "kind": "function",
+                "line": 31
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIAL:REQ-002",
+        "explanation": {
+          "text": "Routes key input to arithmetic and TVM calculation state.",
+          "path": "src/components/FinancialCalculator.jsx",
+          "line": 21
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 1,
+                "beforeLines": 1,
+                "afterStart": 1,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 15,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 41,
+                "beforeLines": 1,
+                "afterStart": 43,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 16
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 1,
+                "beforeLines": 4,
+                "afterStart": 1,
+                "afterLines": 4
+              },
+              {
+                "beforeStart": 6,
+                "beforeLines": 2,
+                "afterStart": 6,
+                "afterLines": 8
+              },
+              {
+                "beforeStart": 9,
+                "beforeLines": 14,
+                "afterStart": 15,
+                "afterLines": 4
+              },
+              {
+                "beforeStart": 24,
+                "beforeLines": 3,
+                "afterStart": 20,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 28,
+                "beforeLines": 47,
+                "afterStart": 30,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 76,
+                "beforeLines": 33,
+                "afterStart": 40,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 110,
+                "beforeLines": 22,
+                "afterStart": 56,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 133,
+                "beforeLines": 33,
+                "afterStart": 63,
+                "afterLines": 43
+              },
+              {
+                "beforeStart": 167,
+                "beforeLines": 14,
+                "afterStart": 107,
+                "afterLines": 10
+              },
+              {
+                "beforeStart": 182,
+                "beforeLines": 55,
+                "afterStart": 118,
+                "afterLines": 9
+              },
+              {
+                "beforeStart": 238,
+                "beforeLines": 2,
+                "afterStart": 128,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 22
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/FinancialKeypad.jsx",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 50
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialKeypad",
+                "kind": "function",
+                "line": 31
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculator.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 82
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTVM",
+                "kind": "function",
+                "line": 43
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:743db3516cbe57b144e8e15d2eed0f6e675e65cc2a5db9ec6478f87123cbf40c"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:AFTER-FIAL:AC-001 is not on a test: src/App.test.jsx:24 (the tag is above a describe block; place it directly above the test that verifies the criterion); src/utils/financialCalculator.test.js:5 (the tag is above a describe block; place it directly above the test that verifies the criterion). Put the tag in a comment on the line directly above the test that verifies AFTER-FIAL:AC-001."
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: AFTER-FIAL:REQ-001 (source paths: src/components/Header.jsx, src/index.css). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:6e20d572b589c28f0801e4a77bafda03ab8353e8843be9f0b96ba55b5ea22636",
+    "codeTreeSha256": "sha256:afebebe046625126ce97a233c624a25f0ecc56e52d633caa3dd998b3c03b78a1",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-06T11:52:37.518Z"
+}
