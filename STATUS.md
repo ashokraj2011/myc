@@ -5,7 +5,7 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **verification**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -16,11 +16,12 @@
 |  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
-| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T14:35:45.787Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-06T14:35:35.420Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-06T14:35:14.301Z — **phase_generated** (verification) by ashokraj2011 · agent qa: generation 1
 - 2026-12-06T14:33:49.566Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
@@ -35,4 +36,3 @@
 - 2026-12-06T14:28:37.009Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
 - 2026-12-06T14:28:07.320Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-06T14:27:30.733Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 1.
-- 2026-12-06T14:20:45.966Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (plan-accounting) settled by SFlow: Took src/components/StandardKeypad.jsx up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/components/StandardKeypad.jsx (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
