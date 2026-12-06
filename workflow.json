@@ -8021,6 +8021,14 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-06T09:35:51.665Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "evidence_reuse_decided",
+      "phase": "convergence",
+      "detail": "ERU-001 reused: TA-e46fd65904f50c0f80a2 recorded by implementation; approved for convergence by ashokraj2011 (ERU-001), not a run by convergence. sdsfdss sfdsfdsfs sdfds"
     }
   ],
   "measurement": {
@@ -11353,6 +11361,144 @@
         },
         "createdAt": "2026-12-06T09:29:50.763Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "a18b7209-f011-4877-abbb-eccbf8635b24",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "bs-calc",
+          "branch": "bs-calc"
+        },
+        "phaseId": "convergence",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "qa",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "evidence-reuse",
+          "reviewPacketSha256": null,
+          "record": "ERU-001",
+          "revoked": false
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T09:35:51.735Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "a18b7209-f011-4877-abbb-eccbf8635b24",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bs-calc"
+          ],
+          "branch": "bs-calc",
+          "canonicalBranch": "bs-calc",
+          "createdAt": "2026-12-06T08:26:04.381Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "convergence",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 5,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 5,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "awaiting_approval",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc",
+          "updatedAt": "2026-12-06T09:35:51.665Z",
+          "workId": "bs-calc",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "qa",
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "a18b7209-f011-4877-abbb-eccbf8635b24",
+          "lifecyclePayload": {
+            "decision": "evidence-reuse",
+            "reviewPacketSha256": null,
+            "record": "ERU-001",
+            "revoked": false
+          },
+          "templateSha256": "5f9044e39e6364fd7028c64b311d14df2ac537bc1cf68f5665127c84212d554c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "a18b7209-f011-4877-abbb-eccbf8635b24",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "bs-calc",
+              "branch": "bs-calc"
+            },
+            "phaseId": "convergence",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "qa",
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "evidence-reuse",
+              "reviewPacketSha256": null,
+              "record": "ERU-001",
+              "revoked": false
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T09:35:51.735Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/bs-calc",
+            "parent": "e5cf034da40ae72d826602d47b4c1d1f259848d8"
+          }
+        },
+        "createdAt": "2026-12-06T09:35:51.749Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -11880,6 +12026,64 @@
       "authorityGroup": "engineering-reviewers",
       "identityAssurance": "configured-local",
       "at": "2026-12-06T09:10:07.376Z"
+    }
+  ],
+  "evidenceReuses": [
+    {
+      "id": "ERU-001",
+      "phase": "convergence",
+      "attempt": {
+        "id": "TA-e46fd65904f50c0f80a2",
+        "sha256": "ba83719fc250a369a59c2050daee2aeb40d9e7ccd37dee1a3929c87c878b4cf2",
+        "path": "context/code-delivery/tests/attempts/implementation/TA-e46fd65904f50c0f80a2.json",
+        "phase": "implementation",
+        "generation": 1,
+        "commandId": ".-node-tests",
+        "status": "passed",
+        "tests": {
+          "discovered": 45,
+          "passed": 45,
+          "failed": 0,
+          "skipped": 0
+        },
+        "completedAt": "2026-12-06T09:05:52.295Z"
+      },
+      "source": {
+        "commit": "693c1b457ab16a8505cbe9c710123b119093ffb2",
+        "treeSha256": "sha256:eaf3b3438a1fad1e63ded7806194c2b5b3b98017e7078268163512cd69f00e10",
+        "testInputSha256": null
+      },
+      "clauses": [
+        "BS-CALC:AC-001",
+        "BS-CALC:AC-002"
+      ],
+      "reason": "sdsfdss sfdsfdsfs sdfds",
+      "expiresAt": null,
+      "actor": "ashokraj2011",
+      "authorityGroup": "architecture-reviewers",
+      "identityAssurance": "configured-local",
+      "at": "2026-12-06T09:35:51.665Z"
+    }
+  ],
+  "adviceOutcomes": [
+    {
+      "id": "ADV-001",
+      "kind": "conformance-gap",
+      "subject": null,
+      "phase": "release",
+      "recommended": {
+        "form": "option",
+        "option": "reuse"
+      },
+      "chosen": {
+        "option": "reuse",
+        "outcome": "accept"
+      },
+      "matched": true,
+      "reason": "typed",
+      "surface": "card",
+      "record": "ERU-001",
+      "at": "2026-12-06T09:35:53.351Z"
     }
   ]
 }
