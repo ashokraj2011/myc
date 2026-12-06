@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-06T11:39:25.910Z",
+  "claims": {
+    "AFTER-FIAL:AC-001": {
+      "expectedPaths": [
+        "docs/stories/after-fial/evidence/financial-calculator.png"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/financialCalculator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Unit tests cover calculator interaction/calculation behavior and the retained browser view is compared with DOC-001."
+    },
+    "AFTER-FIAL:REQ-001": {
+      "expectedPaths": [
+        "src/App.css",
+        "src/App.jsx",
+        "src/components/FinancialCalculator.jsx",
+        "src/components/FinancialKeypad.jsx",
+        "src/components/Header.jsx",
+        "src/index.css"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "AFTER-FIAL:AC-001",
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The financial mode presents a browser calculator with a case, display, and key arrangement modeled on DOC-001."
+    },
+    "AFTER-FIAL:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/FinancialCalculator.jsx",
+        "src/components/FinancialKeypad.jsx",
+        "src/utils/financialCalculator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/financialCalculator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Key input updates the display and arithmetic/financial operations produce visible results."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "AFTER-FIAL:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "calculations",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/utils/financialCalculator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "calculator-interaction",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "calculator-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/after-fial/evidence/financial-calculator.png"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "after-fial",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/after-fial/planning/plan.md",
+    "sha256": "b3587408d106a3e70d3917a581327c66df9896f56780effea4c3e8d0ab651131",
+    "bytes": 12126
+  }
+}
