@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-06T14:14:17.815Z",
+  "claims": {
+    "CALC-3:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "The test suite proves basic arithmetic, invalid-operation recovery, display limits, keypad/reset behavior."
+    },
+    "CALC-3:AC-002": {
+      "expectedPaths": [
+        "docs/stories/calc-3/evidence/calculator-layout.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CALC-3:AC-002",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "A visual review confirms the rendered keypad arrangement matches the screenshot structure."
+    },
+    "CALC-3:REQ-001": {
+      "expectedPaths": [
+        "docs/stories/calc-3/evidence/calculator-layout.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CALC-3:AC-002",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The rendered calculator presents a compact calculator frame, display, and visible keypad similar to the screenshot."
+    },
+    "CALC-3:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Basic arithmetic entered in the keypad yields the expected result."
+    },
+    "CALC-3:REQ-003": {
+      "expectedPaths": [
+        "src/components/Display.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "At 10 visible positions the next digit is rejected and the existing value remains."
+    },
+    "CALC-3:REQ-004": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid operations show an error and do not retain a bogus answer."
+    },
+    "CALC-3:REQ-005": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "RESET clears the display and active calculation state."
+    },
+    "CALC-3:REQ-006": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "After an error, a subsequent entry or RESET remains usable without reload."
+    },
+    "CALC-3:REQ-007": {
+      "expectedPaths": [
+        "docs/stories/calc-3/evidence/calculator-layout.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CALC-3:AC-002",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The compact layout remains legible and keeps its keypad structure at supported viewport sizes."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "CALC-3:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-and-ui",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "utility",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "CALC-3:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "calculator-layout",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/calc-3/evidence/calculator-layout.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "keypad-inspection",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.css"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "calc-3",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/calc-3/planning/plan.md",
+    "sha256": "d3eb8b690bb5aec33cb516d5dca1b38f0ca1fe6a337ecb724d3fb09609451adc",
+    "bytes": 14863
+  }
+}
