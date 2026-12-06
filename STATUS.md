@@ -15,10 +15,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-06T09:29:41.785Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-06T09:29:24.912Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
 - 2026-12-06T09:29:16.932Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-06T09:29:06.939Z — **phase_generated** (verification) by ashokraj2011: generation 1
@@ -33,4 +34,3 @@
 - 2026-12-06T09:05:57.634Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-06T09:05:17.390Z — **instruction_accounted** (implementation) by ashokraj2011 · agent developer: Instruction 3 of implementation: within the plan: BS-CALC:REQ-002, BS-CALC:REQ-003, BS-CALC:REQ-004.
 - 2026-12-06T08:58:27.504Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instructions 2, 3.
-- 2026-12-06T08:51:32.690Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 1.
