@@ -3362,6 +3362,19 @@
           "operationId": "vo-a9cdb353f1186ff22302652ad01e71bb"
         },
         "openedAt": "2026-12-06T14:16:45.300Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:3d89652a6be9730ceef5a29417daf5b572428bd079596e0630bd99315df3e979",
+        "bytes": 1672
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "d63fb00fc8ad742058c44cf7cdcbd69fb1d9ca11df76f404620af8a6bd58f538",
+        "renderedSha256": "36d21c1f985e9ba27e92dca661168bce5d90d2482a176fa3ed0f0cec4ce164b4",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3900,6 +3913,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-06T14:20:45.966Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-002 (plan-accounting) settled by SFlow: Took src/components/StandardKeypad.jsx up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/components/StandardKeypad.jsx (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)"
     }
   ],
   "measurement": {
@@ -5177,6 +5198,144 @@
         },
         "createdAt": "2026-12-06T14:16:51.136Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "0b6ac861-aae0-4e62-ac8e-8fc909311247",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "calc-3",
+          "branch": "feature/ashok-raj1"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-002",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-06T14:20:46.085Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "0b6ac861-aae0-4e62-ac8e-8fc909311247",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "calc-3"
+          ],
+          "branch": "feature/ashok-raj1",
+          "canonicalBranch": "feature/ashok-raj1",
+          "createdAt": "2026-12-06T14:05:36.739Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy)",
+          "updatedAt": "2026-12-06T14:20:45.966Z",
+          "workId": "calc-3",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "0b6ac861-aae0-4e62-ac8e-8fc909311247",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-002",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "0b6ac861-aae0-4e62-ac8e-8fc909311247",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "calc-3",
+              "branch": "feature/ashok-raj1"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-002",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-06T14:20:46.085Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/calc-3",
+            "parent": "b842ae21006d871cce0680b65d4a414ad84bae02"
+          }
+        },
+        "createdAt": "2026-12-06T14:20:46.102Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5299,6 +5458,41 @@
       ],
       "blockedCode": null,
       "recordSha256": "3f148a97f54939ebd5f441617048bee7c4a2144fe7eebe5224ae8ac5747579cb"
+    },
+    "WT-2060edc13c1b46aa3bb38bea3913ede3db6d6b254350b57ef40f4a75013270c1": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "calc-3",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "c7668ac60de689ef8815a5f344be219aff3cae55ba8a4464238a3dd5a71f49d0",
+      "id": "WT-2060edc13c1b46aa3bb38bea3913ede3db6d6b254350b57ef40f4a75013270c1",
+      "inputSha256": "eab9dee120091b3123c79d736ad3652822b15b45d47e27611dd6ef7ed614545a",
+      "revision": 4,
+      "state": "publish-ready",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [
+        "36b7b721234a363a2fe6f20f860ce1cee81a3142a11b5b9cbbd4b156e67a446a"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "eab9dee120091b3123c79d736ad3652822b15b45d47e27611dd6ef7ed614545a",
+          "fingerprint": "36d21c1f985e9ba27e92dca661168bce5d90d2482a176fa3ed0f0cec4ce164b4"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "eab9dee120091b3123c79d736ad3652822b15b45d47e27611dd6ef7ed614545a",
+          "fingerprint": "5a184fb822062e0862728548e900119412dd2b8cba2de6f0b9dac9b8568a9bff"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "fa0defb4d78836c896c031d5ba427084de40d8749ce04dbabd3cbe98ae925fa8"
     }
   },
   "scopeRevisions": [
@@ -5450,6 +5644,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-06T14:16:51.028Z"
+    },
+    {
+      "id": "STL-002",
+      "kind": "plan-accounting",
+      "subject": "file:src/components/StandardKeypad.jsx",
+      "phase": "implementation",
+      "answer": "Took src/components/StandardKeypad.jsx up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written.",
+      "evidence": [
+        {
+          "what": "no row of the approved plan names src/components/StandardKeypad.jsx",
+          "where": "the approved plan"
+        },
+        {
+          "what": "SFlow's hook saw a Copilot terminal command leave it as it is now",
+          "where": "SFlow's hook records"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "src/components/StandardKeypad.jsx",
+        "class": "out-of-plan",
+        "writer": "copilot",
+        "basis": "shell-write",
+        "reason": null,
+        "kind": "behaviour"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-06T14:20:45.966Z"
     }
   ]
 }
