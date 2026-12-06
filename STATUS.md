@@ -4,8 +4,8 @@
 - Work type: **spec-driven-standard**
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
-- Overall status: **in_progress**
-- Current phase: **release**
+- Overall status: **closed**
+- Current phase: **none — every step is decided**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
@@ -15,10 +15,12 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent unavailable | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via quality-reviewers; agent qa | **warning** |  |  |  |
 
 ## Recent history
 
+- 2026-12-06T09:38:21.550Z — **phase_self_approved** (release) by ashokraj2011 · agent qa: threshold reached; closed
 - 2026-12-06T09:35:56.737Z — **risk_decided** (release) by ashokraj2011 · agent qa: RISK-001 accepts the known-failure risk of OBL:bs-calc:verify:BS-CALC:AC-002 until 2027-02-06 for terminal. dsfdsfdsfds afesfs sdfvsd
 - 2026-12-06T09:35:51.665Z — **evidence_reuse_decided** (convergence) by ashokraj2011 · agent qa: ERU-001 reused: TA-e46fd65904f50c0f80a2 recorded by implementation; approved for convergence by ashokraj2011 (ERU-001), not a run by convergence. sdsfdss sfdsfdsfs sdfds
 - 2026-12-06T09:29:59.134Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
@@ -33,4 +35,3 @@
 - 2026-12-06T09:06:23.978Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence
 - 2026-12-06T09:06:23.978Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-06T09:06:14.128Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 11 artifacts
-- 2026-12-06T09:06:14.126Z — **work_interval_reconciled** (implementation) by system: review; 9 changed path(s)
