@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "after-fial",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "f902cda85f8aad71a1f5ee7b257d5398e788760fe0542b019a9ce6f63b785510",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "f902cda85f8aad71a1f5ee7b257d5398e788760fe0542b019a9ce6f63b785510",
+    "verified": true,
+    "sourceBaseCommit": "742af1a0f6abd929bfced8a429a7dc14fa55a271"
+  },
+  "sourceBaseCommit": "742af1a0f6abd929bfced8a429a7dc14fa55a271",
+  "target": {
+    "branch": "after-fial",
+    "head": "0aed27d41b1d958f79b21be31be5a5f10f9b991c",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.css",
+      "status": "present",
+      "sha256": "b19ea92518e98f1a6b0b400a762579635563ddf5094dbea79aaf775a4ff90c8d",
+      "bytes": 5546,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "286d2b6bdb3504903018e1815afc80065f091c5aaeee9c232da0d1bcd483941f",
+      "bytes": 11065,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001",
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "62e4d23b73c3270204b2c9172427a08e5ff34c0cdccc26cd60f751e4cdf98a26",
+      "bytes": 10075,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:AC-001",
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/FinancialCalculator.jsx",
+      "status": "present",
+      "sha256": "ad40c73794fec2024672ccee6cb4eebc70189b2dcbe0aaa8fd3dd6caa150e11d",
+      "bytes": 4586,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001",
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/FinancialKeypad.jsx",
+      "status": "present",
+      "sha256": "93f2e0b7c7371027869236b15083d69eb3cde5a1c52c1e54c0d44c7f46c5b35f",
+      "bytes": 1426,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:REQ-001",
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/financialCalculator.js",
+      "status": "present",
+      "sha256": "a6758a1b6909c53417d071a8cc71fda3d927dc3e285749cdfa0dfa76e69cd659",
+      "bytes": 2905,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/financialCalculator.test.js",
+      "status": "present",
+      "sha256": "84222d7bee84bb14006e7ca1ba6ee6ae098836938fddb4362f6d90a59559ab48",
+      "bytes": 1544,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIAL:AC-001",
+        "AFTER-FIAL:REQ-002"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 8,
+    "planned": 7,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "030b8fbd1561dbfa6d28ef001b75cdb4e93b812478541374158fc23c1d91f96a",
+  "reconciledAt": "2026-12-06T11:52:54.542Z",
+  "final": true,
+  "recordedAt": "2026-12-06T11:52:54.545Z",
+  "path": "context/work-intervals/reconciliations/030b8fbd1561dbfa6d28ef001b75cdb4e93b812478541374158fc23c1d91f96a.json"
+}
