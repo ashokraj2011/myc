@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "cx-syoty",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "e897f06d835568d03b49600faa10198f62e148789e889758771b65de936ee96c",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "e897f06d835568d03b49600faa10198f62e148789e889758771b65de936ee96c",
+    "verified": true,
+    "sourceBaseCommit": "d34fd2e06d717001857b65444a76f41e1fab968b"
+  },
+  "sourceBaseCommit": "d34fd2e06d717001857b65444a76f41e1fab968b",
+  "target": {
+    "branch": "cx-syoty",
+    "head": "07d6eb71cdf8fd4e736f1c576853c027157fa241",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.css",
+      "status": "present",
+      "sha256": "d1fbcd2e0cf582a681cb8bab0f7dad2dcb32490b98734cce9217ca0f20cf96c6",
+      "bytes": 2873,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "509d6a3d3a2bf684a8eecba039903914a26204226856b486a0ebd791c93b109b",
+      "bytes": 3564,
+      "verdict": "planned",
+      "clauseIds": [
+        "CX-SYOTY:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "f8b7bd41fa2342ffe25500f347ea15905d9565b75877024a2832fb0266915f2f",
+      "bytes": 1609,
+      "verdict": "planned",
+      "clauseIds": [
+        "CX-SYOTY:AC-001",
+        "CX-SYOTY:AC-002",
+        "CX-SYOTY:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/index.css",
+      "status": "present",
+      "sha256": "5db662d2043c60c43bfaead4e65fd620e1828fe4f72b28745ded377085bdab6d",
+      "bytes": 211,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 5,
+    "planned": 2,
+    "unplanned": 3,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "d4c0e1c6816312e04e0267c72c1e20f6429cb6818fbdc9ebc7896a6323a7fc9e",
+  "reconciledAt": "2026-12-07T02:08:33.496Z",
+  "final": true,
+  "recordedAt": "2026-12-07T02:08:33.498Z",
+  "path": "context/work-intervals/reconciliations/d4c0e1c6816312e04e0267c72c1e20f6429cb6818fbdc9ebc7896a6323a7fc9e.json"
+}
