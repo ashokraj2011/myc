@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-07T03:08:11.132Z",
+  "claims": {
+    "BV-ASHOK:AC-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The supported arithmetic operations show results and division by zero shows an error instead of a numeric result."
+    },
+    "BV-ASHOK:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Digit and operator controls produce the result of addition, subtraction, multiplication, or division."
+    },
+    "BV-ASHOK:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Activating clear resets the display and removes the pending expression."
+    },
+    "BV-ASHOK:REQ-003": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Division by zero changes the display to an error state and no numeric quotient."
+    },
+    "BV-ASHOK:REQ-004": {
+      "expectedPaths": [
+        "docs/stories/bv-ashok/evidence/responsive-calculator.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "BV-ASHOK:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "At mobile, tablet, and desktop widths, the keypad remains accessible and the display remains readable without horizontal overflow."
+    },
+    "BV-ASHOK:REQ-005": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "npm test execution exercises all four operations and division-by-zero behavior."
+    }
+  },
+  "supportingFiles": [
+    "package.json",
+    "vite.config.js"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "package.json",
+      "class": "build-configuration",
+      "reason": "declares the existing npm test and build commands used for verification."
+    },
+    {
+      "path": "vite.config.js",
+      "class": "build-configuration",
+      "reason": "declares the existing Vitest/Vite runtime configuration and must not be changed merely to emit passing reports."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "BV-ASHOK:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "arithmetic-evaluator",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "arithmetic-ui",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "exact-local-observed"
+        },
+        {
+          "slot": "responsive-layout",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.css"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "responsive-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/bv-ashok/evidence/responsive-calculator.png"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "bv-ashok",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/bv-ashok/planning/plan.md",
+    "sha256": "70c27732760c44f0a6c21eb0213090f8a78300ed1e1e4f4b56cc4778de70fcf4",
+    "bytes": 16676
+  }
+}
