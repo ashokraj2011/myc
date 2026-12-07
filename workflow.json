@@ -3292,6 +3292,19 @@
           "operationId": "vo-2ebacdbfdb8972ba9ad1d8bff3c855c6"
         },
         "openedAt": "2026-12-07T03:09:16.635Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:83a71e0957960c50e79564ef148de23dbe9582ff805708536a6820d5dbaa2e7c",
+        "bytes": 1678
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "69f04a1a1f74ee917362846933b154fe637f98b57438dff159fc7b94fb0524aa",
+        "renderedSha256": "5b072375732296bb9bf7ba64fdb80123eeea85affdd8c87477cf5664a9e99fd1",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3833,6 +3846,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-07T03:21:56.987Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "asked_for_recorded",
+      "phase": "implementation",
+      "detail": "What the person asked for in implementation generation 1: instruction 1."
     }
   ],
   "measurement": {
@@ -5089,6 +5110,150 @@
         },
         "createdAt": "2026-12-07T03:09:22.747Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "cd755152-d574-485c-9a08-f1ca83cf2e43",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "bv-ashok",
+          "branch": "bv-ashok"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "action": "asked-for",
+          "instructions": [
+            1
+          ],
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-07T03:21:57.039Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "cd755152-d574-485c-9a08-f1ca83cf2e43",
+        "eventType": "evidence-recorded",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bv-ashok"
+          ],
+          "branch": "bv-ashok",
+          "canonicalBranch": "bv-ashok",
+          "createdAt": "2026-12-07T02:59:09.048Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc",
+          "updatedAt": "2026-12-07T03:21:56.987Z",
+          "workId": "bv-ashok",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "cd755152-d574-485c-9a08-f1ca83cf2e43",
+          "lifecyclePayload": {
+            "action": "asked-for",
+            "decision": null,
+            "instructions": [
+              1
+            ],
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "cd755152-d574-485c-9a08-f1ca83cf2e43",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "bv-ashok",
+              "branch": "bv-ashok"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "action": "asked-for",
+              "instructions": [
+                1
+              ],
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-07T03:21:57.039Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/bv-ashok",
+            "parent": "5303c89728ed81c6062317515bdd37ced9df32fe"
+          }
+        },
+        "createdAt": "2026-12-07T03:21:57.039Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5209,6 +5374,44 @@
       ],
       "blockedCode": null,
       "recordSha256": "454b33766037ecda186d1aa5b42339868fad3738b7af60506f014d4127845d81"
+    },
+    "WT-31b8a345c668927bd83ab60cb0f4893092f89bdd7e94506071b04e4d146917e4": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "bv-ashok",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "60fb0f10f53f63030465816ef21f9b1957b1b50f84445fb03420353f8da96e31",
+      "id": "WT-31b8a345c668927bd83ab60cb0f4893092f89bdd7e94506071b04e4d146917e4",
+      "inputSha256": "cd6a9ad12bb2bf9001a34725b3a8701adf0b6b1e47bf8e5ca2c0de9a66231669",
+      "revision": 9,
+      "state": "publish-ready",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "cd6a9ad12bb2bf9001a34725b3a8701adf0b6b1e47bf8e5ca2c0de9a66231669",
+          "fingerprint": "5b072375732296bb9bf7ba64fdb80123eeea85affdd8c87477cf5664a9e99fd1"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "cd6a9ad12bb2bf9001a34725b3a8701adf0b6b1e47bf8e5ca2c0de9a66231669",
+          "fingerprint": "cd6a9ad12bb2bf9001a34725b3a8701adf0b6b1e47bf8e5ca2c0de9a66231669"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "cd6a9ad12bb2bf9001a34725b3a8701adf0b6b1e47bf8e5ca2c0de9a66231669",
+          "fingerprint": "6302967070475a4c7b841ae53fdee56849b10d3d6fe53d661fc562803acf0901"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "afac65288e58f4de79c5e43bbd75f6b001adde40bfdbf088877e1028f3edae15"
     }
   },
   "scopeRevisions": [
@@ -5330,6 +5533,18 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-07T03:09:22.663Z"
+    }
+  ],
+  "askedFor": [
+    {
+      "phase": "implementation",
+      "generation": 1,
+      "instruction": 1,
+      "text": "add the test cases",
+      "skill": "sf-code",
+      "turn": "e54bbe13-13e0-4287-9be5-843fec35d368",
+      "typedAt": "2026-12-07T03:21:22.619Z",
+      "recordedAt": "2026-12-07T03:21:56.987Z"
     }
   ]
 }
