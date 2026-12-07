@@ -4436,19 +4436,19 @@
       ],
       "remoteOutputs": [],
       "generationIntent": {
-        "id": "47ea9156-42bc-4678-97bb-bf0919c7ce06",
-        "generation": 2,
-        "status": "consumed",
-        "path": "context/generation-start/implementation-gen2.json",
-        "receiptSha256": "sha256:d957d9cad4bc6063b9d95ced89a64f6a9d1db8a50b37860597d62313ad670bd8",
+        "id": "d70efbf3-3c52-465c-9669-8a1c569e1ece",
+        "generation": 3,
+        "status": "open",
+        "path": "context/generation-start/implementation-gen3.json",
+        "receiptSha256": "sha256:37e8ac31db7c5a9a37e681810eaf5688a151065fae43f969f810a5ea1903c3bf",
         "baseline": {
-          "commit": "07d6eb71cdf8fd4e736f1c576853c027157fa241",
-          "tree": "badbeae24790ffe090c57be1914f53270a9a5b89",
-          "initialChangeSetDigest": "sha256:5098a4ab507c2f0c7681c0433d738a01412079a70598825d947132f3c1d0be1e",
+          "commit": "984c26a1d5acb94888832109395c456fdc0ceeb1",
+          "tree": "6c0074ead370907ac3ed11a690688a4c3225f1ac",
+          "initialChangeSetDigest": "sha256:25d5e92b73af0927ad18d25b149447701838a50a83743e55598e22bf483fe6f0",
           "mode": "clean",
-          "previousGenerationCommit": "07d6eb71cdf8fd4e736f1c576853c027157fa241"
+          "previousGenerationCommit": "984c26a1d5acb94888832109395c456fdc0ceeb1"
         },
-        "startedAt": "2026-12-07T02:16:13.622Z",
+        "startedAt": "2026-12-07T02:28:41.315Z",
         "startedBy": {
           "actor": {
             "name": "Ashok Raj",
@@ -4463,37 +4463,25 @@
           "revisionSha256": "sha256:0ef26b00c076fcf79e24a0c6f47039f368e1aa0a6ccb9514b8f7194bc306926e",
           "amendment": null
         },
-        "publication": {
-          "generation": 2,
-          "changeSetDigest": "sha256:61724bd3e3b85c586f693b997ff1f21ad773144539dc832f2d6fe68495ca4059",
-          "resultDigest": "sha256:c097e93e2e79952705a9c2a79a886f7ed93c9d3638a8cc6c7116855dadc40d0f",
-          "resultDigestVersion": 3,
-          "generationStartSha256": "sha256:d957d9cad4bc6063b9d95ced89a64f6a9d1db8a50b37860597d62313ad670bd8",
-          "record": {
-            "path": "context/generation-publications/implementation-gen2.json",
-            "sha256": "sha256:68dbe7e4ea0bf4103d3e0c774c24be0d07ae11328b4ef84e34e3dfb0729f069d"
-          }
-        },
-        "consumedAt": "2026-12-07T02:23:29.752Z"
+        "publication": null
       },
       "versionOpening": {
-        "operationId": "vo-d4e9bf40b4834c9c2689b20c97b3552a",
-        "version": 2,
-        "highWatermark": 2,
+        "operationId": "vo-0064ffebf70a8b594caac8d14f6ef87e",
+        "version": 3,
+        "highWatermark": 3,
         "reason": "rework",
-        "path": "context/version-openings/implementation-v2.json",
-        "sha256": "sha256:44b4bbcd4b79fa58cb2a511e16bd7de66e0ca5f977db22c307214ba99b47e012",
+        "path": "context/version-openings/implementation-v3.json",
+        "sha256": "sha256:a0d7e2fcf9767d477c23a49e2f18adbbb53782214767522b98a8e65541fa9590",
         "consent": {
-          "receiptId": "41596f7e-5725-473c-90d8-6da523572c93",
-          "surface": "question-tool",
-          "assurance": "host-answer"
+          "settled": "STL-004",
+          "surface": "settled"
         },
         "writer": {
-          "fence": 2,
+          "fence": 3,
           "writerId": "vw-0f9c219f9458c12c46935aa1d4d387b0",
-          "operationId": "vo-d4e9bf40b4834c9c2689b20c97b3552a"
+          "operationId": "vo-0064ffebf70a8b594caac8d14f6ef87e"
         },
-        "openedAt": "2026-12-07T02:16:12.120Z"
+        "openedAt": "2026-12-07T02:28:39.273Z"
       },
       "authoringBaseline": {
         "generation": 1,
@@ -11908,6 +11896,22 @@
       "event": "phase_rejected",
       "phase": "implementation",
       "detail": "CR-002 returned to implementation: when clicked on button the screen resizes"
+    },
+    {
+      "at": "2026-12-07T02:28:39.273Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-004 (sent-back) settled by SFlow: Started version 3 of implementation on the person's send-back"
+    },
+    {
+      "at": "2026-12-07T02:28:39.273Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "developer",
+      "event": "version_opened",
+      "phase": "implementation",
+      "detail": "version 3 opened (rework) settled for the person (STL-004; the person sent it back, which already asked for it)"
     }
   ],
   "measurement": {
@@ -14457,6 +14461,159 @@
         },
         "createdAt": "2026-12-07T02:28:24.044Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "a037bfa6-49ab-4eeb-8846-38f9bbcbb009",
+        "type": "version-opened",
+        "subject": {
+          "kind": "story",
+          "id": "cx-syoty",
+          "branch": "cx-syoty"
+        },
+        "phaseId": "implementation",
+        "generation": 3,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "operationId": "vo-0064ffebf70a8b594caac8d14f6ef87e",
+          "version": 3,
+          "from": 2,
+          "reason": "rework",
+          "proposalDigest": "sha256:5a956076b1f6b8e30c792b5ee2f46cf143bc68c611d2a8816b7c185ae4b7bc94",
+          "consentReceiptId": null,
+          "writerFence": 3,
+          "decision": "rejected",
+          "reviewPacketSha256": "1938bdf3c0aa8c2edf61cbdd6615f7e1077655459defdfa1eea011d3406d3ecb"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-07T02:28:39.375Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "a037bfa6-49ab-4eeb-8846-38f9bbcbb009",
+        "eventType": "version-opened",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "cx-syoty"
+          ],
+          "branch": "cx-syoty",
+          "canonicalBranch": "cx-syoty",
+          "createdAt": "2026-12-07T01:50:18.857Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 3,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 2
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy) (copy) (copy) (copy)",
+          "updatedAt": "2026-12-07T02:28:39.273Z",
+          "workId": "cx-syoty",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "a037bfa6-49ab-4eeb-8846-38f9bbcbb009",
+          "lifecyclePayload": {
+            "consentReceiptId": null,
+            "decision": "rejected",
+            "from": 2,
+            "operationId": "vo-0064ffebf70a8b594caac8d14f6ef87e",
+            "proposalDigest": "sha256:5a956076b1f6b8e30c792b5ee2f46cf143bc68c611d2a8816b7c185ae4b7bc94",
+            "reason": "rework",
+            "reviewPacketSha256": "1938bdf3c0aa8c2edf61cbdd6615f7e1077655459defdfa1eea011d3406d3ecb",
+            "version": 3,
+            "writerFence": 3
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "a037bfa6-49ab-4eeb-8846-38f9bbcbb009",
+            "type": "version-opened",
+            "subject": {
+              "kind": "story",
+              "id": "cx-syoty",
+              "branch": "cx-syoty"
+            },
+            "phaseId": "implementation",
+            "generation": 3,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "operationId": "vo-0064ffebf70a8b594caac8d14f6ef87e",
+              "version": 3,
+              "from": 2,
+              "reason": "rework",
+              "proposalDigest": "sha256:5a956076b1f6b8e30c792b5ee2f46cf143bc68c611d2a8816b7c185ae4b7bc94",
+              "consentReceiptId": null,
+              "writerFence": 3,
+              "decision": "rejected",
+              "reviewPacketSha256": "1938bdf3c0aa8c2edf61cbdd6615f7e1077655459defdfa1eea011d3406d3ecb"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-07T02:28:39.375Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/cx-syoty",
+            "parent": "efdaf6e97ca8a9fa66199f9afc48f8675019b229"
+          }
+        },
+        "createdAt": "2026-12-07T02:28:39.386Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -14874,6 +15031,34 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-07T02:00:15.310Z"
+    },
+    {
+      "id": "STL-004",
+      "kind": "sent-back",
+      "subject": "implementation version 2: sent back (CR-002)",
+      "phase": "implementation",
+      "answer": "Started version 3 of implementation on the person's send-back",
+      "evidence": [
+        {
+          "what": "a person sent Implementation version 2 back: when clicked on button the screen resizes",
+          "where": "implementation change request CR-002"
+        },
+        {
+          "what": "a send-back asks for implementation's next version, so asking again would only repeat it",
+          "where": "implementation version need (rework)"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "generation": 2,
+        "toGeneration": 3,
+        "changeRequest": "CR-002",
+        "fromPhase": "implementation",
+        "fromGeneration": 2
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-07T02:28:39.273Z"
     }
   ],
   "testCommandPins": [
