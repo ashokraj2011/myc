@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "cx-syoty",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G3-003",
+  "phaseId": "implementation",
+  "generation": 3,
+  "baselineSha256": "4396d4d583fd80aa039f861ff8001abe547cf3d93135f14851bf5f6134cf09ab",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen3-baseline.json",
+    "sha256": "4396d4d583fd80aa039f861ff8001abe547cf3d93135f14851bf5f6134cf09ab",
+    "verified": true,
+    "sourceBaseCommit": "984c26a1d5acb94888832109395c456fdc0ceeb1"
+  },
+  "sourceBaseCommit": "984c26a1d5acb94888832109395c456fdc0ceeb1",
+  "target": {
+    "branch": "cx-syoty",
+    "head": "a9180b1b877de3a68d52d219f50e1c57ccac8df6",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/App.css",
+      "status": "present",
+      "sha256": "efd937d4dbac1efab5262501d41a3aefa3d3b362da7fefaf04b128501a692677",
+      "bytes": 2930,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "d04078aa010fc3e3abae7abbbaf4b933ebad78947061c4cda701dec9249d73ee",
+      "bytes": 3412,
+      "verdict": "planned",
+      "clauseIds": [
+        "CX-SYOTY:AC-001",
+        "CX-SYOTY:AC-002",
+        "CX-SYOTY:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 2,
+    "planned": 1,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "50f6f88ee307ea8367c9c1d8175ebcd30faa4f11ba7c46c4c8ecc546419f70bc",
+  "reconciledAt": "2026-12-07T02:48:57.128Z",
+  "final": true,
+  "recordedAt": "2026-12-07T02:48:57.130Z",
+  "path": "context/work-intervals/reconciliations/50f6f88ee307ea8367c9c1d8175ebcd30faa4f11ba7c46c4c8ecc546419f70bc.json"
+}
