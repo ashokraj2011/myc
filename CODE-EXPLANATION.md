@@ -4,9 +4,9 @@
 
 - **Story:** cx-syoty
 - **Phase:** implementation
-- **Baseline:** `07d6eb71cdf8fd4e736f1c576853c027157fa241`
-- **Explanation digest:** `sha256:2c55d47ffc73ba6489776975ea766f47de9a23df9b41023de2416c863b440fa6`
-- **Change units:** 4 total (0 explained, 4 unexplained; 5 SFlow internal files hidden)
+- **Baseline:** `984c26a1d5acb94888832109395c456fdc0ceeb1`
+- **Explanation digest:** `sha256:945316a1dd3027e3fa2427434b706eaa199c0abeab8ff9e92ea88fad55a5b0a3`
+- **Change units:** 3 total (0 explained, 3 unexplained; 5 SFlow internal files hidden)
 
 ## Evidence Availability
 
@@ -20,14 +20,11 @@
 
 ## Changed Units
 
-### `H-001` — `src/App.jsx` (modified, L1–22)
+### `H-001` — `src/App.css` (modified, L18–24)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/App.jsx` (modified, L36–56)
+### `H-002` — `src/App.css` (modified, L31–37)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/App.test.jsx` (modified, L1–6)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-004` — `src/App.test.jsx` (modified, L34–51)
+### `H-003` — `src/App.test.jsx` (modified, L48–78)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

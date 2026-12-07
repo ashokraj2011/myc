@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "cx-syoty",
+  "phase": "implementation",
+  "generation": 3,
+  "generationIntentId": "d70efbf3-3c52-465c-9669-8a1c569e1ece",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen3-changes.json",
+    "digest": "sha256:64da43e24f81dac9b012da40a85b62fd86af2b5c108b7c9e823df0422a1b1a45",
+    "sourcePaths": [
+      "src/App.css",
+      "src/App.jsx",
+      "src/index.css"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/App.test.jsx"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:99c752012f7d2fae7f18bbb718f79f93b08a15745546b10f38531f4a77e7eaea",
+        "status": "modified",
+        "oldPath": "src/App.css",
+        "newPath": "src/App.css",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:89975f28fe0238c710a41d71c06a3ad0837c8e16d199aa0f7e14e194e78d37da",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CX-SYOTY:AC-001",
+      "CX-SYOTY:AC-002"
+    ],
+    "bound": [
+      "CX-SYOTY:AC-001",
+      "CX-SYOTY:AC-002",
+      "CX-SYOTY:AC-003"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CX-SYOTY:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CX-SYOTY:AC-002",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CX-SYOTY:AC-003",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "CX-SYOTY:AC-002",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "BA II Plus screen"
+          ],
+          "name": "shows visible keypad activation state and updates digit display"
+        },
+        "logicalTestId": "sha256:bb663879dc8b93e04bedf31da1c161031b56f051b9c0f6fd2b09020ffd91feef",
+        "declarationSha256": "sha256:ef9408ff12102ff94f152ed853d397a100099d84e4582ba9ab49d5ee30d4faf5",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "click",
+            "getByRole",
+            "getByTestId",
+            "render"
+          ]
+        },
+        "line": 16,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CX-SYOTY:AC-003",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "BA II Plus screen"
+          ],
+          "name": "preserves the complete calculator structure in a narrow viewport"
+        },
+        "logicalTestId": "sha256:7789199336c3bfa76556bde3e1131f800023d13d9e5abca83aea57dfbc338f0b",
+        "declarationSha256": "sha256:cac40e46168414c7148ffcf54cd698a3350105b4a2b2fd74225ec9f2c5b9bbc7",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "getByLabelText",
+            "querySelectorAll",
+            "render"
+          ]
+        },
+        "line": 25,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [
+      {
+        "testSource": "src/App.test.jsx",
+        "line": 6,
+        "clauseIds": [
+          "CX-SYOTY:AC-001"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "CX-SYOTY:REQ-003",
+        "expectedPaths": [
+          "src/App.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "CX-SYOTY:REQ-003",
+        "sourcePath": "src/App.jsx",
+        "line": 71,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "CX-SYOTY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-desktop.png",
+            "state": "present",
+            "sha256": "f6d6bf1ea11167b62b86df54e93117e66e10675e2b0c5b07c40d0d027ca779ad"
+          }
+        ]
+      },
+      {
+        "clauseId": "CX-SYOTY:AC-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-keypad-state.png",
+            "state": "present",
+            "sha256": "6153e782a4593fe01f2cddeba32f8a806563628efd3ef02994623498e7f334c5"
+          }
+        ]
+      },
+      {
+        "clauseId": "CX-SYOTY:AC-003",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-responsive.png",
+            "state": "present",
+            "sha256": "7742481f8bd83cfa1e1c1442454112f7069d0a0ba76028302a6a90e368fa91b7"
+          }
+        ]
+      },
+      {
+        "clauseId": "CX-SYOTY:REQ-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-desktop.png",
+            "state": "present",
+            "sha256": "f6d6bf1ea11167b62b86df54e93117e66e10675e2b0c5b07c40d0d027ca779ad"
+          }
+        ]
+      },
+      {
+        "clauseId": "CX-SYOTY:REQ-002",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-desktop.png",
+            "state": "present",
+            "sha256": "f6d6bf1ea11167b62b86df54e93117e66e10675e2b0c5b07c40d0d027ca779ad"
+          }
+        ]
+      },
+      {
+        "clauseId": "CX-SYOTY:REQ-004",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/cx-syoty/evidence/ba2plus-responsive.png",
+            "state": "present",
+            "sha256": "7742481f8bd83cfa1e1c1442454112f7069d0a0ba76028302a6a90e368fa91b7"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "CX-SYOTY:REQ-003",
+        "explanation": {
+          "text": "@clause:CX-SYOTY:AC-002",
+          "path": "src/App.jsx",
+          "line": 71
+        },
+        "regions": []
+      }
+    ],
+    "bindingsSha256": "sha256:27183147c4682019b4ba5f639dfb9d5c0d2a1d630e0b26900d656262422775c8"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CX-SYOTY:AC-001 is not on a test: src/App.test.jsx:6 (the tag is above a describe block; place it directly above the test that verifies the criterion). Put the tag in a comment on the line directly above the test that verifies CX-SYOTY:AC-001."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:26dc976c4dc7121099758f1e42466ba57084956b261c5752bf0ecb5c2c3e7b49",
+    "codeTreeSha256": "sha256:7dc1e01dc4ffc06f55587c1c199ca95c00559eb19f34acc08a6e159fc26171ac",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-07T02:48:39.658Z"
+}
