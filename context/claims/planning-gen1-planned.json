@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-07T01:57:19.236Z",
+  "claims": {
+    "CX-SYOTY:AC-001": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-desktop.png"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/build.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The npm test suite passes and the visual comparison witness matches the pinned screenshot."
+    },
+    "CX-SYOTY:AC-002": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-keypad-state.png"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Activating an in-scope keypad control changes the visible interface state."
+    },
+    "CX-SYOTY:AC-003": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-responsive.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CX-SYOTY:AC-003",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The responsive calculator sections remain visible without clipping or overlap at supported widths."
+    },
+    "CX-SYOTY:REQ-001": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-desktop.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CX-SYOTY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The outer calculator, display, branding, and keypad arrangement match the screenshot."
+    },
+    "CX-SYOTY:REQ-002": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-desktop.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CX-SYOTY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Pictured keypad labels and groups remain present and correctly positioned."
+    },
+    "CX-SYOTY:REQ-003": {
+      "expectedPaths": [
+        "src/App.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Available in-scope controls provide a visible state response."
+    },
+    "CX-SYOTY:REQ-004": {
+      "expectedPaths": [
+        "docs/stories/cx-syoty/evidence/ba2plus-responsive.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CX-SYOTY:AC-003",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The calculator remains recognizable and unclipped on desktop and narrow viewports."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "CX-SYOTY:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/cx-syoty/evidence/ba2plus-desktop.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "screenshot",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "DOC-001 — Screenshot 2026 12 06 at 9.53.21 AM"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "suite",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "CX-SYOTY:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "keypad-state",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/cx-syoty/evidence/ba2plus-keypad-state.png"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "keypad-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "CX-SYOTY:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "responsive",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/cx-syoty/evidence/ba2plus-responsive.png"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "cx-syoty",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/cx-syoty/planning/plan.md",
+    "sha256": "cb77649bc0b11239b7ffbf4e183ec1bfedc52287d991690f3a976b8c4f19c494",
+    "bytes": 12365
+  }
+}
