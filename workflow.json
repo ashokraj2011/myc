@@ -3283,6 +3283,19 @@
           "operationId": "vo-6922f277e028d42ae507c53377cbaf4d"
         },
         "openedAt": "2026-12-07T01:57:52.319Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:1af3adc3eedfcc7aaedd3c1fb2bd5f3eafd8c19e7a248f26ada9c7f956e0abac",
+        "bytes": 1678
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "7414018bc9aa9e454c356cf1083f9ba2dd98d59897ee3110552cb35387063b39",
+        "renderedSha256": "b11f14ed3366e06f3cc04806b283b51cefaadfc68ccd47343eac05af3fb9a1c7",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3833,6 +3846,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-07T02:00:05.361Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-002 (plan-accounting) settled by SFlow: Accounted src/App.css to CX-SYOTY:REQ-003's row, which names src/App.jsx beside it. Evidence: CX-SYOTY:REQ-003's row names src/App.jsx (the approved plan); src/App.css sits beside it with the same name (src); no other row of implementation names a file of that name there (the approved plan)"
     }
   ],
   "measurement": {
@@ -5107,6 +5128,144 @@
         },
         "createdAt": "2026-12-07T01:57:57.111Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "ac114839-6a51-4aea-96dc-b2996bf482c4",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "cx-syoty",
+          "branch": "cx-syoty"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-002",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-07T02:00:05.411Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "ac114839-6a51-4aea-96dc-b2996bf482c4",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "cx-syoty"
+          ],
+          "branch": "cx-syoty",
+          "canonicalBranch": "cx-syoty",
+          "createdAt": "2026-12-07T01:50:18.857Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy) (copy) (copy) (copy)",
+          "updatedAt": "2026-12-07T02:00:05.361Z",
+          "workId": "cx-syoty",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "ac114839-6a51-4aea-96dc-b2996bf482c4",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-002",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "ac114839-6a51-4aea-96dc-b2996bf482c4",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "cx-syoty",
+              "branch": "cx-syoty"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-002",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-07T02:00:05.411Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/cx-syoty",
+            "parent": "1d2e32cd968b7da9be56d2b18a0eaa8170160787"
+          }
+        },
+        "createdAt": "2026-12-07T02:00:05.412Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5226,6 +5385,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "f13b0d9a3b8c4336ab2a3009fdf88d9e959763b39787770964be841793c9c3a2"
+    },
+    "WT-9693e51433afb0421d94641d01d689506e31befb458fa0349abcdc6fe5755a52": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "cx-syoty",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "6a1cdc4c1c8240295b88498ab199a61f570eae5901d30cb2db8891bc5ada0c61",
+      "id": "WT-9693e51433afb0421d94641d01d689506e31befb458fa0349abcdc6fe5755a52",
+      "inputSha256": "8eb1df34a5505bc1cabb73506a25e2960efb5bbff8d055cf80ec5ce8f304b912",
+      "revision": 2,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "8eb1df34a5505bc1cabb73506a25e2960efb5bbff8d055cf80ec5ce8f304b912",
+          "fingerprint": "b11f14ed3366e06f3cc04806b283b51cefaadfc68ccd47343eac05af3fb9a1c7"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "38dfe24f50b7375da38cb83bab8779b0ee4f47591f6f27e0453f9a250b53afc4"
     }
   },
   "scopeRevisions": [
@@ -5357,6 +5544,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-07T01:57:57.025Z"
+    },
+    {
+      "id": "STL-002",
+      "kind": "plan-accounting",
+      "subject": "file:src/App.css",
+      "phase": "implementation",
+      "answer": "Accounted src/App.css to CX-SYOTY:REQ-003's row, which names src/App.jsx beside it.",
+      "evidence": [
+        {
+          "what": "CX-SYOTY:REQ-003's row names src/App.jsx",
+          "where": "the approved plan"
+        },
+        {
+          "what": "src/App.css sits beside it with the same name",
+          "where": "src"
+        },
+        {
+          "what": "no other row of implementation names a file of that name there",
+          "where": "the approved plan"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "clauseId": "CX-SYOTY:REQ-003",
+        "path": "src/App.css"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-07T02:00:05.361Z"
     }
   ]
 }
