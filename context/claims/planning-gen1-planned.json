@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-07T00:01:35.547Z",
+  "claims": {
+    "XC-STORY:AC-001": {
+      "expectedPaths": [
+        "docs/stories/xc-story/evidence/calculator-inspired-ui.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "XC-STORY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "A reviewer can see the calculator-inspired financial interface; exact screenshot duplication is not required."
+    },
+    "XC-STORY:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js",
+        "src/utils/financialCalculator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "The existing `npm test` command completes successfully with tests covering basic arithmetic and core financial behavior."
+    },
+    "XC-STORY:REQ-001": {
+      "expectedPaths": [
+        "src/components/StandardKeypad.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "existing",
+      "observableResult": "Numeric, decimal, sign, four arithmetic operators, and equals continue to produce the displayed result."
+    },
+    "XC-STORY:REQ-002": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/financialCalculator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The user can solve any one TVM value from the other four and calculate NPV/IRR from cash-flow inputs."
+    },
+    "XC-STORY:REQ-003": {
+      "expectedPaths": [
+        "docs/stories/xc-story/evidence/calculator-inspired-ui.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "XC-STORY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The financial calculator has a calculator-inspired display and keypad presentation based on DOC-001 without pixel-perfect requirements."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "XC-STORY:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "financial-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "financial calculator screen"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "xc-story",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/xc-story/planning/plan.md",
+    "sha256": "60ae6c44aea98ef04b28f357486bd3cba6bf7d02b8f87feeb0c55618ab4abb86",
+    "bytes": 11567
+  }
+}
