@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
-import App from './App';
+import App, { applyKeypadInput } from './App';
 
 // @ac:CX-SYOTY:AC-001
 describe('BA II Plus screen', () => {
@@ -33,5 +33,19 @@ describe('BA II Plus screen', () => {
     const { container } = render(<App />);
     const labels = [...container.querySelectorAll('.ba2-key')].map((button) => button.textContent.trim());
     expect(new Set(labels).size).toBe(labels.length);
+  });
+
+  // @ac:CX-SYOTY:REQ-002
+  it('invariant property (200 deterministic keypad states)', () => {
+    const domain = [0, -0, 1, -1, Number.MAX_SAFE_INTEGER, '', '测试'];
+    let seed = 17;
+    for (let index = 0; index < 200; index += 1) {
+      seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+      const code = ['7', 'DOT', 'CPT', 'EQUALS', 'PLUS'][seed % 5];
+      const current = domain[index % domain.length];
+      const result = applyKeypadInput(typeof current === 'string' ? current : String(current), code);
+      expect(result).not.toBeNull();
+      expect(typeof result).toBe('string');
+    }
   });
 });

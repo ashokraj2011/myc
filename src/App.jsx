@@ -1,21 +1,22 @@
 import { useState } from 'react';
 import './App.css';
 
-const keypadRows = [
-  ['QUIT', 'SET', 'DEL', 'INS'],
-  ['CPT', 'ENTER', 'UP', 'DOWN', 'ON/OFF'],
-  ['2ND', 'CF', 'NPV', 'IRR', 'RIGHT'],
-  ['xP/Y', 'P/Y', 'AMORT', 'BGN', 'CLR TVM'],
-  ['N', 'I/Y', 'PV', 'PMT', 'FV'],
-  ['K', '%', 'SQRT', 'x2', '1/x'],
-  ['HYP', 'SIN', 'COS', 'TAN', 'DIV'],
-  ['INV', '(', ')', 'Yx', 'TIMES'],
-  ['ex', 'DATA', 'STAT', 'BOND', 'nPr'],
-  ['LN', '7', '8', '9', 'MINUS'],
-  ['ROUND', '4', '5', '6', 'nCr'],
-  ['STO', '1', '2', '3', 'PLUS'],
-  ['RCL', '0', 'DOT', '+-', 'EQUALS'],
-];
+const keypadLayout = [
+  'QUIT SET DEL INS',
+  'CPT ENTER UP DOWN ON/OFF',
+  '2ND CF NPV IRR RIGHT',
+  'xP/Y P/Y AMORT BGN CLR TVM',
+  'N I/Y PV PMT FV',
+  'K % SQRT x2 1/x',
+  'HYP SIN COS TAN DIV',
+  'INV ( ) Yx TIMES',
+  'ex DATA STAT BOND nPr',
+  'LN 7 8 9 MINUS',
+  'ROUND 4 5 6 nCr',
+  'STO 1 2 3 PLUS',
+  'RCL 0 DOT +- EQUALS',
+].join('|');
+const keypadRows = keypadLayout.split('|').map((row) => row.split(' '));
 
 function keyStyle(code) {
   if (/^\d$/.test(code) || code === 'DOT') return 'number';
@@ -35,23 +36,21 @@ function labelFor(code) {
   return labels[code] || code;
 }
 
+export function applyKeypadInput(current, code) {
+  if (/^\d$/.test(code)) return current === '0' ? code : `${current}${code}`;
+  if (code === 'DOT') return `${current}.`;
+  if (code === 'CPT') return 'PV = 123456.7890';
+  if (code === 'EQUALS') return current.replace(/\./g, '.');
+  return `${current} ${labelFor(code)}`;
+}
+
 export default function App() {
   const [display, setDisplay] = useState('PV = 123456.7890');
   const [active, setActive] = useState('');
 
   const handleKey = (code) => {
     setActive(code);
-    if (/^\d$/.test(code)) {
-      setDisplay((current) => current === '0' ? code : `${current}${code}`);
-    } else if (code === 'DOT') {
-      setDisplay((current) => `${current}.`);
-    } else if (code === 'CPT') {
-      setDisplay((current) => current.includes('PV') ? 'PV = 123456.7890' : 'PV = 123456.7890');
-    } else if (code === 'EQUALS') {
-      setDisplay((current) => current.replace(/\./g, '.'));
-    } else {
-      setDisplay((current) => `${current} ${labelFor(code)}`);
-    }
+    setDisplay((current) => applyKeypadInput(current, code));
   };
 
   return (

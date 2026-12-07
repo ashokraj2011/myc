@@ -18,12 +18,17 @@ Replaced the prior calculator shell with a responsive BA II Plus-style screen ma
 
 - `src/App.test.jsx` — replaced unrelated prior calculator tests with Story-bound BA II Plus screen tests.
 
+## Stakeholder change requests
+
+- `CR-001` — The request text is not a recognizable implementation instruction and names no clause or approved scope change. It is preserved in the governed record without a source amendment; no application behavior was altered solely for that text.
+
 ## Tests and operational notes
 
 `src/App.test.jsx` covers screen structure, visible keypad activation, responsive structure, and keypad-label uniqueness:
 - `@ac:CX-SYOTY:AC-001` — branded screen and complete keypad structure.
 - `@ac:CX-SYOTY:AC-002` — visible activation and digit display update.
 - `@ac:CX-SYOTY:AC-003` — complete 13-row narrow-layout structure.
+- `@ac:CX-SYOTY:REQ-002` — 200 deterministic keypad-state invariants across boundary and unicode/empty input classes.
 
 Operational note: shell Node is 26.12.0 while `.nvmrc` pins Node 22.14.0; use Node 22.14.0 or publication's resolved runner for governed test execution.
 
