@@ -48,4 +48,31 @@ describe('BA II Plus screen', () => {
       expect(typeof result).toBe('string');
     }
   });
+
+  // @ac:CX-SYOTY:REQ-002
+  it('preserves keypad labels and groups across generated interactions and viewport widths', () => {
+    const originalWidth = window.innerWidth;
+    const { container, rerender } = render(<App />);
+    const labelsByRow = () => [...container.querySelectorAll('.key-row')].map((row) =>
+      [...row.querySelectorAll('button')].map((button) => button.getAttribute('aria-label')),
+    );
+    const expected = labelsByRow();
+    const samples = [0, -0, 1, -1, Number.MAX_SAFE_INTEGER, '', '测试'];
+    let seed = 17;
+
+    try {
+      for (let index = 0; index < 200; index += 1) {
+        seed = (seed * 1664525 + 1013904223) >>> 0;
+        const sample = samples[index % samples.length];
+        const buttons = [...container.querySelectorAll('.ba2-key')];
+        const offset = [...String(sample)].reduce((sum, character) => sum + character.codePointAt(0), 0);
+        window.innerWidth = index % 2 === 0 ? 390 : 1280;
+        fireEvent.click(buttons[(seed + offset) % buttons.length]);
+        rerender(<App />);
+        expect(labelsByRow()).toEqual(expected);
+      }
+    } finally {
+      window.innerWidth = originalWidth;
+    }
+  });
 });
