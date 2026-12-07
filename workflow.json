@@ -3309,6 +3309,19 @@
           "operationId": "vo-3ef67f5dfcd8951ba2b641d2926f8189"
         },
         "openedAt": "2026-12-07T00:02:05.470Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:29b949f164752da516630be761253293131353d8fbcee1e790d663a48b0d5890",
+        "bytes": 1678
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "47b2817ef14a16ae2333a1aa3347c276e106d4429db58c2ea283ec4b310e6ed0",
+        "renderedSha256": "f7f34a1af6856340ba5feb5e59aea7a2288d2b04d6ad570fe91327bf41852e4c",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3859,6 +3872,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-07T00:10:43.911Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-002 (plan-accounting) settled by SFlow: Took src/index.css up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/index.css (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)"
     }
   ],
   "measurement": {
@@ -5133,6 +5154,144 @@
         },
         "createdAt": "2026-12-07T00:02:10.509Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "1d7924c8-51a9-4dd9-9225-c7705e3341bf",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "xc-story",
+          "branch": "xc-story"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-002",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-07T00:10:44.001Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "1d7924c8-51a9-4dd9-9225-c7705e3341bf",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "xc-story"
+          ],
+          "branch": "xc-story",
+          "canonicalBranch": "xc-story",
+          "createdAt": "2026-12-06T23:55:29.112Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy) (copy) (copy) (copy)",
+          "updatedAt": "2026-12-07T00:10:43.911Z",
+          "workId": "xc-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "1d7924c8-51a9-4dd9-9225-c7705e3341bf",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-002",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "1d7924c8-51a9-4dd9-9225-c7705e3341bf",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "xc-story",
+              "branch": "xc-story"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-002",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-07T00:10:44.001Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/xc-story",
+            "parent": "60b300a64e3ac3d9a76ad20ec394aa6fcf55f307"
+          }
+        },
+        "createdAt": "2026-12-07T00:10:44.014Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5252,6 +5411,39 @@
       ],
       "blockedCode": null,
       "recordSha256": "63b1cd2c99350f60202ae63fa4d96493d2bc17f1536da2e39bc34b47151e264b"
+    },
+    "WT-d3a320b327834231c3aba7bd08f28105882d3cdd5585648d687eece8c08da1b8": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "xc-story",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "2c93a5d80f4fd419a23d426c9ddf1e0672af405adb07e64f5c0d8150e50246a8",
+      "id": "WT-d3a320b327834231c3aba7bd08f28105882d3cdd5585648d687eece8c08da1b8",
+      "inputSha256": "2ecef5d2ce51fe8f022bc705418df5984d396f10015f9b0ffabfc0d119d533cb",
+      "revision": 3,
+      "state": "publish-ready",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "2ecef5d2ce51fe8f022bc705418df5984d396f10015f9b0ffabfc0d119d533cb",
+          "fingerprint": "f7f34a1af6856340ba5feb5e59aea7a2288d2b04d6ad570fe91327bf41852e4c"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "2ecef5d2ce51fe8f022bc705418df5984d396f10015f9b0ffabfc0d119d533cb",
+          "fingerprint": "afd6c88ee88ff5de3a22c14f2f589520254d95c8f62bea55d2734cc3e89cee33"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "4d727914fa2e335012981c3cc7c316a85623400db9560e6ac9f2a0d850b49a0d"
     }
   },
   "scopeRevisions": [
@@ -5363,6 +5555,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-07T00:02:10.417Z"
+    },
+    {
+      "id": "STL-002",
+      "kind": "plan-accounting",
+      "subject": "file:src/index.css",
+      "phase": "implementation",
+      "answer": "Took src/index.css up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written.",
+      "evidence": [
+        {
+          "what": "no row of the approved plan names src/index.css",
+          "where": "the approved plan"
+        },
+        {
+          "what": "SFlow's hook saw a Copilot terminal command leave it as it is now",
+          "where": "SFlow's hook records"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "src/index.css",
+        "class": "out-of-plan",
+        "writer": "copilot",
+        "basis": "shell-write",
+        "reason": null,
+        "kind": "behaviour"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-07T00:10:43.911Z"
     }
   ]
 }

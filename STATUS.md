@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-07T00:10:43.911Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (plan-accounting) settled by SFlow: Took src/index.css up with Implementation: changed outside the plan by Copilot, through a terminal command: no reason written. Evidence: no row of the approved plan names src/index.css (the approved plan); SFlow's hook saw a Copilot terminal command leave it as it is now (SFlow's hook records)
 - 2026-12-07T00:02:10.417Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
 - 2026-12-07T00:02:05.470Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-07T00:01:50.581Z — **work_interval_started** (implementation) by system: baseline b57364718782 at 36a1bd786a5a
