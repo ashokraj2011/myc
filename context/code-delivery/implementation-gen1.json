@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "codex-story",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "a942286c-4515-4f5b-8716-60df7ae48ecb",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:1193a7663717e60dbb8f0edd1627674f4e30fa41a7330155f50a51106c688ffa",
+    "sourcePaths": [
+      "src/components/FinancialCalculator.jsx",
+      "src/index.css",
+      "src/utils/financialCalculations.js"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/components/FinancialCalculator.test.jsx",
+      "src/utils/financialCalculations.test.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 3,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:1a10be8d0239ef8a3fcd47fe52cd76e06d3856daf241058c064fa1d1ea02b766",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/components/FinancialCalculator.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:8926c799b7995246a6e40d0e1da804d604a78b259d4b19833c0d3690053632ee",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/utils/financialCalculations.js",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:91f9daf9e127e87ace1b76b325cd5c16a447bd2d14155fb3c7eba1ac9c7e7e9d",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/utils/financialCalculations.test.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0ac2feb13f9a049b066d4c0ba1e5e65fa970aef4baa86361ac16d7a824e85c23",
+        "status": "modified",
+        "oldPath": "src/components/FinancialCalculator.jsx",
+        "newPath": "src/components/FinancialCalculator.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:8ab3551f88fe14c69341b029273cb568ae16654df009d774a2d08b4a8f399086",
+        "status": "modified",
+        "oldPath": "src/index.css",
+        "newPath": "src/index.css",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CODEX-STORY:AC-002",
+      "CODEX-STORY:AC-003",
+      "CODEX-STORY:AC-004",
+      "CODEX-STORY:AC-005"
+    ],
+    "bound": [
+      "CODEX-STORY:AC-002",
+      "CODEX-STORY:AC-003",
+      "CODEX-STORY:AC-004",
+      "CODEX-STORY:AC-005"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CODEX-STORY:AC-002",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-003",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-003",
+        "testSource": "src/utils/financialCalculations.test.js",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-004",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-004",
+        "testSource": "src/utils/financialCalculations.test.js",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-005",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-005",
+        "testSource": "src/utils/financialCalculations.test.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "CODEX-STORY:AC-002",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "BA II Plus arithmetic keypad"
+          ],
+          "name": "preserves the arithmetic oracle across seeded inputs and boundary values"
+        },
+        "logicalTestId": "sha256:391869b910c0d8a5b62d88e9297ce0bf262330defc1f3e1ab0009357f02af62e",
+        "declarationSha256": "sha256:1cba68b12eabf20ef97d07eb8213aa5e426e61e0371fe2d017b76d4a1c2d1146",
+        "supportSha256": null,
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "entries",
+            "evaluateExpression",
+            "for",
+            "from",
+            "if",
+            "isFinite"
+          ],
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 38,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-004",
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "cash-flow interface"
+          ],
+          "name": "keeps NPV near zero for seeded convergent IRR inputs"
+        },
+        "logicalTestId": "sha256:8425069cdc6cfebbe2ad37c208c701e21d7c06bbd60310cf0b9429c385c281fc",
+        "declarationSha256": "sha256:abb9ab3cdea791165e66745a46dc21b8fe8d811587f246c7b9ea81a62fcadedf",
+        "supportSha256": null,
+        "assertions": {
+          "count": 7,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "calculateIRR",
+            "calculateNPV",
+            "for",
+            "from",
+            "if"
+          ],
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 106,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [
+      {
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "line": 17,
+        "clauseIds": [
+          "CODEX-STORY:AC-002"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "line": 72,
+        "clauseIds": [
+          "CODEX-STORY:AC-003"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "line": 90,
+        "clauseIds": [
+          "CODEX-STORY:AC-004"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "line": 140,
+        "clauseIds": [
+          "CODEX-STORY:AC-005"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/utils/financialCalculations.test.js",
+        "line": 10,
+        "clauseIds": [
+          "CODEX-STORY:AC-003"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/utils/financialCalculations.test.js",
+        "line": 40,
+        "clauseIds": [
+          "CODEX-STORY:AC-004"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      },
+      {
+        "testSource": "src/utils/financialCalculations.test.js",
+        "line": 90,
+        "clauseIds": [
+          "CODEX-STORY:AC-005"
+        ],
+        "code": "AC_TAG_ON_SUITE",
+        "message": "the tag is above a describe block; place it directly above the test that verifies the criterion"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/components/FinancialCalculator.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/utils/financialCalculations.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "CODEX-STORY:AC-002",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-003",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-004",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-005",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-002",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-003",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-004",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-005",
+        "expectedPaths": [
+          "src/components/FinancialCalculator.jsx",
+          "src/utils/financialCalculations.js"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "CODEX-STORY:REQ-002",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 54,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-003",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 55,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-003",
+        "sourcePath": "src/utils/financialCalculations.js",
+        "line": 68,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-004",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 56,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-004",
+        "sourcePath": "src/utils/financialCalculations.js",
+        "line": 112,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-004",
+        "sourcePath": "src/utils/financialCalculations.js",
+        "line": 123,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-005",
+        "sourcePath": "src/components/FinancialCalculator.jsx",
+        "line": 57,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-005",
+        "sourcePath": "src/utils/financialCalculations.js",
+        "line": 178,
+        "tag": "clause"
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "CODEX-STORY:AC-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/codex-story/evidence/ba-ii-plus-calculator.png",
+            "state": "present",
+            "sha256": "51c0c15d15ad24cb6848d79a4ee7ce94ff5c8f06c2077c47c4fd80da8064a830"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": "docs/stories/codex-story/evidence/ba-ii-plus-calculator.png",
+            "state": "present",
+            "sha256": "51c0c15d15ad24cb6848d79a4ee7ce94ff5c8f06c2077c47c4fd80da8064a830"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "CODEX-STORY:AC-002",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-003",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-004",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:AC-005",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-002",
+        "explanation": {
+          "text": "Keypad entry, sign/clear, and arithmetic operations.",
+          "path": "src/components/FinancialCalculator.jsx",
+          "line": 54
+        },
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-003",
+        "explanation": {
+          "text": "TVM fields, timing controls, and solve action.",
+          "path": "src/components/FinancialCalculator.jsx",
+          "line": 55
+        },
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-004",
+        "explanation": {
+          "text": "Ordered cash-flow inputs and NPV/IRR actions.",
+          "path": "src/components/FinancialCalculator.jsx",
+          "line": 56
+        },
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CODEX-STORY:REQ-005",
+        "explanation": {
+          "text": "Selector and inputs for all specified financial ratios.",
+          "path": "src/components/FinancialCalculator.jsx",
+          "line": 57
+        },
+        "regions": [
+          {
+            "path": "src/components/FinancialCalculator.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 2,
+                "beforeLines": 1,
+                "afterStart": 2,
+                "afterLines": 7
+              },
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 11,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 5,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 40
+              },
+              {
+                "beforeStart": 7,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 96
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 1,
+                "afterStart": 178,
+                "afterLines": 20
+              },
+              {
+                "beforeStart": 32,
+                "beforeLines": 0,
+                "afterStart": 199,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 215,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 0,
+                "afterStart": 231,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 248,
+                "afterLines": 147
+              }
+            ],
+            "symbols": [
+              {
+                "name": "FinancialCalculator",
+                "kind": "function",
+                "line": 58
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/utils/financialCalculations.js",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 190
+              }
+            ],
+            "symbols": [
+              {
+                "name": "solveTimeValueOfMoney",
+                "kind": "function",
+                "line": 69
+              },
+              {
+                "name": "calculateNPV",
+                "kind": "function",
+                "line": 113
+              },
+              {
+                "name": "calculateIRR",
+                "kind": "function",
+                "line": 124
+              },
+              {
+                "name": "calculateFinancialRatio",
+                "kind": "function",
+                "line": 179
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:470a731e4242358b36518d9c3b5de3109643f3f5ae6f64b32cb63ed03d2ade3b"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CODEX-STORY:AC-003 is not on a test: src/components/FinancialCalculator.test.jsx:72 (the tag is above a describe block; place it directly above the test that verifies the criterion); src/utils/financialCalculations.test.js:10 (the tag is above a describe block; place it directly above the test that verifies the criterion). Put the tag in a comment on the line directly above the test that verifies CODEX-STORY:AC-003."
+    },
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CODEX-STORY:AC-005 is not on a test: src/components/FinancialCalculator.test.jsx:140 (the tag is above a describe block; place it directly above the test that verifies the criterion); src/utils/financialCalculations.test.js:90 (the tag is above a describe block; place it directly above the test that verifies the criterion). Put the tag in a comment on the line directly above the test that verifies CODEX-STORY:AC-005."
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CODEX-STORY:AC-002 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CODEX-STORY:AC-003 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CODEX-STORY:AC-004 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.clause-explanation-missing",
+      "message": "CODEX-STORY:AC-005 needs an explanation of how the change meets it, after its @clause tag (10 to 300 characters)"
+    },
+    {
+      "code": "code.delivery.source-clause-tag-missing",
+      "message": "planned product source does not contain required clause comments: @clause:CODEX-STORY:AC-002 in src/components/FinancialCalculator.jsx; @clause:CODEX-STORY:AC-003 in src/components/FinancialCalculator.jsx or src/utils/financialCalculations.js; @clause:CODEX-STORY:AC-004 in src/components/FinancialCalculator.jsx or src/utils/financialCalculations.js; @clause:CODEX-STORY:AC-005 in src/components/FinancialCalculator.jsx or src/utils/financialCalculations.js"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: CODEX-STORY:REQ-006 (test paths/bindings: src/App.test.jsx, src/utils/evaluator.test.js). Flagged for review (Story gate mode: Flag & continue)."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:df06ac381d01079b647cd74b25f268bffe4a49703d484918259fb7248f573da7",
+    "codeTreeSha256": "sha256:28657ab9ceef212db4d2cf2e8ae6d2ea8512df8e3bc7195c65006d7165eb78d6",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-08T01:15:50.999Z"
+}
