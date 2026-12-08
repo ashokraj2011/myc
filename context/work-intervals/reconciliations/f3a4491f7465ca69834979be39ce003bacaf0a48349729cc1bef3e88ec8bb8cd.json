@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "codex-story",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "482a0c9bb62014c20f7034ed08c076b9f17c57ff63b4ddca17b8feaacf5ae56f",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "482a0c9bb62014c20f7034ed08c076b9f17c57ff63b4ddca17b8feaacf5ae56f",
+    "verified": true,
+    "sourceBaseCommit": "10ac6cbbc8785236b3a5d8f5eeae969c9fa12362"
+  },
+  "sourceBaseCommit": "10ac6cbbc8785236b3a5d8f5eeae969c9fa12362",
+  "target": {
+    "branch": "codex-story",
+    "head": "688ed37be922bbd8068a138947cf86ec84ad577a",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/components/FinancialCalculator.jsx",
+      "status": "present",
+      "sha256": "e2ded8aaa06b61a24a731c6c517b3662dc177f1a7223eb2ac0bc42cf920b227a",
+      "bytes": 22835,
+      "verdict": "planned",
+      "clauseIds": [
+        "CODEX-STORY:AC-002",
+        "CODEX-STORY:AC-003",
+        "CODEX-STORY:AC-004",
+        "CODEX-STORY:AC-005",
+        "CODEX-STORY:REQ-002",
+        "CODEX-STORY:REQ-003",
+        "CODEX-STORY:REQ-004",
+        "CODEX-STORY:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/FinancialCalculator.test.jsx",
+      "status": "present",
+      "sha256": "f6af0e0e6a1ca376acc5bbf8f9e88647203c6c3393d68721443150e8f04fd43c",
+      "bytes": 5741,
+      "verdict": "planned",
+      "clauseIds": [
+        "CODEX-STORY:AC-002",
+        "CODEX-STORY:AC-003",
+        "CODEX-STORY:AC-004",
+        "CODEX-STORY:AC-005",
+        "CODEX-STORY:REQ-002",
+        "CODEX-STORY:REQ-003",
+        "CODEX-STORY:REQ-004",
+        "CODEX-STORY:REQ-005",
+        "CODEX-STORY:REQ-006"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/index.css",
+      "status": "present",
+      "sha256": "0dc4ffcbeeac316f950265c0ed27400c7203423e5b15f0ae786322caae5cf185",
+      "bytes": 20633,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/utils/financialCalculations.js",
+      "status": "present",
+      "sha256": "468183f678c3908c76c394625fbd4e336392cb3e2e0dff8f593a05f062e3c24b",
+      "bytes": 7342,
+      "verdict": "planned",
+      "clauseIds": [
+        "CODEX-STORY:AC-003",
+        "CODEX-STORY:AC-004",
+        "CODEX-STORY:AC-005",
+        "CODEX-STORY:REQ-003",
+        "CODEX-STORY:REQ-004",
+        "CODEX-STORY:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/financialCalculations.test.js",
+      "status": "present",
+      "sha256": "8320e1607ab8764c806640ba36d746cb13bf53c19e05d7d7bffa36bb064d7c23",
+      "bytes": 5162,
+      "verdict": "planned",
+      "clauseIds": [
+        "CODEX-STORY:AC-003",
+        "CODEX-STORY:AC-004",
+        "CODEX-STORY:AC-005",
+        "CODEX-STORY:REQ-003",
+        "CODEX-STORY:REQ-004",
+        "CODEX-STORY:REQ-005",
+        "CODEX-STORY:REQ-006"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 4,
+    "unplanned": 2,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "f3a4491f7465ca69834979be39ce003bacaf0a48349729cc1bef3e88ec8bb8cd",
+  "reconciledAt": "2026-12-08T01:16:04.803Z",
+  "final": true,
+  "recordedAt": "2026-12-08T01:16:04.804Z",
+  "path": "context/work-intervals/reconciliations/f3a4491f7465ca69834979be39ce003bacaf0a48349729cc1bef3e88ec8bb8cd.json"
+}

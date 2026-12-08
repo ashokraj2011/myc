@@ -5,7 +5,7 @@
 - **Story:** codex-story
 - **Phase:** implementation
 - **Baseline:** `10ac6cbbc8785236b3a5d8f5eeae969c9fa12362`
-- **Explanation digest:** `sha256:d40f3e826baf7f93822b5b21c77e4756be000ccaced6827ffb5ae58d022bf048`
+- **Explanation digest:** `sha256:f160d4d1ca533151f153294d487018523fbdbb6bd3ee16e4aca2973c2e617378`
 - **Change units:** 10 total (0 explained, 10 unexplained; 2 SFlow internal files hidden)
 
 ## Evidence Availability
@@ -20,32 +20,32 @@
 
 ## Changed Units
 
-### `O-001` — `.nvmrc` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-001` — `src/components/FinancialCalculator.jsx` (modified, L1–157)
+### `H-001` — `.nvmrc` (added, L1)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/components/FinancialCalculator.jsx` (modified, L175–203)
+### `H-002` — `src/components/FinancialCalculator.jsx` (modified, L1–157)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/components/FinancialCalculator.jsx` (modified, L212–219)
+### `H-003` — `src/components/FinancialCalculator.jsx` (modified, L175–203)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-004` — `src/components/FinancialCalculator.jsx` (modified, L228–235)
+### `H-004` — `src/components/FinancialCalculator.jsx` (modified, L212–219)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-005` — `src/components/FinancialCalculator.jsx` (modified, L245–397)
+### `H-005` — `src/components/FinancialCalculator.jsx` (modified, L228–235)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-002` — `src/components/FinancialCalculator.test.jsx` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-006` — `src/index.css` (modified, L639–841)
+### `H-006` — `src/components/FinancialCalculator.jsx` (modified, L245–397)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-003` — `src/utils/financialCalculations.js` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
+### `H-007` — `src/components/FinancialCalculator.test.jsx` (added, L1–150)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-004` — `src/utils/financialCalculations.test.js` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
+### `H-008` — `src/index.css` (modified, L639–841)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-009` — `src/utils/financialCalculations.js` (added, L1–190)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-010` — `src/utils/financialCalculations.test.js` (added, L1–141)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
