@@ -2882,7 +2882,7 @@
     "policySha256": "sha256:ad70d08af0038bf13619dcfa128d9b89bad30dbee5105c3ed013032944b9ac72"
   },
   "status": "in_progress",
-  "currentPhase": "convergence",
+  "currentPhase": "verification",
   "phaseOrder": [
     "specification",
     "planning",
@@ -6581,7 +6581,7 @@
       "label": "Convergence",
       "order": 3,
       "defaultAgent": "architect",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "convergence-report",
         "path": "artifacts/convergence/convergence.md",
@@ -6685,8 +6685,8 @@
       "qualityCommands": [],
       "startedAt": "2026-12-08T01:16:13.039Z",
       "submittedAt": "2026-12-08T01:23:49.863Z",
-      "approvedAt": null,
-      "approvedBy": null,
+      "approvedAt": "2026-12-08T02:08:14.102Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
@@ -6744,7 +6744,113 @@
           "providerCost": null
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "phase": "convergence",
+          "at": "2026-12-08T02:08:14.102Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": null,
+          "authorityGroup": "architecture-reviewers",
+          "identityAssurance": "configured-local",
+          "channel": "copilot-selection-receipt",
+          "confirmedBy": "approval-page",
+          "generation": 1,
+          "artifactSha256": [
+            {
+              "path": "docs/stories/codex-story/convergence/convergence.md",
+              "sha256": "875baf085d495d8e643f852ff85a67873fe1ab7a9eb76fb5c101d481393ca0ff"
+            }
+          ],
+          "reviewPacketSha256": "f5ba8fd3efe861174599b82ad44e951756b1c3b778a042f12a89e51fd20bbcab",
+          "evidenceCommit": "693f731b389f38636b299fdd4b247e3e7996fff1",
+          "artifactSetSha256": "dbfe19846583551f52b790ea98ba63760ba49f113cb791c42ce9f73cf6204593",
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "actionContext": {
+            "phase": "convergence",
+            "label": "Convergence",
+            "generation": 1,
+            "submittedAt": "2026-12-08T01:23:49.863Z",
+            "artifacts": [
+              {
+                "path": "docs/stories/codex-story/convergence/convergence.md",
+                "sha256": "875baf085d495d8e643f852ff85a67873fe1ab7a9eb76fb5c101d481393ca0ff"
+              }
+            ],
+            "agentBriefs": [],
+            "reviewPacketSha256": "f5ba8fd3efe861174599b82ad44e951756b1c3b778a042f12a89e51fd20bbcab",
+            "submittedSourceCommit": "c3338ec1c63a0f3586ba2b9b93d5d91743b1aa63",
+            "planId": "274b23a68b17d0564cad50af"
+          },
+          "upstream": {
+            "sha256": "sha256:e03c7ebedf2f0ace4ee71625091c040736097dbf8e788bb8a012185788e95c33",
+            "refs": [
+              {
+                "kind": "input",
+                "ref": "implementation",
+                "sha256": "sha256:1a611775b759b7048d544107882af6032d4b13beda61f48724bd5777099c4fa4",
+                "authoredSha256": "sha256:640a92978973d0e2848275b020fa35db6ee5355ab2dd952ac973be35f2ac4d88"
+              },
+              {
+                "kind": "input",
+                "ref": "planning",
+                "sha256": "sha256:172505e40e2c7eeff0f3488730f11f3779bb36ea4b8045f523df87d9df74da3c",
+                "authoredSha256": "sha256:d452430110b44b2818c066341c0cb65c08da630efc7bd30bd4d4f5d26e095fb2"
+              },
+              {
+                "kind": "input",
+                "ref": "specification",
+                "sha256": "sha256:69e80f3c331f87d04f82c97afce92db55cf223aa4c80bb8df294e0e3c8bd8e29",
+                "authoredSha256": "sha256:bc98554f72fa11a055e4f43cf7ccc16eb9841f704f3937962156ffe1234d8bf5"
+              },
+              {
+                "kind": "candidate",
+                "ref": "HEAD",
+                "sha256": "sha256:0a112a355dc894cd7b394d993e2713a5df53d8bc3567d436cce501db72b0c039"
+              },
+              {
+                "kind": "specification",
+                "ref": "records",
+                "sha256": "sha256:046f86c8b55dfb7bd3700ca46f725e416e72194415c9b78868bdf41c53a99f36"
+              },
+              {
+                "kind": "documents",
+                "ref": "convergence",
+                "sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+              },
+              {
+                "kind": "decisions",
+                "ref": "story",
+                "sha256": "sha256:efab5a59a9884947c6c35a896927c54805cec4333ad3972e7d6a44db8a0f8965"
+              }
+            ]
+          },
+          "covers": [
+            {
+              "phase": "specification",
+              "generation": 1,
+              "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57"
+            },
+            {
+              "phase": "planning",
+              "generation": 1,
+              "reviewPacketSha256": "c414ef13c70387bd9f6253e158ff52d6d66e4b1475b5089d03a127c61851931d"
+            },
+            {
+              "phase": "implementation",
+              "generation": 1,
+              "reviewPacketSha256": "6e5f9f8df3809e61f98bd50559a11cfd509c414c4a95e5973a123ec8d8493ffc"
+            }
+          ],
+          "selfApproval": true
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -6767,12 +6873,14 @@
         {
           "path": "docs/stories/codex-story/convergence/convergence.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 17601,
           "sha256": "875baf085d495d8e643f852ff85a67873fe1ab7a9eb76fb5c101d481393ca0ff",
           "registeredAt": "2026-12-08T01:23:13.139Z",
-          "updatedAt": "2026-12-08T01:23:49.866Z"
+          "updatedAt": "2026-12-08T01:23:49.866Z",
+          "approvedAt": "2026-12-08T02:08:14.102Z",
+          "approvedBy": "ashokraj2011"
         }
       ],
       "checks": [],
@@ -6808,7 +6916,7 @@
       "label": "Verification",
       "order": 4,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "test-evidence",
         "path": "artifacts/verification/test-evidence.md",
@@ -6912,7 +7020,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-08T02:08:14.102Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -7317,6 +7425,14 @@
       "event": "witness_recorded",
       "phase": "convergence",
       "detail": "WIT-001: visual of docs/stories/codex-story/evidence/ba-ii-plus-calculator.png for CODEX-STORY:AC-001 slot ba-ii-reference satisfies it. Confirmed on the decision card: it shows what the criterion asks for."
+    },
+    {
+      "at": "2026-12-08T02:08:14.102Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "phase_self_approved",
+      "phase": "convergence",
+      "detail": "threshold reached; advanced to verification"
     }
   ],
   "measurement": {
@@ -9676,6 +9792,147 @@
           }
         },
         "createdAt": "2026-12-08T01:24:23.742Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "06aaae2c-391f-4a49-ab45-bde5a1b3777c",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "codex-story",
+          "branch": "codex-story"
+        },
+        "phaseId": "convergence",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "f5ba8fd3efe861174599b82ad44e951756b1c3b778a042f12a89e51fd20bbcab",
+          "evidenceCommit": "693f731b389f38636b299fdd4b247e3e7996fff1",
+          "artifactSetSha256": "dbfe19846583551f52b790ea98ba63760ba49f113cb791c42ce9f73cf6204593",
+          "witnessMappingsSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-08T02:08:11.934Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "06aaae2c-391f-4a49-ab45-bde5a1b3777c",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "codex-story"
+          ],
+          "branch": "codex-story",
+          "canonicalBranch": "codex-story",
+          "createdAt": "2026-12-08T00:41:44.522Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "convergence",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy)",
+          "updatedAt": "2026-12-08T02:08:14.102Z",
+          "workId": "codex-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": "architecture-reviewers",
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "06aaae2c-391f-4a49-ab45-bde5a1b3777c",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "f5ba8fd3efe861174599b82ad44e951756b1c3b778a042f12a89e51fd20bbcab",
+            "evidenceCommit": "693f731b389f38636b299fdd4b247e3e7996fff1",
+            "artifactSetSha256": "dbfe19846583551f52b790ea98ba63760ba49f113cb791c42ce9f73cf6204593",
+            "witnessMappingsSha256": null
+          },
+          "templateSha256": "5f9044e39e6364fd7028c64b311d14df2ac537bc1cf68f5665127c84212d554c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "06aaae2c-391f-4a49-ab45-bde5a1b3777c",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "codex-story",
+              "branch": "codex-story"
+            },
+            "phaseId": "convergence",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": "architecture-reviewers",
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "f5ba8fd3efe861174599b82ad44e951756b1c3b778a042f12a89e51fd20bbcab",
+              "evidenceCommit": "693f731b389f38636b299fdd4b247e3e7996fff1",
+              "artifactSetSha256": "dbfe19846583551f52b790ea98ba63760ba49f113cb791c42ce9f73cf6204593",
+              "witnessMappingsSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-08T02:08:11.934Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/codex-story",
+            "parent": "ea1e9578c229ae53054ad5b1ec5954fbeaafc6fb"
+          }
+        },
+        "createdAt": "2026-12-08T02:08:11.934Z"
       }
     }
   ],

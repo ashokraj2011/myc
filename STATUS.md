@@ -5,19 +5,21 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **convergence**
+- Current phase: **verification**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Convergence (`convergence`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
+| 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
+| 5 | Verification (`verification`) | qa | **in_progress** | 0 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-08T02:08:14.102Z — **phase_self_approved** (convergence) by ashokraj2011: threshold reached; advanced to verification
 - 2026-12-08T01:24:24.747Z — **witness_recorded** (convergence) by ashokraj2011: WIT-001: visual of docs/stories/codex-story/evidence/ba-ii-plus-calculator.png for CODEX-STORY:AC-001 slot ba-ii-reference satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-08T01:23:49.863Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-08T01:23:14.726Z — **phase_generated** (convergence) by ashokraj2011: generation 1
@@ -32,4 +34,3 @@
 - 2026-12-08T00:56:42.668Z — **work_interval_started** (implementation) by system: baseline 482a0c9bb620 at 10ac6cbbc878
 - 2026-12-08T00:56:42.602Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
 - 2026-12-08T00:56:36.907Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-08T00:56:28.301Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
