@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-08T00:56:28.203Z",
+  "claims": {
+    "CODEX-STORY:AC-001": {
+      "expectedPaths": [
+        "docs/stories/codex-story/evidence/ba-ii-plus-calculator.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CODEX-STORY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Captured Financial view can be visually compared with the supplied BA II Plus reference"
+    },
+    "CODEX-STORY:AC-002": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The BA II Plus-style keypad returns correct results for the four arithmetic operations"
+    },
+    "CODEX-STORY:AC-003": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "TVM solver returns the expected value for representative solved fields, including the approved FV example"
+    },
+    "CODEX-STORY:AC-004": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "NPV matches discounted cash flows and IRR makes NPV approximately zero for tested cases"
+    },
+    "CODEX-STORY:AC-005": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Each displayed ratio matches its approved formula for representative inputs"
+    },
+    "CODEX-STORY:REQ-001": {
+      "expectedPaths": [
+        "docs/stories/codex-story/evidence/ba-ii-plus-calculator.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CODEX-STORY:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Screenshot shows the Financial-mode screen and keypad modeled on the reference"
+    },
+    "CODEX-STORY:REQ-002": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Number entry, sign/clear controls, and arithmetic operations are available on the BA II Plus-style keypad"
+    },
+    "CODEX-STORY:REQ-003": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "User can set four TVM values and solve the fifth using the selected payment timing"
+    },
+    "CODEX-STORY:REQ-004": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "User can enter a cash-flow series and obtain NPV or IRR"
+    },
+    "CODEX-STORY:REQ-005": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/utils/financialCalculations.js"
+      ],
+      "tests": [
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "User can select and calculate each of the seven specified financial ratios"
+    },
+    "CODEX-STORY:REQ-006": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/components/FinancialCalculator.test.jsx",
+        "src/utils/evaluator.test.js",
+        "src/utils/financialCalculations.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "`npm test` runs assertions covering every listed calculator behavior and fails on a mismatch"
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "CODEX-STORY:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "ba-ii-reference",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "docs/stories/codex-story/evidence/ba-ii-plus-calculator.png"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "codex-story",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/codex-story/planning/plan.md",
+    "sha256": "8e3fde35faed3c33b040ae02ca89dc8ac111d863b5dfb509b5272200cf1dc2b6",
+    "bytes": 16553
+  }
+}
