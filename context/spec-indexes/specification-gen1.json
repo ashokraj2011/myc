@@ -1,0 +1,234 @@
+{
+  "clauses": [
+    {
+      "anchor": "[CODEX-STORY:REQ-001]",
+      "body": "The calculator presents a screen and keypad modeled on the user-attached BA II Plus image, including its visible key arrangement and labels. *(S1)*",
+      "bodySha256": "ffe9faecf500528780521bac1e7e165cf2013938f4a2e73a1c0c080b4d261754",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-001",
+      "namespace": "CODEX-STORY",
+      "number": 1,
+      "source": {
+        "line": 79,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-001",
+        "methods": [
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:REQ-002]",
+      "body": "The user can enter numbers, change sign, clear the current entry, and perform addition, subtraction, multiplication, and division, with the result shown on the calculator display. *(S1)*",
+      "bodySha256": "c8db259e6057f97763a7e7feb64c86f486d66d93286eba6082659f0a9fca88d1",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-002",
+      "namespace": "CODEX-STORY",
+      "number": 2,
+      "source": {
+        "line": 80,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:REQ-003]",
+      "body": "The user can set N, I/Y, PV, PMT, and FV and solve any one field from the other four using the standard time-value-of-money equation, period rate, and payment timing. *(S2)*",
+      "bodySha256": "7ac6624f94cc02e7356941f6ddfac4473ec011550d2869b513829c1e75827fc9",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-003",
+      "namespace": "CODEX-STORY",
+      "number": 3,
+      "source": {
+        "line": 81,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:REQ-004]",
+      "body": "The user can calculate NPV and IRR for an entered ordered cash-flow series; NPV uses the entered discount rate and IRR is the rate that makes NPV zero. *(S3)*",
+      "bodySha256": "3d54d83f01eae0cdbc48b7c85726abde4e87a62121fbeea26c12cbaa305a7505",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-004",
+      "namespace": "CODEX-STORY",
+      "number": 4,
+      "source": {
+        "line": 82,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:REQ-005]",
+      "body": "The calculator provides these ratios using the stated definitions: current ratio = current assets / current liabilities; quick ratio = (cash + marketable securities + accounts receivable) / current liabilities; debt-to-equity = total liabilities / shareholders' equity; gross margin = (revenue - cost of goods sold) / revenue; net profit margin = net income / revenue; ROA = net income / average total assets; ROE = net income / average shareholders' equity. *(S3)*",
+      "bodySha256": "5a29aceea592c2de79961d496d6af07be2bbd9bf5d8588aa60c3432898cffc63",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-005",
+      "namespace": "CODEX-STORY",
+      "number": 5,
+      "source": {
+        "line": 83,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:REQ-006]",
+      "body": "The npm test suite includes automated assertions for the listed arithmetic, time-value-of-money, NPV, IRR, and ratio outcomes and reports success only when those assertions pass. This covers the pinned “- npm tests” statement [scope:SRI-672815fca85c]. *(S3)*",
+      "bodySha256": "b7f4a1f94f046e7da58a40d521227a61dda3af65e95a9da26ac1684a9d9033c2",
+      "dependsOn": [],
+      "id": "CODEX-STORY:REQ-006",
+      "namespace": "CODEX-STORY",
+      "number": 6,
+      "source": {
+        "line": 84,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:AC-001]",
+      "body": "The interface is visually consistent with the attached BA II Plus screenshot, and representative arithmetic and financial-calculation inputs produce the expected results. *(S1, S2, S3)*",
+      "bodySha256": "a2db014399d4fdd35f9840336ec696f64a279bfc5e03d399010c6afd41802ef0",
+      "dependsOn": [],
+      "id": "CODEX-STORY:AC-001",
+      "namespace": "CODEX-STORY",
+      "number": 1,
+      "source": {
+        "line": 86,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-001",
+        "methods": [
+          "visual"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:AC-002]",
+      "body": "For representative operands, each of addition, subtraction, multiplication, and division displays the mathematically correct result. *(S1)*",
+      "bodySha256": "5582f595733ae23d462a0bf5ce1b5da6d0d2f09f80362e304075cd14daa74a76",
+      "dependsOn": [],
+      "id": "CODEX-STORY:AC-002",
+      "namespace": "CODEX-STORY",
+      "number": 2,
+      "source": {
+        "line": 87,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:AC-003]",
+      "body": "With N=2, I/Y=10% per period, PV=-1000, PMT=0, and end-of-period timing, solving FV returns 1210; solving any selected field uses the same standard equation. *(S2)*",
+      "bodySha256": "6fdd8701799858f5df57e19c720b70ce54f5ae9d1b60b444c15a9859cef62b8a",
+      "dependsOn": [],
+      "id": "CODEX-STORY:AC-003",
+      "namespace": "CODEX-STORY",
+      "number": 3,
+      "source": {
+        "line": 88,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:AC-004]",
+      "body": "For an ordered cash-flow series, NPV equals the sum of each cash flow discounted to period zero at the entered rate, and IRR is a rate for which that NPV is zero. *(S3)*",
+      "bodySha256": "d6395bd1c02da4169751792704ff57951f74eb7b57c51118cde7195229bbff67",
+      "dependsOn": [],
+      "id": "CODEX-STORY:AC-004",
+      "namespace": "CODEX-STORY",
+      "number": 4,
+      "source": {
+        "line": 89,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CODEX-STORY:AC-005]",
+      "body": "Each ratio result matches its formula in REQ-005 for representative inputs with nonzero denominators. *(S3)*",
+      "bodySha256": "d6a2469d7b9fda3521df94057dd315682dc1dfacf5c438a96b0b39c3a3630264",
+      "dependsOn": [],
+      "id": "CODEX-STORY:AC-005",
+      "namespace": "CODEX-STORY",
+      "number": 5,
+      "source": {
+        "line": 90,
+        "path": "docs/stories/codex-story/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CODEX-STORY:AC-005",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "90d9c79a7ee8331baa1abfff66a86bd741f0adc9125ec1f46add552ccd1a393e",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6952,
+    "path": "docs/stories/codex-story/specification/spec.md",
+    "sha256": "17ccbe99fa6d979d5cf96efcba2e7f936abe12071e0dcd6f11c422095b44fffa"
+  },
+  "workId": "codex-story"
+}
