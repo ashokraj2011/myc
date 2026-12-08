@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-08T01:24:24.747Z — **witness_recorded** (convergence) by ashokraj2011: WIT-001: visual of docs/stories/codex-story/evidence/ba-ii-plus-calculator.png for CODEX-STORY:AC-001 slot ba-ii-reference satisfies it. Confirmed on the decision card: it shows what the criterion asks for.
 - 2026-12-08T01:23:49.863Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
 - 2026-12-08T01:23:14.726Z — **phase_generated** (convergence) by ashokraj2011: generation 1
 - 2026-12-08T01:16:13.039Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to convergence
@@ -32,4 +33,3 @@
 - 2026-12-08T00:56:42.602Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
 - 2026-12-08T00:56:36.907Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-08T00:56:28.301Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-08T00:52:15.547Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
