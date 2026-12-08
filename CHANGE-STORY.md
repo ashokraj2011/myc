@@ -98,7 +98,7 @@ Removed: nothing.
 - New test "calculates %s from its defined inputs", covers `CODEX-STORY:AC-005`
 - New test "agrees with each ratio formula over seeded inputs and rejects invalid denominators"
 
-SFlow ran them on the delivered code (Implementation version 1): 52 passed.
+SFlow ran them on the delivered code (Verification version 1): 52 passed.
 
 ### Property-based tests
 
