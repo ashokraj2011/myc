@@ -2207,7 +2207,7 @@
     "policySha256": "sha256:ad70d08af0038bf13619dcfa128d9b89bad30dbee5105c3ed013032944b9ac72"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2222,7 +2222,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -2274,7 +2274,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-08T00:41:44.522Z",
       "submittedAt": "2026-12-08T00:52:09.809Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-08T00:52:15.547Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2392,12 +2392,14 @@
         {
           "path": "docs/stories/codex-story/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 6952,
           "sha256": "17ccbe99fa6d979d5cf96efcba2e7f936abe12071e0dcd6f11c422095b44fffa",
           "registeredAt": "2026-12-08T00:52:00.454Z",
-          "updatedAt": "2026-12-08T00:52:09.811Z"
+          "updatedAt": "2026-12-08T00:52:09.811Z",
+          "approvedAt": "2026-12-08T00:52:15.547Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2545,14 +2547,44 @@
       ],
       "generationCommit": "67f8f1547f47655ea8965ea0e2c9817803cbdad7",
       "publicationCommit": "67f8f1547f47655ea8965ea0e2c9817803cbdad7",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:6dd7adf5ccb5b3a1be74af9518c75247fd33fcff6706f60ff5a466b44b82da39",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-08T00:52:15.547Z",
+        "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57",
+        "evidenceCommit": "9767b1bd3a0595d36c69a67bf0e09abcd31eba91"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2624,7 +2656,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-08T00:52:15.547Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3215,6 +3247,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-08T00:52:15.547Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -3784,6 +3836,144 @@
         },
         "createdAt": "2026-12-08T00:52:08.485Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "649161bb-594d-4c9b-906a-a5644ebb2e1d",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "codex-story",
+          "branch": "codex-story"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-08T00:52:13.923Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "649161bb-594d-4c9b-906a-a5644ebb2e1d",
+        "eventType": "phase-approved",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "codex-story"
+          ],
+          "branch": "codex-story",
+          "canonicalBranch": "codex-story",
+          "createdAt": "2026-12-08T00:41:44.522Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "calc (copy)",
+          "updatedAt": "2026-12-08T00:52:15.547Z",
+          "workId": "codex-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+          "lifecycleEventId": "649161bb-594d-4c9b-906a-a5644ebb2e1d",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c3b2d1434d1d37fefc2ae168f849e9f801992433a7b81c7eb9f27b78c7f66d4e",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "649161bb-594d-4c9b-906a-a5644ebb2e1d",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "codex-story",
+              "branch": "codex-story"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "db5308e16649c6fa130989e1ddd0ba31327cfb4f85f42ce6da917a0c27303c57",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-08T00:52:13.923Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/codex-story",
+            "parent": "9767b1bd3a0595d36c69a67bf0e09abcd31eba91"
+          }
+        },
+        "createdAt": "2026-12-08T00:52:13.924Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3849,6 +4039,144 @@
       "turn": "d921e5f5-cde5-44a4-938e-5b8e656be3a5",
       "typedAt": "2026-12-08T00:46:13.351Z",
       "recordedAt": "2026-12-08T00:51:54.512Z"
+    }
+  ],
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "CODEX-STORY:AC-001",
+          "bodySha256": "a2db014399d4fdd35f9840336ec696f64a279bfc5e03d399010c6afd41802ef0",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:AC-002",
+          "bodySha256": "5582f595733ae23d462a0bf5ce1b5da6d0d2f09f80362e304075cd14daa74a76",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:AC-003",
+          "bodySha256": "6fdd8701799858f5df57e19c720b70ce54f5ae9d1b60b444c15a9859cef62b8a",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:AC-004",
+          "bodySha256": "d6395bd1c02da4169751792704ff57951f74eb7b57c51118cde7195229bbff67",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:AC-005",
+          "bodySha256": "d6a2469d7b9fda3521df94057dd315682dc1dfacf5c438a96b0b39c3a3630264",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-001",
+          "bodySha256": "ffe9faecf500528780521bac1e7e165cf2013938f4a2e73a1c0c080b4d261754",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-002",
+          "bodySha256": "c8db259e6057f97763a7e7feb64c86f486d66d93286eba6082659f0a9fca88d1",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-003",
+          "bodySha256": "7ac6624f94cc02e7356941f6ddfac4473ec011550d2869b513829c1e75827fc9",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-004",
+          "bodySha256": "3d54d83f01eae0cdbc48b7c85726abde4e87a62121fbeea26c12cbaa305a7505",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-005",
+          "bodySha256": "5a29aceea592c2de79961d496d6af07be2bbd9bf5d8588aa60c3432898cffc63",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CODEX-STORY:REQ-006",
+          "bodySha256": "b7f4a1f94f046e7da58a40d521227a61dda3af65e95a9da26ac1684a9d9033c2",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:b035cc648cf24b23e4d176370086f498a2f1877f1e100c691551452d7f168b93",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "convergence": 0,
+        "verification": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-08T00:52:15.547Z",
+      "stale": [
+        {
+          "clause": "CODEX-STORY:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:AC-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:AC-005",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-005",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CODEX-STORY:REQ-006",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:c0eae40f915abc51fcc7b249754b7bacbd28b7c51d949294d272599f9b5a5359"
     }
   ]
 }
