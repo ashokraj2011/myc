@@ -604,6 +604,8 @@ workTypes:
         because:
           generation.producer: The quick fix's change is made by SFlow from the approved scope and plan; no agent drafts it.
           approval.mode: Nobody approves the change on its own; Verification after it checks it, and the low-risk rule or a person approves that.
+        artifact:
+          minimumBytes: 200
       verification:
         inputs:
           - intake
@@ -640,6 +642,8 @@ workTypes:
           generation.producer: SFlow runs the quick fix's checks itself and records what they found.
           approval.mode: The low-risk rule approves a small change whose checks pass; anything else goes to a person.
           repositoryTests: It runs the checks named in its quality commands, which a repository replaces or extends with its own test command.
+        artifact:
+          minimumBytes: 200
 
   # A sample user-defined agent, as `call add` makes one: the folder in
   # singularity/user-defined/careful-change/ runs as this one step (start <WORK-ID> --agent
@@ -893,8 +897,24 @@ workTypes:
     description: "Product elaboration agent that asks clarifying questions first, then writes numbered requirements, INVEST user stories and Given/When/Then acceptance criteria with full traceability. As-is wrapper from marketplace new: product-agent 1.0.0-pdlc"
     label: Product
     phases:
-      - product-run
+      - intake
     wrapper: true
+    phaseOverrides:
+      intake:
+        label: Product
+        description: "As-is wrapper for Product Agent: runs the agent and its skills unchanged with no SFlow gates."
+        approval:
+          mode: none
+          rejectTo:
+            - intake
+        clarification:
+          mode: off
+        because:
+          approval: Kept from 'product-run', the step this workflow ran here before it was built from SFlow's steps.
+          clarification: Kept from 'product-run', the step this workflow ran here before it was built from SFlow's steps.
+        agent: product-agent
+    templateOverrides:
+      intake: product/run.md
 phases:
   intake:
     label: Intake
@@ -1139,18 +1159,6 @@ phases:
     intent: test
     because:
       clarification.mode: A test run executes existing checks and reports results without asking clarification questions.
-  product-run:
-    approval:
-      mode: none
-    artifact:
-      kind: document
-      path: artifacts/product-run/product-run.md
-    clarification:
-      mode: off
-    defaultTemplate: product/run.md
-    description: "As-is wrapper for Product Agent: runs the agent and its skills unchanged with no SFlow gates."
-    label: Product
-    writeScope: source-and-artifact
 governance:
   requireAcceptanceCriteriaTags: true
   protectedPaths:

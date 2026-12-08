@@ -4,8 +4,7 @@ description: "Product elaboration agent that asks clarifying questions first, th
 tools: [read, search, edit, execute, bash, ask_user]
 metadata:
   sflow-label: "Product Agent"
-  sflow-phases: "product-run"
-  sflow-default-for: "product-run"
+  sflow-phases: "intake"
 ---
 
 # Product Agent agent
@@ -139,5 +138,5 @@ Follow the composed phase prompt's pinned clarification checkpoint before author
 
 | Skill | Phases | When to use it |
 |---|---|---|
-| acceptance-criteria-writer | product-run | - |
-| requirements-writer | product-run | - |
+| acceptance-criteria-writer | intake | - |
+| requirements-writer | intake | - |
