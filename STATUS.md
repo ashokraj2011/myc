@@ -15,10 +15,11 @@
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 1 | unavailable |
 |  | ⚠ self-approval | Ashok Raj via architecture-reviewers; agent architect | **warning** |  |  |  |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-08T02:09:02.937Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-08T02:08:52.235Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-08T02:08:40.061Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
 - 2026-12-08T02:08:34.054Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
@@ -33,4 +34,3 @@
 - 2026-12-08T01:16:04.804Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
 - 2026-12-08T01:15:51.252Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-08T01:06:17.595Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-002 (plan-accounting) settled by SFlow: Took src/index.css up with Implementation: changed outside the plan by Copilot: no reason written. Evidence: no row of the approved plan names src/index.css (the approved plan); SFlow's hook recorded Copilot writing it as it is now (SFlow's hook records)
-- 2026-12-08T00:57:04.711Z — **decision_settled** (implementation) by ashokraj2011 · agent developer: STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)
