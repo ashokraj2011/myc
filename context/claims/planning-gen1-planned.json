@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-08T02:54:20.304Z",
+  "claims": {
+    "GEM-1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/build.test.js",
+        "src/components/TimeValueCalculator.test.jsx",
+        "src/utils/evaluator.test.js",
+        "src/utils/tvm.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "The existing `npm test` script completes successfully."
+    },
+    "GEM-1:AC-002": {
+      "expectedPaths": [
+        "docs/stories/gem-1/evidence/tvm-calculator.png"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "GEM-1:AC-002",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "The retained screenshot shows the portrait calculator display and grouped labeled keypad corresponding to the supplied reference."
+    },
+    "GEM-1:REQ-001": {
+      "expectedPaths": [
+        "src/components/FinancialCalculator.jsx",
+        "src/components/TimeValueCalculator.jsx",
+        "src/utils/tvm.js"
+      ],
+      "tests": [
+        "src/components/TimeValueCalculator.test.jsx",
+        "src/utils/tvm.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The user enters four TVM values, selects the fifth variable, and sees its computed value."
+    },
+    "GEM-1:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/FinancialCalculator.jsx",
+        "src/components/TimeValueCalculator.css",
+        "src/components/TimeValueCalculator.jsx"
+      ],
+      "tests": [
+        "src/components/TimeValueCalculator.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The app opens to the screenshot-inspired TVM calculator and retains navigation to its other modes."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "GEM-1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "npm-test",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-1:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "calculator-screen",
+          "method": "visual",
+          "role": "primary",
+          "witness": {
+            "target": "TVM calculator screen at initial app load"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "gem-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/gem-1/planning/plan.md",
+    "sha256": "249f4a4b2786207f7f09d343a78f65495fd74b53ea7ff4f255d5d438325899eb",
+    "bytes": 11351
+  }
+}
