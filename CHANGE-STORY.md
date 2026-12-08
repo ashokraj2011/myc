@@ -143,3 +143,4 @@ Visual evidence:
 - Implementation version 1: Planned property P2 (CODEX-STORY:AC-004) is unverified: NPV evaluated at the returned IRR is approximately zero.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Implementation version 1: No independent source-grounded review report exists.

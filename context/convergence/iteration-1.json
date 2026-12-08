@@ -1,0 +1,120 @@
+{
+  "allowedNext": [
+    "advance-to-verification"
+  ],
+  "bindings": {
+    "clauseIndexSha256": [
+      "90d9c79a7ee8331baa1abfff66a86bd741f0adc9125ec1f46add552ccd1a393e"
+    ],
+    "configurationRevision": "60ce9000452abe56930afa3b070b70f033897679",
+    "configurationSha256": "555787ae2321b2933e44f46fccda4ae68e416238f49b76dee95c6bb79f800c45",
+    "constitutionSha256": null,
+    "evidenceSha256": [],
+    "iteration": 1,
+    "observedClaimsSha256": [
+      "da0cb701071689400f80eb12eb8259719265efcc60505f3838ca1b4a70fdddce"
+    ],
+    "plannedClaimsSha256": [
+      "1f6ac9700fcf49ba2c99fb8fc87a0f27c218babe7d783b6b05fc01b50cd635e3",
+      "978dcac1d6c7376ca919b5fe806c76c2020d488a8c73b630a79755daca9add88"
+    ],
+    "planning": {
+      "generation": 1,
+      "sha256": "8e3fde35faed3c33b040ae02ca89dc8ac111d863b5dfb509b5272200cf1dc2b6"
+    },
+    "reconciliation": {
+      "intervalId": "INT-implementation-G1-001",
+      "path": "context/work-intervals/reconciliations/f3a4491f7465ca69834979be39ce003bacaf0a48349729cc1bef3e88ec8bb8cd.json",
+      "sha256": "f3a4491f7465ca69834979be39ce003bacaf0a48349729cc1bef3e88ec8bb8cd"
+    },
+    "sourceBaseCommit": "10ac6cbbc8785236b3a5d8f5eeae969c9fa12362",
+    "sourceTargetCommit": "688ed37be922bbd8068a138947cf86ec84ad577a",
+    "specification": {
+      "generation": 1,
+      "sha256": "17ccbe99fa6d979d5cf96efcba2e7f936abe12071e0dcd6f11c422095b44fffa"
+    }
+  },
+  "candidateRecordBindings": [],
+  "candidateRecords": [],
+  "candidateSnapshot": [],
+  "candidates": [],
+  "convergenceSha256": "825903b87dc993867cf170f126febfe590fb80ffb9cdfa5a91e3a2533638d0dd",
+  "facts": [
+    {
+      "clauseIds": [
+        "CODEX-STORY:REQ-006"
+      ],
+      "detail": "the observed claim for CODEX-STORY:REQ-006 records verdict 'partial', so trace evidence is incomplete",
+      "evidence": [],
+      "id": "CF-64aa8dd5156e",
+      "kind": "absent-observed-claim",
+      "paths": []
+    },
+    {
+      "clauseIds": [],
+      "detail": "src/index.css changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-922548b6c893",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        "src/index.css"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "classification": null,
+      "clauseIds": [],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-08T01:22:57.870Z",
+        "reason": "gghjg gy tjyg"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-074572a87f76",
+      "itemId": "CF-922548b6c893",
+      "kind": "unclaimed-changed-path",
+      "source": "deterministic"
+    },
+    {
+      "classification": null,
+      "clauseIds": [
+        "CODEX-STORY:REQ-006"
+      ],
+      "decision": {
+        "actor": "ashokraj2011",
+        "at": "2026-12-08T01:22:57.870Z",
+        "reason": "hghghg"
+      },
+      "disposition": "accepted-deviation",
+      "id": "GF-12d590a294c5",
+      "itemId": "CF-64aa8dd5156e",
+      "kind": "absent-observed-claim",
+      "source": "deterministic"
+    }
+  ],
+  "iteration": 1,
+  "legacyMigration": null,
+  "resultType": "convergence",
+  "schemaVersion": 6,
+  "settledByPlan": [
+    {
+      "clauseIds": [],
+      "detail": ".nvmrc changed and no observed claim cites it; this is missing trace evidence, not a finding that the change was unplanned",
+      "evidence": [],
+      "id": "CF-fcfa04dc67b1",
+      "kind": "unclaimed-changed-path",
+      "paths": [
+        ".nvmrc"
+      ],
+      "settledBy": {
+        "class": "build-configuration",
+        "id": "STL-001",
+        "kind": "settled-decision",
+        "text": "Pinned Node 22 in .nvmrc for Implementation's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed."
+      }
+    }
+  ],
+  "unresolvedBlockers": [],
+  "workId": "codex-story"
+}
