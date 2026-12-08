@@ -5,7 +5,7 @@
 - **Story:** codex-story
 - **Phase:** verification
 - **Baseline:** `af748df85fa1c70428a3be2ebbce48396f0b81ee`
-- **Explanation digest:** `sha256:154f9dd31a6fa08a9252b3a9dddd660e075dc36c4ff98fab025c432702df58a6`
+- **Explanation digest:** `sha256:e6f4f59400d5dd2dbfa06a7c934372bfe6090d3923b64f5aba8da5595cbc0080`
 - **Change units:** 10 total (0 explained, 10 unexplained; 6 SFlow internal files hidden)
 
 ## Evidence Availability
