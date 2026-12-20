@@ -651,24 +651,6 @@ workTypes:
         artifact:
           minimumBytes: 200
 
-  # A sample user-defined agent, as `call add` makes one: the folder in
-  # singularity/user-defined/careful-change/ runs as this one step (start <WORK-ID> --agent
-  # careful-change, then /sf-call careful-change). One code step defines no requirement clauses and
-  # plans itself, so its approvers record why scope and plan do not apply before the Story finishes.
-  careful-change:
-    label: Careful change
-    description: Careful change, run as one step (user-defined agent).
-    phases: [ careful-change ]
-    omits:
-      - responsibility: scope
-        reason: Careful change is a user-defined agent run as one step; it defines no
-          requirement clauses.
-        authority: engineering-reviewers
-      - responsibility: plan
-        reason: Careful change plans and makes the change itself, in its one step, from
-          its own instructions.
-        authority: engineering-reviewers
-
   spec-driven-standard:
     label: Spec-Driven Standard
     # This profile promises clause-level continuity. Display-only labels such as "AC-001" must be
