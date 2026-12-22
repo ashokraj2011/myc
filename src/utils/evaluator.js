@@ -1,11 +1,59 @@
 import * as math from 'mathjs';
 
+const parseRadixNumber = (token, base) => {
+  const [integerPart, fractionalPart = ''] = token.split('.');
+  const integer = Number.parseInt(integerPart || '0', base);
+  let fraction = 0;
+
+  for (let index = 0; index < fractionalPart.length; index += 1) {
+    const digit = Number.parseInt(fractionalPart[index], base);
+    fraction += digit / base ** (index + 1);
+  }
+
+  return integer + fraction;
+};
+
+export const formatBase5Number = (value) => {
+  const sign = value < 0 ? '-' : '';
+  let integer = Math.floor(Math.abs(value));
+  const fractionalScale = 5 ** 10;
+  let fractional = Math.round((Math.abs(value) - integer) * fractionalScale);
+
+  if (fractional === fractionalScale) {
+    integer += 1;
+    fractional = 0;
+  }
+
+  const fractionalDigits = fractional
+    .toString(5)
+    .padStart(10, '0')
+    .replace(/0+$/, '');
+
+  return `${sign}${integer.toString(5)}${fractionalDigits ? `.${fractionalDigits}` : ''}`;
+};
+
+// @clause:BASE-6:AC-001 Parse base-5 numeric tokens and format finite results in radix five.
 // Custom evaluator wrapper around mathjs with degree/radian support and error handling
-export const evaluateExpression = (expr, angleUnit = 'DEG') => {
+export const evaluateExpression = (expr, angleUnit = 'DEG', base = 10) => {
   if (!expr || expr.trim() === '') return { result: '0', rawResult: 0, error: null };
 
   try {
-    let sanitized = expr
+    let input = expr;
+    if (base === 5) {
+      let hasInvalidDigit = false;
+      input = expr.replace(/(^|[^a-zA-Z0-9_.])(\d+(?:\.\d*)?|\.\d+)/g, (match, prefix, token) => {
+        if (/[5-9]/.test(token)) {
+          hasInvalidDigit = true;
+          return match;
+        }
+        return `${prefix}${parseRadixNumber(token, base)}`;
+      });
+      if (hasInvalidDigit) {
+        return { result: 'Error', rawResult: null, error: 'Invalid digit for base 5' };
+      }
+    }
+
+    let sanitized = input
       .replace(/×/g, '*')
       .replace(/÷/g, '/')
       .replace(/π/g, 'pi')
@@ -47,7 +95,11 @@ export const evaluateExpression = (expr, angleUnit = 'DEG') => {
       if (isNaN(val) || !isFinite(val)) {
         return { result: 'Error', rawResult: null, error: 'Math Error' };
       }
-      return { result: formatNumber(val), rawResult: val, error: null };
+      return {
+        result: base === 5 ? formatBase5Number(val) : formatNumber(val),
+        rawResult: val,
+        error: null,
+      };
     }
 
     return { result: String(val), rawResult: val, error: null };

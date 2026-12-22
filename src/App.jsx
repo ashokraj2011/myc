@@ -8,7 +8,7 @@ import { FinancialCalculator } from './components/FinancialCalculator';
 import { FunctionGrapher } from './components/FunctionGrapher';
 import { HistoryDrawer } from './components/HistoryDrawer';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
-import { evaluateExpression } from './utils/evaluator';
+import { evaluateExpression, formatBase5Number } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
 export default function App() {
@@ -18,6 +18,8 @@ export default function App() {
   const [lastEvaluated, setLastEvaluated] = useState(false);
   const [angleUnit, setAngleUnit] = useState('DEG');
   const [memoryValue, setMemoryValue] = useState(0);
+  // @clause:BASE-6:REQ-001 Retain Base 5 selection for Standard mode and use it when evaluating there.
+  const [standardBase, setStandardBase] = useState(10);
 
   // Customization & UI state
   const [theme, setTheme] = useState(() => {
@@ -77,6 +79,7 @@ export default function App() {
   // Handlers for digit, operator, clear, backspace, equals
   const handleDigit = useCallback(
     (digit) => {
+      if (activeMode === 'standard' && standardBase === 5 && /^[5-9]$/.test(digit)) return;
       if (lastEvaluated) {
         setExpression(digit);
         setResult(digit);
@@ -86,7 +89,7 @@ export default function App() {
         setExpression(nextExpr);
       }
     },
-    [expression, lastEvaluated]
+    [activeMode, expression, lastEvaluated, standardBase]
   );
 
   const handleOperator = useCallback(
@@ -137,7 +140,8 @@ export default function App() {
   const handleEquals = useCallback(() => {
     if (!expression || expression.trim() === '') return;
 
-    const evalRes = evaluateExpression(expression, angleUnit);
+    const effectiveBase = activeMode === 'standard' ? standardBase : 10;
+    const evalRes = evaluateExpression(expression, angleUnit, effectiveBase);
     setResult(evalRes.result);
     setLastEvaluated(true);
 
@@ -149,17 +153,20 @@ export default function App() {
       };
       setHistory((prev) => [newEntry, ...prev.slice(0, 49)]); // Keep last 50 items
     }
-  }, [expression, angleUnit]);
+  }, [activeMode, expression, angleUnit, standardBase]);
 
   const handleMemory = useCallback(
     (type) => {
-      const currentNum = parseFloat(result) || 0;
+      const effectiveBase = activeMode === 'standard' ? standardBase : 10;
+      const currentNum =
+        (effectiveBase === 5 ? evaluateExpression(result, angleUnit, 5).rawResult : parseFloat(result)) ||
+        0;
       switch (type) {
         case 'MC':
           setMemoryValue(0);
           break;
         case 'MR':
-          setExpression((prev) => prev + memoryValue.toString());
+          setExpression((prev) => prev + (effectiveBase === 5 ? formatBase5Number(memoryValue) : memoryValue.toString()));
           break;
         case 'M+':
           setMemoryValue((prev) => prev + currentNum);
@@ -171,7 +178,7 @@ export default function App() {
           break;
       }
     },
-    [result, memoryValue]
+    [activeMode, angleUnit, result, memoryValue, standardBase]
   );
 
   // Global Keyboard listener
@@ -182,6 +189,7 @@ export default function App() {
       const key = e.key;
 
       if (key >= '0' && key <= '9') {
+        if (activeMode === 'standard' && standardBase === 5 && key >= '5') return;
         playSound('digit', soundEnabled);
         handleDigit(key);
       } else if (key === '.') {
@@ -238,6 +246,8 @@ export default function App() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [
     soundEnabled,
+    activeMode,
+    standardBase,
     handleDigit,
     handleOperator,
     handleEquals,
@@ -284,6 +294,8 @@ export default function App() {
               onPercent={handlePercent}
               onMemory={handleMemory}
               soundEnabled={soundEnabled}
+              base={standardBase}
+              onSelectBase5={() => setStandardBase(5)}
             />
           </div>
         )}

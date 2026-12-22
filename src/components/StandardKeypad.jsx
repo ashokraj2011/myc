@@ -12,6 +12,8 @@ export const StandardKeypad = ({
   onPercent,
   onMemory,
   soundEnabled,
+  base = 10,
+  onSelectBase5,
 }) => {
   const handleBtn = (type, fn, val) => {
     playSound(type, soundEnabled);
@@ -20,6 +22,18 @@ export const StandardKeypad = ({
 
   return (
     <div className="w-full flex flex-col gap-2.5 sm:gap-3">
+      {onSelectBase5 && (
+        <div className="w-full flex justify-end">
+          {/* @clause:BASE-6:REQ-001 Expose Base 5 selection in the Standard keypad only. */}
+          <button
+            onClick={() => handleBtn('mode', onSelectBase5)}
+            aria-pressed={base === 5}
+            className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+          >
+            Base 5
+          </button>
+        </div>
+      )}
       {/* Memory Strip: slim row docked above the main keypad, mirroring
           Windows 11 Calculator's memory row placement. */}
       <div className="memory-strip">
@@ -81,18 +95,21 @@ export const StandardKeypad = ({
         <button
           onClick={() => handleBtn('digit', onDigit, '7')}
           className="calc-btn u-bg-btn-num-bg u-text-btn-num-text u-hbg-btn-num-hover font-semibold"
+          disabled={base === 5}
         >
           7
         </button>
         <button
           onClick={() => handleBtn('digit', onDigit, '8')}
           className="calc-btn u-bg-btn-num-bg u-text-btn-num-text u-hbg-btn-num-hover font-semibold"
+          disabled={base === 5}
         >
           8
         </button>
         <button
           onClick={() => handleBtn('digit', onDigit, '9')}
           className="calc-btn u-bg-btn-num-bg u-text-btn-num-text u-hbg-btn-num-hover font-semibold"
+          disabled={base === 5}
         >
           9
         </button>
@@ -113,12 +130,14 @@ export const StandardKeypad = ({
         <button
           onClick={() => handleBtn('digit', onDigit, '5')}
           className="calc-btn u-bg-btn-num-bg u-text-btn-num-text u-hbg-btn-num-hover font-semibold"
+          disabled={base === 5}
         >
           5
         </button>
         <button
           onClick={() => handleBtn('digit', onDigit, '6')}
           className="calc-btn u-bg-btn-num-bg u-text-btn-num-text u-hbg-btn-num-hover font-semibold"
+          disabled={base === 5}
         >
           6
         </button>

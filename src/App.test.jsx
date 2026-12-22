@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
 
@@ -134,6 +134,77 @@ describe('App functional regression (all modes/features unchanged)', () => {
     const soundToggle = screen.getByTitle(/Mute Sounds|Enable Key Sounds/);
     await user.click(soundToggle);
     expect(localStorage.getItem('apex_sound')).toBeDefined();
+  });
+});
+
+describe('Base 5 selection in Standard mode', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:BASE-6:REQ-001
+  it('offers a Base 5 button and disables keypad digits 5 through 9 after selection', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const app = within(container);
+
+    await user.click(app.getByRole('button', { name: 'Base 5' }));
+
+    expect(app.getByRole('button', { name: 'Base 5' })).toHaveAttribute('aria-pressed', 'true');
+    for (const digit of ['5', '6', '7', '8', '9']) {
+      expect(app.getByRole('button', { name: digit })).toBeDisabled();
+    }
+
+    await user.keyboard('5');
+    await clickButton(container, '1');
+    await clickButton(container, '0');
+    await user.keyboard('+1{enter}');
+
+    expect(getResultText(container)).toBe('11');
+  });
+
+  // @ac:BASE-6:AC-001
+  it('uses decimal in Scientific mode and retains Base 5 for Standard mode', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const app = within(container);
+    const modeSelect = container.querySelector('.nav-mobile select');
+
+    await user.click(app.getByRole('button', { name: 'Base 5' }));
+    await user.selectOptions(modeSelect, 'scientific');
+    expect(modeSelect.value).toBe('scientific');
+    expect(container.querySelector('.nav-rail-item.active')?.textContent).toContain('Scientific');
+    expect(app.queryByRole('button', { name: 'Base 5' })).not.toBeInTheDocument();
+
+    await user.click(container.querySelector('.calculator-display'));
+    await user.keyboard('10+1{enter}');
+    expect(getResultText(container)).toBe('11');
+
+    await user.selectOptions(modeSelect, 'standard');
+    expect(app.getByRole('button', { name: 'Base 5' })).toHaveAttribute('aria-pressed', 'true');
+    await clickButton(container, 'AC');
+    await clickButton(container, '1');
+    await clickButton(container, '0');
+    await user.keyboard('+1{enter}');
+
+    expect(getResultText(container)).toBe('11');
+  });
+
+  // @ac:BASE-6:AC-001
+  it('stores and recalls the numeric value of a Base 5 result', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.click(within(container).getByRole('button', { name: 'Base 5' }));
+    await clickButton(container, '1');
+    await clickButton(container, '0');
+    await user.keyboard('{Enter}');
+    await clickButton(container, 'M+');
+    await clickButton(container, 'AC');
+    await clickButton(container, 'MR');
+    await user.keyboard('{Enter}');
+
+    expect(getResultText(container)).toBe('10');
   });
 });
 
