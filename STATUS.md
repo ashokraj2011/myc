@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-22T09:18:22.026Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-22T09:18:09.038Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its other checks passed; nothing was open for it; Property checks failed for BASE-6:AC-001; approved: 0/1 planned properties verified. Not proven: P1 (no test SFlow counts as a property test covers it ('uses decimal in Scientific mode and retains Base 5 for Standard mode' checks fixed examples); SFlow counts fast-check tests and seeded loops passing 20 or more inputs to the function); Bug stress test ran in part: it did not finish every planted bug; Independent check not run: The independent check did not run: the approved Specification has no rule SFlow can compute (its approval records it); Edge cases and assertions ran in part: 9 changed edge cases have no matching test (branch-divergence in App at src/App.jsx:143; branch-divergence in App at src/App.jsx:160; branch-divergence in App at src/App.jsx:162; and 6 more); advanced to release
 - 2026-12-22T09:18:09.038Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-22T09:18:02.309Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 7 artifacts
@@ -30,4 +31,3 @@
 - 2026-12-22T08:51:32.055Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-22T08:51:25.684Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-22T08:45:58.429Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning
-- 2026-12-22T08:45:52.336Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
