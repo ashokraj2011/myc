@@ -2970,6 +2970,19 @@
           "operationId": "vo-a8768a2022cebebcb163406c1331b309"
         },
         "openedAt": "2026-12-22T08:51:46.878Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:492f2b8bb295a6558b6ce7b7cd9fa05626ae99425fa5849f4a3912ef6129d5af",
+        "bytes": 1672
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "68b60982cfd745ec009cbadb1c7985697814beccfe45937f958c6651befaae95",
+        "renderedSha256": "ac765d937885f16bd7767893dd7b3d4a5ad57cfadf3ed7f91e32dbd3d6086955",
+        "mode": "enforce"
       }
     },
     "release": {
@@ -3275,6 +3288,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Build & review's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
+    },
+    {
+      "at": "2026-12-22T09:14:32.071Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-002 (plan-accounting) settled by SFlow: Took src/utils/evaluator.js up with Build & review: changed outside the plan by Copilot: no reason written. Evidence: no row of the approved plan names src/utils/evaluator.js (the approved plan); SFlow's hook recorded Copilot writing it as it is now (SFlow's hook records)"
     }
   ],
   "measurement": {
@@ -4531,6 +4552,144 @@
         },
         "createdAt": "2026-12-22T08:51:51.795Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "166c0a1c-a002-4395-9f39-dd95611e703f",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "base-6",
+          "branch": "base-6"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-002",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-22T09:14:32.097Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "166c0a1c-a002-4395-9f39-dd95611e703f",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "base-6"
+          ],
+          "branch": "base-6",
+          "canonicalBranch": "base-6",
+          "createdAt": "2026-12-22T08:40:52.397Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "base 5 (copy)",
+          "updatedAt": "2026-12-22T09:14:32.071Z",
+          "workId": "base-6",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "3a3e9651f616b86c139a8af3175cb0bba85decf0abbbe184da5afe461423d597",
+          "lifecycleEventId": "166c0a1c-a002-4395-9f39-dd95611e703f",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-002",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "166c0a1c-a002-4395-9f39-dd95611e703f",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "base-6",
+              "branch": "base-6"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-002",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-22T09:14:32.097Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/base-6",
+            "parent": "f904ff2152384bfe1fff643dbe1b4882bdc40892"
+          }
+        },
+        "createdAt": "2026-12-22T09:14:32.098Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4648,6 +4807,39 @@
       ],
       "blockedCode": null,
       "recordSha256": "aeb1a3d56cdf6a2446b40d95ea938413951125853cb7ed19434db2589c4c6802"
+    },
+    "WT-82f9332025631794d2a0c87724ea25e3e4914231724ed02c1d5cf72039e42d6f": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "base-6",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "4dc77d5a23f27a2786b99b5cefbd15198ad2df58d473326391512e1516c5491f",
+      "storyIdentity": "08b3167c4a631edc7dc16a0a800da90f3e0ceaae1c08ac6f684907cb84522baf",
+      "id": "WT-82f9332025631794d2a0c87724ea25e3e4914231724ed02c1d5cf72039e42d6f",
+      "inputSha256": "7da681e1e320d73320f9735170184cc9690b29b93cb0db8bd570daf2a2e5aab3",
+      "revision": 2,
+      "state": "publish-ready",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "7da681e1e320d73320f9735170184cc9690b29b93cb0db8bd570daf2a2e5aab3",
+          "fingerprint": "ac765d937885f16bd7767893dd7b3d4a5ad57cfadf3ed7f91e32dbd3d6086955"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "7da681e1e320d73320f9735170184cc9690b29b93cb0db8bd570daf2a2e5aab3",
+          "fingerprint": "8334b96cdb8710abfb60a1d35498602e0f0893b426b8daad3ba7d49fa0f1c74a"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "cdd7566a0540caca78f079f233802b78506ca93bd1334d6c598bc187982d7d2f"
     }
   },
   "scopeRevisions": [
@@ -4727,6 +4919,35 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-22T08:51:51.767Z"
+    },
+    {
+      "id": "STL-002",
+      "kind": "plan-accounting",
+      "subject": "file:src/utils/evaluator.js",
+      "phase": "implementation",
+      "answer": "Took src/utils/evaluator.js up with Build & review: changed outside the plan by Copilot: no reason written.",
+      "evidence": [
+        {
+          "what": "no row of the approved plan names src/utils/evaluator.js",
+          "where": "the approved plan"
+        },
+        {
+          "what": "SFlow's hook recorded Copilot writing it as it is now",
+          "where": "SFlow's hook records"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "src/utils/evaluator.js",
+        "class": "out-of-plan",
+        "writer": "copilot",
+        "basis": "recorded-write",
+        "reason": null,
+        "kind": "behaviour"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-22T09:14:32.071Z"
     }
   ]
 }
