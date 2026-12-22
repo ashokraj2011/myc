@@ -99,3 +99,18 @@ None: this Story pinned no constitution.
 
 - Pinned Story `base-5`: “need a button for base 5 operator”; acceptance criterion: “unit tests”.
 - Recorded specification clarification, generation 1: convert the current calculator value to base 5; place a clearly labeled button beside existing controls and display the converted value on activation; test zero, positive, negative and supported fractional values, deferring unsupported cases.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The Standard keypad is reused in Scientific mode; this determines whether the button is wired in both modes or only Standard. _(version 1)_
+  - **Answer:** Standard and Scientific modes (recommended: use the shared keypad)
+- **Q-002:** When an expression is being edited, the display shows that expression and a separate result. Which value should the button convert? _(version 1)_
+  - **Answer:** The displayed result value (recommended)
+- **Q-003:** How should the app represent the converted value while preserving ordinary calculator behavior? _(version 1)_
+  - **Answer:** Show the base-5 value in the result display until the next calculator action (recommended)
+- **Q-004:** This determines the conversion contract and corresponding unit-test expectations: how should the conversion display fractional base-5 values, given that some decimal fractions have repeating base-5 expansions (for example, 0.1)? _(version 1)_
+  - **Answer:** Show up to 10 base-5 fractional digits, rounding the last digit (recommended for bounded output)
+<!-- singularity-flow:planning-clarifications:end -->
