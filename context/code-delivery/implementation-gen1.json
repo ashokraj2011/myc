@@ -1,0 +1,808 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "base-6",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "6e7d0372-25db-467d-ab85-130683ed7ad9",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:0239f4d1cb6ca468fdaabc157bc1590df961ac082d56bd6d549e1ae250d02eb5",
+    "sourcePaths": [
+      "src/App.jsx",
+      "src/components/StandardKeypad.jsx",
+      "src/utils/evaluator.js"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      ".nvmrc"
+    ],
+    "executableTestPaths": [
+      "src/App.test.jsx",
+      "src/utils/evaluator.test.js"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 3,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:fde8b995e5502a55312a5f0ea2312cb352075fff9e36be04293f33e2daf774ba",
+        "status": "added",
+        "oldPath": null,
+        "newPath": ".nvmrc",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:c1e860570d7bccd334f2458f9303390792ef1cfa902711a0223a90d0717a1f0e",
+        "status": "modified",
+        "oldPath": "src/App.jsx",
+        "newPath": "src/App.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:12935b9f86d52f421c555eea19730b3bcc6fc8e25b7b579c922e06d36d872f83",
+        "status": "modified",
+        "oldPath": "src/App.test.jsx",
+        "newPath": "src/App.test.jsx",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:fc9cf602813eef4c52def84fa885b739be28371b7736f3323b8ce0fa3468bf59",
+        "status": "modified",
+        "oldPath": "src/components/StandardKeypad.jsx",
+        "newPath": "src/components/StandardKeypad.jsx",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:2f44d42c1aa5b0d4b0ab750a9f035c456d3bb78ae6ab6ef263343abf31081349",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.js",
+        "newPath": "src/utils/evaluator.js",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:71b46c31280e6751bfdcc2f45d306d7421cd002a6b7a077e52042de5a2bc8ae4",
+        "status": "modified",
+        "oldPath": "src/utils/evaluator.test.js",
+        "newPath": "src/utils/evaluator.test.js",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "BASE-6:AC-001"
+    ],
+    "bound": [
+      "BASE-6:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/App.test.jsx",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Base 5 selection in Standard mode"
+          ],
+          "name": "uses decimal in Scientific mode and retains Base 5 for Standard mode"
+        },
+        "logicalTestId": "sha256:0cc5f2e26ba9b0f7258eb644afbf1eb1f35ff0c85ebf09871bd60dd62955bebf",
+        "declarationSha256": "sha256:bf767b08e29568f9a1837858d87dae3a4b37c2426edd2299d8b2165e5815e56e",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "queryByRole",
+            "querySelector",
+            "render",
+            "selectOptions",
+            "setup",
+            "within"
+          ]
+        },
+        "line": 167,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "Base 5 selection in Standard mode"
+          ],
+          "name": "stores and recalls the numeric value of a Base 5 result"
+        },
+        "logicalTestId": "sha256:380cf944da0d53a27a8aa4a91d8fcabec0383b01dfbeef20534ad7dcd49250d9",
+        "declarationSha256": "sha256:74d25c6783eace4176e274d1ec307c7a840079116124387ccee1b3d090ea8473",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "async",
+            "click",
+            "clickButton",
+            "getByRole",
+            "getResultText",
+            "keyboard",
+            "render",
+            "setup",
+            "within"
+          ]
+        },
+        "line": 194,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (base-5 mode)"
+          ],
+          "name": "interprets base-5 tokens and formats arithmetic results in base 5"
+        },
+        "logicalTestId": "sha256:6b6a81beb4a4f5ff63772dc75e39b420a9d3cbb25d07ed2aa0e5d0d1a916dda4",
+        "declarationSha256": "sha256:c993a71901a8254d938bc3bd4cd2c3c84dd11cb3c106fe0c720c0c7c4a02e048",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 85,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (base-5 mode)"
+          ],
+          "name": "rounds repeating fractions to 10 digits and trims trailing zeros"
+        },
+        "logicalTestId": "sha256:e4bd6cadd04037defdbe31fc7dce6dfb854e9125afed46ceafe69eb06c31a043",
+        "declarationSha256": "sha256:f815bb2df4005a3618231ffd779d943b9c873434668c6bd89f0d76d20dc5126c",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": false,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 94,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (base-5 mode)"
+          ],
+          "name": "rejects digits that are not valid in base 5"
+        },
+        "logicalTestId": "sha256:454ec3e08c0401d951a1d22b259260a63fd6c9c5e8fddcc734c3bfb880f18a46",
+        "declarationSha256": "sha256:4b9d7da5b0d5e2506e6468aebb078fc0e5829c9a4f5282074d4c97661ee279bd",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": false,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 100,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (base-5 mode)"
+          ],
+          "name": "keeps the empty-expression early return in base 5"
+        },
+        "logicalTestId": "sha256:859779e2191ac786bc5fb5e447fcaafdd60b23ab61627bb9e4aab950524fbce5",
+        "declarationSha256": "sha256:6877c9213f20281eb6f3eb61891db8069e7b236b746baf8086c05e48d4251298",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "evaluateExpression"
+          ]
+        },
+        "line": 109,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "BASE-6:AC-001",
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "identity": {
+          "framework": "vitest",
+          "suitePath": [
+            "evaluateExpression (base-5 mode)"
+          ],
+          "name": "reference-oracle property across 200 seeded base-5 inputs"
+        },
+        "logicalTestId": "sha256:cbfd5d3f8854022c7c521ea2a505229a2b50853f3441a11dc6d580f87c0cfddd",
+        "declarationSha256": "sha256:f718d13ebde00bf2dabf20d24b170bb71a57080656c037067a84830db14e0acb",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "negative": false,
+          "boundary": true,
+          "nullability": true,
+          "adequacy": "adequate",
+          "subjects": [
+            "base5ToDecimal",
+            "evaluateExpression",
+            "for",
+            "padStart"
+          ],
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 118,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/App.test.jsx",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/utils/evaluator.test.js",
+        "profile": "vitest-static-v2",
+        "commandId": ".-node-tests",
+        "resultAdapter": "vitest-json",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "BASE-6:REQ-001",
+        "expectedPaths": [
+          "src/App.jsx",
+          "src/components/StandardKeypad.jsx"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "BASE-6:REQ-001",
+        "sourcePath": "src/App.jsx",
+        "line": 21,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "BASE-6:REQ-001",
+        "sourcePath": "src/components/StandardKeypad.jsx",
+        "line": 27,
+        "tag": "clause"
+      }
+    ],
+    "sourceComparison": null
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "BASE-6:REQ-001",
+        "explanation": {
+          "text": "Retain Base 5 selection for Standard mode and use it when evaluating there.",
+          "path": "src/App.jsx",
+          "line": 21
+        },
+        "regions": [
+          {
+            "path": "src/App.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 11,
+                "beforeLines": 1,
+                "afterStart": 11,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 20,
+                "beforeLines": 0,
+                "afterStart": 21,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 79,
+                "beforeLines": 0,
+                "afterStart": 82,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 89,
+                "beforeLines": 1,
+                "afterStart": 92,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 140,
+                "beforeLines": 1,
+                "afterStart": 143,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 152,
+                "beforeLines": 1,
+                "afterStart": 156,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 156,
+                "beforeLines": 1,
+                "afterStart": 160,
+                "afterLines": 4
+              },
+              {
+                "beforeStart": 162,
+                "beforeLines": 1,
+                "afterStart": 169,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 174,
+                "beforeLines": 1,
+                "afterStart": 181,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 184,
+                "beforeLines": 0,
+                "afterStart": 192,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 240,
+                "beforeLines": 0,
+                "afterStart": 249,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 286,
+                "beforeLines": 0,
+                "afterStart": 297,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [
+              {
+                "name": "App",
+                "kind": "function",
+                "line": 14
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/components/StandardKeypad.jsx",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 14,
+                "beforeLines": 0,
+                "afterStart": 15,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 22,
+                "beforeLines": 0,
+                "afterStart": 25,
+                "afterLines": 12
+              },
+              {
+                "beforeStart": 83,
+                "beforeLines": 0,
+                "afterStart": 98,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 89,
+                "beforeLines": 0,
+                "afterStart": 105,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 95,
+                "beforeLines": 0,
+                "afterStart": 112,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 115,
+                "beforeLines": 0,
+                "afterStart": 133,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 121,
+                "beforeLines": 0,
+                "afterStart": 140,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StandardKeypad",
+                "kind": "function",
+                "line": 5
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:2ee5538436b78f832f665ed46d9f2afb73577236381c695d936562329bb05871"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "BASE-6:AC-001",
+      "path": "src/App.test.jsx",
+      "line": 167,
+      "message": "Property P1 for BASE-6:AC-001 is example-only: Evaluating radix-5 tokens yields the same numeric value as the equivalent decimal expression; formatted finite results contain at most 10 fractional radix-5 digits and no trailing fractional zeros..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "security": {
+    "status": "passed",
+    "message": "Security · 4 of 4 required checks passed.",
+    "action": "publish",
+    "owner": null,
+    "passed": 4,
+    "required": 4,
+    "findings": 0,
+    "issues": [],
+    "withheld": [],
+    "digest": "d237c82dc32ec1a27c652a1407b87b4e6e55c97b3f9944d4c3f63b9bd03c4aec",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "passed",
+      "why": "Security · 4 of 4 required checks passed.",
+      "receipt": "d237c82dc32ec1a27c652a1407b87b4e6e55c97b3f9944d4c3f63b9bd03c4aec",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · unavailable · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 2,
+        "executed": 2
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 5,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:f19d9523584ffd0e07e9e136f872303112b96e83bc7912e6721b89e19312fed8",
+    "codeTreeSha256": "sha256:8f7440e06e9d74f95fcfec9631c2afddc37dabb559882f6543fbc8b98f0772cf",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-22T09:17:54.166Z"
+}
