@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-22T07:43:06.764Z",
+  "claims": {
+    "BASE-5:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/utils/baseConversion.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Tests zero, positive and negative values and supported fractional values with at most ten base-5 fraction digits rounded."
+    },
+    "BASE-5:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/Display.jsx",
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Base 5 button converts the displayed result in Standard and Scientific modes; the converted display lasts until the next calculator action."
+    },
+    "BASE-5:REQ-002": {
+      "expectedPaths": [
+        "src/utils/baseConversion.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/baseConversion.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The helper converts the displayed decimal result to base 5; decimal calculation state remains unchanged."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "BASE-5:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "base-five-conversion",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/utils/baseConversion.test.js"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "base-5",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "57e7f9e9508287230a9dad7db18ef52b8cc5b9b1029561bbc171da75c2297edb",
+    "bytes": 12238
+  }
+}
