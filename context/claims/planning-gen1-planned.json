@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-22T08:51:25.648Z",
+  "claims": {
+    "BASE-6:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [
+        "src/App.test.jsx"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Base 5 selection is available in Standard mode only; it selects and retains Base 5, and digits 5–9 cannot be entered in that mode."
+    },
+    "BASE-6:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Clause-tagged unit tests establish base-5 input interpretation and result display, the 10-fractional-digit limit and zero trimming, plus unchanged decimal evaluation in Scientific mode."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "BASE-6:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "app-interaction",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "radix-evaluation",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/utils/evaluator.test.js"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "base-6",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "808857f4abb2b2bf788b9f9f5c8baa2ce3f9b44e221924a1d6325688798c38c1",
+    "bytes": 11827
+  }
+}
