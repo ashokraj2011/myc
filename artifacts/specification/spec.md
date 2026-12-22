@@ -79,3 +79,20 @@ None: this Story pinned no constitution.
 
 - Pinned Story `base-6`: title “base 5 (copy),” description “need a button for base 5 operator,” acceptance criterion “unit tests.”
 - Recorded clarification, specification generation 1: “Set the calculator’s number base to 5.”
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The app has Standard and Scientific calculator modes, but no existing number-base selector. To make the plan concrete, where should the new base-5 control appear? _(version 1)_
+  - **Answer:** Standard mode only
+- **Q-002:** The current calculator evaluates decimal expressions and accepts digits 0–9. For the Standard-mode base-5 button, should entering `10` mean the base-5 value ten (decimal 5), with digits limited to 0–4 and results shown in base 5? _(version 1)_
+  - **Answer:** Use conventional base-5 input and output
+- **Q-003:** The calculator currently has no base mode, so it starts in decimal. Should the Standard-mode Base 5 button only select base 5, or should it also act as a toggle back to decimal? _(version 1)_
+  - **Answer:** Base 5 selection only
+- **Q-004:** The calculator has a decimal-point key, and some fractional values have repeating base-5 expansions. How should base-5 results handle fractions? _(version 1)_
+  - **Answer:** Show up to 10 base-5 fractional digits and trim trailing zeros
+- **Q-005:** Since the Base 5 control is Standard-mode only, what should happen to the number base if the user switches from Standard to Scientific mode after selecting Base 5? _(version 1)_
+  - **Answer:** Use decimal in Scientific mode; retain Base 5 for when returning to Standard
+<!-- singularity-flow:planning-clarifications:end -->
