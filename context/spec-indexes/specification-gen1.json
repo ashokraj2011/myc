@@ -1,0 +1,80 @@
+{
+  "clauses": [
+    {
+      "anchor": "[BAST5:REQ-001]",
+      "body": "The existing calculator interface provides a base5 calculation button that the user can activate. *(S1)*",
+      "bodySha256": "2353d292007779167def59499b3fee54f61a23d54efc1442cf9d8e7eb25dcadf",
+      "dependsOn": [],
+      "id": "BAST5:REQ-001",
+      "namespace": "BAST5",
+      "number": 1,
+      "source": {
+        "line": 62,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "BAST5:AC-001",
+        "methods": [
+          "inspection"
+        ]
+      }
+    },
+    {
+      "anchor": "[BAST5:REQ-002]",
+      "body": "Activating the button converts the current input to base 5 and displays the complete result through the existing output behavior. *(S1)*\nFor any: current input accepted by the existing calculator\nRule: activating the base5 button displays the complete base5 representation of that input",
+      "bodySha256": "eadd204cd7e056e3f4a45152204c40feb056597c8da7541c761c038f724f584e",
+      "dependsOn": [],
+      "id": "BAST5:REQ-002",
+      "namespace": "BAST5",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "current input accepted by the existing calculator",
+        "proofKind": "property",
+        "rule": "activating the base5 button displays the complete base5 representation of that input"
+      },
+      "source": {
+        "line": 63,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[BAST5:AC-001]",
+      "body": "Unit tests verify the base5 conversion and the button-triggered calculation outcome for representative inputs. *(S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "941f1038b2c7176a38a3b2577864937babfc244cf2a1e04214b557d71ccea52e",
+      "dependsOn": [],
+      "id": "BAST5:AC-001",
+      "namespace": "BAST5",
+      "number": 1,
+      "source": {
+        "line": 67,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "BAST5:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "185c0431d7e1567905abcfb7f5a5217f8d5756f91783ef3070219250f0d42be4",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 4523,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "1f963d7ab9657fd4cf1c031fa629cfd90a869369fd5585f9c0d85ddd3e95fc52"
+  },
+  "workId": "bast5"
+}
