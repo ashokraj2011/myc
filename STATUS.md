@@ -5,17 +5,21 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Build & review (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **approved** | 1 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via engineering-reviewers; agent developer | **warning** |  |  |  |
+| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-25T12:30:59.995Z — **phase_self_approved** (implementation) by ashokraj2011 · agent developer: threshold reached; advanced to release
+- 2026-12-25T12:30:59.995Z — **work_interval_closed** (implementation) by ashokraj2011 · agent developer: interval INT-implementation-G1-001 closed after phase approval
+- 2026-12-25T12:30:59.261Z — **witness_recorded** (implementation) by ashokraj2011 · agent developer: WIT-001: inspection of src/components/StandardKeypad.jsx for BAST5:AC-001 slot button-presence, given with the approval of implementation. Signed off with the approval of Build & review v1: src/components/StandardKeypad.jsx shows AC-001.
 - 2026-12-25T12:29:23.927Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 7 artifacts
 - 2026-12-25T12:29:23.926Z — **work_interval_reconciled** (implementation) by system: review; 6 changed path(s)
 - 2026-12-25T12:29:13.080Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
@@ -28,4 +32,3 @@
 - 2026-12-25T11:06:00.050Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (No rule a check can compute was found, so the independent check will not run); advanced to planning
 - 2026-12-25T11:05:55.130Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-25T11:05:47.110Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-25T11:03:02.987Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch bast5
