@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-25T11:08:09.426Z",
+  "claims": {
+    "BAST5:AC-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Unit tests pass for representative conversion values and button-triggered display behavior, with source inspection confirming the button is present."
+    },
+    "BAST5:REQ-001": {
+      "expectedPaths": [
+        "src/components/StandardKeypad.jsx"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "BAST5:AC-001",
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Inspection confirms a base5 button is present in the existing Standard keypad and uses the existing button interaction path."
+    },
+    "BAST5:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Activating the button displays the complete base5 representation of the current input."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "BAST5:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "base5-tests",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/App.test.jsx"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "button-presence",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/components/StandardKeypad.jsx"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "bast5",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "f2095dbe2671caed5150943559c0e8edefacc12f052b76482880a2cf538d4e1d",
+    "bytes": 10226
+  }
+}
