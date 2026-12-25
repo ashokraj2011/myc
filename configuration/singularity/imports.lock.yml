@@ -1,0 +1,40 @@
+# Where imported configuration came from. Written by Singularity Flow imports; review it with the
+# files it describes. `singularity-flow imports check` compares each source with what was imported.
+version: 1
+imports:
+  workflow:product:
+    convertedBy: 0.9.0
+    fileSha256: 3f1cc54dd07821dd43e7b2c45399b20a49d7af411a2e03821f6c77bad418b7d9
+    kind: workflow
+    pieces:
+      agent: 1bf36d5a7205e78afacd758317eae1d8172a9fb4a7277bdde12ed2951f7cc706
+      manifest: 7c0d1bbd3aa3d21f35f054fed1e15264405c082507037e078c9c41dd9a82adb6
+      skills:
+        acceptance-criteria-writer: ff62069a0336df4a2b0a6393e3647f89bc6376a878dbe706faece39aef19b5de
+        requirements-writer: 87db34292c9eed42fc4c723b20676bae0dea44b36a850f368c8fac6d77fc41ed
+    sha256: 36698115ee61a95728b5de0243518bb09645b07ac9034220e5500b9f7b6ab2a4
+    source:
+      agent: product-agent
+      answers: {}
+      commit: 1d658417bd1982d6b76e517712d99734e9377434
+      kind: marketplace-agent
+      marketplace: new
+      mode: as-is
+      owner:
+        name: maintainers@example.com
+        team: null
+      repository: https://github.com/ashokraj2011/sdlc-marketplace/
+      version: 1.0.0-pdlc
+    target:
+      id: product-agent
+      path: singularity/agents/product-agent.agent.md
+    transforms:
+      - materialized-skill-attachments
+    workflow: product
+    written:
+      agent:singularity/agents/product-agent.agent.md: sha256:3f1cc54dd07821dd43e7b2c45399b20a49d7af411a2e03821f6c77bad418b7d9
+      skill:singularity/skill-library/acceptance-criteria-writer/SKILL.md: sha256:ff62069a0336df4a2b0a6393e3647f89bc6376a878dbe706faece39aef19b5de
+      skill:singularity/skill-library/requirements-writer/SKILL.md: sha256:87db34292c9eed42fc4c723b20676bae0dea44b36a850f368c8fac6d77fc41ed
+      story.phases:product-run: sha256:176e42486e3254715bc8acd4142bbe08b73518b88d8af130ca41adae7675d5e2
+      story.workTypes:product: sha256:75d904437d907aff17a0c003afc68da1d9374c184e145c5dbf68a64cf9264d37
+      template:singularity/templates/product/run.md: sha256:27317b2d99bd42e159848e4e4b37a143768818a5e64188fcdd4ca73ac9bca61d
