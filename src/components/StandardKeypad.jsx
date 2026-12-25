@@ -11,6 +11,7 @@ export const StandardKeypad = ({
   onNegate,
   onPercent,
   onMemory,
+  onBase5,
   soundEnabled,
 }) => {
   const handleBtn = (type, fn, val) => {
@@ -46,6 +47,13 @@ export const StandardKeypad = ({
           className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
         >
           M-
+        </button>
+        {/* @clause:BAST5:REQ-001 Add an activatable base-5 action to the existing Standard keypad. */}
+        <button
+          onClick={() => handleBtn('mode', onBase5)}
+          className="calc-btn u-bg-btn-func-bg u-text-btn-func-text u-hbg-btn-func-hover font-semibold"
+        >
+          Base5
         </button>
       </div>
 

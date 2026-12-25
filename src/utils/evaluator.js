@@ -74,6 +74,12 @@ export const formatNumber = (num) => {
   return parts.join('.');
 };
 
+// @clause:BAST5:REQ-002 Convert finite calculator values to their complete base-5 representation.
+export const convertToBase5 = (value) => {
+  const numericValue = typeof value === 'number' ? value : Number(value);
+  return Number.isFinite(numericValue) ? numericValue.toString(5) : 'Error';
+};
+
 // Unit conversions table and logic
 export const UNIT_TYPES = {
   length: {

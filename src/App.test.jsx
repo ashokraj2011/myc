@@ -137,6 +137,25 @@ describe('App functional regression (all modes/features unchanged)', () => {
   });
 });
 
+// @ac:BAST5:AC-001
+describe('Base 5 calculation', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  // @ac:BAST5:AC-001
+  it('converts the current input and displays the complete result', async () => {
+    const { container } = render(<App />);
+
+    await clickButton(container, '1');
+    await clickButton(container, '2');
+    await clickButton(container, '5');
+    await clickButton(container, 'Base5');
+
+    expect(getResultText(container)).toBe('1000');
+  });
+});
+
 // Verifies WRK-1978:AC-001 and WRK-1978:AC-002: the new win11-light/win11-dark
 // themes are selectable app-wide (not just in Standard/Scientific) and are
 // applied via the shared data-theme token mechanism, and every mode continues

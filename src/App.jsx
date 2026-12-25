@@ -8,7 +8,7 @@ import { FinancialCalculator } from './components/FinancialCalculator';
 import { FunctionGrapher } from './components/FunctionGrapher';
 import { HistoryDrawer } from './components/HistoryDrawer';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
-import { evaluateExpression } from './utils/evaluator';
+import { convertToBase5, evaluateExpression } from './utils/evaluator';
 import { playSound } from './utils/audio';
 
 export default function App() {
@@ -151,6 +151,16 @@ export default function App() {
     }
   }, [expression, angleUnit]);
 
+  // @clause:BAST5:REQ-002 Evaluate the current input and send its complete base-5 result through the existing display state.
+  const handleBase5 = useCallback(() => {
+    if (!expression || expression.trim() === '') return;
+
+    const evalRes = evaluateExpression(expression, angleUnit);
+    const base5Result = evalRes.error ? 'Error' : convertToBase5(evalRes.rawResult);
+    setResult(base5Result);
+    setLastEvaluated(true);
+  }, [expression, angleUnit]);
+
   const handleMemory = useCallback(
     (type) => {
       const currentNum = parseFloat(result) || 0;
@@ -283,6 +293,7 @@ export default function App() {
               onNegate={handleNegate}
               onPercent={handlePercent}
               onMemory={handleMemory}
+              onBase5={handleBase5}
               soundEnabled={soundEnabled}
             />
           </div>

@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { calculateTip, evaluateExpression, formatNumber } from '../utils/evaluator';
+import {
+  calculateTip,
+  convertToBase5,
+  evaluateExpression,
+  formatNumber,
+} from '../utils/evaluator';
 
 // Verifies WRK-1978:AC-003 and WRK-1978:AC-005: the restyle work must not
 // change calculation semantics, expression evaluation, or number formatting.
@@ -85,5 +90,26 @@ describe('formatNumber (display formatting regression)', () => {
 
   it('switches to exponential notation for very large numbers', () => {
     expect(formatNumber(1e13)).toContain('e+');
+  });
+});
+
+// @ac:BAST5:REQ-002
+describe('convertToBase5', () => {
+  // @ac:BAST5:AC-001 @ac:BAST5:REQ-002
+  it('returns complete base-5 representations for representative integers', () => {
+    expect(convertToBase5(0)).toBe('0');
+    expect(convertToBase5(5)).toBe('10');
+    expect(convertToBase5(125)).toBe('1000');
+    expect(convertToBase5(-25)).toBe('-100');
+  });
+
+  // @ac:BAST5:REQ-002
+  it('preserves the conversion invariant across finite integer inputs', () => {
+    const samples = [0, 1, -1, 2, -2, 100, -100, 10000, -10000];
+    for (let value = -100; value <= 100; value += 1) samples.push(value);
+
+    for (const value of samples) {
+      expect(Number.parseInt(convertToBase5(value), 5)).toBe(value);
+    }
   });
 });
