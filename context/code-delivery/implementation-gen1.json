@@ -111,12 +111,24 @@
       {
         "clauseId": "BAST5:AC-001",
         "testSource": "src/App.test.jsx",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "BAST5:AC-001",
         "testSource": "src/utils/evaluator.test.js",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-node-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -577,7 +589,15 @@
       "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-node-tests",
+      "attemptId": "TA-5c8961fc132052346913",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-5c8961fc132052346913.json",
+      "receiptSha256": "69e25d01ea2f73826dba1aefd37a2ec247de88e594fde22133692ce7ff1edaf0",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "passed",
     "message": "Security · 4 of 4 required checks passed.",
@@ -767,8 +787,8 @@
   "tree": {
     "workingStateDigest": "sha256:41c5a1899bf6c937babff5667389f899395d918c3299310feb77ea433b971ff3",
     "codeTreeSha256": "sha256:a806e65db9d8089a6c14bf633e192db07db5f6925d8ddc2872780622653a9519",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "ae3bc6e971c3d903753837e14d4e3c13cbeea4e8",
+    "generationTree": "ac9be070191ad00cb25c61c139dfa6400d7b3d85"
   },
   "model": {
     "task": "code",
@@ -787,6 +807,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-25T12:29:12.696Z"
+  "status": "ready",
+  "capturedAt": "2026-12-25T12:29:12.696Z",
+  "validatedAt": "2026-12-25T12:29:23.724Z"
 }

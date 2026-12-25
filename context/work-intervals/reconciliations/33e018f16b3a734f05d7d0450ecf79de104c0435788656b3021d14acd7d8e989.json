@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "bast5",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "636e9ec55d9b8525511eba1497c6a5065435cad880a3b2ba7ea37abce9f0deed",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "636e9ec55d9b8525511eba1497c6a5065435cad880a3b2ba7ea37abce9f0deed",
+    "verified": true,
+    "sourceBaseCommit": "af748df85fa1c70428a3be2ebbce48396f0b81ee"
+  },
+  "sourceBaseCommit": "af748df85fa1c70428a3be2ebbce48396f0b81ee",
+  "target": {
+    "branch": "bast5",
+    "head": "abf55a6c6dbda992d7851d230c4cfc8757baf1f3",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": ".nvmrc",
+      "status": "present",
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "bytes": 3,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "src/App.jsx",
+      "status": "present",
+      "sha256": "58a7976dd02161e87976ee9c67f71396b5f8345ec6e49f7efea85b4f246386be",
+      "bytes": 11481,
+      "verdict": "planned",
+      "clauseIds": [
+        "BAST5:AC-001",
+        "BAST5:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/App.test.jsx",
+      "status": "present",
+      "sha256": "88e6a1aa825f1594dfe5d30ae30ceb3cdf835276f758338fecc2efa6a1dc9536",
+      "bytes": 8191,
+      "verdict": "planned",
+      "clauseIds": [
+        "BAST5:AC-001",
+        "BAST5:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/components/StandardKeypad.jsx",
+      "status": "present",
+      "sha256": "22d325e63cbe07f787b8ea5100e0c52d8dc4321d94f76e0f1b314e9bed16bd28",
+      "bytes": 6714,
+      "verdict": "planned",
+      "clauseIds": [
+        "BAST5:AC-001",
+        "BAST5:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.js",
+      "status": "present",
+      "sha256": "9f656acb228019b4c4ac0279106b45c9ba7667a9b419c9fd2c5c77f155581dc1",
+      "bytes": 7749,
+      "verdict": "planned",
+      "clauseIds": [
+        "BAST5:AC-001",
+        "BAST5:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/utils/evaluator.test.js",
+      "status": "present",
+      "sha256": "342b7bfbe1588a98c8652e037cbd56cb41dbc4f1f4d7576902459d7e451dedd6",
+      "bytes": 3986,
+      "verdict": "planned",
+      "clauseIds": [
+        "BAST5:AC-001",
+        "BAST5:REQ-002"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 5,
+    "unplanned": 1,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "33e018f16b3a734f05d7d0450ecf79de104c0435788656b3021d14acd7d8e989",
+  "reconciledAt": "2026-12-25T12:29:23.924Z",
+  "final": true,
+  "recordedAt": "2026-12-25T12:29:23.926Z",
+  "path": "context/work-intervals/reconciliations/33e018f16b3a734f05d7d0450ecf79de104c0435788656b3021d14acd7d8e989.json"
+}
