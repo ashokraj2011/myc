@@ -1,6 +1,29 @@
 {
   "schemaVersion": 14,
-  "storyDecisions": [],
+  "storyDecisions": [
+    {
+      "id": "D1",
+      "kind": "choice",
+      "about": "node-version: Node 22 for implementation's tests",
+      "answer": "Pinned Node 22 in .nvmrc for Build & review's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed.",
+      "by": "sflow",
+      "who": null,
+      "via": "hands-free",
+      "tool": null,
+      "at": "2026-12-25T11:08:39.755Z",
+      "accepts": [],
+      "effect": null,
+      "words": null,
+      "step": "implementation",
+      "value": {
+        "settledId": "STL-001",
+        "kind": "node-version",
+        "subject": "Node 22 for implementation's tests"
+      },
+      "mirroredFrom": "settled-decision:STL-001",
+      "answerId": "mir-b79c74d08aabd8a3"
+    }
+  ],
   "mcpAuthorizations": {},
   "workItem": {
     "id": "bast5",
@@ -3232,6 +3255,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-25T11:08:39.755Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-001 (node-version) settled by SFlow: Pinned Node 22 in .nvmrc for Build & review's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed. Evidence: Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest (the repository's Vitest setup and its tests that use localStorage); Node 22.14.0 is installed (the Nodes installed on this machine); tests would otherwise run on Node 26.12.0 (the Node on PATH)"
     }
   ],
   "measurement": {
@@ -4350,6 +4381,144 @@
         },
         "createdAt": "2026-12-25T11:08:35.329Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "7eb96f94-d2e6-4712-b6b5-31caf4861d09",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "bast5",
+          "branch": "bast5"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-001",
+          "kind": "node-version"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-25T11:08:39.818Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "7eb96f94-d2e6-4712-b6b5-31caf4861d09",
+        "eventType": "decision-made",
+        "capabilityId": "raj-calc",
+        "subject": {
+          "aliases": [
+            "bast5"
+          ],
+          "branch": "bast5",
+          "canonicalBranch": "bast5",
+          "createdAt": "2026-12-25T11:03:02.987Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "base5",
+          "updatedAt": "2026-12-25T11:08:39.755Z",
+          "workId": "bast5",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "9c109ad9977d3b23c8b246cd8e3ab22453fe63bdd36fe359e1fd11fb2af81f49",
+          "lifecycleEventId": "7eb96f94-d2e6-4712-b6b5-31caf4861d09",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-001",
+            "kind": "node-version"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "7eb96f94-d2e6-4712-b6b5-31caf4861d09",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "bast5",
+              "branch": "bast5"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-001",
+              "kind": "node-version"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-25T11:08:39.818Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/bast5",
+            "parent": "b573e0299a230f8a5d9ab22a088286d9bd1bf204"
+          }
+        },
+        "createdAt": "2026-12-25T11:08:39.818Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4528,6 +4697,39 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:004ce1ce4e447f11c36efe18a755dc8a5551ef6560d79b480f39d4d47f6ae5f3"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "node-version",
+      "subject": "Node 22 for implementation's tests",
+      "phase": "implementation",
+      "answer": "Pinned Node 22 in .nvmrc for Build & review's tests: Node 26.12.0 here breaks tests that use localStorage under Vitest, and Node 22.14.0 is installed.",
+      "evidence": [
+        {
+          "what": "Node 26.12.0 puts its own localStorage in front of the DOM environment's under Vitest",
+          "where": "the repository's Vitest setup and its tests that use localStorage"
+        },
+        {
+          "what": "Node 22.14.0 is installed",
+          "where": "the Nodes installed on this machine"
+        },
+        {
+          "what": "tests would otherwise run on Node 26.12.0",
+          "where": "the Node on PATH"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": ".nvmrc",
+        "version": "22",
+        "node": "22.14.0",
+        "class": "build-configuration"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-25T11:08:39.755Z"
     }
   ]
 }
