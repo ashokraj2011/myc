@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-26T01:08:40.231Z",
+  "claims": {
+    "BASE5-1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Unit tests establish button visibility/wiring, successful conversion, and preservation of empty/invalid behavior."
+    },
+    "BASE5-1:REQ-001": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/components/StandardKeypad.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "A valid current calculator value can be converted through the Base 5 button and the complete representation appears in the existing display."
+    },
+    "BASE5-1:REQ-002": {
+      "expectedPaths": [
+        "src/App.jsx",
+        "src/utils/evaluator.js"
+      ],
+      "tests": [
+        "src/App.test.jsx",
+        "src/utils/evaluator.test.js"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Empty and invalid inputs follow the existing calculator error path; valid output uses the existing display."
+    }
+  },
+  "workId": "base5-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "dee7889de278fb7ab876e65ca4f6e40dc3c1461775c1faae914f92dbdbbde5a7",
+    "bytes": 13030
+  }
+}
