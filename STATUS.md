@@ -5,17 +5,18 @@
 - Capability: **calc** (`raj-calc`)
 - Capability map: `a88c3599a496f4c24da66e589bf57024927ccc8f080eab72cacfbb8af0391d5d`
 - Overall status: **in_progress**
-- Current phase: **specification**
+- Current phase: **planning**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **in_progress** | 0 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-26T01:04:29.728Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (No rule listed under ## Executable rules can run as the independent check: BASE5-1:REQ-001's Rule: is not one SFlow can compute (Ambiguous: states an input condition but no checkable result); BASE5-1:REQ-002's Rule: is not one SFlow can compute (Requirement specifies an error response for invalid inputs, but how an error is signaled is unspecified)); advanced to planning
 - 2026-12-26T01:04:24.452Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-26T01:04:16.014Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-26T01:00:16.259Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch base5-1
