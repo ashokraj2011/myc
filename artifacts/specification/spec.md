@@ -93,3 +93,12 @@ This Story does not change the base5 calculation algorithm, define new validatio
 ## Sources
 
 The pinned Story source `base5-1` states “Add button for base5 calcuation” and requires unit tests. Clarifications recorded for specification generation 1 define the existing controls/screen, existing base5 flow, existing validation and result patterns, calculator-user scope, and focused unit-test acceptance.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Choose how the requested button should expose base5 conversion in the existing standard calculator. _(version 1)_
+  - **Answer:** Add a Base 5 button to the standard keypad; convert the current calculator input/result and show it in the existing display.
+<!-- singularity-flow:planning-clarifications:end -->
