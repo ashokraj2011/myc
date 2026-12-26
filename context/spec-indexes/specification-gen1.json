@@ -1,0 +1,84 @@
+{
+  "clauses": [
+    {
+      "anchor": "[BASE5-1:REQ-001]",
+      "body": "The existing calculation controls expose a base5 calculation button, and activating it invokes the existing base5 calculation flow for valid input. *(S1)*\nFor any: valid calculator input accepted by the existing calculator\nRule: base5 button outcome equals the existing base5 calculation flow outcome for that input",
+      "bodySha256": "82e7145cc912e2f16bd087ba9d43c45595c289fceda076a3d159ee38f3566647",
+      "dependsOn": [],
+      "id": "BASE5-1:REQ-001",
+      "namespace": "BASE5-1",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "valid calculator input accepted by the existing calculator",
+        "proofKind": "property",
+        "rule": "base5 button outcome equals the existing base5 calculation flow outcome for that input"
+      },
+      "source": {
+        "line": 58,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[BASE5-1:REQ-002]",
+      "body": "The button uses the existing calculator input validation and error behavior for empty or invalid input, and displays successful results using the existing result presentation pattern. *(S1, S2)*\nFor any: empty or invalid calculator input rejected by the existing calculator\nRule: base5 button validation outcome equals the existing calculator validation and error behavior",
+      "bodySha256": "978d18d23194c36e1d94aa2cbdafc9fd8a97522f86086cd80e9c3cd2447c2495",
+      "dependsOn": [],
+      "id": "BASE5-1:REQ-002",
+      "namespace": "BASE5-1",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "empty or invalid calculator input rejected by the existing calculator",
+        "proofKind": "property",
+        "rule": "base5 button validation outcome equals the existing calculator validation and error behavior"
+      },
+      "source": {
+        "line": 61,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[BASE5-1:AC-001]",
+      "body": "Focused unit tests cover the button's visibility and activation wiring, successful base5 result handling, and preservation of existing invalid-input behavior. *(S1, S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "b0dec3755a5113f8a5a13d7b6c92e3a74507159e95cfa8ca334d9d74cc84b430",
+      "dependsOn": [],
+      "id": "BASE5-1:AC-001",
+      "namespace": "BASE5-1",
+      "number": 1,
+      "source": {
+        "line": 65,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "BASE5-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "82e59210616c8417d89e7e7902ef1e546e14703428f99c87cf87ff457772c31d",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 4943,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "b7c598e93e14bae9dfc9e26291bf448d8ad32248d1bb76ef55baa8765b5d3c23"
+  },
+  "workId": "base5-1"
+}
